@@ -1,7 +1,7 @@
 {
   "site": "github",
   "url": "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases/tag/v1.0.0",
-  "when": "2026-12-22T15:48:20.720Z",
+  "when": "2026-12-22T17:02:48.485Z",
   "version": "159.0.8154.112",
   "ok": true,
   "status": 200,
@@ -17,5 +17,7 @@
     "RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip",
     "SHA256SUMS.txt"
   ],
-  "release": true
+  "release": true,
+  "listing": true,
+  "screenshot": true
 }

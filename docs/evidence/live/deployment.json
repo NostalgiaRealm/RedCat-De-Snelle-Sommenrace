@@ -1,0 +1,44 @@
+{
+  "base": "https://games.nostalgiarealm.com/redcatsommenrace/",
+  "build": {
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "html": [
+      68211,
+      "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f"
+    ],
+    "main": [
+      153056,
+      "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8"
+    ],
+    "index": [
+      156998,
+      "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7"
+    ]
+  },
+  "manifestSHA256": "ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+  "version": "1.0.0",
+  "stage": [
+    "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "VERIFIED v1.0.0-384f894b91323fc6-b 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "READY v1.0.0-384f894b91323fc6-a v1.0.0-384f894b91323fc6-b current none"
+  ],
+  "first": [
+    "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "CURRENT v1.0.0-384f894b91323fc6-a PREVIOUS none"
+  ],
+  "switch": [
+    "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "VERIFIED v1.0.0-384f894b91323fc6-b 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "CURRENT v1.0.0-384f894b91323fc6-b PREVIOUS v1.0.0-384f894b91323fc6-a"
+  ],
+  "afterFix_revert": [
+    "VERIFIED v1.0.0-384f894b91323fc6-b 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "CURRENT v1.0.0-384f894b91323fc6-a PREVIOUS v1.0.0-384f894b91323fc6-b"
+  ],
+  "afterFix_switch": [
+    "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "VERIFIED v1.0.0-384f894b91323fc6-b 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "CURRENT v1.0.0-384f894b91323fc6-b PREVIOUS v1.0.0-384f894b91323fc6-a"
+  ]
+}

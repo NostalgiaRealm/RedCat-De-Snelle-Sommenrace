@@ -168,7 +168,7 @@ The [timestamped checks](evidence/desktop/checks.json) identify the archive, exe
 * **Linux x64.** The three matches were 1.877, 1.951 and 1.899 seconds. The test used the Mesa override on a virtual display. See [the player](evidence/desktop/linux-2-015-game.png), [acceleration](evidence/desktop/linux-2-020-accelerating.png), [steering](evidence/desktop/linux-2-021-driving.png), [stop confirmation](evidence/desktop/linux-2-022-confirm-quit.png) and [garage](evidence/desktop/linux-2-023-after-race.png). Creation, driving, exit and resume all passed.
 * **macOS.** Checked both architectures, nested components, signatures and archive inventory. See the native startup checks below for the separate hosted tests. The Linux build machine cannot run Mac applications.
 
-The [separate-origin build](releases/1.0.0.md#what-was-verified) reproduced the full web receipt and passed the independent HTTP and gameplay checks. The public route needs its own successful verification after activation.
+The [separate-origin build](releases/1.0.0.md#what-was-verified) reproduced the full web receipt and passed the independent HTTP and gameplay checks. The [public verification](#public-launch-and-switch) uses separate browser profiles and the production host.
 
 ### Published source and downloads
 
@@ -204,3 +204,40 @@ A private HTTPS instance of Nginx 1.26.3 on Debian served the uploaded web expor
 | [Return to A](evidence/staged-nginx/revert.json) | 100 | 17 | 16 | 16 |
 
 All 447 checks passed. The 149 response records matched across the three phases. Each pass covered 91 runtime URLs, including 88 negotiated gzip files, and checked 99 distinct URL and encoding combinations for stable ETags. The 404 and 416 responses all had one no-store directive and no Expires. For all eight missing siblings the gzip body decoded to the same bytes as its identity response. All 416 responses had no residual gzip label. The unsatisfiable requests used each representation's actual size. For example, the compressed entry rejected `bytes=23478-` with 416 and `Content-Range: bytes */23478`. The test process exited normally and removed its temporary copies and certificate. The private checks do not cover the public TLS endpoint, the production worker's access to the files, or a switch with real public tabs.
+
+### Public launch and switch
+
+On 22 December 2026 both [deployment copies](evidence/live/deployment.json) matched all 179 files and modification times of the [web export](evidence/web.json). The first public release had no predecessor. Both A and B therefore used the same tagged build. A [clean Chrome session on A](evidence/live/smoke.json) created Pip in groep 3, reached Spain, accelerated to full throttle, steered and returned to the garage.
+
+The [production Chrome run](evidence/live/live.json) began on A with two disposable players and normal caches. Puk closed the browser and Raf kept a tab open. The server switched atomically to B. Raf's tab retained its time origin. Puk reopened the same save and Pim started fresh on B. All three read the Zoekboek, played the intro, drove in Spain, returned through the garage and saved. After closing and reopening Chrome the slot contents, dialogue progress and settings matched. The tab test compared the state across the switch as well as after restart. No asset failed its digest check.
+
+Chrome recorded 359 requests, 158 disk cache hits, 63 validator comparisons and 242,161,528 transferred bytes including headers. The ten explicit range probes each returned 16,384 expected bytes with HTTP 206. Film playback accounted for 18,674,249 bytes including headers. These are browser observations. The separate HTTP checks also test error responses and files outside the play route.
+
+**Entry page failure.** The [first public check](evidence/live/public-first.json) stopped at a missing validator. Full diagnostic passes on [A](evidence/live/diagnostic-first.json) and [B](evidence/live/diagnostic-switched.json) each retained that failure and covered 149 requests. The other 90 URLs passed. For the entry document the full identity and gzip bytes matched the export but the server omitted the length and validators. It sent the full 200 body for both valid and out-of-bounds ranges in both representations. Both diagnostics are marked failed.
+
+The first private server omitted the production social preview filter. A [second Debian rehearsal](evidence/staged-nginx-preview/summary.json) included the actual preview map, preview filter, security headers and shared error handlers. The [scoped configuration](hosting.md#website-switch-and-rollback) kept the exported HTML intact. [Placement](evidence/staged-nginx-preview/first.json), [switch](evidence/staged-nginx-preview/switch.json) and [rollback](evidence/staged-nginx-preview/revert.json) each passed 149 requests including 100 complete responses, 17 exact ranges, 16 missing files and 16 rejected ranges.
+
+**Public retest.** After correcting the game’s HTML location and reloading Nginx, the [Debian client](evidence/live/public-debian.json) and [external client](evidence/live/public-final.json) each passed all 149 signed-out HTTPS checks. Their recorded responses matched. Both covered all 91 runtime URLs and eight policies, with 100 complete transfers, 17 exact nonzero ranges, 16 missing resources and 16 rejected ranges. All errors had a single no-store directive, no Expires and correct encoding. The 68,211-byte identity and 23,478-byte gzip entry responses had distinct ETags and both served bytes 19–514 exactly. Requests at their respective lengths returned 416 with the matching total. A separate [HTTP/2 test](evidence/live/http2.json) compared the directory URL and explicit index.html in both encodings. All 20 checks passed, including a bodyless 304 for each matching If-None-Match request.
+
+**Repeat with corrected headers.** The operator prepared new returning and open sessions before each of two changes between the [independently verified release directories](evidence/live/deployment.json). In each run the player who left the tab open retained the same document. The returning player restored the save and the fresh player also drove and saved. All three profiles reopened the correct slot with the same settings. There were no rejected downloads, page errors or worker failures. All ten range probes per run returned the exact intervals. Browser transfer totals include headers.
+
+| Change on 22 December 2026 | HTTPS responses | Chrome requests | Disk hits | Validators compared | Transferred bytes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [B to A, rollback](evidence/live/revert-browser.json) | [149 passed](evidence/live/revert-http.json) | 359 | 158 | 64 | 242,067,767 |
+| [A to B, final switch](evidence/live/switch-browser.json) | [149 passed](evidence/live/switch-http.json) | 359 | 158 | 64 | 242,067,767 |
+
+All recorded HTTP/1.1 responses matched the corrected deployment, including the selected bytes, validators and error headers. The [HTTP/2 replay](evidence/live/switch-http2.json) passed all 20 checks on B. Both directories represent the same first version. Changed code and media validators were exercised in the [separate staged upgrade](#http-request-limits-and-staged-updates).
+
+### Public race and arithmetic
+
+On 22 December 2026 [the full Chrome run](evidence/live/journey.json) used a fresh persistent profile with real keyboard and pointer input. Run the following from the built game directory with an unused output path. The driver reads race telemetry to steer and check answers. The test writes a disposable browser profile there. Keep it private.
+
+```sh
+node tools/test/journey.mjs https://games.nostalgiarealm.com/redcatsommenrace/ work/public-journey
+```
+
+Pip raced three laps in groep 3. At the first gate, 11 for 9 + 3 left the balance at €10. The next two answers, 9 for 4 + 5 and 3 for 9 − 6, each earned €50. Other pickups changed the balance along the way. Pip [finished first](evidence/live/results.png) with eight points and €190. The first Rekenstation answer was wrong. Four correct answers then added €15 each for a balance of €250. Blue paint cost €20. After driving in Austria, quitting through the garage, closing Chrome and reopening the same player, the [restored garage](evidence/live/reopened-garage.png) showed the blue kart and €230. The save retained eight points and the FPS preference. This run began before the server header change and finished after it. The game revision stayed the same throughout.
+
+### Ready to Play
+
+The [signed-out listing check](evidence/live/public-verification.json) loaded a cached copy of [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/). The 18 prior primary Play links remained in order and the new game appeared once as the nineteenth card. The [rendered card](evidence/live/public-card.png) showed Spain, the kart, the 8 + 9 question, both answer gates and the HUD. The 768 × 432 responsive image kept the 16∶9 proportions in the 396-pixel column. The Dutch alt text described the sum and the left and right answers. The 1920 × 1080 [uploaded PNG](https://www.nostalgiarealm.com/wp-content/uploads/2026/12/redcat-sommenrace-spanje-7109e66f9bc5.png) matched [the gameplay frame](evidence/spain.png) byte for byte. Clicking the card’s Play button opened the [public game](https://games.nostalgiarealm.com/redcatsommenrace/) at the expected release revision. Pressing E reached the [player name and group selection](evidence/live/public-play.png).

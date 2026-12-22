@@ -1,13 +1,13 @@
 {
   "host": "gitlab",
   "status": "passed",
-  "started": "2026-12-22T15:48:18+00:00",
+  "started": "2026-12-22T17:02:46+00:00",
   "expected": {
     "tag": "v1.0.0",
     "tag_object": "2094ab4fbe323491d97c63aad5fe26be8f24cbd3",
     "commit": "d977cd6e257160d4eb96734ceeb0c043751d3a40",
     "title": "RedCat Rekenen 2 – De Snelle Sommenrace 1.0.0",
-    "notes_sha256": "9b835c817b8725c07a9e5894970b4e4fca6bec2456e6c56e09e4a5fdc6551a3f",
+    "notes_sha256": "6a91c165a9259692d7bf84ebcc3ac7fe76f1f239f997a6b96a6069fdfec16997",
     "files": {
       "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip": {
         "bytes": 283428522,
@@ -41,26 +41,26 @@
       "url": "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases/v1.0.0",
       "status": 200,
       "redirects": 0,
-      "bytes": 40717,
-      "sha256": "b995f68b322125a7daf8dafa5995e5a79620b3c1a656fbca2898397604750702",
-      "at": "2026-12-22T15:48:19+00:00",
+      "bytes": 40688,
+      "sha256": "7c55a8d056857d7fee44bf940518f4ebea599ab643d55eab126c0728bf6f7156",
+      "at": "2026-12-22T17:02:46+00:00",
       "tag_in_html": true
     },
     "release_api": {
       "url": "https://gitlab.com/api/v4/projects/90624466/releases/v1.0.0",
       "status": 200,
       "redirects": 0,
-      "bytes": 8351,
-      "sha256": "dd7477208e8f0271d77b54a94d70acd5f6782b21c9be9ff7bda6b12c93e4ff46",
-      "at": "2026-12-22T15:48:19+00:00"
+      "bytes": 8676,
+      "sha256": "f067b2e153d50b8953a95ee01db20a7a35f39815ba63b8b64f990d4e8bc6ec55",
+      "at": "2026-12-22T17:02:47+00:00"
     },
     "tag_object": {
       "url": "https://gitlab.com/api/v4/projects/90624466/repository/tags/v1.0.0",
       "status": 200,
       "redirects": 0,
-      "bytes": 4275,
-      "sha256": "44cdab521f7f2af709df2a2a0485063ad88e567f769da4ced6a2011be3d782fc",
-      "at": "2026-12-22T15:48:19+00:00"
+      "bytes": 4600,
+      "sha256": "09676e5604e834265bac9f98b9b32b651129a77ff645208fdeefcaf7cf6379ed",
+      "at": "2026-12-22T17:02:47+00:00"
     }
   },
   "assets": {
@@ -163,7 +163,7 @@
   "step": "complete",
   "notes": {
     "match": true,
-    "links": 7,
+    "links": 8,
     "play": "https://games.nostalgiarealm.com/redcatsommenrace/",
     "tagged_source": [
       "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/archive/refs/tags/v1.0.0.tar.gz",
@@ -197,5 +197,5 @@
       "id": 15347374
     }
   },
-  "finished": "2026-12-22T15:48:20+00:00"
+  "finished": "2026-12-22T17:02:48+00:00"
 }

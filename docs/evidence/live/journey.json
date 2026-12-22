@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-22",
+  "base": "https://games.nostalgiarealm.com/redcatsommenrace/",
+  "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+  "scenario": "tools/test/journey.mjs",
+  "browser": "Chrome",
+  "elapsedSeconds": 300.1,
+  "ok": true,
+  "version": "159.0.8154.112",
+  "gates": [
+    {
+      "lap": 0,
+      "chunk": 141,
+      "lhs": 9,
+      "rhs": 3,
+      "op": "+",
+      "correct": 12,
+      "given": 11,
+      "before": 10,
+      "after": 10
+    },
+    {
+      "lap": 1,
+      "chunk": 141,
+      "lhs": 4,
+      "rhs": 5,
+      "op": "+",
+      "correct": 9,
+      "given": 9,
+      "before": 45,
+      "after": 95
+    },
+    {
+      "lap": 2,
+      "chunk": 141,
+      "lhs": 9,
+      "rhs": 6,
+      "op": "-",
+      "correct": 3,
+      "given": 3,
+      "before": 125,
+      "after": 175
+    }
+  ],
+  "quiz": [
+    [
+      1,
+      2,
+      0,
+      190,
+      190
+    ],
+    [
+      0,
+      7,
+      7,
+      190,
+      205
+    ],
+    [
+      1,
+      0,
+      0,
+      205,
+      220
+    ],
+    [
+      0,
+      13,
+      13,
+      220,
+      235
+    ],
+    [
+      1,
+      0,
+      0,
+      235,
+      250
+    ]
+  ],
+  "balance": {
+    "cash": 250,
+    "rank": 1,
+    "league": 3,
+    "paint": 0,
+    "upgrade": 0,
+    "stage": 0,
+    "choice": 1,
+    "answer": 0,
+    "score": 0
+  },
+  "painted": {
+    "cash": 230,
+    "rank": 1,
+    "league": 3,
+    "paint": 2,
+    "upgrade": 0,
+    "stage": 0,
+    "choice": 1,
+    "answer": 0,
+    "score": 0
+  },
+  "saved": {
+    "name": "Pip",
+    "group": 3,
+    "slot": 0,
+    "savegame": 0,
+    "stage": 0,
+    "points": 8
+  },
+  "reopened": {
+    "cash": 230,
+    "rank": 1,
+    "league": 3,
+    "paint": 2,
+    "upgrade": 0,
+    "stage": 0,
+    "choice": 0,
+    "answer": 0,
+    "score": 8
+  },
+  "errors": []
+}

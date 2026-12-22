@@ -1,0 +1,56 @@
+{
+  "utc": "2026-12-22T16:45:43.617728+00:00",
+  "base": "https://games.nostalgiarealm.com/redcatsommenrace/",
+  "ok": false,
+  "samples": [
+    {
+      "path": "index.html",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 68211,
+      "export_sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 68211,
+      "wire_sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f",
+      "decoded_bytes": 68211,
+      "decoded_sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f",
+      "byte_match": true
+    }
+  ],
+  "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+  "error": "Missing validator"
+}

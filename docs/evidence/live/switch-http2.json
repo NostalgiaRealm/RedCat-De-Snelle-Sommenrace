@@ -1,0 +1,486 @@
+{
+  "utc": "2026-12-22T17:02:36.379621+00:00",
+  "ok": true,
+  "base": "https://games.nostalgiarealm.com/redcatsommenrace/",
+  "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+  "checks": [
+    {
+      "path": "",
+      "accept": "identity",
+      "request": [],
+      "status": 200,
+      "protocol": "HTTP/2",
+      "bytes": 68211,
+      "sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-10a73\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "68211"
+        ]
+      }
+    },
+    {
+      "path": "",
+      "accept": "identity",
+      "request": [
+        "If-None-Match: \"6b2a94bb-10a73\""
+      ],
+      "status": 304,
+      "protocol": "HTTP/2",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-10a73\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ]
+      }
+    },
+    {
+      "path": "",
+      "accept": "identity",
+      "request": [
+        "Range: bytes=19-514"
+      ],
+      "status": 206,
+      "protocol": "HTTP/2",
+      "bytes": 496,
+      "sha256": "4954af24d7e041e7423c22f3232099c83853f1d8e432b136623a0c6227cf9c54",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-10a73\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Content-Range": [
+          "bytes 19-514/68211"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "496"
+        ]
+      }
+    },
+    {
+      "path": "index-missing.html",
+      "accept": "identity",
+      "request": [],
+      "status": 404,
+      "protocol": "HTTP/2",
+      "bytes": 153,
+      "sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    },
+    {
+      "path": "",
+      "accept": "identity",
+      "request": [
+        "Range: bytes=68211-"
+      ],
+      "status": 416,
+      "protocol": "HTTP/2",
+      "bytes": 197,
+      "sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "headers": {
+        "Content-Range": [
+          "bytes */68211"
+        ],
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    },
+    {
+      "path": "",
+      "accept": "gzip",
+      "request": [],
+      "status": 200,
+      "protocol": "HTTP/2",
+      "bytes": 23478,
+      "sha256": "cb7042d28decfdf3d4b8b05c7e007c5ec9cdfc059b55bca1bc90dbe5b1f71aa7",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-5bb6\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "23478"
+        ]
+      }
+    },
+    {
+      "path": "",
+      "accept": "gzip",
+      "request": [
+        "If-None-Match: \"6b2a94bb-5bb6\""
+      ],
+      "status": 304,
+      "protocol": "HTTP/2",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-5bb6\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ]
+      }
+    },
+    {
+      "path": "",
+      "accept": "gzip",
+      "request": [
+        "Range: bytes=19-514"
+      ],
+      "status": 206,
+      "protocol": "HTTP/2",
+      "bytes": 496,
+      "sha256": "d9e8f861acc39b4168af0480309c57bd5eeae1628472bbab924170580482e662",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-5bb6\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Content-Range": [
+          "bytes 19-514/23478"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "496"
+        ]
+      }
+    },
+    {
+      "path": "index-missing.html",
+      "accept": "gzip",
+      "request": [],
+      "status": 404,
+      "protocol": "HTTP/2",
+      "bytes": 114,
+      "sha256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "headers": {
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    },
+    {
+      "path": "",
+      "accept": "gzip",
+      "request": [
+        "Range: bytes=23478-"
+      ],
+      "status": 416,
+      "protocol": "HTTP/2",
+      "bytes": 197,
+      "sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "headers": {
+        "Content-Range": [
+          "bytes */23478"
+        ],
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "identity",
+      "request": [],
+      "status": 200,
+      "protocol": "HTTP/2",
+      "bytes": 68211,
+      "sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-10a73\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "68211"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "identity",
+      "request": [
+        "If-None-Match: \"6b2a94bb-10a73\""
+      ],
+      "status": 304,
+      "protocol": "HTTP/2",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-10a73\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "identity",
+      "request": [
+        "Range: bytes=19-514"
+      ],
+      "status": 206,
+      "protocol": "HTTP/2",
+      "bytes": 496,
+      "sha256": "4954af24d7e041e7423c22f3232099c83853f1d8e432b136623a0c6227cf9c54",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-10a73\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Content-Range": [
+          "bytes 19-514/68211"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "496"
+        ]
+      }
+    },
+    {
+      "path": "index-missing.html",
+      "accept": "identity",
+      "request": [],
+      "status": 404,
+      "protocol": "HTTP/2",
+      "bytes": 153,
+      "sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "identity",
+      "request": [
+        "Range: bytes=68211-"
+      ],
+      "status": 416,
+      "protocol": "HTTP/2",
+      "bytes": 197,
+      "sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "headers": {
+        "Content-Range": [
+          "bytes */68211"
+        ],
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "gzip",
+      "request": [],
+      "status": 200,
+      "protocol": "HTTP/2",
+      "bytes": 23478,
+      "sha256": "cb7042d28decfdf3d4b8b05c7e007c5ec9cdfc059b55bca1bc90dbe5b1f71aa7",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-5bb6\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "23478"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "gzip",
+      "request": [
+        "If-None-Match: \"6b2a94bb-5bb6\""
+      ],
+      "status": 304,
+      "protocol": "HTTP/2",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-5bb6\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "gzip",
+      "request": [
+        "Range: bytes=19-514"
+      ],
+      "status": 206,
+      "protocol": "HTTP/2",
+      "bytes": 496,
+      "sha256": "d9e8f861acc39b4168af0480309c57bd5eeae1628472bbab924170580482e662",
+      "headers": {
+        "ETag": [
+          "\"6b2a94bb-5bb6\""
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Content-Range": [
+          "bytes 19-514/23478"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "496"
+        ]
+      }
+    },
+    {
+      "path": "index-missing.html",
+      "accept": "gzip",
+      "request": [],
+      "status": 404,
+      "protocol": "HTTP/2",
+      "bytes": 114,
+      "sha256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "headers": {
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "accept": "gzip",
+      "request": [
+        "Range: bytes=23478-"
+      ],
+      "status": 416,
+      "protocol": "HTTP/2",
+      "bytes": 197,
+      "sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "headers": {
+        "Content-Range": [
+          "bytes */23478"
+        ],
+        "Cache-Control": [
+          "no-store"
+        ]
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Hosting De Snelle Sommenrace
 
-The reserved game path is [games.nostalgiarealm.com/redcatsommenrace/](https://games.nostalgiarealm.com/redcatsommenrace/). See the [activation status](releases/1.0.0.md#public-website) before linking to it. A separate host can use any directory ending in a slash. Serve the exported files together on one HTTPS origin. Players open the URL and the game loads automatically. The [desktop packages](native-builds.md) use the same export offline.
+The public game runs at [games.nostalgiarealm.com/redcatsommenrace/](https://games.nostalgiarealm.com/redcatsommenrace/). See the [live checks and rollback target](releases/1.0.0.md#public-website). A separate host can use any directory ending in a slash. Serve the exported files together on one HTTPS origin. Players open the URL and the game loads automatically. The [desktop packages](native-builds.md) use the same export offline.
 
 ## Build from a release checkout
 
@@ -91,6 +91,15 @@ error_page 416 = @nr_game_range_error;
 ```
 
 Preserve the security and isolation headers. The range error handler must clear the asset's cache, expiry and encoding fields before sending the error while preserving its status and byte total. For Nginx configuration changes, check the effective configuration privately and validate it with `nginx -t` before a reload.
+
+Include any site-wide HTML preview filters in the staging server. During the first public deployment the inherited filter removed validators and byte ranges even when the response body was unchanged. For Nginx 1.26.3 the [private retest](functional-parity.md#public-launch-and-switch) used these two lines only in the location serving this game's entry document.
+
+```nginx
+set $nr_sommenrace_no_preview "";
+sub_filter $nr_sommenrace_no_preview "";
+```
+
+A local [sub_filter directive](https://nginx.org/en/docs/http/ngx_http_sub_module.html#sub_filter) replaces the inherited substitution list. The [1.26.3 module](https://github.com/nginx/nginx/blob/release-1.26.3/src/http/modules/ngx_http_sub_filter_module.c#L200-L215) skips an empty evaluated search string. This lets the static file handler supply the selected identity or gzip bytes with their own validators and lengths. Keep the scope limited to this entry document and retest after server changes. A server without an inherited filter does not need these lines.
 
 Run the portable [comparison tool](../tools/web/check.py) on staging and again signed out at the public HTTPS path after every authorized switch or rollback, including a first launch. Use a fresh receipt path. Do not append cache-busting queries.
 

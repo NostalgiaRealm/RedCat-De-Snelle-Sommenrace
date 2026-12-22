@@ -2,9 +2,9 @@
 
 Drive through the gate with the right answer, earn money for your kart and take on the next circuit. This port runs the Dutch Windows CD version 1.0.2.2 from 2000. It includes the game, spoken Dutch, music, both installed films, the Rekenstation exercises for groups 3–8 and the Zoekboek. You can play without a disc, a Windows installation or a player account.
 
-[Planned browser URL](https://games.nostalgiarealm.com/redcatsommenrace/) · [GitHub downloads](https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases)
+[Play in your browser](https://games.nostalgiarealm.com/redcatsommenrace/) · [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) · [GitHub downloads](https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases)
 
-The public browser route is awaiting activation. The [release record](docs/releases/1.0.0.md) includes the offline checks and current hosting status.
+Progress stays in the browser or desktop profile you play in. The [release record](docs/releases/1.0.0.md) covers the downloads, live tests and current hosting status.
 
 ![In Spain the signs show 18 on the left and 17 on the right. RedCat needs the right lane for 8 + 9.](docs/evidence/spain.png)
 
@@ -54,7 +54,7 @@ Open [localhost on port 8080](http://127.0.0.1:8080/) in a current browser with 
 
 ## What was tested
 
-Starting with an empty Chrome profile, Pip completed all three laps of Spain, tried right and wrong lane answers, finished first, answered five questions, bought blue paint, drove in Austria and reopened the same profile with €230 and eight points. A separate [fourth-place run](docs/loss.md) checked advancement and retry after quitting. Other circuits, leagues, engine upgrades and the final championship result used shorter tests or prepared states. The quiz checks cover all 24 banks. They do not exhaust every random question or every campaign.
+In a [public playthrough](docs/functional-parity.md#public-race-and-arithmetic) with an empty Chrome profile, Pip completed all three laps of Spain, tried right and wrong lane answers, finished first, answered five questions, bought blue paint, drove in Austria and reopened the same profile with €230 and eight points. A separate [fourth-place run](docs/loss.md) checked advancement and retry after quitting. Other circuits, leagues, engine upgrades and the final championship result used shorter tests or prepared states. The quiz checks cover all 24 banks. They do not exhaust every random question or every campaign.
 
 The browser checks exercised Chromium, Firefox, WebKit and installed Chrome and Firefox. Android Chrome ran in an emulator in portrait and landscape with simultaneous steering and pedal input. The [warmed race](docs/evidence/performance.json) measured 30.13 FPS at 800 × 360 CSS pixels, DPR 2, native 1600 × 720, MSAA off and 8× CPU throttling. That figure describes desktop Chrome under emulation. Under Wine, the Windows ZIP passed driving in Spain, exit and saved-player restarts. The Linux tarball passed offline driving and reopening with Mesa in a virtual display. Both Mac archives passed package and ad hoc signature checks. Native Windows, Intel Mac and Apple silicon Mac startup checks showed the opening film advancing before input. The native Windows and macOS checks covered startup only. Physical phones and gamepads were not tested.
 

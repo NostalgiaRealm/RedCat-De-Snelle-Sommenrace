@@ -11,7 +11,11 @@ See [version 1.0.0](releases/1.0.0.md) for the current release status and [funct
 - [x] Check the visible opening movie on native Windows, macOS Intel and macOS Apple silicon using the published packages.
 - [x] Verify both annotated tags, generated source archives, rebuilds and signed-out release downloads.
 - [x] Rehearse placement, switch and rollback with the staged export on a private Debian Nginx instance.
-- [ ] Activate the public site, prepare existing sessions, switch directories, verify saved and fresh profiles, check all public responses and record rollback.
-- [ ] Publish the Ready to Play card and verify the image, alternative text and Play destination signed out.
+- [x] Activate the [public game](https://games.nostalgiarealm.com/redcatsommenrace/), prepare existing sessions, switch directories, verify saved and fresh profiles and retain a rollback copy.
+- [x] Diagnose the entry page range failure and repeat the private Debian checks with the shared HTML filter enabled.
+- [x] Verify all 149 signed-out HTTPS requests on the public server after correcting the entry page headers.
+- [x] Repeat the [live rollback and final switch](functional-parity.md#public-launch-and-switch) with the corrected headers, open tabs, returning saves and fresh players.
+- [x] Win the public groep 3 race, answer the five exercises, buy paint and reopen Austria.
+- [x] Publish the Ready to Play card and verify the image, alternative text and Play destination signed out.
 
 Repeat the checks with the [repository guide](../AGENTS.md). Keep this checklist separate from the recovery manifest. Original evidence and the port can have different results.
