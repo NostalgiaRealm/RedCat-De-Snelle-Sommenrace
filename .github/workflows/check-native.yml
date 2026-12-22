@@ -2,10 +2,16 @@ name: Check native release startup
 on:
   workflow_dispatch:
     inputs:
-      mac_only:
-        description: Repeat just the macOS checks
-        type: boolean
-        default: false
+      target:
+        description: Native packages to check
+        type: choice
+        options:
+          - all
+          - windows
+          - mac-intel
+          - mac-arm
+          - mac-arm-26
+        default: all
 permissions:
   contents: read
 
@@ -17,7 +23,14 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: ${{ fromJSON(inputs.mac_only && '[{"runner":"macos-15-intel","build":"mac-x64"},{"runner":"macos-15","build":"mac-arm64"}]' || '[{"runner":"windows-2025","build":"win-x64"},{"runner":"macos-15-intel","build":"mac-x64"},{"runner":"macos-15","build":"mac-arm64"}]') }}
+        include: >-
+          ${{ fromJSON(
+            inputs.target == 'windows' && '[{"runner":"windows-2025","build":"win-x64"}]' ||
+            inputs.target == 'mac-intel' && '[{"runner":"macos-15-intel","build":"mac-x64"}]' ||
+            inputs.target == 'mac-arm' && '[{"runner":"macos-15","build":"mac-arm64"}]' ||
+            inputs.target == 'mac-arm-26' && '[{"runner":"macos-26","build":"mac-arm64"}]' ||
+            '[{"runner":"windows-2025","build":"win-x64"},{"runner":"macos-15-intel","build":"mac-x64"},{"runner":"macos-15","build":"mac-arm64"}]'
+          ) }}
     runs-on: ${{ matrix.runner }}
     steps:
       - name: Fetch the public 1.0.0 download and the test scripts
