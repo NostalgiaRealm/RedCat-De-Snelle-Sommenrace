@@ -1,38 +1,40 @@
 name: Check native release startup
 on:
   workflow_dispatch:
+    inputs:
+      mac_only:
+        description: Repeat just the macOS checks
+        type: boolean
+        default: false
 permissions:
   contents: read
 
 # Manual only. Use fresh hosted desktops without installing the project.
 jobs:
   launch:
+    name: Open ${{ matrix.build }}
     timeout-minutes: 8
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - runner: windows-2025
-            build: win-x64
-            digest: 2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06
-          - runner: macos-15-intel
-            build: mac-x64
-            digest: eea41683c96f493b169a5e4eb30d7ddb4402d05d688d82f892f5884069255aca
-          - runner: macos-15
-            build: mac-arm64
-            digest: 068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8
+        include: ${{ fromJSON(inputs.mac_only && '[{"runner":"macos-15-intel","build":"mac-x64"},{"runner":"macos-15","build":"mac-arm64"}]' || '[{"runner":"windows-2025","build":"win-x64"},{"runner":"macos-15-intel","build":"mac-x64"},{"runner":"macos-15","build":"mac-arm64"}]') }}
     runs-on: ${{ matrix.runner }}
     steps:
       - name: Fetch the public 1.0.0 download and the test scripts
         shell: bash
         env:
           BUILD: ${{ matrix.build }}
-          DIGEST: ${{ matrix.digest }}
         run: |
           set -euo pipefail
           mkdir check
           cd check
           curl --proto '=https' -fLsS -o package.zip "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases/download/v1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-${BUILD}.zip"
+          case "$BUILD" in
+            mac-arm64) DIGEST=068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8 ;;
+            mac-x64) DIGEST=eea41683c96f493b169a5e4eb30d7ddb4402d05d688d82f892f5884069255aca ;;
+            win-x64) DIGEST=2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06 ;;
+            *) exit 2 ;;
+          esac
           actual=$(openssl dgst -sha256 package.zip | awk '{print $NF}')
           echo "$actual"
           test "$actual" = "$DIGEST"

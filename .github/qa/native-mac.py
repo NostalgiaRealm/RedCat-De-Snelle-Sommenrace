@@ -19,7 +19,9 @@ run("ditto", "-x", "-k", "package.zip", "unpacked")
 app = Path("unpacked/RedCat Sommenrace.app").resolve()
 exe = app / "Contents/MacOS/RedCat Sommenrace"
 run("codesign", "--verify", "--deep", "--strict", "--verbose=2", app)
-run("lipo", "-verify_arch", platform.machine(), exe)
+arches = subprocess.check_output(["lipo", "-archs", exe], text=True, timeout=15).split()
+if arches != [platform.machine()]:
+    raise SystemExit(f"Wrong slice for {platform.machine()}: {arches}")
 profile = Path("test-profile").resolve()
 profile.mkdir()
 data = dict(os=platform.mac_ver()[0], arch=platform.machine(), start=utc(), frames=[])
