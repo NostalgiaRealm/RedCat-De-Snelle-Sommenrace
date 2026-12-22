@@ -1,0 +1,6 @@
+region_start,region_end,bytes,parent_function,call_site,noreturn_target
+0042488a,0042488b,2,004247a0,00424885,"__CxxThrowException@8"
+0044d5fa,0044d5fa,1,0044d5a1,0044d5f5,"__CxxThrowException@8"
+0044d826,0044d826,1,0044d7cd,0044d821,"__CxxThrowException@8"
+0044ef12,0044ef14,3,0044eef0,0044ef0c,"__exit"
+0044ef38,0044ef38,1,0044ef15,0044ef32,"KERNEL32.DLL::ExitProcess"

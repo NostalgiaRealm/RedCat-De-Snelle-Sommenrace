@@ -1,0 +1,584 @@
+     -----------------------------------------------------------
+          LEESMIJ voor Microsoft Windows Internet Explorer 5 
+                          en Internet-werkset 
+                            februari 1999
+     -----------------------------------------------------------
+
+               (c) Copyright Microsoft Corporation, 1999
+
+
+Dit document bevat aanvullende informatie of informatie die pas bekend 
+werd na het gereedkomen van de documentatie bij Microsoft(R) Windows(R) 
+Internet Explorer en Internet-werkset. U kunt ook de website 
+van Microsoft raadplegen voor de laatste informatie.
+
+Raadpleeg de Microsoft Knowledge Base op
+http://support.microsoft.com als u informatie 
+zoekt over een bepaald programma of een bepaald onderdeel.
+
+
+---------------------------
+HOE GEBRUIKT U DIT DOCUMENT
+---------------------------
+
+Als u IE.txt  op uw scherm in Kladblok wilt weergeven, 
+maximaliseert u het Kladblok-venster.
+
+Als u IE.txt wilt afdrukken, opent u het bestand in 
+Kladblok of een andere tekstverwerker en gebruikt u de 
+opdracht Afdrukken in het menu Bestand.
+
+
+INHOUD
+======
+
+SYSTEEMVEREISTEN
+SETUP
+  Internet Explorer 5 en Internet-werkset installeren
+  Internet Explorer 5 onder Microsoft Windows NT uitvoeren
+  Windows NT 4.0 SP3 of SP4 over Internet Explorer 5 heen installeren
+  Over Windows 2000-bètaversies heen installeren
+  Internet Explorer 5 op een besturingssysteem met twee 
+    opstartmogelijkheden uitvoeren
+  De Windows-bureaubladupdate installeren of upgraden
+  Over gelokaliseerde Arabische en Hebreeuwse versies van 
+    Windows 98 heen installeren
+  Outlook Express 5 op een Windows-terminalserver installeren
+  Internet Explorer 5 installeren terwijl Norton-beveiliging voor 
+    de Prullenbak is ingeschakeld
+  Installeren onder Windows 98 met Novell IPX/IP-client
+  Internet Explorer 5 en Internet-werkset verwijderen
+  Verwijderen van Internet Explorer 4.x niet beschikbaar
+
+ANDERE KWESTIES
+COMPATIBILITEIT VAN TOEPASSINGEN
+ 
+
+SYSTEEMVEREISTEN
+================
+
+Voor de uitvoering van Internet Explorer 5 en Internet-werkset moet uw systeem aan 
+de volgende minimumvereisten voldoen:
+
+- Een 486-processor op 25 MHz (Pentium-processor aanbevolen)
+
+- Voor Microsoft Windows 95 of Windows 98:
+  Minimaal 16 MB RAM-geheugen
+
+  Voor Microsoft Windows NT(R) 4:
+  Minimaal 32 MB RAM-geheugen
+
+- Voor Microsoft Windows NT 4: 
+  Service Pack 3 (of hoger)
+
+- Minimuminstallatie (alleen browser):
+     	Vereist voor installatie: 45 MB
+	Vereist voor uitvoeren:   27 MB na opnieuw opstarten
+  Standaardinstallatie:
+     	Vereist voor installatie: 70 MB
+	Vereist voor uitvoeren:   55 MB na opnieuw opstarten
+  Volledige installatie:
+     	Vereist voor installatie: 111 MB
+	Vereist voor uitvoeren:   80 MB na opnieuw opstarten  
+- Een muis
+
+- Modem of Internet-verbinding
+
+- Een cd-rom-station (als vanaf een cd-rom wordt geïnstalleerd)
+
+- Voor sommige onderdelen kunnen aanvullende systeembronnen 
+  nodig zijn die hierboven niet zijn vermeld. 
+
+Schijfruimtevereisten voor de installatie van Internet Explorer 5
+-----------------------------------------------------------------
+De meeste bestanden van Setup voor Internet Explorer 5 en Internet-werkset 
+worden geïnstalleerd op het station waarop het Windows-besturingssysteem 
+is geïnstalleerd, ongeacht de locatie die u voor de installatie kiest. 
+Als u ruimte op de vaste schijf moet vrijmaken om aan de schijfruimtevereisten 
+voor de installatie van Internet Explorer 5 te voldoen, dient u ruimte 
+vrij te maken op het station waarop het Windows-besturingssysteem 
+is geïnstalleerd.
+
+Windows NT 4.0 Service Pack 4 installeren
+----------------------------------------
+Nadat u Windows NT 4.0 Service Pack 4 hebt geïnstalleerd, maar voordat u 
+Internet Explorer 5 installeert, wordt er mogelijk een bericht weergegeven 
+waarin wordt u wordt aangeraden om (een van) de volgende Service Packs te 
+installeren om bekende problemen met betrekking tot het jaar 2000 op 
+te lossen:
+
+  Internet Explorer 4.01 Service Pack 1
+  Microsoft Data Access Components 2.0 Service Pack 1
+
+Door de installatie van Internet Explorer 5 worden de problemen opgelost die 
+in deze Service Packs worden aangepakt.
+
+
+SETUP
+=====
+
+Internet Explorer 5 en Internet-werkset installeren
+---------------------------------------------------
+Of u de installatie nu via het netwerk uitvoert of de 
+installatiebestanden naar de vaste schijf downloadt, 
+in beide gevallen worden de Setup-bestanden naar de vaste 
+schijf gekopieerd, zodat u de installatie sneller opnieuw 
+kunt uitvoeren als dat nodig is. 
+Als u deze schijfruimte wilt vrijmaken, kunt u de map Setup 
+verwijderen door te dubbelklikken op het pictogram Software 
+in het Configuratiescherm en vervolgens op Internet Explorer 5 
+te klikken. In het dialoogvenster Microsoft Internet Explorer Setup 
+klikt u op de knop Geavanceerd en vervolgens op de optie voor het 
+verwijderen van de map met de Internet Explorer Setup-bestanden.
+
+U kunt Internet Explorer 5 niet installeren op of 
+uitvoeren vanaf een netwerkstation. U kunt de toepassing echter wel 
+downloaden naar een netwerkstation. Daarvoor dient u het netwerkstation 
+toe te wijzen aan een stationsaanduiding op uw computer. U kunt 
+Internet Explorer 5 niet naar een UNC-pad downloaden.
+
+Internet Explorer 5 onder Microsoft Windows NT 4.0 uitvoeren
+------------------------------------------------------------
+Opmerking: u moet beheerdersrechten hebben om dit programma
+           onder Windos NT te kunnen installeren of verwijderen. 
+           Ook moet u beheerdersrechten hebben wanneer u de 
+           computer na het installeren of verwijderen voor het 
+           eerst weer opstart.
+
+U dient de computer opnieuw op te starten nadat u Internet 
+Explorer 5 hebt geïnstalleerd. Dit geldt ook voor een aantal 
+invoegtoepassingen.
+
+Als u een bedrijfsinstallatie van Internet Explorer 5 op 
+Windows NT 4.0-computers wilt implementeren, dient u ervoor te 
+zorgen dat er ten minste 4 MB vrije registerruimte beschikbaar 
+is als u een upgrade vanaf Internet Explorer 2.0 of Internet 
+Explorer 3.x uitvoert. Als u een upgrade vanaf Internet Explorer 4.x 
+uitvoert moet er ten minste 2,5 MB vrije registerruimte zijn.
+
+Als u Internet Explorer 5 onder Windows NT 4.0 uitvoert, moet u de 
+gebruikersmachtigingen op Volledig beheer instellen voor de map 
+Tijdelijke Internet-bestanden (cache). Er kunnen alleen bestanden 
+in de map Tijdelijke Internet-bestanden worden opgeslagen als 
+de gebruiker schrijftoegang heeft.
+
+Als u Windows NT 4.0 Service Pack 3 (SP3) opnieuw moet installeren 
+nadat u Internet Explorer 5 hebt geïnstalleerd, dient u, wanneer u 
+daarom wordt gevraagd, op te geven dat u niet wilt dat bestanden 
+door eventuele nieuwere bestanden worden overschreven. 
+Nadat SP3 opnieuw is geïnstalleerd, volgt u de volgende stappen 
+om het register bij te werken:
+
+1. Klik op de knop Start en klik vervolgens op Uitvoeren.
+2. Typ het volgende: regsvr32 rsabase.dll
+3. Klik op OK.
+
+Windows NT 4.0 SP3 of SP4 over Internet Explorer 5 heen installeren
+-------------------------------------------------------------------
+Als u Windows NT 4.0 Service Pack 3 of 4 opnieuw installeert nadat 
+Internet Explorer 5 op de computer is geïnstalleerd, moeten 
+sommige onderdelen worden geregistreerd. Hiertoe volgt 
+u de volgende stappen uit:
+
+1. Dubbelklik in het Configuratiescherm op Software.
+2. Klik op het tabblad Installeren en verwijderen.
+3. Klik op Microsoft Internet Explorer 5 en Internet-werkset en 
+   klik vervolgens op de knop Toevoegen/Verwijderen.
+4. Klik op Internet Explorer herstellen en klik vervolgens op OK.
+5. Waneer de herstelbewerking is voltooid, start u de computer 
+   opnieuw op.
+
+Over Windows 2000-bètaversies heen installeren
+----------------------------------------------
+Deze configuratie wordt niet ondersteund. Het lijkt alsof Setup 
+wordt uitgevoerd, maar de naam van de browser wordt bijgewerkt 
+zonder dat de onderdelen worden bijgewerkt. U kunt geen volledige 
+installatie van Microsoft Internet Explorer 5-onderdelen over 
+Windows 2000-bètaversies heen installeren. Windows 2000-bètaklanten 
+ontvangen bij de volgende bètaversie van Windows 2000 bijgewerkte 
+Internet Explorer-onderdelen.
+
+Internet Explorer 5 uitvoeren op een systeem met 
+twee opstartmogelijkheden
+------------------------------------------------
+Als u Internet Explorer gebruikt op een computer die is 
+ingesteld op het gebruik van twee besturingssystemen die 
+op dezelfde partitie staan (bijvoorbeeld Windows 95 en 
+Windows NT), en u de computer zodanig hebt geconfigureerd 
+dat de map Program Files wordt gedeeld, kunt u problemen 
+met invoegtoepassingen ondervinden. Als u een invoegtoepassing 
+uit een de exemplaren van Internet Explorer 5 verwijdert, 
+wordt dit onderdeel bovendien uit beide exemplaren verwijderd 
+zonder dat de informatie over de geïnstalleerde onderdelen 
+van het andere exemplaar wordt bijgewerkt. Deze problemen 
+worden veroorzaakt door het feit dat bestanden van 
+invoegtoepassingen in de map Program Files worden 
+opgeslagen, terwijl informatie over geïnstalleerde 
+invoegtoepassingen elders wordt opgeslagen.
+
+De Windows-bureaubladupdate installeren of upgraden
+---------------------------------------------------
+Als u de Windows-bureaubladupgrade wilt installeren 
+of upgraden, moet u Internet Explorer 4.01 SP-1 installeren 
+voordat u Internet Explorer 5 installeert. 
+
+Als u Internet Explorer 5 al hebt geïnstalleerd en u de 
+Windows-bureaubladupgrade wilt installeren, volgt u de 
+volgende stappen:
+
+1. Verwijder Internet Explorer 5.
+2. Als Internet Explorer 4.01 SP-1 nog niet op de computer is 
+   geïnstalleerd, installeert u dit nu.
+3. Installeer de Windows-bureaubladupdate.
+4. Installeer Internet Explorer 5 opnieuw.
+
+Over Hebreeuwse en Arabische versies van Windows 98 heen installeren
+--------------------------------------------------------------------
+De Arabische en Hebreeuwse versies van Windows 98 vereisen dat 
+de corresponderende taalversie van Internet Explorer 5 wordt 
+geïnstalleerd. U kunt de Nederlandse versie van Internet Explorer 
+niet over de Arabische of Hebreeuwse versie van Windows 98 heen 
+installeren. Deze beperking geldt niet voor versies van Windows 95 
+of Windows NT 4.0.
+
+
+Outlook Express 5 op een Windows-terminalserver installeren
+-------------------------------------------------------------
+Voordat u Outlook Express 5 op een Windows-terminalserver 
+installeert, moet de beheerder een compatibiliteitsmarkering 
+in het register instellen. Anders werkt het programma Setup van 
+Outlook Express 5 niet juist. Hiertoe volgt u de volgende 
+stappen:
+
+1. Maak deze registersleutel:
+	HKEY_LOCAL_MACHINE\Microsoft\Windows NT\CurrentVersion\
+        Terminal Server\Compatibility\Applications\setup50
+
+2. Stel de volgende waarde in onder de nieuwe sleutel setup50 (deze waarde 
+   dient van het type REG_DWORD te zijn): 
+	Flags = 0x108
+
+Internet Explorer 5 installeren terwijl Norton-beveiliging voor 
+de Prullenbak is ingeschakeld
+----------------------------------------------------
+Het wordt aanbevolen om Norton-beveiliging voor de Prullenbak 
+uit te schakelen wanneer u Internet Explorer 5 installeert, en 
+om de Prullenbak met Norton-beveiliging leeg te maken voordat 
+u Setup uitvoert. Voordat u de Prullenbak met Norton-beveiliging 
+leegmaakt, dient u de inhoud van de Prullenbak te bekijken om 
+na te gaan of deze geen items bevat die u veilig wilt terugzetten. 
+U kunt deze voorziening opnieuw inschakelen wanneer Internet 
+Explorer 5 Setup is voltooid.
+
+Deze werkwijze wordt aanbevolen omdat bij een Prullenbak met 
+Norton-beveiliging het verwijderen van tijdelijke bestanden door 
+Setup wordt verhinderd en er mogelijk onvoldoende vrije ruimte 
+op de vaste schijf zou zijn als de resterende vrije ruimte 
+beperkt is. Hierdoor zou Internet Explorer Setup vast kunnen lopen. 
+Zie de documentatie van Norton Utilities voor instructies over het 
+uitschakelen en opnieuw inschakelen van de Prullenbak met 
+Norton-beveiliging.
+
+Installeren onder Windows 98 met Novell IPX/IP-client
+--------------------------------------------------
+Als u Novell IPX/IP-client met Windows 98 gebruikt, 
+kunt u problemen ondervinden als u Internet Explorer 5
+vanaf het Internet installeert. Als Setup niet meer 
+reageert, start u de computer opnieuw op. Setup gaat
+dan verder en wordt voltooid. U kunt dit probleem 
+mogelijk vermijden door een van de volgende opties te kiezen:
+
+- Selecteer op het Internet de optie Alleen downloaden en 
+  voer de installatie van Internet Explorer 5 vervolgens op de 
+  normale wijze uit.
+
+- Installeer Internet Explorer 5 vanaf een cd-rom.
+
+Opmerking: als u de optie Vorige Windows-configuratie herstellen 
+selecteert, is het bericht Klik op OK om de installatie van 
+Internet Explorer 4.0 en de gedeelde onderdelen te verwijderen, 
+dat in sommige gevallen wordt weergegeven, onjuist. De installatie 
+van Internet Explorer 5 wordt ongedaan gemaakt en niet de installatie 
+van Internet Explorer 4.0.
+
+
+Internet Explorer 5 en Internet-werkset verwijderen
+---------------------------------------------------
+U kunt Internet Explorer 5 en Internet-werkset verwijderen 
+door de volgende stappen te volgen:
+
+1. Dubbelklik in het Configuratiescherm op het pictogram Software.
+2. Klik op Microsoft Internet Explorer 5 en Internet-werkset en 
+   vervolgens op Toevoegen/Verwijderen.
+3. Volg de instructies op het scherm.
+
+Verwijderen van Internet Explorer 4.x niet beschikbaar
+------------------------------------------------------
+De voorziening voor het verwijderen van Internet Explorer 4.x 
+is niet beschikbaar als Internet Explorer 5 is geïnstalleerd. 
+De reservekopiebestanden voor het verwijderen van versie 4.x 
+worden verwijderd om reservekopieën van bestanden voor versie 
+5 te kunnen maken. U kunt versie 4.X niet verwijderen nadat 
+versie 5 is verwijderd.
+
+
+ANDERE KWESTIES
+===============
+
+Dialoogvenster Off line werken wordt weergegeven 
+als er geen Internet-verbinding is
+------------------------------------------------
+Als er geen verbinding met het Internet actief is en de optie 
+Nooit een kiesverbinding maken geselecteerd is, wordt bij het 
+opstarten van Internet Explorer het volgende foutbericht 
+weergegeven: "Webpagina niet beschikbaar tijdens off line werken". 
+U wordt gevraagd of u het opnieuw wilt proberen dan wel off 
+line wilt werken.
+
+Als u wilt dat u gevraagd wordt of u een kiesverbinding wilt maken:
+
+1. Klik in het menu Extra op Internet-opties.
+2. Klik op het tabblad Verbindingen.
+3. Klik op een van de volgende opties:
+   Wanneer er geen netwerkverbinding aanwezig is
+   - of -
+   Altijd de standaardkiesverbinding gebruiken
+4. Klik op OK of Toepassen.
+
+FTP-gebruikersinterface en -functionaliteit
+-------------------------------------------
+Internet Explorer 5 biedt een verbeterde FTP-gebruikersinterface 
+als er directe toegang tot een FTP-server beschikbaar is. Als 
+u problemen in de FTP-gebruikersinterface ondervindt 
+waardoor de functionaliteit van FTP wordt gehinderd, kunt u 
+deze voorziening uitschakelen op het tabblad Geavanceerd in 
+het dialoogvenster Internet-opties.
+ 
+De volgende functionaliteit wordt niet ondersteund:
+ 
+- Internet-verbinding via CERN-proxy of webproxy's
+- Verbinden met VAX- of VMS-FTP-servers
+- De browser vanuit een aparte toepassing of service gebruiken
+- Van server naar server kopiëren
+- Slepen en neerzetten vanuit een FTP-server (u kunt wel naar 
+  een FTP-server slepen en neerzetten)
+ 
+De opdracht Kopiëren in het menu Bewerken en de contextmenu's werken 
+niet voor items op een FTP-server, maar u kunt wel lokale items
+kopiëren en op een FTP-server plakken.
+
+Als u de nieuwe FTP-gebruikersinterface niet kunt zien, is 
+er waarschijnlijk sprake van een blokkade door een proxyserver 
+van het type CERN. U kunt dit controleren door te proberen om 
+met FTP.EXE een verbinding met de server te maken. Om dit 
+probleem te omzeilen, gebruikt u een proxyserver van een ander 
+type dan CERN, zoals Microsoft Remote WinSock. 
+
+De voorziening Automatische selectie van Outlook Express
+--------------------------------------------------------
+Voor de voorziening Automatische selectie moeten de 
+bijbehorende taalondersteuningsbestanden op de computer zijn 
+geïnstalleerd. U kunt de taalondersteuningsbestanden via de 
+pagina met invoegtoepassingen voor Internet Explorer 5 verkrijgen. 
+Als u de voorziening Automatische selectie wilt in- of uitschakelen, 
+selecteert u Codering in het menu Beeld en klikt u vervolgens op 
+Automatische selectie.
+
+Problemen met de weergave van lettertypen
+-----------------------------------------
+Als u Windows NT 4.0-versie in een taal uit het Verre Oosten 
+uitvoert en u veel grote lettertypen hebt geïnstalleerd, kunnen 
+mogelijk niet alle lettertypen op het systeem worden gebruikt. Als 
+pagina's in talen uit het Verre Oosten niet juist worden weergegeven, 
+verwijdert u overbodige lettertypen en probeert u het vervolgens 
+opnieuw. Dit probleem zal in een toekomstige versie van Windows NT 
+Service Pack zijn opgelost.
+
+Andere tekens dan cijfers en letters zonder accenten 
+in URL's en zoekopdrachten gebruiken
+----------------------------------------------------
+Er wordt in Internet Explorer 5 een nieuwe standaard gebruikt 
+om URL-adressen (URL's) met niet-standaardtekens naar de server 
+over te dragen. URL's worden nu met de tekencoderingsstandaard 
+UTF-8 gecodeerd. Als Microsoft Internet Information Server 4 of 
+hoger op de server wordt uitgevoerd, werken de URL's naar behoren. 
+Veel servers kunnen geen UTF-8 gecodeerde URL's verwerken. 
+Als u op dergelijke servers afwijkende tekens in URL's wilt gebruiken, 
+volgt u de volgende stappen:
+
+1. Klik op Internet-opties in het menu Extra.
+2. Klik op het tabblad Geavanceerd.
+3. Schakel het selectievakje URL's altijd als UTF-8 verzenden uit.
+ 
+Het query-gedeelte van URL's wordt overgedragen in een vorm die volledig 
+compatibel is met Internet Explorer 4. 
+
+Internet Explorer 4.x-compatibiliteitsmodus
+-------------------------------------------
+De Internet Explorer 4.x-compatibiliteitsoptie is nuttig voor 
+webontwikkelaars die websites op dezelfde computer met verschillende 
+versies van Internet Explorer willen weergeven en testen. 
+U kunt in deze modus mogelijk niet alle instellingen voor de 
+browser wijzigen. Als u de compatibiliteitsmodus gebruikt, 
+dient u Internet-opties via het Configuratiescherm te wijzigen en 
+niet via de opdracht Internet-opties in het menu Beeld van de 
+browser.
+
+Werkbalk Radio
+--------------
+Internet Explorer 5 bevat de werkbalk Radio waarmee radiogeluid 
+kan worden ingesteld. Standaard wordt de werkbalk niet weergegeven 
+wanneer de browser wordt gestart. Als u de werkbalk altijd wilt 
+weergeven wanneer de browser wordt gestart, voert u de volgende 
+stappen uit:
+
+1. Klik in het menu Extra op Internet-opties.
+2. Klik op het tabblad Geavanceerd.
+3. Klik in de sectie Multimedia op het selectievakje Werkbalk 
+   Radio van Internet Explorer altijd weergeven.
+
+De taal van menu's en dialoogvensters wijzigen
+----------------------------------------------
+Mogelijk werkt het wijzigen van de taal van menu's en dialoogvensters 
+niet bij alle beeldschermadapters. Als er na het wijzigen van de taal 
+lege menu's en dialoogvensters worden weergegeven, kunt u twee dingen doen:
+
+- De resolutie van de beeldschermadapter wijzigen.
+- Een upgrade uitvoeren voor de beeldschermadapter. Neem contact op 
+  met de fabrikant van de beeldschermadapter voor informatie over 
+  bijgewerkte stuurprogramma's.
+
+Opties voor AutoAanvullen
+-------------------------
+Als u niet wilt dat de functie AutoAanvullen suggesties doet voor 
+het aanvullen van bepaalde vertrouwelijke gegevens, kunt u een aantal 
+dingen doen:
+
+- U kunt een specifiek AutoAanvullen-item verwijderen door dit in de 
+  vervolgkeuzelijst AutoAanvullen te markeren en op DELETE te drukken.
+- Als u een combinatie van een gebruikersnaam en wachtwoord op een 
+  aanmeldingspagina wilt verwijderen, dan verwijdert u de gebruikersnaam;
+  het wachtwoord wordt dan automatisch ook verwijderd.
+- Als u alle formulier- of wachtwoordgegevens wilt wissen, kiest u 
+  Internet-opties in het menu Extra en klikt u vervolgens op het tabblad 
+  Inhoud. Klik op AutoAanvullen en vervolgens op Formulieren wissen of 
+  Wachtwoorden wissen.
+
+
+COMPATIBILITEIT VAN TOEPASSINGEN
+================================
+
+Digitale id's voor het Outlook Express-adresboek
+met een Outlook 98-installatie
+------------------------------------------------
+Als Microsoft Outlook(R) 98 en Outlook Express zijn geïnstalleerd, wordt 
+het adresboek gedeeld. U kunt geen digitale handtekening aan 
+gedeelde adresboekitems toevoegen. Om dit probleem te omzeilen, 
+volgt u de volgende stappen:
+
+1. Klik in het adresboek op het menu Extra en vervolgens op 
+   Opties. 
+2. Klik op Niet delen. 
+
+Hiermee wordt het gedeelde adresboek verwijderd en kan er aan 
+alle adresboekitems een digitale handtekening worden toegevoegd.
+
+Microsoft Office 2000 PowerPoint-bestanden
+--------------------------------
+Als u Internet Explorer 5 als onderdeel van Microsoft 
+Office 2000(R) installeert en Internet Explorer 5 vervolgens 
+verwijdert, kunnen bepaalde bestanden mogelijk niet meer in 
+Microsoft PowerPoint worden geopend. Om dit probleem te verhelpen, 
+installeert u Internet Explorer 5 opnieuw.
+
+Office 2000 Excel-bestanden opgeslagen als HTML
+-----------------------------------------------
+Een werkmap die in Microsoft Excel is gegenereerd en als HTML is 
+opgeslagen, kan in Internet Explorer 5 worden weergegeven. Werkmappen 
+kunnen niet vanuit de Internet Explorer 5-browser als HTML worden 
+opgeslagen. Als u de werkmap wilt bewerken, gebruikt u Excel om 
+het oorspronkelijke HTML-bestand te openen.
+
+Visual Studio 6.0
+-----------------
+Als u Microsoft Visual Studio 6.0 en Internet Explorer 5 op 
+dezelfde computer installeert, kan er een aantal problemen optreden. 
+Deze problemen worden door Microsoft Visual Studio(R) 6.0 SP3 verholpen. 
+Als u Visual Studio 6.0 gebruikt, wordt u aangeraden om een upgrade 
+naar SP3 uit te voeren, zodra dit beschikbaar is via 
+http://msdn.microsoft.com/vstudio/default.asp.
+
+
+DirecPC 2.0
+-----------
+Nadat Internet Explorer 5 is geïnstalleerd op een computer waarop 
+DirecPC 2.0 wordt uitgevoerd, wordt er mogelijk een foutbericht 
+weergegeven wanneer u de DirecPC-software start. Om dit probleem 
+te verhelpen, neemt u contact op met Hughes Network Systems om 
+een bijgewerkte versie van de DirecPC-software te verkrijgen.
+
+BackOffice Small Business Server
+--------------------------------
+Gebruikers van BackOffice Small Business Server dienen een upgrade 
+naar Small Business Server 4.5 uit te voeren voordat zij Internet 
+Explorer 5 installeren. Zonder de upgrade knippert de SBS-beheerconsole 
+bij elke schermovergang. Als u het aantal kleuren verlaagt, wordt het 
+probleem minder ernstig.
+
+Logitech Internet-toetsenbord
+-----------------------------
+Bepaalde versies van de Key Commander-software die bij 
+het Logitech Internet-toetsenbord worden geleverd zijn niet 
+compatibel met Internet Explorer 5. Neem contact op met de klantenservice 
+van Logitech voor een bijgewerkte versie of bezoek de website voor 
+meer informatie: http://www.logitech.com.
+
+Diamond-beeldschermstuurprogramma's
+-----------------------------------
+Als u Diamond-beeldschermstuurprogramma's van de Diamond-website downloadt 
+En deze over Internet Explorer 5 heen installeert, dan kan het systeem mogelijk 
+niet opnieuw worden opgestart, aangezien er een cruciaal systeembestand is 
+vervangen. U kunt twee dingen doen om dit probleem op te lossen:
+
+Voordat u deze stuurprogramma's installeert:
+  1. Maak een reservekopie van het bestand Comctl32.dll in 
+     de map Windows\System of \Winnt\System32 (de systeemmap).
+  2. Installeer de Diamond-beeldschermstuurprogramma's.
+  3. Start de computer opnieuw op door een systeemdiskette te gebruiken.
+  4. Wanneer het opstarten is voltooid, kopieert u de reservekopie van het 
+     bestand Comctl32.dll naar de systeemmap, waardoor de bestaande versie van 
+     het bestand wordt overschreven.
+  5. Verwijder de diskette uit het diskettestation en start de computer 
+     opnieuw op. 
+
+Als de stuurprogramma's al zijn geïnstalleerd:
+  1. Start de computer opnieuw op door een systeemdiskette te gebruiken.
+  2. Ga bij de MS-DOS-aanwijzing naar de map met de bestanden van 
+     Internet Explorer 5. Als deze bestanden zijn gedownload, is de 
+     standaardlocatie C:\Windows Update Setup Files; op de cd-rom kiest 
+     u de map IE5 voor het juiste besturingssysteem.
+  3. Haal het bestand Comctl32.dll op door de volgende opdrachtregel te 
+     gebruiken: 
+
+     Voor Windows 95 of Windows 98:
+     extract /e /l c:\temp setupw95.cab comctl32.dll
+     
+     Voor Windows NT:
+     extract /e /l c:\temp setupnt.cab comctl32.dll
+
+  4. Kopieer het opgehaalde bestand Comctl32.dll van de map C:\Temp naar de 
+     map Windows\System of \Winnt\System32 (de systeemmap),
+     waardoor de bestaande versie van het bestand wordt vervangen.
+  5. Verwijder de diskette uit het diskettestation en start de computer 
+     opnieuw op. 
+
+Internet Explorer-besturingselement ActiveX Tree en besturingselementen voor 
+  pop-up-menu's
+-------------------------------------------------------
+Tijdens de installatie van Internet Explorer 5 verwijdert het programma 
+Setup eerdere versies van het besturingselement ActiveX Tree en 
+Besturingselementen voor pop-up-menu's, vanwege compatibiliteitsproblemen 
+Met deze versie van de browser. Voor programma's die deze besturingselementen 
+Nodig hebben moeten deze besturingselementen mogelijk opnieuw worden 
+Geïnstalleerd om de functionaliteit te herstellen.
+

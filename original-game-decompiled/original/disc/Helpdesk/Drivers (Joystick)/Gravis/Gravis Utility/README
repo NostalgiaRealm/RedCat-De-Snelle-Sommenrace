@@ -1,0 +1,30 @@
+
+                  Advanced Gravis Computer Technology Ltd.
+
+              Gravis Joystick Testing & Calibration Utility V4
+                                 GRAVUTIL
+
+        Copyright (C) -1996 by Advanced Gravis Computer Technology Ltd.
+                           All Rights Reserved
+
+=============================================================================
+
+Introduction
+------------
+GravUtil is a DOS-based testing utility that verifies that your controllers
+and game port are working correctly. Special support has been added for the
+new style of Gravis controllers including GrIP.
+
+To run GravUtil, type: GravUtil <Enter>.
+
+Click on the image of a controller to test, or click Test Gameport.
+
+Follow the on-screen instructions (instructions are often located in
+the status bar at the bottom of the screen). For context-sensitive help,
+press F1 at any time.
+
+Speed Compensation applies only if you are using the game port on a
+Gravis UltraSound card.
+
+[END FILE]
+

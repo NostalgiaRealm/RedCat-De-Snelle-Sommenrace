@@ -1,0 +1,43 @@
+
+/* ==== FUN_00441306 @ 00441306 ==== 
+ * signature: undefined __cdecl FUN_00441306(int param_1)
+ * body: 00441306-004413df
+ */
+
+void __cdecl FUN_00441306(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  int iVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  int iVar7;
+  uint uVar8;
+  
+  iVar1 = *(int *)(param_1 + 0xc);
+  if (*(int *)(iVar1 + 0x20) != -1) {
+    iVar3 = FUN_00438f0d(*(int *)(param_1 + 0x18));
+    iVar2 = *(int *)(DAT_0047cf30 + *(int *)(iVar1 + 0x20) * 0xc);
+    iVar7 = *(int *)(iVar1 + 4);
+    iVar6 = *(int *)(iVar1 + 8);
+    iVar4 = FUN_00438af7(*(int *)(iVar1 + 0x20),*(int *)(iVar1 + 0x24));
+    uVar8 = 1;
+    iVar5 = FUN_00438eb9(iVar3);
+    iVar5 = iVar5 + iVar6 / 2;
+    iVar6 = FUN_00438e66(iVar3);
+    iVar6 = iVar6 + iVar7 / 2;
+    iVar7 = FUN_004384d1();
+    FUN_0042d85e(iVar7,iVar4,iVar6,iVar5,uVar8);
+    if (*(int *)(iVar1 + 0x24) < iVar2 + -1) {
+      *(int *)(iVar1 + 0x24) = *(int *)(iVar1 + 0x24) + 1;
+    }
+    else {
+      *(undefined4 *)(iVar1 + 0x24) = 0;
+    }
+  }
+  return;
+}
+
+

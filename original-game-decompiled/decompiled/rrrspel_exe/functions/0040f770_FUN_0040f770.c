@@ -1,0 +1,41 @@
+
+/* ==== FUN_0040f770 @ 0040f770 ==== 
+ * signature: int __cdecl FUN_0040f770(int param_1, int param_2, int param_3)
+ * body: 0040f770-0040f815
+ */
+
+int __cdecl FUN_0040f770(int param_1,int param_2,int param_3)
+
+{
+  int iVar1;
+  uint uVar2;
+  
+  if (param_3 == 0) {
+    iVar1 = *(int *)(param_2 * 0x50 + 0x18 + DAT_004e7d78);
+    if (iVar1 != -1) {
+      uVar2 = FUN_0040f710(param_1,iVar1);
+      if ((char)uVar2 == '\x01') {
+        return iVar1;
+      }
+    }
+  }
+  else if (param_3 == 1) {
+    iVar1 = *(int *)(param_2 * 0x50 + 0x14 + DAT_004e7d78);
+    if (iVar1 != -1) {
+      uVar2 = FUN_0040f5e0(param_1,iVar1);
+      if ((char)uVar2 == '\x01') {
+        return iVar1;
+      }
+    }
+  }
+  else if ((param_3 == 2) && (iVar1 = *(int *)(param_2 * 0x50 + 0x1c + DAT_004e7d78), iVar1 != -1))
+  {
+    uVar2 = FUN_0040f710(param_1,iVar1);
+    if ((char)uVar2 == '\x01') {
+      return iVar1;
+    }
+  }
+  return -1;
+}
+
+

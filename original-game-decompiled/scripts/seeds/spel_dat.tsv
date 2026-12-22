@@ -1,0 +1,21 @@
+address	name	method
+004958c0		manual: start of x87 branch fragment from first pass
+0040f9e0		manual: aligned 10-element loop, 24-byte stride, call 00410380
+0040f9d0		manual: aligned jump thunk to 0040f9e0
+004203d0		manual: dashboard island, aligned after return and padding
+00420400		manual: dashboard island, aligned after return and padding
+004206d0		manual: dashboard island, aligned after return and padding
+00420cb0		manual: dashboard island, aligned after return and padding
+00420e10		manual: dashboard island, aligned after return and padding
+00420e60		manual: dashboard island, aligned after return and padding
+00420ff0		manual: dashboard island, aligned after return and padding
+00421110		manual: dashboard island, aligned after return and padding
+00421150		manual: dashboard island, aligned after return and padding
+00421200		manual: dashboard island, aligned after return and padding
+00421280		manual: dashboard island, aligned after return and padding
+00421380		manual: dashboard island, aligned after return and padding
+00421400		manual: dashboard island, aligned after return and padding
+00421440		manual: dashboard island, aligned after return and padding
+00495916	block:004958c9	conditional x87 branch with caller state
+00492b10		manual: matches 103-byte rrrspel.exe __trandisp1 at 004756e0 except absolute table address
+00492b77		manual: matches 140-byte rrrspel.exe __trandisp2 at 00475747 except absolute table address

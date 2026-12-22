@@ -1,0 +1,165 @@
+
+/* ==== thunk_FUN_00421850 @ 00421840 ==== 
+ * signature: undefined __stdcall thunk_FUN_00421850(void)
+ * body: 00421840-00421844
+ * thunk to: FUN_00421850
+ */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+void thunk_FUN_00421850(void)
+
+{
+  _DAT_00490684 = 0x4b;
+  _DAT_00490690 = 0x4b;
+  _DAT_0049069c = 0x5c;
+  _DAT_004906a8 = 0x5c;
+  _DAT_00490630 = DAT_004a0fc8 / 2;
+  _DAT_0049062c = DAT_004a0fc4 / 2;
+  _DAT_0049068c = 0x229;
+  _DAT_004906a4 = 0x229;
+  _DAT_004906b4 = 0x6d;
+  _DAT_004906bc = 0x229;
+  _DAT_004906c0 = 0x6d;
+  _DAT_00490680 = 0x1e4;
+  _DAT_00490698 = 0x1e4;
+  _DAT_004906b0 = 0x1e4;
+  _DAT_00490704 = 0x1e4;
+  _DAT_00490634 = 0xffffffff;
+  _DAT_00490638 = _DAT_0049062c;
+  _DAT_0049063c = 0xaa;
+  _DAT_00490640 = 0xffffffff;
+  _DAT_00490644 = _DAT_0049062c;
+  _DAT_00490648 = 0xdc;
+  _DAT_0049064c = 0xffffffff;
+  _DAT_00490650 = _DAT_0049062c;
+  _DAT_00490654 = 0xf6;
+  _DAT_00490658 = 0xffffffff;
+  _DAT_0049065c = 0x222;
+  _DAT_00490660 = 4;
+  _DAT_00490664 = 0xffffffff;
+  _DAT_00490668 = 0x1f6;
+  _DAT_0049066c = 0x18;
+  _DAT_00490670 = 0xffffffff;
+  _DAT_00490674 = 0x214;
+  _DAT_00490678 = 0x36;
+  _DAT_0049067c = 0xffffffff;
+  _DAT_00490688 = 0xffffffff;
+  _DAT_00490694 = 0xffffffff;
+  _DAT_004906a0 = 0xffffffff;
+  _DAT_004906ac = 0xffffffff;
+  _DAT_004906b8 = 0xffffffff;
+  _DAT_004906c4 = 0xffffffff;
+  _DAT_004906c8 = 0x237;
+  _DAT_004906cc = 0x8b;
+  _DAT_004906d0 = 0xffffffff;
+  _DAT_004906d4 = 0x23b;
+  _DAT_004906d8 = 0x9f;
+  _DAT_004906dc = 0xffffffff;
+  _DAT_004906e0 = 0x244;
+  _DAT_004906e4 = 0xbd;
+  _DAT_004906e8 = 0xffffffff;
+  _DAT_004906ec = 0x23b;
+  _DAT_004906f0 = 0xd1;
+  _DAT_004906f4 = 9;
+  _DAT_004906f8 = 0x1da;
+  _DAT_004906fc = 0xf;
+  _DAT_00490700 = 0xb;
+  _DAT_00490708 = 0x154;
+  _DAT_0049070c = 0xffffffff;
+  _DAT_00490710 = 0x246;
+  _DAT_00490714 = 0x170;
+  _DAT_00490718 = 0x15;
+  _DAT_0049071c = 0x21c;
+  _DAT_00490720 = 0x184;
+  _DAT_004907a0 = 0x100;
+  _DAT_004907ac = 0x100;
+  _DAT_004907b8 = 0x100;
+  _DAT_00490724 = 0xffffffff;
+  _DAT_00490728 = 0x22f;
+  _DAT_0049072c = 0x199;
+  _DAT_00490730 = 0xffffffff;
+  _DAT_00490734 = 0x1f9;
+  _DAT_00490738 = 0x1ac;
+  _DAT_0049073c = 0xc;
+  _DAT_00490740 = 0x1e5;
+  _DAT_00490744 = 0xf;
+  _DAT_00490748 = 0xffffffff;
+  _DAT_0049074c = 0x20a;
+  _DAT_00490750 = 0x38;
+  _DAT_00490754 = 0xffffffff;
+  _DAT_00490758 = 0x202;
+  _DAT_0049075c = 0x4c;
+  _DAT_00490760 = 0xffffffff;
+  _DAT_00490764 = 0x234;
+  _DAT_00490768 = 0x6b;
+  _DAT_0049076c = 0xffffffff;
+  _DAT_00490770 = 0x237;
+  _DAT_00490774 = 0x7f;
+  _DAT_00490778 = 6;
+  _DAT_0049077c = 0x31;
+  _DAT_00490780 = 0x2e;
+  _DAT_00490784 = 0xffffffff;
+  _DAT_00490788 = 0x44;
+  _DAT_0049078c = 0x4e;
+  _DAT_00490790 = 3;
+  _DAT_00490794 = 0x1ee;
+  _DAT_00490798 = 0x53;
+  _DAT_0049079c = 0xffffffff;
+  _DAT_004907a4 = 0x9f;
+  _DAT_004907a8 = 0xffffffff;
+  _DAT_004907b0 = 0xba;
+  _DAT_004907b4 = 0xffffffff;
+  _DAT_004907bc = 0xed;
+  _DAT_004907c0 = 0xffffffff;
+  _DAT_004907c4 = 0x184;
+  _DAT_004907c8 = 0x119;
+  _DAT_004907cc = 0xffffffff;
+  _DAT_004907d0 = 0x184;
+  _DAT_004907d4 = 0x135;
+  _DAT_004907d8 = 0xffffffff;
+  _DAT_004907dc = 0x184;
+  _DAT_004907e0 = 0x151;
+  _DAT_004907e4 = 0xffffffff;
+  _DAT_004907e8 = 0x184;
+  _DAT_004907ec = 0x186;
+  _DAT_004907f0 = 4;
+  _DAT_004907f4 = 0x31;
+  _DAT_004907f8 = 0x2e;
+  _DAT_004907fc = 0;
+  _DAT_00490800 = 0xeb;
+  _DAT_00490804 = 0xf;
+  _DAT_00490808 = 0xffffffff;
+  _DAT_0049080c = _DAT_0049062c;
+  _DAT_00490810 = 0xc;
+  _DAT_00490814 = 0xffffffff;
+  _DAT_00490818 = _DAT_0049062c;
+  _DAT_0049081c = 0x18;
+  _DAT_00490820 = 0xffffffff;
+  _DAT_00490824 = _DAT_0049062c;
+  _DAT_00490828 = 0x50;
+  _DAT_0049082c = 0xffffffff;
+  _DAT_00490830 = _DAT_0049062c;
+  _DAT_00490834 = 0x14;
+  _DAT_00490838 = 0xffffffff;
+  _DAT_0049083c = 0x184;
+  _DAT_00490840 = 0xcf;
+  _DAT_00490844 = 0xffffffff;
+  _DAT_00490848 = 0x184;
+  _DAT_0049084c = 0xeb;
+  _DAT_00490850 = 0xffffffff;
+  _DAT_00490854 = 0x184;
+  _DAT_00490858 = 0x107;
+  _DAT_0049085c = 0xffffffff;
+  _DAT_00490860 = 0x184;
+  _DAT_00490864 = 0x13c;
+  _DAT_00490868 = 0xffffffff;
+  _DAT_0049086c = 0x126;
+  _DAT_00490870 = 0x9d;
+  _DAT_00490874 = 0xffffffff;
+  _DAT_00490878 = 0x244;
+  _DAT_0049087c = 0x15d;
+  return;
+}
+
+

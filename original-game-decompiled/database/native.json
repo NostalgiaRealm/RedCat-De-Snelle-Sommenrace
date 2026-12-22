@@ -1,0 +1,4891 @@
+{
+  "RRRData/rrm.exe": {
+    "sha256": "86a32dfcab739e8b0d36a6cd3c1f7d999f7130b355e83668982a943dac360cd3",
+    "base": "0x400000",
+    "imports": [
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetPrivateProfileStringA",
+        "iat": "0x45b13c",
+        "direct": [
+          "0x429711"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "ole32.dll",
+        "name": "CoCreateInstance",
+        "iat": "0x45b378",
+        "direct": [
+          "0x44b27c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_first_speler_id@c_datadiskette@@QAEHH@Z",
+        "iat": "0x45b300",
+        "direct": [],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?execute_sql_query@c_basetable@@QAEHPAD@Z",
+        "iat": "0x45b304",
+        "direct": [],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?save_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@H@Z",
+        "iat": "0x45b308",
+        "direct": [
+          "0x425e6e",
+          "0x425f8d"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?groep_to_primary_key@c_groep@@QAEHHPAH@Z",
+        "iat": "0x45b30c",
+        "direct": [
+          "0x42609c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist_groep@c_groep@@QAEHH@Z",
+        "iat": "0x45b310",
+        "direct": [
+          "0x42606e"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?primary_key_to_groep@c_groep@@QAEHHPAH@Z",
+        "iat": "0x45b314",
+        "direct": [
+          "0x42610c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_record_count@c_basetable@@QAEHXZ",
+        "iat": "0x45b318",
+        "direct": [
+          "0x426148"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record_sql@c_paragraaf@@QAEHPAUparagraaf_record_t@@@Z",
+        "iat": "0x45b31c",
+        "direct": [
+          "0x426218"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?slot_nummer_to_primary_key@c_speler@@QAEHHPAH@Z",
+        "iat": "0x45b320",
+        "direct": [
+          "0x425779"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "??0c_redcat@@QAE@XZ",
+        "iat": "0x45b324",
+        "direct": [
+          "0x4256dd"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?open_redcat@c_redcat@@QAEHPAD@Z",
+        "iat": "0x45b328",
+        "direct": [
+          "0x425717"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record_sql@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z",
+        "iat": "0x45b32c",
+        "direct": [
+          "0x425df7"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_first_sql@c_basetable@@QAEHXZ",
+        "iat": "0x45b330",
+        "direct": [
+          "0x425dd1",
+          "0x4261f3"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_memo_resbinary@c_htmlbinaries@@QAEHPADJPAJ@Z",
+        "iat": "0x45b334",
+        "direct": [
+          "0x425c32"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_htmlbinaries@@QAEHHPAUhtmlbinaries_record_t@@@Z",
+        "iat": "0x45b338",
+        "direct": [
+          "0x425b7c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_memo_resbinary_size@c_htmlbinaries@@QAEHPAJ@Z",
+        "iat": "0x45b33c",
+        "direct": [
+          "0x425bbe"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?filename_to_primary_key@c_htmldata@@QAEHPADPAH@Z",
+        "iat": "0x45b340",
+        "direct": [
+          "0x425a74"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?nummer_to_primary_key@c_hoofdstuk@@QAEHHPAH@Z",
+        "iat": "0x45b344",
+        "direct": [
+          "0x42629c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?del@c_basetable@@QAEHH@Z",
+        "iat": "0x45b348",
+        "direct": [
+          "0x4257d2"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist_nummer@c_hoofdstuk@@QAEHH@Z",
+        "iat": "0x45b34c",
+        "direct": [
+          "0x42626e"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_htmldata@@QAEHHPAUhtmldata_record_t@@@Z",
+        "iat": "0x45b350",
+        "direct": [
+          "0x425a93"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_speler@@QAEHHPAUspeler_record_t@@@Z",
+        "iat": "0x45b354",
+        "direct": [
+          "0x425934"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z",
+        "iat": "0x45b358",
+        "direct": [],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?close_redcat@c_redcat@@QAEXXZ",
+        "iat": "0x45b35c",
+        "direct": [
+          "0x42564a"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "??1c_redcat@@QAE@XZ",
+        "iat": "0x45b360",
+        "direct": [
+          "0x42565c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?save_record@c_speler@@QAEHPAUspeler_record_t@@H@Z",
+        "iat": "0x45b364",
+        "direct": [
+          "0x4258c8",
+          "0x4259c0"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist@c_basetable@@QAEHH@Z",
+        "iat": "0x45b368",
+        "direct": [
+          "0x4257be",
+          "0x4260de"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist_slot_nummer@c_speler@@QAEHH@Z",
+        "iat": "0x45b36c",
+        "direct": [
+          "0x42575e"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "urlmon.dll",
+        "name": "CoInternetGetSession",
+        "iat": "0x45b390",
+        "direct": [],
+        "via": {
+          "0x44d590": [
+            "0x446e49"
+          ]
+        }
+      }
+    ],
+    "literals": [
+      {
+        "literal": "DataBase",
+        "va": "0x45b3c0",
+        "offset": 373696,
+        "uses": [
+          "0x4010d4"
+        ]
+      },
+      {
+        "literal": "Interface",
+        "va": "0x45b3cc",
+        "offset": 373708,
+        "uses": [
+          "0x4010cf"
+        ]
+      },
+      {
+        "literal": "ijs1.wav",
+        "va": "0x45b3d8",
+        "offset": 373720,
+        "uses": [
+          "0x4013fa",
+          "0x401419"
+        ]
+      },
+      {
+        "literal": "Interface",
+        "va": "0x45b3f0",
+        "offset": 373744,
+        "uses": [
+          "0x4022b1"
+        ]
+      },
+      {
+        "literal": "Briefing",
+        "va": "0x45b3fc",
+        "offset": 373756,
+        "uses": [
+          "0x4022ac"
+        ]
+      },
+      {
+        "literal": "Interface",
+        "va": "0x45b420",
+        "offset": 373792,
+        "uses": [
+          "0x402971"
+        ]
+      },
+      {
+        "literal": "DeBriefing",
+        "va": "0x45b42c",
+        "offset": 373804,
+        "uses": [
+          "0x40296c"
+        ]
+      },
+      {
+        "literal": "edu_frm_answer",
+        "va": "0x45b438",
+        "offset": 373816,
+        "uses": [
+          "0x403258",
+          "0x403267",
+          "0x4033a0",
+          "0x4033af",
+          "0x4034fc",
+          "0x40350b",
+          "0x403644",
+          "0x403653",
+          "0x4037d1",
+          "0x4037ff",
+          "0x40395c",
+          "0x40398a",
+          "0x403b11",
+          "0x403b3f",
+          "0x403ce4",
+          "0x403d12",
+          "0x403e8b",
+          "0x403eb9",
+          "0x404012",
+          "0x40403a"
+        ]
+      },
+      {
+        "literal": "Click4.wav",
+        "va": "0x45b448",
+        "offset": 373832,
+        "uses": [
+          "0x4031de",
+          "0x403482",
+          "0x40373a",
+          "0x403a6b",
+          "0x403c32",
+          "0x403df4"
+        ]
+      },
+      {
+        "literal": "Interface",
+        "va": "0x45b4d4",
+        "offset": 373972,
+        "uses": [
+          "0x405066"
+        ]
+      },
+      {
+        "literal": "Garage",
+        "va": "0x45b4e0",
+        "offset": 373984,
+        "uses": [
+          "0x405061"
+        ]
+      },
+      {
+        "literal": "g_bo_3.jpg",
+        "va": "0x45b4f4",
+        "offset": 374004,
+        "uses": [
+          "0x405316"
+        ]
+      },
+      {
+        "literal": "garage_pic_upgrade",
+        "va": "0x45b500",
+        "offset": 374016,
+        "uses": [
+          "0x40531b"
+        ]
+      },
+      {
+        "literal": "Interface",
+        "va": "0x45b51c",
+        "offset": 374044,
+        "uses": [
+          "0x40564d"
+        ]
+      },
+      {
+        "literal": "Outro",
+        "va": "0x45b528",
+        "offset": 374056,
+        "uses": [
+          "0x405648"
+        ]
+      },
+      {
+        "literal": "bos2.wav",
+        "va": "0x45b530",
+        "offset": 374064,
+        "uses": [
+          "0x405793",
+          "0x4057b2"
+        ]
+      },
+      {
+        "literal": "Click4.wav",
+        "va": "0x45b53c",
+        "offset": 374076,
+        "uses": [
+          "0x4059bc",
+          "0x405a3c"
+        ]
+      },
+      {
+        "literal": "Click4.wav",
+        "va": "0x45b548",
+        "offset": 374088,
+        "uses": [
+          "0x405edc",
+          "0x405f5c"
+        ]
+      },
+      {
+        "literal": "Click4.wav",
+        "va": "0x45b560",
+        "offset": 374112,
+        "uses": [
+          "0x406733",
+          "0x406813",
+          "0x4068b3",
+          "0x406953",
+          "0x4069f3",
+          "0x406a93",
+          "0x406b33",
+          "0x406bd3",
+          "0x406c73",
+          "0x406d13",
+          "0x406db3",
+          "0x406e53",
+          "0x406ef3"
+        ]
+      },
+      {
+        "literal": "edu_frm_question",
+        "va": "0x45b56c",
+        "offset": 374124,
+        "uses": [
+          "0x40928b",
+          "0x40931a"
+        ]
+      },
+      {
+        "literal": "edu_frm_stats",
+        "va": "0x45b580",
+        "offset": 374144,
+        "uses": [
+          "0x406f86",
+          "0x406f96",
+          "0x407097",
+          "0x4070a7",
+          "0x4071d2",
+          "0x4071e2"
+        ]
+      },
+      {
+        "literal": "edu_frm_answer",
+        "va": "0x45b590",
+        "offset": 374160,
+        "uses": [
+          "0x407367",
+          "0x407377",
+          "0x407418",
+          "0x407428",
+          "0x4074b5",
+          "0x4074c5",
+          "0x40758b",
+          "0x40759b",
+          "0x407657",
+          "0x407667",
+          "0x407723",
+          "0x407733",
+          "0x4077ee",
+          "0x4077fe",
+          "0x4078bb",
+          "0x4078cb",
+          "0x407987",
+          "0x407997",
+          "0x407a53",
+          "0x407a63",
+          "0x407b1f",
+          "0x407b2f",
+          "0x407bea",
+          "0x407bfa",
+          "0x407cb6",
+          "0x407cc6",
+          "0x407faf",
+          "0x408026",
+          "0x40808b",
+          "0x4080ef",
+          "0x40814f",
+          "0x40832a",
+          "0x40833a",
+          "0x4083f1",
+          "0x408401",
+          "0x4084ae",
+          "0x4084be",
+          "0x4085a5",
+          "0x4085b5",
+          "0x4086c0",
+          "0x4086d0",
+          "0x4087db",
+          "0x4087eb",
+          "0x4088f6",
+          "0x408906",
+          "0x408a11",
+          "0x408a21",
+          "0x408b2c",
+          "0x408b3c",
+          "0x408c47",
+          "0x408c57",
+          "0x408d62",
+          "0x408d72",
+          "0x408e7d",
+          "0x408e8d",
+          "0x408f98",
+          "0x408fa8",
+          "0x4090b3",
+          "0x4090c3",
+          "0x40919b",
+          "0x4093f6",
+          "0x4094ca",
+          "0x40959e",
+          "0x4099c8",
+          "0x4099d8",
+          "0x409ae5",
+          "0x409af5",
+          "0x409bf7",
+          "0x409c06",
+          "0x409cd8"
+        ]
+      },
+      {
+        "literal": "Click4.wav",
+        "va": "0x45b5a0",
+        "offset": 374176,
+        "uses": [
+          "0x40a175",
+          "0x40a215",
+          "0x40a27c",
+          "0x40a2dc",
+          "0x40a442",
+          "0x40ae1c",
+          "0x40aeb9",
+          "0x40b0fc",
+          "0x40b199",
+          "0x40b3dc",
+          "0x40b479",
+          "0x40b6bc",
+          "0x40b753",
+          "0x40b9dd"
+        ]
+      },
+      {
+        "literal": "fout2.wav",
+        "va": "0x45b5ac",
+        "offset": 374188,
+        "uses": [
+          "0x40acb9",
+          "0x40b03f",
+          "0x40b320",
+          "0x40b602",
+          "0x40b8eb"
+        ]
+      },
+      {
+        "literal": "g_en_0.jpg",
+        "va": "0x45b5b8",
+        "offset": 374200,
+        "uses": [
+          "0x40a8f5",
+          "0x40cf39",
+          "0x40cf60"
+        ]
+      },
+      {
+        "literal": "g_en_1.jpg",
+        "va": "0x45b5c4",
+        "offset": 374212,
+        "uses": [
+          "0x40ac6d",
+          "0x40bab4",
+          "0x40bac4",
+          "0x40cf9e",
+          "0x40cfc1"
+        ]
+      },
+      {
+        "literal": "g_en_2.jpg",
+        "va": "0x45b5d0",
+        "offset": 374224,
+        "uses": [
+          "0x40aa9f",
+          "0x40bacb",
+          "0x40badb",
+          "0x40cf67",
+          "0x40cf90"
+        ]
+      },
+      {
+        "literal": "g_car_0.jpg",
+        "va": "0x45b5dc",
+        "offset": 374236,
+        "uses": [
+          "0x40bf4c",
+          "0x40cc44",
+          "0x40cc71"
+        ]
+      },
+      {
+        "literal": "g_car_1.jpg",
+        "va": "0x45b5e8",
+        "offset": 374248,
+        "uses": [
+          "0x40c2ac",
+          "0x40cce7",
+          "0x40cd0a"
+        ]
+      },
+      {
+        "literal": "g_car_2.jpg",
+        "va": "0x45b5f4",
+        "offset": 374260,
+        "uses": [
+          "0x40c60c",
+          "0x40ccb0",
+          "0x40ccd9"
+        ]
+      },
+      {
+        "literal": "g_car_3.jpg",
+        "va": "0x45b600",
+        "offset": 374272,
+        "uses": [
+          "0x40c96c",
+          "0x40cc82",
+          "0x40cca9"
+        ]
+      },
+      {
+        "literal": "g_bo_0.jpg",
+        "va": "0x45b60c",
+        "offset": 374284,
+        "uses": [
+          "0x40e789"
+        ]
+      },
+      {
+        "literal": "g_bo_1.jpg",
+        "va": "0x45b618",
+        "offset": 374296,
+        "uses": [
+          "0x40e784"
+        ]
+      },
+      {
+        "literal": "g_bo_2.jpg",
+        "va": "0x45b624",
+        "offset": 374308,
+        "uses": [
+          "0x40e77f"
+        ]
+      },
+      {
+        "literal": "g_bo_3.jpg",
+        "va": "0x45b630",
+        "offset": 374320,
+        "uses": [
+          "0x40eb9d"
+        ]
+      },
+      {
+        "literal": "g_sp_01.jpg",
+        "va": "0x45b63c",
+        "offset": 374332,
+        "uses": [
+          "0x40ed01"
+        ]
+      },
+      {
+        "literal": "g_sp_02.jpg",
+        "va": "0x45b648",
+        "offset": 374344,
+        "uses": [
+          "0x40ecfc"
+        ]
+      },
+      {
+        "literal": "g_sp_03.jpg",
+        "va": "0x45b654",
+        "offset": 374356,
+        "uses": [
+          "0x40ecf7"
+        ]
+      },
+      {
+        "literal": "g_sp_11.jpg",
+        "va": "0x45b660",
+        "offset": 374368,
+        "uses": [
+          "0x40ed7b"
+        ]
+      },
+      {
+        "literal": "g_sp_12.jpg",
+        "va": "0x45b66c",
+        "offset": 374380,
+        "uses": [
+          "0x40ed76"
+        ]
+      },
+      {
+        "literal": "g_sp_13.jpg",
+        "va": "0x45b678",
+        "offset": 374392,
+        "uses": [
+          "0x40ed71"
+        ]
+      },
+      {
+        "literal": "g_sp_21.jpg",
+        "va": "0x45b684",
+        "offset": 374404,
+        "uses": [
+          "0x40edf5"
+        ]
+      },
+      {
+        "literal": "g_sp_22.jpg",
+        "va": "0x45b690",
+        "offset": 374416,
+        "uses": [
+          "0x40edf0"
+        ]
+      },
+      {
+        "literal": "g_sp_23.jpg",
+        "va": "0x45b69c",
+        "offset": 374428,
+        "uses": [
+          "0x40edeb"
+        ]
+      },
+      {
+        "literal": "g_sp_31.jpg",
+        "va": "0x45b6a8",
+        "offset": 374440,
+        "uses": [
+          "0x40ee6f"
+        ]
+      },
+      {
+        "literal": "g_sp_32.jpg",
+        "va": "0x45b6b4",
+        "offset": 374452,
+        "uses": [
+          "0x40ee6a"
+        ]
+      },
+      {
+        "literal": "g_sp_33.jpg",
+        "va": "0x45b6c0",
+        "offset": 374464,
+        "uses": [
+          "0x40ee65"
+        ]
+      },
+      {
+        "literal": "gar_uf_1.jpg",
+        "va": "0x45b6cc",
+        "offset": 374476,
+        "uses": [
+          "0x40ec0d"
+        ]
+      },
+      {
+        "literal": "gar_uf_2.jpg",
+        "va": "0x45b6dc",
+        "offset": 374492,
+        "uses": [
+          "0x40ec08"
+        ]
+      },
+      {
+        "literal": "gar_uf_3.jpg",
+        "va": "0x45b6ec",
+        "offset": 374508,
+        "uses": [
+          "0x40ec03"
+        ]
+      },
+      {
+        "literal": "gar_ok_1.jpg",
+        "va": "0x45b6fc",
+        "offset": 374524,
+        "uses": [
+          "0x40ec87"
+        ]
+      },
+      {
+        "literal": "gar_ok_2.jpg",
+        "va": "0x45b70c",
+        "offset": 374540,
+        "uses": [
+          "0x40ec82"
+        ]
+      },
+      {
+        "literal": "gar_ok_3.jpg",
+        "va": "0x45b71c",
+        "offset": 374556,
+        "uses": [
+          "0x40ec7d"
+        ]
+      },
+      {
+        "literal": "garage_par_price",
+        "va": "0x45b72c",
+        "offset": 374572,
+        "uses": [
+          "0x40bcff",
+          "0x40bd28",
+          "0x40c091",
+          "0x40c0ba",
+          "0x40c3f1",
+          "0x40c41a",
+          "0x40c751",
+          "0x40c77a",
+          "0x40cab1",
+          "0x40cada",
+          "0x40ce07",
+          "0x40ce30",
+          "0x40d0be",
+          "0x40d0e7"
+        ]
+      },
+      {
+        "literal": "garage_pic_ufo",
+        "va": "0x45b740",
+        "offset": 374592,
+        "uses": [
+          "0x40d1df",
+          "0x40d1ef",
+          "0x40d864",
+          "0x40d874",
+          "0x40ec16"
+        ]
+      },
+      {
+        "literal": "garage_pic_ok",
+        "va": "0x45b750",
+        "offset": 374608,
+        "uses": [
+          "0x40d2fb",
+          "0x40d30b",
+          "0x40d979",
+          "0x40d989",
+          "0x40ec90"
+        ]
+      },
+      {
+        "literal": "garage_pic_upgrade",
+        "va": "0x45b760",
+        "offset": 374624,
+        "uses": [
+          "0x40e792",
+          "0x40e7de",
+          "0x40e852",
+          "0x40e8c2",
+          "0x40e93a",
+          "0x40e9ae",
+          "0x40ea1f",
+          "0x40ea93",
+          "0x40eb03",
+          "0x40eb6f"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray0",
+        "va": "0x45b774",
+        "offset": 374644,
+        "uses": [
+          "0x40d410",
+          "0x40d420",
+          "0x40da8e",
+          "0x40da9e",
+          "0x40dee2",
+          "0x40def2",
+          "0x40e336",
+          "0x40e346",
+          "0x40ed0a"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray1",
+        "va": "0x45b788",
+        "offset": 374664,
+        "uses": [
+          "0x40d525",
+          "0x40d535",
+          "0x40dba3",
+          "0x40dbb3",
+          "0x40dff7",
+          "0x40e007",
+          "0x40e44b",
+          "0x40e45b",
+          "0x40ed84"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray2",
+        "va": "0x45b79c",
+        "offset": 374684,
+        "uses": [
+          "0x40d63a",
+          "0x40d64a",
+          "0x40dcb8",
+          "0x40dcc8",
+          "0x40e10c",
+          "0x40e11c",
+          "0x40e560",
+          "0x40e570",
+          "0x40edfe"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray3",
+        "va": "0x45b7b0",
+        "offset": 374704,
+        "uses": [
+          "0x40d74f",
+          "0x40d75f",
+          "0x40ddcd",
+          "0x40dddd",
+          "0x40e221",
+          "0x40e231",
+          "0x40e675",
+          "0x40e685",
+          "0x40ee78"
+        ]
+      },
+      {
+        "literal": "garage_pic_engine_prev",
+        "va": "0x45b7c4",
+        "offset": 374724,
+        "uses": [
+          "0x40a7a7",
+          "0x40a7d6",
+          "0x40a96f",
+          "0x40a998",
+          "0x40ab1f",
+          "0x40ab4e",
+          "0x40bc55",
+          "0x40bc65",
+          "0x40cff5",
+          "0x40d01e"
+        ]
+      },
+      {
+        "literal": "garage_pic_car_prev",
+        "va": "0x45b7dc",
+        "offset": 374748,
+        "uses": [
+          "0x40bedb",
+          "0x40beeb",
+          "0x40c23b",
+          "0x40c24b",
+          "0x40c59b",
+          "0x40c5ab",
+          "0x40c8fb",
+          "0x40c90b",
+          "0x40cd3e",
+          "0x40cd67"
+        ]
+      },
+      {
+        "literal": "Click4.wav",
+        "va": "0x45b81c",
+        "offset": 374812,
+        "uses": []
+      },
+      {
+        "literal": "rr1.wav",
+        "va": "0x45b828",
+        "offset": 374824,
+        "uses": [
+          "0x40f028"
+        ]
+      },
+      {
+        "literal": "Interface",
+        "va": "0x45b848",
+        "offset": 374856,
+        "uses": [
+          "0x40f564"
+        ]
+      },
+      {
+        "literal": "Education",
+        "va": "0x45b854",
+        "offset": 374868,
+        "uses": [
+          "0x40f55f"
+        ]
+      },
+      {
+        "literal": "edu_frm_question",
+        "va": "0x45b860",
+        "offset": 374880,
+        "uses": [
+          "0x40faaf",
+          "0x40fabf",
+          "0x40fc3c",
+          "0x40fc4c",
+          "0x40fdad",
+          "0x40fdbd",
+          "0x40ff25",
+          "0x40ff35",
+          "0x4100a6",
+          "0x4100b6",
+          "0x4101bb",
+          "0x411992",
+          "0x4119a2",
+          "0x411f2f",
+          "0x411f3f",
+          "0x4120a8",
+          "0x4120d1",
+          "0x412d6a",
+          "0x412d7a"
+        ]
+      },
+      {
+        "literal": "edu_frm_stats",
+        "va": "0x45b874",
+        "offset": 374900,
+        "uses": [
+          "0x40f7de",
+          "0x40f7ee",
+          "0x40f942",
+          "0x40f952"
+        ]
+      },
+      {
+        "literal": "edu_frm_answer",
+        "va": "0x45b884",
+        "offset": 374916,
+        "uses": [
+          "0x41031a",
+          "0x410343",
+          "0x411151",
+          "0x411161",
+          "0x4112fa",
+          "0x41130a",
+          "0x411760",
+          "0x411770",
+          "0x4117f7",
+          "0x411807",
+          "0x411c7a",
+          "0x411c8a",
+          "0x411d1e",
+          "0x411d2e",
+          "0x4122d1",
+          "0x4122fa",
+          "0x412503",
+          "0x41252c",
+          "0x412737",
+          "0x412760",
+          "0x412b35",
+          "0x412b45",
+          "0x412be3",
+          "0x412bf3",
+          "0x412fc1",
+          "0x412fea",
+          "0x413098",
+          "0x4130c1",
+          "0x413c3f",
+          "0x413cdd",
+          "0x413d7b",
+          "0x413e7b",
+          "0x413e8b",
+          "0x413fac",
+          "0x413fbc",
+          "0x41408c",
+          "0x41409c",
+          "0x4141cf",
+          "0x4141df",
+          "0x414317",
+          "0x414327",
+          "0x41444c",
+          "0x41445c",
+          "0x4146fc",
+          "0x414725",
+          "0x414858",
+          "0x414881",
+          "0x4149d8",
+          "0x4149e8",
+          "0x414ad4",
+          "0x414ae4",
+          "0x414bed",
+          "0x414bfc",
+          "0x414d02",
+          "0x414d11",
+          "0x414dd1",
+          "0x414e49"
+        ]
+      },
+      {
+        "literal": "Click4.wav",
+        "va": "0x45b894",
+        "offset": 374932,
+        "uses": [
+          "0x410c7c",
+          "0x410f40",
+          "0x4110e1",
+          "0x41128a",
+          "0x413b30"
+        ]
+      },
+      {
+        "literal": "edugd.wav",
+        "va": "0x45b8a0",
+        "offset": 374944,
+        "uses": [
+          "0x41099f",
+          "0x4109e9"
+        ]
+      },
+      {
+        "literal": "eduft.wav",
+        "va": "0x45b8ac",
+        "offset": 374956,
+        "uses": [
+          "0x410a8f"
+        ]
+      },
+      {
+        "literal": "Track",
+        "va": "0x45b8dc",
+        "offset": 375004,
+        "uses": [
+          "0x41713e"
+        ]
+      },
+      {
+        "literal": "g_en_0.jpg",
+        "va": "0x45b910",
+        "offset": 375056,
+        "uses": [
+          "0x417b16"
+        ]
+      },
+      {
+        "literal": "g_en_1.jpg",
+        "va": "0x45b91c",
+        "offset": 375068,
+        "uses": [
+          "0x417c67"
+        ]
+      },
+      {
+        "literal": "g_en_2.jpg",
+        "va": "0x45b928",
+        "offset": 375080,
+        "uses": [
+          "0x417bcc"
+        ]
+      },
+      {
+        "literal": "g_car_0.jpg",
+        "va": "0x45b934",
+        "offset": 375092,
+        "uses": [
+          "0x41770d"
+        ]
+      },
+      {
+        "literal": "g_car_1.jpg",
+        "va": "0x45b940",
+        "offset": 375104,
+        "uses": [
+          "0x417a88"
+        ]
+      },
+      {
+        "literal": "g_car_2.jpg",
+        "va": "0x45b94c",
+        "offset": 375116,
+        "uses": [
+          "0x417958"
+        ]
+      },
+      {
+        "literal": "g_car_3.jpg",
+        "va": "0x45b958",
+        "offset": 375128,
+        "uses": [
+          "0x417831"
+        ]
+      },
+      {
+        "literal": "g_sp_01.jpg",
+        "va": "0x45b964",
+        "offset": 375140,
+        "uses": [
+          "0x4193aa"
+        ]
+      },
+      {
+        "literal": "g_sp_02.jpg",
+        "va": "0x45b970",
+        "offset": 375152,
+        "uses": [
+          "0x4193a5"
+        ]
+      },
+      {
+        "literal": "g_sp_03.jpg",
+        "va": "0x45b97c",
+        "offset": 375164,
+        "uses": [
+          "0x4193a0"
+        ]
+      },
+      {
+        "literal": "g_sp_04.jpg",
+        "va": "0x45b988",
+        "offset": 375176,
+        "uses": [
+          "0x41a564"
+        ]
+      },
+      {
+        "literal": "g_sp_11.jpg",
+        "va": "0x45b994",
+        "offset": 375188,
+        "uses": [
+          "0x419957"
+        ]
+      },
+      {
+        "literal": "g_sp_12.jpg",
+        "va": "0x45b9a0",
+        "offset": 375200,
+        "uses": [
+          "0x419952"
+        ]
+      },
+      {
+        "literal": "g_sp_13.jpg",
+        "va": "0x45b9ac",
+        "offset": 375212,
+        "uses": [
+          "0x41994d"
+        ]
+      },
+      {
+        "literal": "g_sp_14.jpg",
+        "va": "0x45b9b8",
+        "offset": 375224,
+        "uses": [
+          "0x41a57b"
+        ]
+      },
+      {
+        "literal": "g_sp_21.jpg",
+        "va": "0x45b9c4",
+        "offset": 375236,
+        "uses": [
+          "0x419f28"
+        ]
+      },
+      {
+        "literal": "g_sp_22.jpg",
+        "va": "0x45b9d0",
+        "offset": 375248,
+        "uses": [
+          "0x419f23"
+        ]
+      },
+      {
+        "literal": "g_sp_23.jpg",
+        "va": "0x45b9dc",
+        "offset": 375260,
+        "uses": [
+          "0x419f1e"
+        ]
+      },
+      {
+        "literal": "g_sp_24.jpg",
+        "va": "0x45b9e8",
+        "offset": 375272,
+        "uses": [
+          "0x41a592"
+        ]
+      },
+      {
+        "literal": "g_sp_31.jpg",
+        "va": "0x45b9f4",
+        "offset": 375284,
+        "uses": [
+          "0x41a269"
+        ]
+      },
+      {
+        "literal": "g_sp_32.jpg",
+        "va": "0x45ba00",
+        "offset": 375296,
+        "uses": [
+          "0x41a264"
+        ]
+      },
+      {
+        "literal": "g_sp_33.jpg",
+        "va": "0x45ba0c",
+        "offset": 375308,
+        "uses": [
+          "0x41a25f"
+        ]
+      },
+      {
+        "literal": "g_sp_34.jpg",
+        "va": "0x45ba18",
+        "offset": 375320,
+        "uses": [
+          "0x41a5a9"
+        ]
+      },
+      {
+        "literal": "garage_par_euro",
+        "va": "0x45ba24",
+        "offset": 375332,
+        "uses": [
+          "0x4174b9",
+          "0x4174c9"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray0",
+        "va": "0x45ba34",
+        "offset": 375348,
+        "uses": [
+          "0x4193af",
+          "0x419405",
+          "0x419415",
+          "0x419535",
+          "0x419545",
+          "0x419665",
+          "0x419675",
+          "0x41979e",
+          "0x4197ae",
+          "0x41a569"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray1",
+        "va": "0x45ba48",
+        "offset": 375368,
+        "uses": [
+          "0x41995c",
+          "0x4199b2",
+          "0x4199c2",
+          "0x419af1",
+          "0x419b01",
+          "0x419c30",
+          "0x419c40",
+          "0x419d6f",
+          "0x419d7f",
+          "0x41a580"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray2",
+        "va": "0x45ba5c",
+        "offset": 375388,
+        "uses": [
+          "0x419f2d",
+          "0x419f7a",
+          "0x419f8a",
+          "0x41a08c",
+          "0x41a125",
+          "0x41a1b7",
+          "0x41a597"
+        ]
+      },
+      {
+        "literal": "garage_pic_spray3",
+        "va": "0x45ba70",
+        "offset": 375408,
+        "uses": [
+          "0x41a278",
+          "0x41a2cc",
+          "0x41a365",
+          "0x41a3f7",
+          "0x41a482",
+          "0x41a5ae"
+        ]
+      },
+      {
+        "literal": "garage_pic_engine_prev",
+        "va": "0x45ba84",
+        "offset": 375428,
+        "uses": [
+          "0x417ae3",
+          "0x417b99",
+          "0x417c2d"
+        ]
+      },
+      {
+        "literal": "garage_pic_car_prev",
+        "va": "0x45ba9c",
+        "offset": 375452,
+        "uses": [
+          "0x41762e",
+          "0x41763e",
+          "0x417752",
+          "0x417762",
+          "0x417876",
+          "0x417886",
+          "0x4179a3",
+          "0x4179b3"
+        ]
+      },
+      {
+        "literal": "DataBase",
+        "va": "0x45baf8",
+        "offset": 375544,
+        "uses": [
+          "0x41a786"
+        ]
+      },
+      {
+        "literal": "davilex",
+        "va": "0x45c344",
+        "offset": 377668,
+        "uses": [
+          "0x446c90"
+        ]
+      },
+      {
+        "literal": "Interface",
+        "va": "0x4633e4",
+        "offset": 406500,
+        "uses": [
+          "0x401ac8",
+          "0x41166f",
+          "0x411b7c",
+          "0x412a49",
+          "0x412ec7"
+        ]
+      },
+      {
+        "literal": "Screen",
+        "va": "0x4635a0",
+        "offset": 406944,
+        "uses": [
+          "0x402dbb"
+        ]
+      },
+      {
+        "literal": "League%d",
+        "va": "0x4635a8",
+        "offset": 406952,
+        "uses": [
+          "0x402d93"
+        ]
+      },
+      {
+        "literal": "ed_ok_1.jpg",
+        "va": "0x4636c8",
+        "offset": 407240,
+        "uses": [
+          "0x4040b6",
+          "0x407508"
+        ]
+      },
+      {
+        "literal": "ed_ok_3.jpg",
+        "va": "0x4636d4",
+        "offset": 407252,
+        "uses": [
+          "0x403f3b",
+          "0x4074fe"
+        ]
+      },
+      {
+        "literal": "btn_edu_ok",
+        "va": "0x4636e0",
+        "offset": 407264,
+        "uses": [
+          "0x403e24",
+          "0x403e4c",
+          "0x403fb1",
+          "0x403fd9",
+          "0x40750d",
+          "0x4080df",
+          "0x40813f"
+        ]
+      },
+      {
+        "literal": "ed_er_1.jpg",
+        "va": "0x4636ec",
+        "offset": 407276,
+        "uses": [
+          "0x403d97",
+          "0x40746b"
+        ]
+      },
+      {
+        "literal": "ed_er_3.jpg",
+        "va": "0x4636f8",
+        "offset": 407288,
+        "uses": [
+          "0x403bc4",
+          "0x407461"
+        ]
+      },
+      {
+        "literal": "btn_edu_erase",
+        "va": "0x463704",
+        "offset": 407300,
+        "uses": [
+          "0x403aa1",
+          "0x403acf",
+          "0x403c74",
+          "0x403ca2",
+          "0x407470",
+          "0x40800f",
+          "0x40807b"
+        ]
+      },
+      {
+        "literal": "c_0.jpg",
+        "va": "0x463714",
+        "offset": 407316,
+        "uses": [
+          "0x403a0c",
+          "0x40851c",
+          "0x414795"
+        ]
+      },
+      {
+        "literal": "c_2.jpg",
+        "va": "0x46371c",
+        "offset": 407324,
+        "uses": [
+          "0x403881",
+          "0x408512",
+          "0x41478b"
+        ]
+      },
+      {
+        "literal": "edu_btn_c",
+        "va": "0x463724",
+        "offset": 407332,
+        "uses": [
+          "0x40376a",
+          "0x403792",
+          "0x4038f5",
+          "0x40391d",
+          "0x408521",
+          "0x4087a1",
+          "0x4087b1",
+          "0x408af2",
+          "0x408b02",
+          "0x408e43",
+          "0x408e53",
+          "0x40918a",
+          "0x40998f",
+          "0x40999f",
+          "0x409aab",
+          "0x409abb",
+          "0x409bbf",
+          "0x409bce",
+          "0x409cc0",
+          "0x41479a",
+          "0x414a51",
+          "0x414a9b",
+          "0x414aab",
+          "0x414bb5",
+          "0x414bc4",
+          "0x414cca",
+          "0x414cd9",
+          "0x414dab",
+          "0x414dba"
+        ]
+      },
+      {
+        "literal": "b_0.jpg",
+        "va": "0x463730",
+        "offset": 407344,
+        "uses": [
+          "0x4036cb",
+          "0x40845f"
+        ]
+      },
+      {
+        "literal": "b_2.jpg",
+        "va": "0x463738",
+        "offset": 407352,
+        "uses": [
+          "0x403583",
+          "0x408455"
+        ]
+      },
+      {
+        "literal": "edu_btn_b",
+        "va": "0x463740",
+        "offset": 407360,
+        "uses": [
+          "0x4034b8",
+          "0x4034c7",
+          "0x403600",
+          "0x40360f",
+          "0x408464",
+          "0x408686",
+          "0x408696",
+          "0x4089d7",
+          "0x4089e7",
+          "0x408d28",
+          "0x408d38",
+          "0x409079",
+          "0x409089"
+        ]
+      },
+      {
+        "literal": "a_0.jpg",
+        "va": "0x46374c",
+        "offset": 407372,
+        "uses": [
+          "0x403427",
+          "0x4083a2"
+        ]
+      },
+      {
+        "literal": "a_2.jpg",
+        "va": "0x463754",
+        "offset": 407380,
+        "uses": [
+          "0x4032df",
+          "0x408398"
+        ]
+      },
+      {
+        "literal": "edu_btn_a",
+        "va": "0x46375c",
+        "offset": 407388,
+        "uses": [
+          "0x403214",
+          "0x403223",
+          "0x40335c",
+          "0x40336b",
+          "0x4083a7",
+          "0x40856b",
+          "0x40857b",
+          "0x4088bc",
+          "0x4088cc",
+          "0x408c0d",
+          "0x408c1d",
+          "0x408f5e",
+          "0x408f6e"
+        ]
+      },
+      {
+        "literal": "inrac08.wav",
+        "va": "0x463ce8",
+        "offset": 408808,
+        "uses": [
+          "0x405e46"
+        ]
+      },
+      {
+        "literal": "bri_st_1.jpg",
+        "va": "0x463d58",
+        "offset": 408920,
+        "uses": [
+          "0x405dc8"
+        ]
+      },
+      {
+        "literal": "bri_st_2.jpg",
+        "va": "0x463d68",
+        "offset": 408936,
+        "uses": [
+          "0x405dc3"
+        ]
+      },
+      {
+        "literal": "bri_st_3.jpg",
+        "va": "0x463d78",
+        "offset": 408952,
+        "uses": [
+          "0x405dbe"
+        ]
+      },
+      {
+        "literal": "brief_pic_ok",
+        "va": "0x463e4c",
+        "offset": 409164,
+        "uses": [
+          "0x405ab6",
+          "0x405ac6",
+          "0x405bf7",
+          "0x405c07",
+          "0x405dcd"
+        ]
+      },
+      {
+        "literal": "rr%d.wav",
+        "va": "0x463ec4",
+        "offset": 409284,
+        "uses": [
+          "0x406366"
+        ]
+      },
+      {
+        "literal": "dbr_ok_1.jpg",
+        "va": "0x463f4c",
+        "offset": 409420,
+        "uses": [
+          "0x4062e8"
+        ]
+      },
+      {
+        "literal": "dbr_ok_2.jpg",
+        "va": "0x463f5c",
+        "offset": 409436,
+        "uses": [
+          "0x4062e3"
+        ]
+      },
+      {
+        "literal": "dbr_ok_3.jpg",
+        "va": "0x463f6c",
+        "offset": 409452,
+        "uses": [
+          "0x4062de"
+        ]
+      },
+      {
+        "literal": "debrief_pic_ok",
+        "va": "0x464084",
+        "offset": 409732,
+        "uses": [
+          "0x405fed",
+          "0x405ffd",
+          "0x406137",
+          "0x406147",
+          "0x4062ed"
+        ]
+      },
+      {
+        "literal": "inrac06.wav",
+        "va": "0x4640d4",
+        "offset": 409812,
+        "uses": [
+          "0x4064b0"
+        ]
+      },
+      {
+        "literal": "inrac07.wav",
+        "va": "0x4640e0",
+        "offset": 409824,
+        "uses": [
+          "0x406490"
+        ]
+      },
+      {
+        "literal": "btn_edu_zb",
+        "va": "0x464654",
+        "offset": 411220,
+        "uses": [
+          "0x406ffd",
+          "0x40705e",
+          "0x40706e",
+          "0x407173",
+          "0x40719c"
+        ]
+      },
+      {
+        "literal": "ed_zb_1.jpg",
+        "va": "0x464660",
+        "offset": 411232,
+        "uses": [
+          "0x406ff8"
+        ]
+      },
+      {
+        "literal": "ed_zb_2.jpg",
+        "va": "0x46466c",
+        "offset": 411244,
+        "uses": [
+          "0x406ff3"
+        ]
+      },
+      {
+        "literal": "ed_zb_3.jpg",
+        "va": "0x464678",
+        "offset": 411256,
+        "uses": [
+          "0x406fee"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_9",
+        "va": "0x464780",
+        "offset": 411520,
+        "uses": [
+          "0x407c85",
+          "0x407c95"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_8",
+        "va": "0x464790",
+        "offset": 411536,
+        "uses": [
+          "0x407bb9",
+          "0x407bc9"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_7",
+        "va": "0x4647a0",
+        "offset": 411552,
+        "uses": [
+          "0x407aed",
+          "0x407afd"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_6",
+        "va": "0x4647b0",
+        "offset": 411568,
+        "uses": [
+          "0x407a21",
+          "0x407a31"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_5",
+        "va": "0x4647c0",
+        "offset": 411584,
+        "uses": [
+          "0x407955",
+          "0x407965"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_4",
+        "va": "0x4647d0",
+        "offset": 411600,
+        "uses": [
+          "0x407889",
+          "0x407899"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_3",
+        "va": "0x4647e0",
+        "offset": 411616,
+        "uses": [
+          "0x4077bd",
+          "0x4077cd"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_2",
+        "va": "0x4647f0",
+        "offset": 411632,
+        "uses": [
+          "0x4076f1",
+          "0x407701"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_1",
+        "va": "0x464800",
+        "offset": 411648,
+        "uses": [
+          "0x407625",
+          "0x407635"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_0",
+        "va": "0x464810",
+        "offset": 411664,
+        "uses": [
+          "0x407559",
+          "0x407569"
+        ]
+      },
+      {
+        "literal": "ed_ok_2.jpg",
+        "va": "0x46485c",
+        "offset": 411740,
+        "uses": [
+          "0x407503"
+        ]
+      },
+      {
+        "literal": "ed_er_2.jpg",
+        "va": "0x4648a8",
+        "offset": 411816,
+        "uses": [
+          "0x407466"
+        ]
+      },
+      {
+        "literal": "e_btn_%d3.jpg",
+        "va": "0x4648f0",
+        "offset": 411888,
+        "uses": [
+          "0x40733e",
+          "0x411064"
+        ]
+      },
+      {
+        "literal": "e_btn_%d2.jpg",
+        "va": "0x464900",
+        "offset": 411904,
+        "uses": [
+          "0x407327"
+        ]
+      },
+      {
+        "literal": "e_btn_%d1.jpg",
+        "va": "0x464910",
+        "offset": 411920,
+        "uses": [
+          "0x407310",
+          "0x41102b"
+        ]
+      },
+      {
+        "literal": "btn_edu_num_%d",
+        "va": "0x464920",
+        "offset": 411936,
+        "uses": [
+          "0x4072f9",
+          "0x407f7c",
+          "0x411099"
+        ]
+      },
+      {
+        "literal": "edu_par_c",
+        "va": "0x464980",
+        "offset": 412032,
+        "uses": [
+          "0x40958d",
+          "0x4126d7",
+          "0x412700"
+        ]
+      },
+      {
+        "literal": "edu_par_b",
+        "va": "0x46498c",
+        "offset": 412044,
+        "uses": [
+          "0x4094b9",
+          "0x4124a3",
+          "0x4124cc"
+        ]
+      },
+      {
+        "literal": "edu_par_a",
+        "va": "0x464998",
+        "offset": 412056,
+        "uses": [
+          "0x4093e5",
+          "0x412272",
+          "0x41229b"
+        ]
+      },
+      {
+        "literal": "edu_img_line",
+        "va": "0x4649a4",
+        "offset": 412068,
+        "uses": [
+          "0x409309",
+          "0x4101a7",
+          "0x412048",
+          "0x412071"
+        ]
+      },
+      {
+        "literal": "par_edu_process",
+        "va": "0x4649b4",
+        "offset": 412084,
+        "uses": [
+          "0x409276",
+          "0x411959",
+          "0x411969",
+          "0x411ef6",
+          "0x411f06",
+          "0x412d31",
+          "0x412d41"
+        ]
+      },
+      {
+        "literal": "c_1.jpg",
+        "va": "0x464a88",
+        "offset": 412296,
+        "uses": [
+          "0x408517",
+          "0x414790"
+        ]
+      },
+      {
+        "literal": "b_1.jpg",
+        "va": "0x464ac0",
+        "offset": 412352,
+        "uses": [
+          "0x40845a"
+        ]
+      },
+      {
+        "literal": "a_1.jpg",
+        "va": "0x464af8",
+        "offset": 412408,
+        "uses": [
+          "0x40839d"
+        ]
+      },
+      {
+        "literal": "league%d",
+        "va": "0x464ddc",
+        "offset": 413148,
+        "uses": [
+          "0x40a46d",
+          "0x40a653",
+          "0x40bb35"
+        ]
+      },
+      {
+        "literal": "kut4.wav",
+        "va": "0x464de8",
+        "offset": 413160,
+        "uses": []
+      },
+      {
+        "literal": "kut3.wav",
+        "va": "0x464df4",
+        "offset": 413172,
+        "uses": []
+      },
+      {
+        "literal": "kut1.wav",
+        "va": "0x464e00",
+        "offset": 413184,
+        "uses": []
+      },
+      {
+        "literal": "sus1.wav",
+        "va": "0x464e0c",
+        "offset": 413196,
+        "uses": [
+          "0x40b001",
+          "0x40b2e2",
+          "0x40b5c4",
+          "0x40b8a0"
+        ]
+      },
+      {
+        "literal": "Edu_Type",
+        "va": "0x46511c",
+        "offset": 413980,
+        "uses": [
+          "0x40f0f5"
+        ]
+      },
+      {
+        "literal": "par_edu_name",
+        "va": "0x4651b0",
+        "offset": 414128,
+        "uses": [
+          "0x410069",
+          "0x410079"
+        ]
+      },
+      {
+        "literal": "par_edu_current",
+        "va": "0x4652f0",
+        "offset": 414448,
+        "uses": [
+          "0x40fbff",
+          "0x40fc0f",
+          "0x40fd70",
+          "0x40fd80",
+          "0x40fee8",
+          "0x40fef8"
+        ]
+      },
+      {
+        "literal": "par_edu_group",
+        "va": "0x46536c",
+        "offset": 414572,
+        "uses": [
+          "0x40fa72",
+          "0x40fa82"
+        ]
+      },
+      {
+        "literal": "par_edu_euro",
+        "va": "0x465394",
+        "offset": 414612,
+        "uses": [
+          "0x40f905",
+          "0x40f915"
+        ]
+      },
+      {
+        "literal": "par_edu_coranswer",
+        "va": "0x4653bc",
+        "offset": 414652,
+        "uses": [
+          "0x40f7a7",
+          "0x40f7b7"
+        ]
+      },
+      {
+        "literal": "par_edu_cdisplay",
+        "va": "0x465488",
+        "offset": 414856,
+        "uses": [
+          "0x4102d0",
+          "0x4102eb"
+        ]
+      },
+      {
+        "literal": "eut.wav",
+        "va": "0x4655b4",
+        "offset": 415156,
+        "uses": [
+          "0x410a48"
+        ]
+      },
+      {
+        "literal": "spel_2.jpg",
+        "va": "0x4655fc",
+        "offset": 415228,
+        "uses": [
+          "0x410d91",
+          "0x410e18"
+        ]
+      },
+      {
+        "literal": "spel_1.jpg",
+        "va": "0x465608",
+        "offset": 415240,
+        "uses": [
+          "0x410cf9",
+          "0x410d76"
+        ]
+      },
+      {
+        "literal": "spel_0.jpg",
+        "va": "0x465614",
+        "offset": 415252,
+        "uses": [
+          "0x410cb4",
+          "0x410cde"
+        ]
+      },
+      {
+        "literal": "EducationB",
+        "va": "0x4657c4",
+        "offset": 415684,
+        "uses": [
+          "0x411b77",
+          "0x412ec2"
+        ]
+      },
+      {
+        "literal": "EducationA",
+        "va": "0x465948",
+        "offset": 416072,
+        "uses": [
+          "0x41166a",
+          "0x412a44"
+        ]
+      },
+      {
+        "literal": "edu_rig1.htm",
+        "va": "0x465b70",
+        "offset": 416624,
+        "uses": [
+          "0x412ee7",
+          "0x412ef7"
+        ]
+      },
+      {
+        "literal": "edu_rig0.htm",
+        "va": "0x465c5c",
+        "offset": 416860,
+        "uses": [
+          "0x412a69",
+          "0x412a79"
+        ]
+      },
+      {
+        "literal": "Racer%d",
+        "va": "0x465cc0",
+        "offset": 416960,
+        "uses": [
+          "0x413339",
+          "0x415f59",
+          "0x41bb0a",
+          "0x41bfa4"
+        ]
+      },
+      {
+        "literal": "<ong>",
+        "va": "0x465e1c",
+        "offset": 417308,
+        "uses": [
+          "0x413733",
+          "0x41375c"
+        ]
+      },
+      {
+        "literal": "a_antw_1.jpg",
+        "va": "0x465e60",
+        "offset": 417376,
+        "uses": [
+          "0x4143be"
+        ]
+      },
+      {
+        "literal": "b_antw_1.jpg",
+        "va": "0x465e70",
+        "offset": 417392,
+        "uses": [
+          "0x414139"
+        ]
+      },
+      {
+        "literal": "c_antw_1.jpg",
+        "va": "0x465e80",
+        "offset": 417408,
+        "uses": [
+          "0x413f25"
+        ]
+      },
+      {
+        "literal": "c_antw_0.jpg",
+        "va": "0x465e90",
+        "offset": 417424,
+        "uses": [
+          "0x413d9a",
+          "0x413fce"
+        ]
+      },
+      {
+        "literal": "edu_img_c",
+        "va": "0x465ea0",
+        "offset": 417440,
+        "uses": [
+          "0x413d67",
+          "0x413e3b",
+          "0x413e4b",
+          "0x413f6f",
+          "0x413f7f",
+          "0x4147f7",
+          "0x414820",
+          "0x414e32"
+        ]
+      },
+      {
+        "literal": "b_antw_0.jpg",
+        "va": "0x465eac",
+        "offset": 417452,
+        "uses": [
+          "0x413cfc",
+          "0x41427f"
+        ]
+      },
+      {
+        "literal": "edu_img_b",
+        "va": "0x465ebc",
+        "offset": 417468,
+        "uses": [
+          "0x413cc2",
+          "0x41404c",
+          "0x41405c",
+          "0x414189",
+          "0x414199"
+        ]
+      },
+      {
+        "literal": "a_antw_0.jpg",
+        "va": "0x465ec8",
+        "offset": 417480,
+        "uses": [
+          "0x413c60",
+          "0x4144f6"
+        ]
+      },
+      {
+        "literal": "edu_img_a",
+        "va": "0x465ed8",
+        "offset": 417496,
+        "uses": [
+          "0x413c14",
+          "0x413c24",
+          "0x4142db",
+          "0x4142eb",
+          "0x41440c",
+          "0x41441c"
+        ]
+      },
+      {
+        "literal": "%s.jpg",
+        "va": "0x465efc",
+        "offset": 417532,
+        "uses": [
+          "0x414595"
+        ]
+      },
+      {
+        "literal": "Trans.gif",
+        "va": "0x465f04",
+        "offset": 417540,
+        "uses": [
+          "0x41457b",
+          "0x414a42",
+          "0x414a47",
+          "0x414a4c",
+          "0x414e5e"
+        ]
+      },
+      {
+        "literal": "C_Antw_0.jpg",
+        "va": "0x465f30",
+        "offset": 417584,
+        "uses": [
+          "0x414922"
+        ]
+      },
+      {
+        "literal": "WinImage",
+        "va": "0x466060",
+        "offset": 417888,
+        "uses": [
+          "0x41608d",
+          "0x41bd5c"
+        ]
+      },
+      {
+        "literal": "Image",
+        "va": "0x46606c",
+        "offset": 417900,
+        "uses": [
+          "0x416042",
+          "0x41bcbc"
+        ]
+      },
+      {
+        "literal": "brief_pic_racer%d",
+        "va": "0x4660c4",
+        "offset": 417988,
+        "uses": [
+          "0x41647e"
+        ]
+      },
+      {
+        "literal": "brief_par_racer%d",
+        "va": "0x4660d8",
+        "offset": 418008,
+        "uses": [
+          "0x416443"
+        ]
+      },
+      {
+        "literal": "Track%d",
+        "va": "0x4660ec",
+        "offset": 418028,
+        "uses": [
+          "0x4170c1"
+        ]
+      },
+      {
+        "literal": "brief_pic_desc",
+        "va": "0x466124",
+        "offset": 418084,
+        "uses": [
+          "0x4171a1",
+          "0x4171ca"
+        ]
+      },
+      {
+        "literal": "debrief_pic_place%d",
+        "va": "0x4661b4",
+        "offset": 418228,
+        "uses": [
+          "0x417cf6"
+        ]
+      },
+      {
+        "literal": "debrief_pic_win",
+        "va": "0x4661d4",
+        "offset": 418260,
+        "uses": [
+          "0x4180e0",
+          "0x418109"
+        ]
+      },
+      {
+        "literal": "debrief_par_euro",
+        "va": "0x46623c",
+        "offset": 418364,
+        "uses": [
+          "0x418314",
+          "0x418331"
+        ]
+      },
+      {
+        "literal": "debrief_par_racer%d",
+        "va": "0x4662f0",
+        "offset": 418544,
+        "uses": [
+          "0x418520"
+        ]
+      },
+      {
+        "literal": "garage_par_euro",
+        "va": "0x466324",
+        "offset": 418596,
+        "uses": [
+          "0x418ace",
+          "0x418af7",
+          "0x418c90",
+          "0x418cb9"
+        ]
+      },
+      {
+        "literal": "Sounds",
+        "va": "0x4666c0",
+        "offset": 419520,
+        "uses": [
+          "0x41a781"
+        ]
+      },
+      {
+        "literal": "dbredcat",
+        "va": "0x466dc4",
+        "offset": 421316,
+        "uses": [
+          "0x41c8dd",
+          "0x41c983"
+        ]
+      },
+      {
+        "literal": "davilex",
+        "va": "0x466dd0",
+        "offset": 421328,
+        "uses": [
+          "0x41ca3d",
+          "0x41cae3"
+        ]
+      },
+      {
+        "literal": "#ch%2.2dpa%2.2d",
+        "va": "0x466e80",
+        "offset": 421504,
+        "uses": [
+          "0x41d08d",
+          "0x41d133"
+        ]
+      },
+      {
+        "literal": "hoofdstuk%d.html",
+        "va": "0x467244",
+        "offset": 422468,
+        "uses": [
+          "0x41e1f1"
+        ]
+      },
+      {
+        "literal": "PLAATJE",
+        "va": "0x46731c",
+        "offset": 422684,
+        "uses": [
+          "0x41e698",
+          "0x41e6ae"
+        ]
+      },
+      {
+        "literal": "GROEPEN",
+        "va": "0x467324",
+        "offset": 422692,
+        "uses": [
+          "0x41e7d7",
+          "0x41e80f"
+        ]
+      },
+      {
+        "literal": "index_grp%2.2d_blz%2.2d.html",
+        "va": "0x467404",
+        "offset": 422916,
+        "uses": [
+          "0x41ed0d",
+          "0x41edb3"
+        ]
+      },
+      {
+        "literal": "zoekboek.htm",
+        "va": "0x467468",
+        "offset": 423016,
+        "uses": [
+          "0x41fc8d",
+          "0x41fd33"
+        ]
+      },
+      {
+        "literal": "frmEducontent",
+        "va": "0x467478",
+        "offset": 423032,
+        "uses": [
+          "0x41fddd",
+          "0x41fe83"
+        ]
+      },
+      {
+        "literal": "frmChapter",
+        "va": "0x467488",
+        "offset": 423048,
+        "uses": [
+          "0x41ff2d",
+          "0x41ffd3"
+        ]
+      },
+      {
+        "literal": "paraGameName",
+        "va": "0x467494",
+        "offset": 423060,
+        "uses": [
+          "0x42007d",
+          "0x420123"
+        ]
+      },
+      {
+        "literal": "paraIndexLevel",
+        "va": "0x4674a4",
+        "offset": 423076,
+        "uses": [
+          "0x4201cd",
+          "0x420273"
+        ]
+      },
+      {
+        "literal": "subjTitle",
+        "va": "0x4674b4",
+        "offset": 423092,
+        "uses": [
+          "0x42031d",
+          "0x4203c3"
+        ]
+      },
+      {
+        "literal": "subjBody",
+        "va": "0x4674c0",
+        "offset": 423104,
+        "uses": [
+          "0x42046d",
+          "0x420513"
+        ]
+      },
+      {
+        "literal": "paraNext",
+        "va": "0x4674cc",
+        "offset": 423116,
+        "uses": [
+          "0x4205bd",
+          "0x420663"
+        ]
+      },
+      {
+        "literal": "imgContent",
+        "va": "0x4674d8",
+        "offset": 423128,
+        "uses": [
+          "0x42070d",
+          "0x4207b3"
+        ]
+      },
+      {
+        "literal": "zbempty_bg.jpg",
+        "va": "0x4674e4",
+        "offset": 423140,
+        "uses": [
+          "0x42085d",
+          "0x420903"
+        ]
+      },
+      {
+        "literal": "zbempty.htm",
+        "va": "0x4674f4",
+        "offset": 423156,
+        "uses": [
+          "0x4209ad",
+          "0x420a53"
+        ]
+      },
+      {
+        "literal": "zbindex.htm",
+        "va": "0x467500",
+        "offset": 423168,
+        "uses": [
+          "0x420afd",
+          "0x420ba3"
+        ]
+      },
+      {
+        "literal": "zbhelp.htm",
+        "va": "0x46750c",
+        "offset": 423180,
+        "uses": [
+          "0x420c4d",
+          "0x420cf3"
+        ]
+      },
+      {
+        "literal": "btnPrevGame",
+        "va": "0x467518",
+        "offset": 423192,
+        "uses": [
+          "0x420d9d",
+          "0x420e43"
+        ]
+      },
+      {
+        "literal": "btnNextGame",
+        "va": "0x467524",
+        "offset": 423204,
+        "uses": [
+          "0x420eed",
+          "0x420f93"
+        ]
+      },
+      {
+        "literal": "btnHelp",
+        "va": "0x467530",
+        "offset": 423216,
+        "uses": [
+          "0x42103d",
+          "0x4210e3"
+        ]
+      },
+      {
+        "literal": "btnUFO",
+        "va": "0x467538",
+        "offset": 423224,
+        "uses": [
+          "0x42118d",
+          "0x421233"
+        ]
+      },
+      {
+        "literal": "btnNext",
+        "va": "0x467540",
+        "offset": 423232,
+        "uses": [
+          "0x4212dd",
+          "0x421383"
+        ]
+      },
+      {
+        "literal": "btnPrev",
+        "va": "0x467548",
+        "offset": 423240,
+        "uses": [
+          "0x42142d",
+          "0x4214d3"
+        ]
+      },
+      {
+        "literal": "btnIndex",
+        "va": "0x467550",
+        "offset": 423248,
+        "uses": [
+          "0x42157d",
+          "0x421623"
+        ]
+      },
+      {
+        "literal": "paw_li_2.jpg",
+        "va": "0x46755c",
+        "offset": 423260,
+        "uses": [
+          "0x421798",
+          "0x4217dc"
+        ]
+      },
+      {
+        "literal": "paw_li_1.jpg",
+        "va": "0x46756c",
+        "offset": 423276,
+        "uses": [
+          "0x421731",
+          "0x421775"
+        ]
+      },
+      {
+        "literal": "paw_li_0.jpg",
+        "va": "0x46757c",
+        "offset": 423292,
+        "uses": [
+          "0x4216ce",
+          "0x42170e"
+        ]
+      },
+      {
+        "literal": "paw_re_2.jpg",
+        "va": "0x46758c",
+        "offset": 423308,
+        "uses": [
+          "0x421928",
+          "0x42196c"
+        ]
+      },
+      {
+        "literal": "paw_re_1.jpg",
+        "va": "0x46759c",
+        "offset": 423324,
+        "uses": [
+          "0x4218c1",
+          "0x421905"
+        ]
+      },
+      {
+        "literal": "paw_re_0.jpg",
+        "va": "0x4675ac",
+        "offset": 423340,
+        "uses": [
+          "0x42185e",
+          "0x42189e"
+        ]
+      },
+      {
+        "literal": "help_2.jpg",
+        "va": "0x4675bc",
+        "offset": 423356,
+        "uses": [
+          "0x421ab8",
+          "0x421afc"
+        ]
+      },
+      {
+        "literal": "help_1.jpg",
+        "va": "0x4675c8",
+        "offset": 423368,
+        "uses": [
+          "0x421a51",
+          "0x421a95"
+        ]
+      },
+      {
+        "literal": "help_0.jpg",
+        "va": "0x4675d4",
+        "offset": 423380,
+        "uses": [
+          "0x4219ee",
+          "0x421a2e"
+        ]
+      },
+      {
+        "literal": "ufo_2.jpg",
+        "va": "0x4675e0",
+        "offset": 423392,
+        "uses": [
+          "0x421c48",
+          "0x421c8c"
+        ]
+      },
+      {
+        "literal": "ufo_1.jpg",
+        "va": "0x4675ec",
+        "offset": 423404,
+        "uses": [
+          "0x421be1",
+          "0x421c25"
+        ]
+      },
+      {
+        "literal": "ufo_0.jpg",
+        "va": "0x4675f8",
+        "offset": 423416,
+        "uses": [
+          "0x421b7e",
+          "0x421bbe"
+        ]
+      },
+      {
+        "literal": "cir_re_2.jpg",
+        "va": "0x467604",
+        "offset": 423428,
+        "uses": [
+          "0x421dd8",
+          "0x421e1c"
+        ]
+      },
+      {
+        "literal": "cir_re_1.jpg",
+        "va": "0x467614",
+        "offset": 423444,
+        "uses": [
+          "0x421d71",
+          "0x421db5"
+        ]
+      },
+      {
+        "literal": "cir_re_0.jpg",
+        "va": "0x467624",
+        "offset": 423460,
+        "uses": [
+          "0x421d0e",
+          "0x421d4e"
+        ]
+      },
+      {
+        "literal": "cir_li_2.jpg",
+        "va": "0x467634",
+        "offset": 423476,
+        "uses": [
+          "0x421f68",
+          "0x421fac"
+        ]
+      },
+      {
+        "literal": "cir_li_1.jpg",
+        "va": "0x467644",
+        "offset": 423492,
+        "uses": [
+          "0x421f01",
+          "0x421f45"
+        ]
+      },
+      {
+        "literal": "cir_li_0.jpg",
+        "va": "0x467654",
+        "offset": 423508,
+        "uses": [
+          "0x421e9e",
+          "0x421ede"
+        ]
+      },
+      {
+        "literal": "inhoud_2.jpg",
+        "va": "0x467664",
+        "offset": 423524,
+        "uses": [
+          "0x4220f8",
+          "0x42213c"
+        ]
+      },
+      {
+        "literal": "inhoud_1.jpg",
+        "va": "0x467674",
+        "offset": 423540,
+        "uses": [
+          "0x422091",
+          "0x4220d5"
+        ]
+      },
+      {
+        "literal": "inhoud_0.jpg",
+        "va": "0x467684",
+        "offset": 423556,
+        "uses": [
+          "0x42202e",
+          "0x42206e"
+        ]
+      },
+      {
+        "literal": "BUTTON",
+        "va": "0x472714",
+        "offset": 468756,
+        "uses": [
+          "0x43e765"
+        ]
+      },
+      {
+        "literal": "BUTTON",
+        "va": "0x472bac",
+        "offset": 469932,
+        "uses": [
+          "0x43f498"
+        ]
+      },
+      {
+        "literal": "BUTTON",
+        "va": "0x472c80",
+        "offset": 470144,
+        "uses": [
+          "0x43fc7f"
+        ]
+      },
+      {
+        "literal": "BUTTON",
+        "va": "0x4730cc",
+        "offset": 471244,
+        "uses": [
+          "0x440c66"
+        ]
+      },
+      {
+        "literal": "BUTTON",
+        "va": "0x4731f0",
+        "offset": 471536,
+        "uses": [
+          "0x441512"
+        ]
+      },
+      {
+        "literal": "button",
+        "va": "0x473e18",
+        "offset": 474648,
+        "uses": []
+      },
+      {
+        "literal": "invalid.html",
+        "va": "0x475020",
+        "offset": 479264,
+        "uses": [
+          "0x44c558",
+          "0x44c581"
+        ]
+      }
+    ],
+    "calls_to": {
+      "0x4296d4": [
+        "0x4010d9",
+        "0x401263",
+        "0x4012c2",
+        "0x401738",
+        "0x4017a0",
+        "0x4022b6",
+        "0x402976",
+        "0x402dc1",
+        "0x40300c",
+        "0x404e7e",
+        "0x40506b",
+        "0x405652",
+        "0x40f1b7",
+        "0x40f1fc",
+        "0x40f569",
+        "0x410028",
+        "0x411674",
+        "0x411b81",
+        "0x412a4e",
+        "0x412ecc",
+        "0x413326",
+        "0x413363",
+        "0x413382",
+        "0x4133a1",
+        "0x4133c0",
+        "0x413611",
+        "0x415faf",
+        "0x415ffd",
+        "0x416048",
+        "0x416093",
+        "0x41693b",
+        "0x4169a3",
+        "0x416cd3",
+        "0x416d5b",
+        "0x417144",
+        "0x417fdf",
+        "0x418010",
+        "0x41880e",
+        "0x41883f",
+        "0x41a78b",
+        "0x41b2b7",
+        "0x41bb92",
+        "0x41bc2e",
+        "0x41bcce",
+        "0x41bd6e"
+      ],
+      "0x425690": [
+        "0x40114f"
+      ],
+      "0x41ccc0": [
+        "0x401239",
+        "0x40163a",
+        "0x40232b",
+        "0x4029e6",
+        "0x402e30",
+        "0x40511d",
+        "0x4056c4",
+        "0x40f5da",
+        "0x410b62",
+        "0x4116c5",
+        "0x411bd2",
+        "0x412a9a",
+        "0x412f18",
+        "0x41d268",
+        "0x423d56",
+        "0x423df5",
+        "0x424418"
+      ],
+      "0x41cd50": [
+        "0x402332",
+        "0x4029ed",
+        "0x402e37",
+        "0x405124",
+        "0x4056cb",
+        "0x40f5e1",
+        "0x4116cc",
+        "0x411bd9",
+        "0x412aa1",
+        "0x412f1f",
+        "0x41d26f",
+        "0x423dfc"
+      ],
+      "0x41cf10": [
+        "0x41cbd6",
+        "0x41cd65",
+        "0x4242de",
+        "0x44c6ea"
+      ],
+      "0x425a50": [
+        "0x425af0",
+        "0x425b34"
+      ],
+      "0x425ae0": [
+        "0x41d48c",
+        "0x41e762",
+        "0x41ee78"
+      ],
+      "0x425b20": [
+        "0x44d2c9"
+      ],
+      "0x425c10": [
+        "0x44d3df"
+      ]
+    }
+  },
+  "RRRData/dBRctijd.dll": {
+    "sha256": "a4aa112ea934fac74d3dfba6774a8bc9cdfd8a991d3a0e951d0ab2ea8f5971b3",
+    "base": "0x10000000",
+    "imports": [
+      {
+        "dll": "ddao35.dll",
+        "name": "?FieldSize@CdbField@@QAEJXZ",
+        "iat": "0x1001c328",
+        "direct": [],
+        "via": {
+          "0x1000d344": [
+            "0x1000cb36"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?MoveLast@CdbRecordset@@QAEXJ@Z",
+        "iat": "0x1001c32c",
+        "direct": [],
+        "via": {
+          "0x1000d33e": [
+            "0x1000c371",
+            "0x1000c8b1"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?MoveFirst@CdbRecordset@@QAEXXZ",
+        "iat": "0x1001c330",
+        "direct": [],
+        "via": {
+          "0x1000d338": [
+            "0x1000c2a6",
+            "0x1000c7ea"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetRecordCount@CdbRecordset@@QAEJXZ",
+        "iat": "0x1001c334",
+        "direct": [],
+        "via": {
+          "0x1000d332": [
+            "0x1000c1e3"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Delete@CdbRecordset@@QAEXXZ",
+        "iat": "0x1001c338",
+        "direct": [],
+        "via": {
+          "0x1000d32c": [
+            "0x1000c115"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetDescription@CdbLastOLEError@@QAE?AVCString@@XZ",
+        "iat": "0x1001c33c",
+        "direct": [],
+        "via": {
+          "0x1000d34a": [
+            "0x1000cd5a"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??0CdbRecordset@@QAE@XZ",
+        "iat": "0x1001c340",
+        "direct": [],
+        "via": {
+          "0x1000d326": [
+            "0x1000be06",
+            "0x1000c65a"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?OpenRecordset@CdbDatabase@@QAE?AVCdbRecordset@@PBDJJJ@Z",
+        "iat": "0x1001c344",
+        "direct": [],
+        "via": {
+          "0x1000d320": [
+            "0x1000be76",
+            "0x1000c6bc"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??4CdbRecordset@@QAEAAV0@ABV0@@Z",
+        "iat": "0x1001c348",
+        "direct": [],
+        "via": {
+          "0x1000d31a": [
+            "0x1000be83",
+            "0x1000c6c9"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetChunk@CdbField@@QAE?AVCOleVariant@@JJ@Z",
+        "iat": "0x1001c34c",
+        "direct": [],
+        "via": {
+          "0x1000d314": [
+            "0x100058cd",
+            "0x10008c7d"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbDocuments@@QAE?AVCdbDocument@@PBD@Z",
+        "iat": "0x1001c350",
+        "direct": [],
+        "via": {
+          "0x1000d30e": [
+            "0x10002977"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbDocuments@@QAE?AVCdbDocument@@J@Z",
+        "iat": "0x1001c354",
+        "direct": [],
+        "via": {
+          "0x1000d308": [
+            "0x10002947"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??4CdbDatabase@@QAEAAV0@ABV0@@Z",
+        "iat": "0x1001c358",
+        "direct": [],
+        "via": {
+          "0x1000d356": [
+            "0x1000cee4"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbGroups@@QAE?AVCdbGroup@@PBD@Z",
+        "iat": "0x1001c35c",
+        "direct": [],
+        "via": {
+          "0x1000d2f6": [
+            "0x100028b7"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??0CdbLastOLEError@@QAE@XZ",
+        "iat": "0x1001c360",
+        "direct": [],
+        "via": {
+          "0x1000d350": [
+            "0x1000cd41"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbGroups@@QAE?AVCdbGroup@@J@Z",
+        "iat": "0x1001c364",
+        "direct": [],
+        "via": {
+          "0x1000d2f0": [
+            "0x10002887"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbFields@@QAE?AVCdbField@@PBD@Z",
+        "iat": "0x1001c368",
+        "direct": [],
+        "via": {
+          "0x1000d2ea": [
+            "0x10002857"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbFields@@QAE?AVCdbField@@J@Z",
+        "iat": "0x1001c36c",
+        "direct": [],
+        "via": {
+          "0x1000d2e4": [
+            "0x10002827",
+            "0x100058b8",
+            "0x10008c69",
+            "0x1000cb2b"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbQueryDefs@@QAE?AVCdbQueryDef@@PBD@Z",
+        "iat": "0x1001c370",
+        "direct": [],
+        "via": {
+          "0x1000d2de": [
+            "0x100027f7"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbQueryDefs@@QAE?AVCdbQueryDef@@J@Z",
+        "iat": "0x1001c374",
+        "direct": [],
+        "via": {
+          "0x1000d2d8": [
+            "0x100027c7"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbTableDefs@@QAE?AVCdbTableDef@@PBD@Z",
+        "iat": "0x1001c378",
+        "direct": [],
+        "via": {
+          "0x1000d2d2": [
+            "0x10002797"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbTableDefs@@QAE?AVCdbTableDef@@J@Z",
+        "iat": "0x1001c37c",
+        "direct": [],
+        "via": {
+          "0x1000d2cc": [
+            "0x10002767"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbDatabases@@QAE?AVCdbDatabase@@PBD@Z",
+        "iat": "0x1001c380",
+        "direct": [],
+        "via": {
+          "0x1000d2c6": [
+            "0x10002737"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbDatabases@@QAE?AVCdbDatabase@@J@Z",
+        "iat": "0x1001c384",
+        "direct": [],
+        "via": {
+          "0x1000d2c0": [
+            "0x10002707"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbWorkspaces@@QAE?AVCdbWorkspace@@PBD@Z",
+        "iat": "0x1001c388",
+        "direct": [],
+        "via": {
+          "0x1000d2ba": [
+            "0x100026d7"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbWorkspaces@@QAE?AVCdbWorkspace@@J@Z",
+        "iat": "0x1001c38c",
+        "direct": [],
+        "via": {
+          "0x1000d2b4": [
+            "0x100026a7"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??0CdbException@@QAE@J@Z",
+        "iat": "0x1001c390",
+        "direct": [],
+        "via": {
+          "0x1000d2ae": [
+            "0x100025db",
+            "0x10002670"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?OpenDatabase@CdbDBEngine@@QAE?AVCdbDatabase@@PBDJH0@Z",
+        "iat": "0x1001c394",
+        "direct": [],
+        "via": {
+          "0x1000d35c": [
+            "0x1000ced7"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??0CdbDatabase@@QAE@XZ",
+        "iat": "0x1001c398",
+        "direct": [],
+        "via": {
+          "0x1000d362": [
+            "0x1000ce97"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Close@CdbDatabase@@QAEXXZ",
+        "iat": "0x1001c39c",
+        "direct": [],
+        "via": {
+          "0x1000d368": [
+            "0x1000cf8b"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbUsers@@QAE?AVCdbUser@@PBD@Z",
+        "iat": "0x1001c3a0",
+        "direct": [],
+        "via": {
+          "0x1000d302": [
+            "0x10002917"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??ACdbUsers@@QAE?AVCdbUser@@J@Z",
+        "iat": "0x1001c3a4",
+        "direct": [],
+        "via": {
+          "0x1000d2fc": [
+            "0x100028e7"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObItem@CdbDynamicCollection@@UAE?AVCdbObject@@PBD@Z",
+        "iat": "0x1001c3a8",
+        "direct": [],
+        "via": {
+          "0x1000d27e": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?SetField@CdbRecordset@@QAEXPBDPAUtagVARIANT@@@Z",
+        "iat": "0x1001c3ac",
+        "direct": [],
+        "via": {
+          "0x1000d2a8": [
+            "0x1000206c"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetField@CdbRecordset@@QAE?AVCOleVariant@@PBD@Z",
+        "iat": "0x1001c3b0",
+        "direct": [],
+        "via": {
+          "0x1000d2a2": [
+            "0x10002046"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??0CdbDBEngine@@QAE@HHPBD00J@Z",
+        "iat": "0x1001c3b4",
+        "direct": [],
+        "via": {
+          "0x1000d29c": [
+            "0x10001e8c",
+            "0x1000ce53"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObItem@CdbIndexFields@@UAE?AVCdbObject@@PBD@Z",
+        "iat": "0x1001c3b8",
+        "direct": [],
+        "via": {
+          "0x1000d296": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObItem@CdbIndexFields@@UAE?AVCdbObject@@J@Z",
+        "iat": "0x1001c3bc",
+        "direct": [],
+        "via": {
+          "0x1000d290": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetCount@CdbConnections@@UAEJXZ",
+        "iat": "0x1001c3c0",
+        "direct": [],
+        "via": {
+          "0x1000d28a": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Refresh@CdbConnections@@UAEXXZ",
+        "iat": "0x1001c3c4",
+        "direct": [],
+        "via": {
+          "0x1000d284": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObItem@CdbDynamicCollection@@UAE?AVCdbObject@@J@Z",
+        "iat": "0x1001c3c8",
+        "direct": [],
+        "via": {
+          "0x1000d278": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetCount@CdbDynamicCollection@@UAEJXZ",
+        "iat": "0x1001c3cc",
+        "direct": [],
+        "via": {
+          "0x1000d272": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObAppend@CdbDynamicCollection@@UAEXAAVCdbObject@@@Z",
+        "iat": "0x1001c3d0",
+        "direct": [],
+        "via": {
+          "0x1000d26c": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Delete@CdbDynamicCollection@@UAEXPBD@Z",
+        "iat": "0x1001c3d4",
+        "direct": [],
+        "via": {
+          "0x1000d266": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Refresh@CdbDynamicCollection@@UAEXXZ",
+        "iat": "0x1001c3d8",
+        "direct": [],
+        "via": {
+          "0x1000d260": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Delete@CdbStaticCollection@@UAEXPBD@Z",
+        "iat": "0x1001c3dc",
+        "direct": [],
+        "via": {
+          "0x1000d242": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObAppend@CdbStaticCollection@@UAEXAAVCdbObject@@@Z",
+        "iat": "0x1001c3e0",
+        "direct": [],
+        "via": {
+          "0x1000d248": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetNoMatch@CdbRecordset@@QAEHXZ",
+        "iat": "0x1001c3e4",
+        "direct": [],
+        "via": {
+          "0x1000d1d0": [
+            "0x100010a8",
+            "0x10001222",
+            "0x100016d4",
+            "0x10002b58",
+            "0x10002cd2",
+            "0x100031b4",
+            "0x10003474",
+            "0x10003728",
+            "0x100038a2",
+            "0x10003d78",
+            "0x10003ef2",
+            "0x100043bc",
+            "0x1000449c",
+            "0x100045ac",
+            "0x100046d8",
+            "0x10004852",
+            "0x10004cdc",
+            "0x10004dbc",
+            "0x10004ecc",
+            "0x10005069",
+            "0x10005209",
+            "0x10005422",
+            "0x10005a19",
+            "0x10005ba5",
+            "0x1000635a",
+            "0x100064ae",
+            "0x10006612",
+            "0x10006769",
+            "0x10006909",
+            "0x10006d99",
+            "0x10006f39",
+            "0x100073a8",
+            "0x10007522",
+            "0x1000799c",
+            "0x10007a7c",
+            "0x10007b8c",
+            "0x10007cb8",
+            "0x10007e32",
+            "0x10008434",
+            "0x100086f4",
+            "0x100089b4",
+            "0x100095b8",
+            "0x10009732",
+            "0x1000a1ac",
+            "0x1000a28c",
+            "0x1000a39c",
+            "0x1000a4d4",
+            "0x1000a794",
+            "0x1000aa54",
+            "0x1000ad28",
+            "0x1000aea2",
+            "0x1000b444",
+            "0x1000b704",
+            "0x1000b9c4",
+            "0x1000bfe0",
+            "0x1000c0f4"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Seek@CdbRecordset@@QAAXPBDJVCOleVariant@@ZZ",
+        "iat": "0x1001c3e8",
+        "direct": [],
+        "via": {
+          "0x1000d1d6": [
+            "0x1000109d",
+            "0x10001217",
+            "0x100016c9",
+            "0x10002b4d",
+            "0x10002cc7",
+            "0x100031a9",
+            "0x10003469",
+            "0x1000371d",
+            "0x10003897",
+            "0x10003d6d",
+            "0x10003ee7",
+            "0x100043b1",
+            "0x10004491",
+            "0x100045a1",
+            "0x100046cd",
+            "0x10004847",
+            "0x10004cd1",
+            "0x10004db1",
+            "0x10004ec1",
+            "0x1000505e",
+            "0x100051fe",
+            "0x10005417",
+            "0x10005a0e",
+            "0x10005b9a",
+            "0x1000634f",
+            "0x100064a3",
+            "0x10006607",
+            "0x1000675e",
+            "0x100068fe",
+            "0x10006d8e",
+            "0x10006f2e",
+            "0x1000739d",
+            "0x10007517",
+            "0x10007991",
+            "0x10007a71",
+            "0x10007b81",
+            "0x10007cad",
+            "0x10007e27",
+            "0x10008429",
+            "0x100086e9",
+            "0x100089a9",
+            "0x100095ad",
+            "0x10009727",
+            "0x1000a1a1",
+            "0x1000a281",
+            "0x1000a391",
+            "0x1000a4c9",
+            "0x1000a789",
+            "0x1000aa49",
+            "0x1000ad1d",
+            "0x1000ae97",
+            "0x1000b439",
+            "0x1000b6f9",
+            "0x1000b9b9",
+            "0x1000bfd5",
+            "0x1000c0e9"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?SetIndex@CdbRecordset@@QAEXPBD@Z",
+        "iat": "0x1001c3ec",
+        "direct": [],
+        "via": {
+          "0x1000d1dc": [
+            "0x10001076",
+            "0x100011f4",
+            "0x10001685",
+            "0x10002b26",
+            "0x10002ca4",
+            "0x10003165",
+            "0x10003425",
+            "0x100036f6",
+            "0x10003874",
+            "0x10003d46",
+            "0x10003ec4",
+            "0x10004385",
+            "0x10004465",
+            "0x10004575",
+            "0x100046a6",
+            "0x10004824",
+            "0x10004ca5",
+            "0x10004d85",
+            "0x10004e95",
+            "0x10005038",
+            "0x100051db",
+            "0x100053f4",
+            "0x100059e8",
+            "0x10005b77",
+            "0x1000630f",
+            "0x1000644f",
+            "0x100065df",
+            "0x10006738",
+            "0x100068db",
+            "0x10006d68",
+            "0x10006f0b",
+            "0x10007376",
+            "0x100074f4",
+            "0x10007965",
+            "0x10007a45",
+            "0x10007b55",
+            "0x10007c86",
+            "0x10007e04",
+            "0x100083e5",
+            "0x100086a5",
+            "0x10008965",
+            "0x10009586",
+            "0x10009704",
+            "0x1000a175",
+            "0x1000a255",
+            "0x1000a365",
+            "0x1000a485",
+            "0x1000a745",
+            "0x1000aa05",
+            "0x1000acf6",
+            "0x1000ae74",
+            "0x1000b3f5",
+            "0x1000b6b5",
+            "0x1000b975",
+            "0x1000bfae",
+            "0x1000c0c4",
+            "0x1000c29e"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Update@CdbRecordset@@QAEXFF@Z",
+        "iat": "0x1001c3f0",
+        "direct": [],
+        "via": {
+          "0x1000d1e2": [
+            "0x100012fd",
+            "0x10002db2",
+            "0x10003982",
+            "0x10003fd2",
+            "0x1000492a",
+            "0x10005270",
+            "0x100054bd",
+            "0x10005db6",
+            "0x100069ba",
+            "0x10006fea",
+            "0x100075fa",
+            "0x10007f7f",
+            "0x10009a05",
+            "0x1000afd1"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?SetField@CdbRecordset@@QAEXJPAUtagVARIANT@@@Z",
+        "iat": "0x1001c3f4",
+        "direct": [],
+        "via": {
+          "0x1000d1e8": [
+            "0x100012c4",
+            "0x100012e7",
+            "0x10002d4e",
+            "0x10002d75",
+            "0x10002d9c",
+            "0x1000391e",
+            "0x10003945",
+            "0x1000396c",
+            "0x10003f6e",
+            "0x10003f95",
+            "0x10003fbc",
+            "0x100048f4",
+            "0x10004914",
+            "0x100054b2",
+            "0x10005c55",
+            "0x10005c75",
+            "0x10005c9f",
+            "0x10005d22",
+            "0x10005d80",
+            "0x10005da0",
+            "0x100069ae",
+            "0x10006fde",
+            "0x100075c4",
+            "0x100075e4",
+            "0x10007ed7",
+            "0x10007ef4",
+            "0x10007f1b",
+            "0x10007f42",
+            "0x10007f69",
+            "0x100097d7",
+            "0x100097f4",
+            "0x1000981b",
+            "0x10009842",
+            "0x10009869",
+            "0x10009890",
+            "0x100098b7",
+            "0x100098de",
+            "0x10009905",
+            "0x1000992c",
+            "0x10009953",
+            "0x1000997a",
+            "0x100099a1",
+            "0x100099c8",
+            "0x100099ef",
+            "0x1000af47",
+            "0x1000af67",
+            "0x1000af91",
+            "0x1000afbb"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetField@CdbRecordset@@QAE?AVCOleVariant@@J@Z",
+        "iat": "0x1001c3f8",
+        "direct": [],
+        "via": {
+          "0x1000d1ee": [
+            "0x1000125f",
+            "0x10001406",
+            "0x10001436",
+            "0x10001464",
+            "0x10001537",
+            "0x10001567",
+            "0x10001595",
+            "0x1000179a",
+            "0x1000187a",
+            "0x10002d0f",
+            "0x10002eb6",
+            "0x10002ee6",
+            "0x10002f0e",
+            "0x10002f36",
+            "0x10002ff7",
+            "0x10003027",
+            "0x1000304f",
+            "0x10003077",
+            "0x1000327a",
+            "0x1000335a",
+            "0x1000353a",
+            "0x1000361a",
+            "0x100038df",
+            "0x10003a86",
+            "0x10003ab6",
+            "0x10003ade",
+            "0x10003b06",
+            "0x10003bc7",
+            "0x10003bf7",
+            "0x10003c1f",
+            "0x10003c47",
+            "0x10003f2f",
+            "0x100040d6",
+            "0x10004106",
+            "0x1000412e",
+            "0x10004156",
+            "0x10004217",
+            "0x10004247",
+            "0x1000426f",
+            "0x10004297",
+            "0x100044ad",
+            "0x100045be",
+            "0x1000488f",
+            "0x10004a36",
+            "0x10004a66",
+            "0x10004a91",
+            "0x10004b57",
+            "0x10004b87",
+            "0x10004bb2",
+            "0x10004dcd",
+            "0x10004ede",
+            "0x10005245",
+            "0x10005461",
+            "0x100055f2",
+            "0x100056e4",
+            "0x10005be1",
+            "0x10005ef2",
+            "0x10005f22",
+            "0x10005f50",
+            "0x10005f7b",
+            "0x10005fa6",
+            "0x10005fd4",
+            "0x10006002",
+            "0x10006109",
+            "0x10006139",
+            "0x10006167",
+            "0x10006192",
+            "0x100061bd",
+            "0x100061eb",
+            "0x10006219",
+            "0x100064e6",
+            "0x10006624",
+            "0x10006945",
+            "0x10006ae2",
+            "0x10006b12",
+            "0x10006bf4",
+            "0x10006c24",
+            "0x10006f75",
+            "0x10007112",
+            "0x10007142",
+            "0x10007224",
+            "0x10007254",
+            "0x1000755f",
+            "0x100076f6",
+            "0x10007726",
+            "0x10007751",
+            "0x10007817",
+            "0x10007847",
+            "0x10007872",
+            "0x10007a8d",
+            "0x10007b9e",
+            "0x10007e6f",
+            "0x10008086",
+            "0x100080b6",
+            "0x100080e1",
+            "0x10008109",
+            "0x10008131",
+            "0x10008159",
+            "0x10008227",
+            "0x10008257",
+            "0x10008282",
+            "0x100082aa",
+            "0x100082d2",
+            "0x100082fa",
+            "0x100084fa",
+            "0x100085da",
+            "0x100087ba",
+            "0x1000889a",
+            "0x10008a7a",
+            "0x10008b5a",
+            "0x1000976f",
+            "0x10009b06",
+            "0x10009b36",
+            "0x10009b61",
+            "0x10009b89",
+            "0x10009bb1",
+            "0x10009bd9",
+            "0x10009c01",
+            "0x10009c29",
+            "0x10009c51",
+            "0x10009c79",
+            "0x10009ca1",
+            "0x10009cc9",
+            "0x10009cf1",
+            "0x10009d19",
+            "0x10009d41",
+            "0x10009d69",
+            "0x10009e4d",
+            "0x10009e7d",
+            "0x10009ea8",
+            "0x10009ed0",
+            "0x10009ef8",
+            "0x10009f20",
+            "0x10009f48",
+            "0x10009f70",
+            "0x10009f98",
+            "0x10009fc0",
+            "0x10009fe8",
+            "0x1000a010",
+            "0x1000a038",
+            "0x1000a060",
+            "0x1000a088",
+            "0x1000a0b0",
+            "0x1000a29d",
+            "0x1000a3ae",
+            "0x1000a59a",
+            "0x1000a67a",
+            "0x1000a859",
+            "0x1000a939",
+            "0x1000ab1a",
+            "0x1000abfa",
+            "0x1000aedf",
+            "0x1000b0d6",
+            "0x1000b106",
+            "0x1000b134",
+            "0x1000b15f",
+            "0x1000b18a",
+            "0x1000b257",
+            "0x1000b287",
+            "0x1000b2b5",
+            "0x1000b2e0",
+            "0x1000b30b",
+            "0x1000b50a",
+            "0x1000b5ea",
+            "0x1000b7ca",
+            "0x1000b8aa",
+            "0x1000ba8a",
+            "0x1000bb6a"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Edit@CdbRecordset@@QAEXXZ",
+        "iat": "0x1001c3fc",
+        "direct": [],
+        "via": {
+          "0x1000d1f4": [
+            "0x1000124a",
+            "0x10002cfa",
+            "0x100038ca",
+            "0x10003f1a",
+            "0x1000487a",
+            "0x10005231",
+            "0x1000544d",
+            "0x10005bcd",
+            "0x10006931",
+            "0x10006f61",
+            "0x1000754a",
+            "0x10007e5a",
+            "0x1000975a",
+            "0x1000aeca"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?AddNew@CdbRecordset@@QAEXXZ",
+        "iat": "0x1001c400",
+        "direct": [],
+        "via": {
+          "0x1000d1fa": [
+            "0x100011b8",
+            "0x10002c68",
+            "0x10003838",
+            "0x10003e88",
+            "0x100047e8",
+            "0x100051a2",
+            "0x100053b8",
+            "0x10005b3e",
+            "0x100068a2",
+            "0x10006ed2",
+            "0x100074b8",
+            "0x10007dc8",
+            "0x100096c8",
+            "0x1000ae38"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetEOF@CdbRecordset@@QAEHXZ",
+        "iat": "0x1001c404",
+        "direct": [],
+        "via": {
+          "0x1000d200": [
+            "0x100016a0",
+            "0x10001788",
+            "0x10003180",
+            "0x10003268",
+            "0x10003440",
+            "0x10003528",
+            "0x10008400",
+            "0x100084e8",
+            "0x100086c0",
+            "0x100087a8",
+            "0x10008980",
+            "0x10008a68",
+            "0x1000a4a0",
+            "0x1000a588",
+            "0x1000a760",
+            "0x1000a848",
+            "0x1000aa20",
+            "0x1000ab08",
+            "0x1000b410",
+            "0x1000b4f8",
+            "0x1000b6d0",
+            "0x1000b7b8",
+            "0x1000b990",
+            "0x1000ba78",
+            "0x1000c422",
+            "0x1000c962"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetBOF@CdbRecordset@@QAEHXZ",
+        "iat": "0x1001c408",
+        "direct": [],
+        "via": {
+          "0x1000d206": [
+            "0x10001694",
+            "0x10001868",
+            "0x10003174",
+            "0x10003348",
+            "0x10003434",
+            "0x10003608",
+            "0x100083f4",
+            "0x100085c8",
+            "0x100086b4",
+            "0x10008888",
+            "0x10008974",
+            "0x10008b48",
+            "0x1000a494",
+            "0x1000a668",
+            "0x1000a754",
+            "0x1000a928",
+            "0x1000aa14",
+            "0x1000abe8",
+            "0x1000b404",
+            "0x1000b5d8",
+            "0x1000b6c4",
+            "0x1000b898",
+            "0x1000b984",
+            "0x1000bb58",
+            "0x1000c502",
+            "0x1000ca42"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?MoveNext@CdbRecordset@@QAEXXZ",
+        "iat": "0x1001c40c",
+        "direct": [],
+        "via": {
+          "0x1000d20c": [
+            "0x10001780",
+            "0x10003260",
+            "0x10003520",
+            "0x100084e0",
+            "0x100087a0",
+            "0x10008a60",
+            "0x1000a580",
+            "0x1000a840",
+            "0x1000ab00",
+            "0x1000b4f0",
+            "0x1000b7b0",
+            "0x1000ba70",
+            "0x1000c41a",
+            "0x1000c95a"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?MovePrevious@CdbRecordset@@QAEXXZ",
+        "iat": "0x1001c410",
+        "direct": [],
+        "via": {
+          "0x1000d212": [
+            "0x10001860",
+            "0x10003340",
+            "0x10003600",
+            "0x100085c0",
+            "0x10008880",
+            "0x10008b40",
+            "0x1000a660",
+            "0x1000a920",
+            "0x1000abe0",
+            "0x1000b5d0",
+            "0x1000b890",
+            "0x1000bb50",
+            "0x1000c4fa",
+            "0x1000ca3a"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??0CdbBSTR@@QAE@PAG@Z",
+        "iat": "0x1001c414",
+        "direct": [],
+        "via": {
+          "0x1000d218": [
+            "0x100018f2"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetInterface@CdbOleObject@@QBEPAUIUnknown@@HH@Z",
+        "iat": "0x1001c418",
+        "direct": [],
+        "via": {
+          "0x1000d21e": [
+            "0x10001904",
+            "0x10002576",
+            "0x10002606"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObItem@CdbStaticCollection@@UAE?AVCdbObject@@PBD@Z",
+        "iat": "0x1001c41c",
+        "direct": [],
+        "via": {
+          "0x1000d25a": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?ObItem@CdbStaticCollection@@UAE?AVCdbObject@@J@Z",
+        "iat": "0x1001c420",
+        "direct": [],
+        "via": {
+          "0x1000d254": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?GetCount@CdbStaticCollection@@UAEJXZ",
+        "iat": "0x1001c424",
+        "direct": [],
+        "via": {
+          "0x1000d24e": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??0CdbOleObject@@QAE@XZ",
+        "iat": "0x1001c428",
+        "direct": [],
+        "via": {
+          "0x1000d22a": [
+            "0x10001913",
+            "0x10001943",
+            "0x10001963",
+            "0x10001983",
+            "0x10001a03",
+            "0x10001a23",
+            "0x10001a43",
+            "0x10001a63",
+            "0x10001a83",
+            "0x10001aa3",
+            "0x10001ad3",
+            "0x10001af3",
+            "0x10001b13",
+            "0x10001b33",
+            "0x10001b53",
+            "0x10001b73",
+            "0x10001b93",
+            "0x10001bb3",
+            "0x10001c73",
+            "0x10001dd3"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?OnInterfaceChange@CdbOleObject@@UAEXXZ",
+        "iat": "0x1001c42c",
+        "direct": [],
+        "via": {
+          "0x1000d224": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "?Refresh@CdbStaticCollection@@UAEXXZ",
+        "iat": "0x1001c430",
+        "direct": [],
+        "via": {
+          "0x1000d23c": []
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??1CdbOleObject@@UAE@XZ",
+        "iat": "0x1001c434",
+        "direct": [],
+        "via": {
+          "0x1000d236": [
+            "0x10001d48",
+            "0x10001d57",
+            "0x10001d98",
+            "0x10001da7",
+            "0x10001e38",
+            "0x10001e45",
+            "0x10001e55",
+            "0x10001e64",
+            "0x10001ec8",
+            "0x10001ed5",
+            "0x10001ee2",
+            "0x10001eef",
+            "0x10001eff",
+            "0x10001f0e",
+            "0x10001f58",
+            "0x10001f65",
+            "0x10001f72",
+            "0x10001f7f",
+            "0x10001f8c",
+            "0x10001f9c",
+            "0x10001fab",
+            "0x10001fe8",
+            "0x10001ff5",
+            "0x10002005",
+            "0x10002014",
+            "0x100020b7",
+            "0x100020c3",
+            "0x100020d0",
+            "0x100020e0",
+            "0x100020ef",
+            "0x10002138",
+            "0x10002147",
+            "0x10002188",
+            "0x10002195",
+            "0x100021a5",
+            "0x100021b4",
+            "0x100021f8",
+            "0x10002205",
+            "0x10002215",
+            "0x10002224",
+            "0x10002268",
+            "0x10002278",
+            "0x10002287",
+            "0x100022c8",
+            "0x100022d7",
+            "0x10002318",
+            "0x10002328",
+            "0x10002337",
+            "0x10002378",
+            "0x10002388",
+            "0x10002397",
+            "0x100023d8",
+            "0x100023e8",
+            "0x100023f7",
+            "0x10002438",
+            "0x10002447",
+            "0x10002488",
+            "0x10002498",
+            "0x100024a7",
+            "0x100024e8",
+            "0x100024f7",
+            "0x10002538",
+            "0x10002547",
+            "0x100058f5",
+            "0x10005900",
+            "0x10008ca6",
+            "0x10008cb1",
+            "0x1000be95",
+            "0x1000bea1",
+            "0x1000bead",
+            "0x1000beb9",
+            "0x1000bec4",
+            "0x1000c6db",
+            "0x1000c6e7",
+            "0x1000c6f3",
+            "0x1000c6ff",
+            "0x1000c70a",
+            "0x1000cb47",
+            "0x1000cb52",
+            "0x1000cdbb",
+            "0x1000cef0",
+            "0x1000cefc",
+            "0x1000cf08",
+            "0x1000cf14",
+            "0x1000cf20",
+            "0x1000cf2c",
+            "0x1000cf37"
+          ]
+        }
+      },
+      {
+        "dll": "ddao35.dll",
+        "name": "??4CdbOleObject@@QAEAAV0@AAV0@@Z",
+        "iat": "0x1001c438",
+        "direct": [],
+        "via": {
+          "0x1000d230": [
+            "0x10001be9",
+            "0x10001cf9",
+            "0x10001d05",
+            "0x10001df8"
+          ]
+        }
+      }
+    ]
+  },
+  "RTTMenu/rttmenu.dat": {
+    "sha256": "b9a427a02ada7522262707ab8a571fb63269a9e9cc6a32116cd2a778daeae857",
+    "base": "0x400000",
+    "imports": [
+      {
+        "dll": "KERNEL32.dll",
+        "name": "GetPrivateProfileStringA",
+        "iat": "0x44c090",
+        "direct": [
+          "0x404d6b",
+          "0x404f98",
+          "0x40516a",
+          "0x405432",
+          "0x4054ae",
+          "0x40550d",
+          "0x405601",
+          "0x405852",
+          "0x40588b",
+          "0x405aee",
+          "0x405cae",
+          "0x40601a",
+          "0x406098",
+          "0x42bf9e"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "ole32.dll",
+        "name": "CoCreateInstance",
+        "iat": "0x44c394",
+        "direct": [
+          "0x43b74c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record@c_antwoord@@QAEHPAUantwoord_record_t@@@Z",
+        "iat": "0x44c2e0",
+        "direct": [
+          "0x4137fa"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_last@c_basetable@@QAEHXZ",
+        "iat": "0x44c2e4",
+        "direct": [
+          "0x406f80",
+          "0x40701b"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record@c_level@@QAEHPAUlevel_record_t@@@Z",
+        "iat": "0x44c2e8",
+        "direct": [
+          "0x406fad",
+          "0x407048"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?set_daodb_debugmsg_state@@YAXHH@Z",
+        "iat": "0x44c2ec",
+        "direct": [
+          "0x411663"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_next_speler_id@c_datadiskette@@QAEHH@Z",
+        "iat": "0x44c2f0",
+        "direct": [
+          "0x43e586"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_next@c_basetable@@QAEHXZ",
+        "iat": "0x44c2f4",
+        "direct": [
+          "0x4137d1"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_next_sql@c_basetable@@QAEHXZ",
+        "iat": "0x44c2f8",
+        "direct": [
+          "0x413ae9",
+          "0x413b98"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_first_sql@c_basetable@@QAEHXZ",
+        "iat": "0x44c2fc",
+        "direct": [
+          "0x413ac1",
+          "0x413b78",
+          "0x43e6f1",
+          "0x43eae3"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_record_count@c_basetable@@QAEHXZ",
+        "iat": "0x44c300",
+        "direct": [
+          "0x406c1f",
+          "0x406f49",
+          "0x406fe7",
+          "0x4136bb",
+          "0x418ba0",
+          "0x43e9c8",
+          "0x43ee98"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?slot_nummer_to_primary_key@c_speler@@QAEHHPAH@Z",
+        "iat": "0x44c304",
+        "direct": [
+          "0x43ddc9"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist_slot_nummer@c_speler@@QAEHH@Z",
+        "iat": "0x44c308",
+        "direct": [
+          "0x43ddae"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?del@c_basetable@@QAEHH@Z",
+        "iat": "0x44c30c",
+        "direct": [
+          "0x43de22"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist@c_basetable@@QAEHH@Z",
+        "iat": "0x44c310",
+        "direct": [
+          "0x43de0e",
+          "0x43e9ee",
+          "0x43edbe"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_speler@@QAEHHPAUspeler_record_t@@@Z",
+        "iat": "0x44c314",
+        "direct": [
+          "0x43df94",
+          "0x43dffd"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_first@c_basetable@@QAEHXZ",
+        "iat": "0x44c318",
+        "direct": [
+          "0x43e265"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_htmldata@@QAEHHPAUhtmldata_record_t@@@Z",
+        "iat": "0x44c31c",
+        "direct": [
+          "0x43e303"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?filename_to_primary_key@c_htmldata@@QAEHPADPAH@Z",
+        "iat": "0x44c320",
+        "direct": [
+          "0x43e2e4"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_memo_resbinary_size@c_htmlbinaries@@QAEHPAJ@Z",
+        "iat": "0x44c324",
+        "direct": [
+          "0x43e42e"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_htmlbinaries@@QAEHHPAUhtmlbinaries_record_t@@@Z",
+        "iat": "0x44c328",
+        "direct": [
+          "0x43e3ec"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_memo_resbinary@c_htmlbinaries@@QAEHPADJPAJ@Z",
+        "iat": "0x44c32c",
+        "direct": [
+          "0x43e4a2"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_level@@QAEHHPAUlevel_record_t@@@Z",
+        "iat": "0x44c330",
+        "direct": [
+          "0x406cec"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z",
+        "iat": "0x44c334",
+        "direct": [],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?move_first_speler_id@c_datadiskette@@QAEHH@Z",
+        "iat": "0x44c338",
+        "direct": [
+          "0x43e52b"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record_sql@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z",
+        "iat": "0x44c33c",
+        "direct": [
+          "0x43e717"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?save_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@H@Z",
+        "iat": "0x44c340",
+        "direct": [
+          "0x43e78e",
+          "0x43e8ad"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_paragraaf@@QAEHHPAUparagraaf_record_t@@@Z",
+        "iat": "0x44c344",
+        "direct": [
+          "0x43ea1c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record_sql@c_paragraaf@@QAEHPAUparagraaf_record_t@@@Z",
+        "iat": "0x44c348",
+        "direct": [
+          "0x43eb08"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_memo_tekst@c_paragraaf@@QAEHPADJPAJ@Z",
+        "iat": "0x44c34c",
+        "direct": [
+          "0x43eb6a"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "??1c_redcat@@QAE@XZ",
+        "iat": "0x44c350",
+        "direct": [
+          "0x43ebdc"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?close_redcat@c_redcat@@QAEXXZ",
+        "iat": "0x44c354",
+        "direct": [
+          "0x43ebca"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?open_redcat@c_redcat@@QAEHPAD@Z",
+        "iat": "0x44c358",
+        "direct": [
+          "0x43ec97"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "??0c_redcat@@QAE@XZ",
+        "iat": "0x44c35c",
+        "direct": [
+          "0x43ec5d"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?level_to_primary_key@c_level@@QAEHHPAH@Z",
+        "iat": "0x44c360",
+        "direct": [
+          "0x43ed0c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist_level@c_level@@QAEHH@Z",
+        "iat": "0x44c364",
+        "direct": [
+          "0x43ecde"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?groep_to_primary_key@c_groep@@QAEHHPAH@Z",
+        "iat": "0x44c368",
+        "direct": [
+          "0x43ed7c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist_groep@c_groep@@QAEHH@Z",
+        "iat": "0x44c36c",
+        "direct": [
+          "0x43ed4e"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?primary_key_to_groep@c_groep@@QAEHHPAH@Z",
+        "iat": "0x44c370",
+        "direct": [
+          "0x43edec"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?nummer_to_primary_key@c_hoofdstuk@@QAEHHPAH@Z",
+        "iat": "0x44c374",
+        "direct": [
+          "0x43ee5c"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?exist_nummer@c_hoofdstuk@@QAEHH@Z",
+        "iat": "0x44c378",
+        "direct": [
+          "0x43ee2e"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_hoofdstuk@@QAEHHPAUhoofdstuk_record_t@@@Z",
+        "iat": "0x44c37c",
+        "direct": [
+          "0x43eebe"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?execute_sql_query@c_basetable@@QAEHPAD@Z",
+        "iat": "0x44c380",
+        "direct": [
+          "0x413aa9"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?get_current_record_sql@c_vraag@@QAEHPAUvraag_record_t@@@Z",
+        "iat": "0x44c384",
+        "direct": [
+          "0x413bb2"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?load_record@c_antwoord@@QAEHHPAUantwoord_record_t@@@Z",
+        "iat": "0x44c388",
+        "direct": [
+          "0x413be2"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "dBRctijd.dll",
+        "name": "?save_record@c_speler@@QAEHPAUspeler_record_t@@H@Z",
+        "iat": "0x44c38c",
+        "direct": [
+          "0x406a75",
+          "0x406b3a",
+          "0x43df24",
+          "0x43e090"
+        ],
+        "via": {}
+      },
+      {
+        "dll": "urlmon.dll",
+        "name": "CoInternetGetSession",
+        "iat": "0x44c3b0",
+        "direct": [],
+        "via": {
+          "0x448718": [
+            "0x438a09"
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1906 @@
+[
+  {
+    "Id": 15,
+    "Vraag_Tekst": "Hoe zag een mammoet eruit?",
+    "Juiste_Antw_Id": 24,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 1
+  },
+  {
+    "Id": 16,
+    "Vraag_Tekst": "Wat konden de mensen in de prehistorie niet?",
+    "Juiste_Antw_Id": 28,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 1
+  },
+  {
+    "Id": 17,
+    "Vraag_Tekst": "Wanneer was de prehistorie?",
+    "Juiste_Antw_Id": 32,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 2
+  },
+  {
+    "Id": 18,
+    "Vraag_Tekst": "Hoe weten we eigenlijk hoe de mensen in de prehistorie leefden?",
+    "Juiste_Antw_Id": 37,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 3
+  },
+  {
+    "Id": 19,
+    "Vraag_Tekst": "Welke voorwerpen gebruikten de oermensen?",
+    "Juiste_Antw_Id": 41,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 3
+  },
+  {
+    "Id": 20,
+    "Vraag_Tekst": "Soms deden de oermensen iets bijzonders met de wanden van de grotten. Wat was  dat?",
+    "Juiste_Antw_Id": 45,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 3
+  },
+  {
+    "Id": 21,
+    "Vraag_Tekst": "Wat is het oudste voorwerp?",
+    "Juiste_Antw_Id": 50,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 3
+  },
+  {
+    "Id": 22,
+    "Vraag_Tekst": "Wat kon je met een handbijl doen?",
+    "Juiste_Antw_Id": 54,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 3
+  },
+  {
+    "Id": 23,
+    "Vraag_Tekst": "Wie waren de eerste bewoners van ons land?",
+    "Juiste_Antw_Id": 58,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 24,
+    "Vraag_Tekst": "Hoe heet de groep waarin de jagers en verzamelaars samenleefden?",
+    "Juiste_Antw_Id": 63,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 25,
+    "Vraag_Tekst": "Hoe kon een stam overleven?",
+    "Juiste_Antw_Id": 68,
+    "Groep_Id": 6,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 26,
+    "Vraag_Tekst": "Wat is een stam?",
+    "Juiste_Antw_Id": 73,
+    "Groep_Id": 6,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 27,
+    "Vraag_Tekst": "Hoe zagen de oermensen eruit?",
+    "Juiste_Antw_Id": 78,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 28,
+    "Vraag_Tekst": "Hoe konden de oermensen hele grote dieren aan?",
+    "Juiste_Antw_Id": 83,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 29,
+    "Vraag_Tekst": "Wat aten oermensen behalve het vlees van wilde dieren?",
+    "Juiste_Antw_Id": 88,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 30,
+    "Vraag_Tekst": "Wat deden de oermensen met hun gevangen wilde dieren?",
+    "Juiste_Antw_Id": 93,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 31,
+    "Vraag_Tekst": "Waarvan leefden de oermensen?",
+    "Juiste_Antw_Id": 97,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 32,
+    "Vraag_Tekst": "Waarom trokken de jagers en verzamelaars rond?",
+    "Juiste_Antw_Id": 102,
+    "Groep_Id": 4,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 33,
+    "Vraag_Tekst": "Hoe noem je mensen die rondtrekken en niet op een vaste plek wonen?",
+    "Juiste_Antw_Id": 106,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 34,
+    "Vraag_Tekst": "Hoe was de taakverdeling in een stam?",
+    "Juiste_Antw_Id": 112,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 35,
+    "Vraag_Tekst": "Waar woonden de oermensen in?",
+    "Juiste_Antw_Id": 116,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 36,
+    "Vraag_Tekst": "Waar woonden sommige stammen in de winter?",
+    "Juiste_Antw_Id": 122,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 4
+  },
+  {
+    "Id": 37,
+    "Vraag_Tekst": "Waarom trokken de dieren rond?",
+    "Juiste_Antw_Id": 127,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 5
+  },
+  {
+    "Id": 38,
+    "Vraag_Tekst": "Wat zijn oerossen?",
+    "Juiste_Antw_Id": 131,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 5
+  },
+  {
+    "Id": 39,
+    "Vraag_Tekst": "Welke dieren leefden er zoal in de prehistorie in ons land?",
+    "Juiste_Antw_Id": 136,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 5
+  },
+  {
+    "Id": 40,
+    "Vraag_Tekst": "Hoe zag ons land er in de oertijd uit?",
+    "Juiste_Antw_Id": 140,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 6
+  },
+  {
+    "Id": 41,
+    "Vraag_Tekst": "Wat kun je nu nog vinden uit de oertijd?",
+    "Juiste_Antw_Id": 144,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 6
+  },
+  {
+    "Id": 42,
+    "Vraag_Tekst": "Hoe noem je de versteende resten van planten en dieren?",
+    "Juiste_Antw_Id": 149,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 6
+  },
+  {
+    "Id": 43,
+    "Vraag_Tekst": "Wat was in de steentijd het belangrijkste materiaal om wapens en werktuigen mee te maken?",
+    "Juiste_Antw_Id": 154,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 7
+  },
+  {
+    "Id": 44,
+    "Vraag_Tekst": "Waarvoor werd de handbijl gebruikt?",
+    "Juiste_Antw_Id": 159,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 7
+  },
+  {
+    "Id": 45,
+    "Vraag_Tekst": "Is de handbijl lang gebruikt?",
+    "Juiste_Antw_Id": 163,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 7
+  },
+  {
+    "Id": 46,
+    "Vraag_Tekst": "Wat zijn de hunebedden?",
+    "Juiste_Antw_Id": 167,
+    "Groep_Id": 6,
+    "Paragraaf_Id": 8
+  },
+  {
+    "Id": 47,
+    "Vraag_Tekst": "Hoe heten de enorme stenen waar de hunebedden van gemaakt zijn?",
+    "Juiste_Antw_Id": 171,
+    "Groep_Id": 5,
+    "Paragraaf_Id": 8
+  },
+  {
+    "Id": 48,
+    "Vraag_Tekst": "Waar gebruikten de oermensen de hunebedden voor?",
+    "Juiste_Antw_Id": 175,
+    "Groep_Id": 4,
+    "Paragraaf_Id": 8
+  },
+  {
+    "Id": 49,
+    "Vraag_Tekst": "In welke provincie ligt het gebied waar de hunebedden werden gebouwd?",
+    "Juiste_Antw_Id": 180,
+    "Groep_Id": 5,
+    "Paragraaf_Id": 8
+  },
+  {
+    "Id": 50,
+    "Vraag_Tekst": "Hoe heet de streek waar de koepelgraven werden gemaakt?",
+    "Juiste_Antw_Id": 186,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 9
+  },
+  {
+    "Id": 51,
+    "Vraag_Tekst": " Hoeveel mensen werden er in een koepelgraf begraven?",
+    "Juiste_Antw_Id": 190,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 9
+  },
+  {
+    "Id": 52,
+    "Vraag_Tekst": "Hoe zag een koepelgraf eruit?",
+    "Juiste_Antw_Id": 196,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 9
+  },
+  {
+    "Id": 53,
+    "Vraag_Tekst": "Waar gingen de Friezen wonen?",
+    "Juiste_Antw_Id": 200,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 10
+  },
+  {
+    "Id": 54,
+    "Vraag_Tekst": "Waar gingen de Bataven wonen?",
+    "Juiste_Antw_Id": 205,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 10
+  },
+  {
+    "Id": 55,
+    "Vraag_Tekst": "Waar gingen de Tubanten wonen?",
+    "Juiste_Antw_Id": 209,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 10
+  },
+  {
+    "Id": 56,
+    "Vraag_Tekst": "Waar gingen de Kaninefaten wonen?",
+    "Juiste_Antw_Id": 213,
+    "Groep_Id": 3,
+    "Paragraaf_Id": 10
+  },
+  {
+    "Id": 57,
+    "Vraag_Tekst": "Waar geloofden de Germanen in?",
+    "Juiste_Antw_Id": 217,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 58,
+    "Vraag_Tekst": "Hoe noemen de Germanen de hemel waar de goden wonen?",
+    "Juiste_Antw_Id": 221,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 59,
+    "Vraag_Tekst": "Welke Germanen kwamen in het Walhalla (de hemel)?",
+    "Juiste_Antw_Id": 226,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 60,
+    "Vraag_Tekst": "Hoe heet de belangrijkste god van de Germanen?",
+    "Juiste_Antw_Id": 230,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 61,
+    "Vraag_Tekst": "Hoe heet de vrouw van Wodan?",
+    "Juiste_Antw_Id": 234,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 62,
+    "Vraag_Tekst": "Waar zorgde Donar voor?",
+    "Juiste_Antw_Id": 238,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 63,
+    "Vraag_Tekst": "Welke dag van de week is vernoemd naar Wodan?",
+    "Juiste_Antw_Id": 245,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 64,
+    "Vraag_Tekst": "Welke dag van de week is vernoemd naar Freya?",
+    "Juiste_Antw_Id": 250,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 65,
+    "Vraag_Tekst": "Welke dag van de week is vernoemd naar Donar?",
+    "Juiste_Antw_Id": 255,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 66,
+    "Vraag_Tekst": "Welke dag van de week is vernoemd naar Tiwaz?",
+    "Juiste_Antw_Id": 260,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 67,
+    "Vraag_Tekst": "Hoe heet de god van de oorlog?",
+    "Juiste_Antw_Id": 265,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 68,
+    "Vraag_Tekst": "Tiwaz is …",
+    "Juiste_Antw_Id": 269,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 69,
+    "Vraag_Tekst": "Wodan is …",
+    "Juiste_Antw_Id": 273,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 70,
+    "Vraag_Tekst": "Freya is …",
+    "Juiste_Antw_Id": 277,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 71,
+    "Vraag_Tekst": "Donar is …",
+    "Juiste_Antw_Id": 281,
+    "Groep_Id": 4,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 72,
+    "Vraag_Tekst": "Wat dachten de Germanen dat er gebeurde als het onweerde?",
+    "Juiste_Antw_Id": 285,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 11
+  },
+  {
+    "Id": 73,
+    "Vraag_Tekst": "Hoe zagen de woningen van de Germanen eruit?",
+    "Juiste_Antw_Id": 290,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 12
+  },
+  {
+    "Id": 74,
+    "Vraag_Tekst": "Hoe begint de bronstijd in ons land?",
+    "Juiste_Antw_Id": 296,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 13
+  },
+  {
+    "Id": 75,
+    "Vraag_Tekst": "Waarvan is brons gemaakt?",
+    "Juiste_Antw_Id": 300,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 13
+  },
+  {
+    "Id": 76,
+    "Vraag_Tekst": "Waarom kozen de mensen voor brons?",
+    "Juiste_Antw_Id": 305,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 13
+  },
+  {
+    "Id": 78,
+    "Vraag_Tekst": "Hoe heet de hoofdstad van het Romeinse rijk?",
+    "Juiste_Antw_Id": 311,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 18
+  },
+  {
+    "Id": 79,
+    "Vraag_Tekst": "Wat kon je in het hele Romeinse rijk vinden?",
+    "Juiste_Antw_Id": 316,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 18
+  },
+  {
+    "Id": 80,
+    "Vraag_Tekst": "Hoe zagen de steden in het Romeinse rijk eruit?",
+    "Juiste_Antw_Id": 320,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 19
+  },
+  {
+    "Id": 81,
+    "Vraag_Tekst": "Hoe zagen de woningen van de Romeinen eruit?",
+    "Juiste_Antw_Id": 324,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 19
+  },
+  {
+    "Id": 82,
+    "Vraag_Tekst": "Wat hebben de Romeinen uitgevonden?",
+    "Juiste_Antw_Id": 328,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 19
+  },
+  {
+    "Id": 83,
+    "Vraag_Tekst": "Wat is de senaat?",
+    "Juiste_Antw_Id": 333,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 20
+  },
+  {
+    "Id": 84,
+    "Vraag_Tekst": "Wie konden senator worden in het Romeinse rijk?",
+    "Juiste_Antw_Id": 338,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 20
+  },
+  {
+    "Id": 85,
+    "Vraag_Tekst": "Wat is een consul?",
+    "Juiste_Antw_Id": 342,
+    "Groep_Id": 4,
+    "Paragraaf_Id": 20
+  },
+  {
+    "Id": 86,
+    "Vraag_Tekst": "Hoeveel consuls waren er?",
+    "Juiste_Antw_Id": 347,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 20
+  },
+  {
+    "Id": 87,
+    "Vraag_Tekst": "Hoe werd consul Caesar populair bij het volk?",
+    "Juiste_Antw_Id": 353,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 20
+  },
+  {
+    "Id": 88,
+    "Vraag_Tekst": "Wat zijn de voornamen van Caesar?",
+    "Juiste_Antw_Id": 357,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 21
+  },
+  {
+    "Id": 89,
+    "Vraag_Tekst": "Welke maand werd naar Caesar genoemd?",
+    "Juiste_Antw_Id": 362,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 21
+  },
+  {
+    "Id": 90,
+    "Vraag_Tekst": "Wat is waar over Caesar?",
+    "Juiste_Antw_Id": 368,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 21
+  },
+  {
+    "Id": 91,
+    "Vraag_Tekst": "Hoe is Caesar dood gegaan?",
+    "Juiste_Antw_Id": 373,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 21
+  },
+  {
+    "Id": 92,
+    "Vraag_Tekst": "Welk woord stamt van Caesar af?",
+    "Juiste_Antw_Id": 378,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 21
+  },
+  {
+    "Id": 93,
+    "Vraag_Tekst": "Welk Russisch woord is van Caesar afgeleid?",
+    "Juiste_Antw_Id": 384,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 21
+  },
+  {
+    "Id": 94,
+    "Vraag_Tekst": "Hoe kun je Romeinse gebouwen herkennen?",
+    "Juiste_Antw_Id": 389,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 22
+  },
+  {
+    "Id": 95,
+    "Vraag_Tekst": "Hoe heet een bekend gebouw uit de Romeinse tijd?",
+    "Juiste_Antw_Id": 393,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 22
+  },
+  {
+    "Id": 96,
+    "Vraag_Tekst": "Wat gebeurde in het Colosseum?",
+    "Juiste_Antw_Id": 398,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 22
+  },
+  {
+    "Id": 97,
+    "Vraag_Tekst": "Wat zijn gladiatoren?",
+    "Juiste_Antw_Id": 402,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 22
+  },
+  {
+    "Id": 99,
+    "Vraag_Tekst": "Veranderde iets in ons land toen de Romeinen kwamen?",
+    "Juiste_Antw_Id": 412,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 23
+  },
+  {
+    "Id": 100,
+    "Vraag_Tekst": "Hoe heet de taal die de Romeinen spraken?",
+    "Juiste_Antw_Id": 416,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 23
+  },
+  {
+    "Id": 101,
+    "Vraag_Tekst": "Welke kleur hadden de daken van de Romeinse huizen?",
+    "Juiste_Antw_Id": 422,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 23
+  },
+  {
+    "Id": 102,
+    "Vraag_Tekst": "Hoe waren de Romeinen gekleed?",
+    "Juiste_Antw_Id": 428,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 23
+  },
+  {
+    "Id": 103,
+    "Vraag_Tekst": "Hoe weten we hoe de mensen in de Romeinse tijd leefden?",
+    "Juiste_Antw_Id": 433,
+    "Groep_Id": 4,
+    "Paragraaf_Id": 23
+  },
+  {
+    "Id": 104,
+    "Vraag_Tekst": "Wat is historie?",
+    "Juiste_Antw_Id": 437,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 23
+  },
+  {
+    "Id": 105,
+    "Vraag_Tekst": "Wat is waar?",
+    "Juiste_Antw_Id": 441,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 25
+  },
+  {
+    "Id": 106,
+    "Vraag_Tekst": "Uit welke taal is het woord \"schrijven\" afkomstig?",
+    "Juiste_Antw_Id": 445,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 25
+  },
+  {
+    "Id": 107,
+    "Vraag_Tekst": "Onder wiens leiding veroverden de Romeinen de meeste gebieden?",
+    "Juiste_Antw_Id": 450,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 26
+  },
+  {
+    "Id": 108,
+    "Vraag_Tekst": "Welke rivier in ons land was de grens van het Romeinse rijk?",
+    "Juiste_Antw_Id": 455,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 26
+  },
+  {
+    "Id": 109,
+    "Vraag_Tekst": "Hoe heten de groepen waarin het Romeinse leger was verdeeld?",
+    "Juiste_Antw_Id": 460,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 27
+  },
+  {
+    "Id": 110,
+    "Vraag_Tekst": "Hoeveel soldaten zaten ongeveer in een legioen?",
+    "Juiste_Antw_Id": 464,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 27
+  },
+  {
+    "Id": 111,
+    "Vraag_Tekst": "Hoe noem je een soldaat van een legioen?",
+    "Juiste_Antw_Id": 468,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 27
+  },
+  {
+    "Id": 112,
+    "Vraag_Tekst": "Met welke wapens vochten de Romeinen?",
+    "Juiste_Antw_Id": 473,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 27
+  },
+  {
+    "Id": 113,
+    "Vraag_Tekst": "Wat is een officier?",
+    "Juiste_Antw_Id": 477,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 27
+  },
+  {
+    "Id": 114,
+    "Vraag_Tekst": "Wat is een legionair?",
+    "Juiste_Antw_Id": 481,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 27
+  },
+  {
+    "Id": 115,
+    "Vraag_Tekst": "Waaraan konden de soldaten hun officier herkennen?",
+    "Juiste_Antw_Id": 485,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 27
+  },
+  {
+    "Id": 116,
+    "Vraag_Tekst": "Hoe verplaatsten de Romeinse soldaten zich?",
+    "Juiste_Antw_Id": 489,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 28
+  },
+  {
+    "Id": 117,
+    "Vraag_Tekst": "Hoeveel kilometer moest een Romeinse soldaat lopen op één dag?",
+    "Juiste_Antw_Id": 495,
+    "Groep_Id": 2,
+    "Paragraaf_Id": 28
+  },
+  {
+    "Id": 118,
+    "Vraag_Tekst": "Hoeveel kilo bagage en kleding droeg één soldaat?",
+    "Juiste_Antw_Id": 500,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 28
+  },
+  {
+    "Id": 119,
+    "Vraag_Tekst": "Waaruit bestond de wapenuitrusting van een Romeinse soldaat?",
+    "Juiste_Antw_Id": 506,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 28
+  },
+  {
+    "Id": 120,
+    "Vraag_Tekst": "Hoe verplaatsten de officieren zich?",
+    "Juiste_Antw_Id": 510,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 28
+  },
+  {
+    "Id": 121,
+    "Vraag_Tekst": "Hoe noem je zo'n lange wandeling van de soldaten?",
+    "Juiste_Antw_Id": 514,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 28
+  },
+  {
+    "Id": 122,
+    "Vraag_Tekst": "Waaruit bestond een veilige Romeinse legerplaats?",
+    "Juiste_Antw_Id": 518,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 28
+  },
+  {
+    "Id": 123,
+    "Vraag_Tekst": "Waar was een Romeinse vesting voor?",
+    "Juiste_Antw_Id": 522,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 29
+  },
+  {
+    "Id": 124,
+    "Vraag_Tekst": "Hoe zijn plaatsen als Nijmegen en Maastricht ontstaan?",
+    "Juiste_Antw_Id": 526,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 29
+  },
+  {
+    "Id": 125,
+    "Vraag_Tekst": "Hoe veranderde Caesar de tijdrekening?",
+    "Juiste_Antw_Id": 530,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 30
+  },
+  {
+    "Id": 126,
+    "Vraag_Tekst": "Hoe lang duurt het voor de aarde om de zon is gedraaid?",
+    "Juiste_Antw_Id": 534,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 30
+  },
+  {
+    "Id": 127,
+    "Vraag_Tekst": "Welke dag komt er eens in de 4 jaar bij?",
+    "Juiste_Antw_Id": 539,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 30
+  },
+  {
+    "Id": 128,
+    "Vraag_Tekst": "Hoe lang doet de aarde erover om rond de zon te draaien?",
+    "Juiste_Antw_Id": 543,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 30
+  },
+  {
+    "Id": 129,
+    "Vraag_Tekst": "Waarom werd er gekozen voor 29 februari als extra dag?",
+    "Juiste_Antw_Id": 548,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 30
+  },
+  {
+    "Id": 130,
+    "Vraag_Tekst": "Wat veranderde Caesar nog meer?",
+    "Juiste_Antw_Id": 552,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 31
+  },
+  {
+    "Id": 131,
+    "Vraag_Tekst": "Hoe noemden de Romeinen de nieuwe tijdrekening?",
+    "Juiste_Antw_Id": 557,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 31
+  },
+  {
+    "Id": 132,
+    "Vraag_Tekst": "Hoe eerden de Romeinen Caesar ?",
+    "Juiste_Antw_Id": 562,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 31
+  },
+  {
+    "Id": 133,
+    "Vraag_Tekst": "Wat is het Pax Romana?",
+    "Juiste_Antw_Id": 566,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 32
+  },
+  {
+    "Id": 134,
+    "Vraag_Tekst": "Hoe lang duurde het Pax Romana?",
+    "Juiste_Antw_Id": 571,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 32
+  },
+  {
+    "Id": 135,
+    "Vraag_Tekst": "Wat gebeurde in 476?",
+    "Juiste_Antw_Id": 575,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 33
+  },
+  {
+    "Id": 136,
+    "Vraag_Tekst": "Wat gebeurt na de val van het Romeinse rijk?",
+    "Juiste_Antw_Id": 580,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 33
+  },
+  {
+    "Id": 137,
+    "Vraag_Tekst": "Wanneer zijn de Middeleeuwen?",
+    "Juiste_Antw_Id": 585,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 34
+  },
+  {
+    "Id": 138,
+    "Vraag_Tekst": "Welke groepen zijn in de Middeleeuwen belangrijk?",
+    "Juiste_Antw_Id": 589,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 34
+  },
+  {
+    "Id": 139,
+    "Vraag_Tekst": "Wat is een edele?",
+    "Juiste_Antw_Id": 593,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 35
+  },
+  {
+    "Id": 140,
+    "Vraag_Tekst": "Wie kon na 1200 edele worden?",
+    "Juiste_Antw_Id": 598,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 35
+  },
+  {
+    "Id": 141,
+    "Vraag_Tekst": "Wat deed een edele in ruil voor de mensen die op zijn grond werkten?",
+    "Juiste_Antw_Id": 602,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 35
+  },
+  {
+    "Id": 142,
+    "Vraag_Tekst": "Wie kon ridder worden?",
+    "Juiste_Antw_Id": 607,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 35
+  },
+  {
+    "Id": 143,
+    "Vraag_Tekst": "Wat is de geestelijkheid?",
+    "Juiste_Antw_Id": 611,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 36
+  },
+  {
+    "Id": 144,
+    "Vraag_Tekst": "Hoe heet de leider van de Katholieke kerk?",
+    "Juiste_Antw_Id": 617,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 36
+  },
+  {
+    "Id": 145,
+    "Vraag_Tekst": "Wie woonden in de kloosters?",
+    "Juiste_Antw_Id": 622,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 36
+  },
+  {
+    "Id": 146,
+    "Vraag_Tekst": "Wat gebeurde in het gasthuis van het klooster?",
+    "Juiste_Antw_Id": 628,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 36
+  },
+  {
+    "Id": 147,
+    "Vraag_Tekst": "Wat zijn burgers?",
+    "Juiste_Antw_Id": 632,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 37
+  },
+  {
+    "Id": 148,
+    "Vraag_Tekst": "Hoe zagen de Middeleeuwse steden eruit?",
+    "Juiste_Antw_Id": 638,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 37
+  },
+  {
+    "Id": 149,
+    "Vraag_Tekst": "Wat is de pest?",
+    "Juiste_Antw_Id": 643,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 37
+  },
+  {
+    "Id": 150,
+    "Vraag_Tekst": "Wat is een andere naam voor de pest?",
+    "Juiste_Antw_Id": 647,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 37
+  },
+  {
+    "Id": 151,
+    "Vraag_Tekst": "Welke boeren kwamen voor in de Middeleeuwen?",
+    "Juiste_Antw_Id": 653,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 152,
+    "Vraag_Tekst": "Wat was een vrije boer?",
+    "Juiste_Antw_Id": 657,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 153,
+    "Vraag_Tekst": "Wat was een horige?",
+    "Juiste_Antw_Id": 661,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 154,
+    "Vraag_Tekst": "Wat was een lijfeigene?",
+    "Juiste_Antw_Id": 665,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 155,
+    "Vraag_Tekst": "Wat zijn pachters?",
+    "Juiste_Antw_Id": 669,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 157,
+    "Vraag_Tekst": "Welke pacht moesten de boeren betalen?",
+    "Juiste_Antw_Id": 674,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 158,
+    "Vraag_Tekst": "Waarom zijn er geen lijfeigenen meer?",
+    "Juiste_Antw_Id": 679,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 159,
+    "Vraag_Tekst": "Wat is een hoeve?",
+    "Juiste_Antw_Id": 684,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 38
+  },
+  {
+    "Id": 160,
+    "Vraag_Tekst": "Wat is een ridder?",
+    "Juiste_Antw_Id": 689,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 39
+  },
+  {
+    "Id": 161,
+    "Vraag_Tekst": "Wie kon ridder worden?",
+    "Juiste_Antw_Id": 694,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 39
+  },
+  {
+    "Id": 162,
+    "Vraag_Tekst": "Hoe noem je de zoon van een edelman?",
+    "Juiste_Antw_Id": 699,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 39
+  },
+  {
+    "Id": 163,
+    "Vraag_Tekst": "Wat leerde je als eerste bij de vreemde edelman?",
+    "Juiste_Antw_Id": 703,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 39
+  },
+  {
+    "Id": 164,
+    "Vraag_Tekst": "Wat kon je op je twaalfde worden?",
+    "Juiste_Antw_Id": 708,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 39
+  },
+  {
+    "Id": 165,
+    "Vraag_Tekst": "Wanneer was je eindelijk ridder?",
+    "Juiste_Antw_Id": 714,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 39
+  },
+  {
+    "Id": 166,
+    "Vraag_Tekst": "Wat is een harnas?",
+    "Juiste_Antw_Id": 719,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 40
+  },
+  {
+    "Id": 167,
+    "Vraag_Tekst": "Waar stond het wapen van de ridder op?",
+    "Juiste_Antw_Id": 724,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 40
+  },
+  {
+    "Id": 168,
+    "Vraag_Tekst": "Waarom was een wapenschild nodig?",
+    "Juiste_Antw_Id": 728,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 40
+  },
+  {
+    "Id": 169,
+    "Vraag_Tekst": "Wie woonden in een kasteel?",
+    "Juiste_Antw_Id": 732,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 170,
+    "Vraag_Tekst": "Wat is een ander woord voor kasteel?",
+    "Juiste_Antw_Id": 738,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 171,
+    "Vraag_Tekst": "Wat is een ander woord voor burcht?",
+    "Juiste_Antw_Id": 742,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 172,
+    "Vraag_Tekst": "Wat is een ander woord voor kasteel?",
+    "Juiste_Antw_Id": 746,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 173,
+    "Vraag_Tekst": "Wat is een ander woord voor slot?",
+    "Juiste_Antw_Id": 750,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 174,
+    "Vraag_Tekst": "Hoe zag een kasteel eruit?",
+    "Juiste_Antw_Id": 754,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 175,
+    "Vraag_Tekst": "Wat gebeurde in het kasteel?",
+    "Juiste_Antw_Id": 758,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 177,
+    "Vraag_Tekst": "Wat zijn minstreels?",
+    "Juiste_Antw_Id": 762,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 178,
+    "Vraag_Tekst": "Wat is een toernooi?",
+    "Juiste_Antw_Id": 766,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 179,
+    "Vraag_Tekst": "Waarom deden de ridders mee aan een toernooi?",
+    "Juiste_Antw_Id": 772,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 41
+  },
+  {
+    "Id": 180,
+    "Vraag_Tekst": "Hoe zag Karel de Grote eruit?",
+    "Juiste_Antw_Id": 777,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 42
+  },
+  {
+    "Id": 181,
+    "Vraag_Tekst": "Wat wilde Karel van de mensen in zijn grote rijk?",
+    "Juiste_Antw_Id": 781,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 42
+  },
+  {
+    "Id": 182,
+    "Vraag_Tekst": "Wat liet Karel in heel Europa bouwen?",
+    "Juiste_Antw_Id": 785,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 42
+  },
+  {
+    "Id": 183,
+    "Vraag_Tekst": "Karel kon heel veel, maar wat kon hij niet?",
+    "Juiste_Antw_Id": 789,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 42
+  },
+  {
+    "Id": 184,
+    "Vraag_Tekst": "Wat is \"De Grote\" voor soort naam?",
+    "Juiste_Antw_Id": 793,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 42
+  },
+  {
+    "Id": 185,
+    "Vraag_Tekst": "Had Karel veel grondgebied?",
+    "Juiste_Antw_Id": 797,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 42
+  },
+  {
+    "Id": 186,
+    "Vraag_Tekst": "Wat gebeurde in 814?",
+    "Juiste_Antw_Id": 801,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 42
+  },
+  {
+    "Id": 187,
+    "Vraag_Tekst": "Waarom verdeelde Karel zijn land in stukken?",
+    "Juiste_Antw_Id": 805,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 188,
+    "Vraag_Tekst": "Wat is een mark?",
+    "Juiste_Antw_Id": 809,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 189,
+    "Vraag_Tekst": "Wat is een gouw?",
+    "Juiste_Antw_Id": 814,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 190,
+    "Vraag_Tekst": "Wat is een ander woord voor leenman?",
+    "Juiste_Antw_Id": 819,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 191,
+    "Vraag_Tekst": "Wat is een ander woord voor vazal?",
+    "Juiste_Antw_Id": 825,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 192,
+    "Vraag_Tekst": "Wat doet een leenman?",
+    "Juiste_Antw_Id": 830,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 193,
+    "Vraag_Tekst": "De belasting was \"in natura\", wat is dat?",
+    "Juiste_Antw_Id": 834,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 194,
+    "Vraag_Tekst": "Waarom trekt Karel van burcht naar burcht?",
+    "Juiste_Antw_Id": 838,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 195,
+    "Vraag_Tekst": "Wat is waar over Karel?",
+    "Juiste_Antw_Id": 842,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 43
+  },
+  {
+    "Id": 196,
+    "Vraag_Tekst": "Wie was ridder Roeland?",
+    "Juiste_Antw_Id": 847,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 44
+  },
+  {
+    "Id": 197,
+    "Vraag_Tekst": "Wat had ridder Roeland afgesproken met Karel?",
+    "Juiste_Antw_Id": 852,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 44
+  },
+  {
+    "Id": 198,
+    "Vraag_Tekst": "Waarom blies ridder Roeland niet op zijn hoorn?",
+    "Juiste_Antw_Id": 857,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 44
+  },
+  {
+    "Id": 199,
+    "Vraag_Tekst": "Hoe kwam het dat ridder Roeland in een hinderlaag liep?",
+    "Juiste_Antw_Id": 861,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 44
+  },
+  {
+    "Id": 200,
+    "Vraag_Tekst": "Hoe liep het af met ridder Roeland?",
+    "Juiste_Antw_Id": 865,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 44
+  },
+  {
+    "Id": 201,
+    "Vraag_Tekst": "Hoe liep het af met Karel de Grote?",
+    "Juiste_Antw_Id": 869,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 44
+  },
+  {
+    "Id": 202,
+    "Vraag_Tekst": "Hoe liep het af met de oorlog?",
+    "Juiste_Antw_Id": 873,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 44
+  },
+  {
+    "Id": 203,
+    "Vraag_Tekst": "Wat is een gilde?",
+    "Juiste_Antw_Id": 877,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 45
+  },
+  {
+    "Id": 204,
+    "Vraag_Tekst": "Waardoor had elk gildelid gelijke kansen?",
+    "Juiste_Antw_Id": 881,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 45
+  },
+  {
+    "Id": 205,
+    "Vraag_Tekst": "Waar was een gilde vooral voor?",
+    "Juiste_Antw_Id": 886,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 45
+  },
+  {
+    "Id": 206,
+    "Vraag_Tekst": "Wat is de meesterproef?",
+    "Juiste_Antw_Id": 891,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 46
+  },
+  {
+    "Id": 207,
+    "Vraag_Tekst": "Door wie werd de meesterproef beoordeeld?",
+    "Juiste_Antw_Id": 896,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 46
+  },
+  {
+    "Id": 208,
+    "Vraag_Tekst": "Wie vond de boekdrukkunst uit?",
+    "Juiste_Antw_Id": 900,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 47
+  },
+  {
+    "Id": 209,
+    "Vraag_Tekst": "Welk boek werd als eerste gedrukt?",
+    "Juiste_Antw_Id": 905,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 47
+  },
+  {
+    "Id": 210,
+    "Vraag_Tekst": "Waarom was de boekdrukkunst een belangrijke uitvinding?",
+    "Juiste_Antw_Id": 910,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 47
+  },
+  {
+    "Id": 211,
+    "Vraag_Tekst": "Wie was de schout?",
+    "Juiste_Antw_Id": 914,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 48
+  },
+  {
+    "Id": 212,
+    "Vraag_Tekst": "Wie waren de schepenen?",
+    "Juiste_Antw_Id": 918,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 48
+  },
+  {
+    "Id": 213,
+    "Vraag_Tekst": "Wie voerde het vonnis uit?",
+    "Juiste_Antw_Id": 922,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 48
+  },
+  {
+    "Id": 214,
+    "Vraag_Tekst": "Waarom droeg de beul een zwarte kap?",
+    "Juiste_Antw_Id": 926,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 48
+  },
+  {
+    "Id": 215,
+    "Vraag_Tekst": "Wie vond het haringkaken uit?",
+    "Juiste_Antw_Id": 932,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 49
+  },
+  {
+    "Id": 216,
+    "Vraag_Tekst": "Wat is haringkaken?",
+    "Juiste_Antw_Id": 936,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 49
+  },
+  {
+    "Id": 217,
+    "Vraag_Tekst": "Waar brachten de Hollanders de schone, gezouten vis heen?",
+    "Juiste_Antw_Id": 940,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 49
+  },
+  {
+    "Id": 218,
+    "Vraag_Tekst": "Wat betekent Renaissance?",
+    "Juiste_Antw_Id": 945,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 51
+  },
+  {
+    "Id": 219,
+    "Vraag_Tekst": "Wat gebeurde in de Renaissance?",
+    "Juiste_Antw_Id": 950,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 51
+  },
+  {
+    "Id": 220,
+    "Vraag_Tekst": "Wat werd het nieuwe levensmotto van de mensen?",
+    "Juiste_Antw_Id": 954,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 51
+  },
+  {
+    "Id": 221,
+    "Vraag_Tekst": "Waar is de Renaissance begonnen?",
+    "Juiste_Antw_Id": 959,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 51
+  },
+  {
+    "Id": 222,
+    "Vraag_Tekst": "Wat spijkerde Maarten Luther nu precies aan de kerkdeur?",
+    "Juiste_Antw_Id": 964,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 52
+  },
+  {
+    "Id": 223,
+    "Vraag_Tekst": "Waarom koos Luther de kerkdeur in Wittenberg (Duitsland)?",
+    "Juiste_Antw_Id": 969,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 52
+  },
+  {
+    "Id": 224,
+    "Vraag_Tekst": "Hoe noem je de mensen die zich afscheidden van de kerk?",
+    "Juiste_Antw_Id": 973,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 52
+  },
+  {
+    "Id": 225,
+    "Vraag_Tekst": "Hoe noem je de mensen die zich afscheidden van de kerk?",
+    "Juiste_Antw_Id": 977,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 52
+  },
+  {
+    "Id": 226,
+    "Vraag_Tekst": "Wat is een ander woord voor protestant?",
+    "Juiste_Antw_Id": 981,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 52
+  },
+  {
+    "Id": 227,
+    "Vraag_Tekst": "Wat is een ander woord voor hervormd?",
+    "Juiste_Antw_Id": 985,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 52
+  },
+  {
+    "Id": 228,
+    "Vraag_Tekst": "Welke Franse geleerde protesteerde ook tegen de kerk?",
+    "Juiste_Antw_Id": 989,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 52
+  },
+  {
+    "Id": 229,
+    "Vraag_Tekst": "Waarom moest Luther naar Worms komen van Karel de Vijfde?",
+    "Juiste_Antw_Id": 994,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 53
+  },
+  {
+    "Id": 230,
+    "Vraag_Tekst": "Waarom werd Luther in de ban gedaan?",
+    "Juiste_Antw_Id": 998,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 53
+  },
+  {
+    "Id": 231,
+    "Vraag_Tekst": "Wat betekent het als je in de ban werd gedaan?",
+    "Juiste_Antw_Id": 1002,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 53
+  },
+  {
+    "Id": 232,
+    "Vraag_Tekst": "Waarom moest Luther onderduiken?",
+    "Juiste_Antw_Id": 1006,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 53
+  },
+  {
+    "Id": 233,
+    "Vraag_Tekst": "Wat deed Luther toen hij ondergedoken zat?",
+    "Juiste_Antw_Id": 1010,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 53
+  },
+  {
+    "Id": 234,
+    "Vraag_Tekst": "Wat zijn hagenpreken?",
+    "Juiste_Antw_Id": 1015,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 54
+  },
+  {
+    "Id": 235,
+    "Vraag_Tekst": "Hoe zag een katholieke kerk eruit?",
+    "Juiste_Antw_Id": 1019,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 54
+  },
+  {
+    "Id": 236,
+    "Vraag_Tekst": "Wat was de beeldenstorm?",
+    "Juiste_Antw_Id": 1023,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 55
+  },
+  {
+    "Id": 237,
+    "Vraag_Tekst": "Wat deed de woedende Philips II?",
+    "Juiste_Antw_Id": 1027,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 55
+  },
+  {
+    "Id": 238,
+    "Vraag_Tekst": "Wat deden veel Hervormden toen ze hoorden dat Alva kwam?",
+    "Juiste_Antw_Id": 1032,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 55
+  },
+  {
+    "Id": 239,
+    "Vraag_Tekst": "Welke landgenoot vluchtte ook voor Alva?",
+    "Juiste_Antw_Id": 1037,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 55
+  },
+  {
+    "Id": 240,
+    "Vraag_Tekst": "Hoe heet het kasteel waar Willem werd geboren?",
+    "Juiste_Antw_Id": 1042,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 241,
+    "Vraag_Tekst": "Hoe heet het gebied waar Willem werd geboren?",
+    "Juiste_Antw_Id": 1050,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 242,
+    "Vraag_Tekst": "Wie liet Willem onder zijn toezicht opvoeden?",
+    "Juiste_Antw_Id": 1055,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 243,
+    "Vraag_Tekst": "Over welke gewesten werd Willem stadhouder?",
+    "Juiste_Antw_Id": 1060,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 244,
+    "Vraag_Tekst": "Waar ligt het prinsdom Oranje?",
+    "Juiste_Antw_Id": 1064,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 245,
+    "Vraag_Tekst": "Welke naam is niet van Willem ?",
+    "Juiste_Antw_Id": 1070,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 246,
+    "Vraag_Tekst": "Wat werd Willem na de beeldenstorm?",
+    "Juiste_Antw_Id": 1074,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 247,
+    "Vraag_Tekst": "Hoe heet de zoon van Willem van Oranje?",
+    "Juiste_Antw_Id": 1078,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 56
+  },
+  {
+    "Id": 248,
+    "Vraag_Tekst": "Wie waren de 'Watergeuzen'?",
+    "Juiste_Antw_Id": 1083,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 57
+  },
+  {
+    "Id": 249,
+    "Vraag_Tekst": "Wat betekende het woord 'geuzen'?",
+    "Juiste_Antw_Id": 1087,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 57
+  },
+  {
+    "Id": 250,
+    "Vraag_Tekst": "Wat deden de Watergeuzen op 1 april 1572?",
+    "Juiste_Antw_Id": 1091,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 57
+  },
+  {
+    "Id": 251,
+    "Vraag_Tekst": "Welke uitdrukking is goed?",
+    "Juiste_Antw_Id": 1096,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 57
+  },
+  {
+    "Id": 252,
+    "Vraag_Tekst": "Wie vermoordde Willem van Oranje?",
+    "Juiste_Antw_Id": 1102,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 58
+  },
+  {
+    "Id": 253,
+    "Vraag_Tekst": "Hoe werd Willem van Oranje vermoord?",
+    "Juiste_Antw_Id": 1108,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 58
+  },
+  {
+    "Id": 254,
+    "Vraag_Tekst": "Waar is Willem van Oranje vermoord?",
+    "Juiste_Antw_Id": 1114,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 58
+  },
+  {
+    "Id": 255,
+    "Vraag_Tekst": "Wie waren de eersten die de zeeweg naar Indië en China vonden?",
+    "Juiste_Antw_Id": 1120,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 59
+  },
+  {
+    "Id": 256,
+    "Vraag_Tekst": "Waarom was het toen extra gevaarlijk?",
+    "Juiste_Antw_Id": 1124,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 59
+  },
+  {
+    "Id": 257,
+    "Vraag_Tekst": "Welke specerijen kwamen uit het Oosten?",
+    "Juiste_Antw_Id": 1128,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 59
+  },
+  {
+    "Id": 258,
+    "Vraag_Tekst": "Waarom gaan de Hollanders zelf de route naar de Oost zoeken?",
+    "Juiste_Antw_Id": 1132,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 59
+  },
+  {
+    "Id": 259,
+    "Vraag_Tekst": "Wie stuurde Chistopher Columbus op expeditie?",
+    "Juiste_Antw_Id": 1136,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 60
+  },
+  {
+    "Id": 260,
+    "Vraag_Tekst": "Welke kant besloot Columbus op te varen?",
+    "Juiste_Antw_Id": 1142,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 60
+  },
+  {
+    "Id": 261,
+    "Vraag_Tekst": "Wie ontdekte in 1492 Amerika?",
+    "Juiste_Antw_Id": 1146,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 60
+  },
+  {
+    "Id": 262,
+    "Vraag_Tekst": "Wat nam Columbus mee uit Amerika?",
+    "Juiste_Antw_Id": 1152,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 60
+  },
+  {
+    "Id": 263,
+    "Vraag_Tekst": "Wat ontdekte men door al die vele expedities?",
+    "Juiste_Antw_Id": 1157,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 60
+  },
+  {
+    "Id": 264,
+    "Vraag_Tekst": "Wie beweerde dat de aarde om de zon draaide?",
+    "Juiste_Antw_Id": 1162,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 60
+  },
+  {
+    "Id": 265,
+    "Vraag_Tekst": "Welke kant voeren Barentsz en Van Heemskerck op?",
+    "Juiste_Antw_Id": 1166,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 61
+  },
+  {
+    "Id": 266,
+    "Vraag_Tekst": "Hoe heette het eiland waar Barentsz en Van Heemskerck de winter doorbrachten?",
+    "Juiste_Antw_Id": 1170,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 61
+  },
+  {
+    "Id": 267,
+    "Vraag_Tekst": "Hoe noemden Barentsz en Van Heemskerck de houten hut?",
+    "Juiste_Antw_Id": 1175,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 61
+  },
+  {
+    "Id": 268,
+    "Vraag_Tekst": "Hoe heetten de verenigingen van kooplieden eerst?",
+    "Juiste_Antw_Id": 1180,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 62
+  },
+  {
+    "Id": 269,
+    "Vraag_Tekst": "Hoe heet de Compagnie die op Indië voer?",
+    "Juiste_Antw_Id": 1184,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 62
+  },
+  {
+    "Id": 270,
+    "Vraag_Tekst": "Welk beroemd V.O.C.-schip verging tijdens zijn eerste vaart?",
+    "Juiste_Antw_Id": 1189,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 62
+  },
+  {
+    "Id": 271,
+    "Vraag_Tekst": "Wat was het hoofdbedrijf van de V.O.C. ?",
+    "Juiste_Antw_Id": 1194,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 62
+  },
+  {
+    "Id": 272,
+    "Vraag_Tekst": "Naar welke overzeese gebieden voer de W.I.C.?",
+    "Juiste_Antw_Id": 1199,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 63
+  },
+  {
+    "Id": 273,
+    "Vraag_Tekst": "Wat was het hoofdbedrijf van de W.I.C.?",
+    "Juiste_Antw_Id": 1204,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 63
+  },
+  {
+    "Id": 274,
+    "Vraag_Tekst": "Wat is kaapvaart?",
+    "Juiste_Antw_Id": 1208,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 63
+  },
+  {
+    "Id": 275,
+    "Vraag_Tekst": "Welke admiraal is door de kaapvaart heel beroemd geworden?",
+    "Juiste_Antw_Id": 1212,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 63
+  },
+  {
+    "Id": 276,
+    "Vraag_Tekst": "Hoe heet de beroemdste admiraal in dienst van de W.I.C.?",
+    "Juiste_Antw_Id": 1217,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 64
+  },
+  {
+    "Id": 277,
+    "Vraag_Tekst": "Wie versloeg Piet Heyn vlakbij Cuba?",
+    "Juiste_Antw_Id": 1223,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 64
+  },
+  {
+    "Id": 278,
+    "Vraag_Tekst": "Wat maakte Piet Heyn buit?",
+    "Juiste_Antw_Id": 1228,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 64
+  },
+  {
+    "Id": 279,
+    "Vraag_Tekst": "Wie is Rembrandt van Rijn?",
+    "Juiste_Antw_Id": 1232,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 65
+  },
+  {
+    "Id": 280,
+    "Vraag_Tekst": "Wie is Johannes Vermeer?",
+    "Juiste_Antw_Id": 1237,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 65
+  },
+  {
+    "Id": 281,
+    "Vraag_Tekst": "Wie is Jan Steen?",
+    "Juiste_Antw_Id": 1241,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 65
+  },
+  {
+    "Id": 282,
+    "Vraag_Tekst": "Wie is Jacob van Campen?",
+    "Juiste_Antw_Id": 1245,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 65
+  },
+  {
+    "Id": 283,
+    "Vraag_Tekst": "Wie is Joost van den Vondel?",
+    "Juiste_Antw_Id": 1249,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 65
+  },
+  {
+    "Id": 284,
+    "Vraag_Tekst": "Wie is Jacob Cats?",
+    "Juiste_Antw_Id": 1253,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 65
+  },
+  {
+    "Id": 285,
+    "Vraag_Tekst": "Wie is P.C. Hooft?",
+    "Juiste_Antw_Id": 1257,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 65
+  },
+  {
+    "Id": 286,
+    "Vraag_Tekst": "Hoe schilderde Rembrandt?",
+    "Juiste_Antw_Id": 1261,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 66
+  },
+  {
+    "Id": 287,
+    "Vraag_Tekst": "Waarom wilden mensen graag een Rembrandt?",
+    "Juiste_Antw_Id": 1265,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 66
+  },
+  {
+    "Id": 288,
+    "Vraag_Tekst": "Wat schilderde Rembrandt het meest?",
+    "Juiste_Antw_Id": 1269,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 66
+  },
+  {
+    "Id": 289,
+    "Vraag_Tekst": "Wat is de achternaam van Rembrandt?",
+    "Juiste_Antw_Id": 1273,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 66
+  },
+  {
+    "Id": 290,
+    "Vraag_Tekst": "Wat is het beroemdste schilderij van Rembrandt?",
+    "Juiste_Antw_Id": 1278,
+    "Groep_Id": 1,
+    "Paragraaf_Id": 66
+  }
+]

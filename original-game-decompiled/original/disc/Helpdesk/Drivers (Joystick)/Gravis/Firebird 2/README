@@ -1,0 +1,55 @@
+
+                 Advanced Gravis Computer Technology Ltd.
+
+     Fax: (604) 451-9358                  BBS: (604) 431-5927 V32bis
+     WWW Site: http://www.gravis.com	  FTP Site: ftp.gravis.com
+     Compuserve: GO PCVENB (71333,350)    AOL: Adv Gravis
+     InterNET EMail: pcstick@gravis.com
+
+
+                            Gravis PC Firebird 2
+                            =====================
+
+
+Contents
+========
+
+This floppy disk contains software for the PC Firebird 2 including:
+        - Online Manual
+        - FCC.EXE (Firebird Control Console - Keyboard Programming Utility)
+	- FBD.EXE (Command-line utility for loading Firebird 2 sets)
+	- KEYTEST.EXE (Utility to test the FireBirds' buttons)
+
+
+Installation Tips
+=================
+
+The install program INSTALL.EXE is designed to run from both Windows
+and DOS.  However, if you are running the install program from DOS,
+please make sure that you have at least 560K of free conventional memory
+or some options may not run properly.  If you need assistance freeing up
+more memory, please consult your MS-DOS manuals.
+
+
+More Installation Tips (for OS/2 users)
+=======================================
+
+To install the Firebird 2 OS/2 driver, add the following line to your
+OS/2 CONFIG.SYS:
+         
+DEVICE=C:\GRAVIS\PCFB2\FIREBIRD.SYS
+         
+Of course, if the Firebird 2 software was installed to a directory other
+than C:\GRAVIS\PCFB2, then the above line will have to be modified
+accordingly.
+
+
+Important Note
+==============
+
+Please make sure that you check our WWW site (http://www.gravis.com)
+frequently for the latest news on Gravis products, software updates
+and/or fixes.
+
+
+[End of File]

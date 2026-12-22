@@ -1,0 +1,23 @@
+{
+ "program": "inet.dat",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 97,
+ "decompiled": 97,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 76,
+ "instructions": 4682,
+ "executable_bytes": 14336,
+ "executable_bytes_without_instructions": 1096,
+ "gap_padding_bytes": 772,
+ "gap_defined_data_bytes": 0,
+ "gap_ambiguous_bytes": 23,
+ "instruction_bytes_outside_functions": 9,
+ "unreachable_after_noreturn_regions": 1,
+ "unreachable_after_noreturn_bytes": 4,
+ "error_bookmarks": 1
+}

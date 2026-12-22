@@ -1,0 +1,19 @@
+
+/* ==== FUN_0046d150 @ 0046d150 ==== 
+ * signature: undefined __thiscall FUN_0046d150(void * this, undefined4 param_1, undefined4 param_2, undefined4 param_3, undefined4 param_4)
+ * body: 0046d150-0046d17d
+ */
+
+void __thiscall
+FUN_0046d150(void *this,undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  *(undefined4 *)((int)this + 0xb0) = param_1;
+  *(undefined4 *)((int)this + 0xb4) = param_2;
+  *(undefined4 *)((int)this + 0x74) = 1;
+  *(undefined4 *)((int)this + 0xb8) = param_3;
+  *(undefined4 *)((int)this + 0xbc) = param_4;
+  return;
+}
+
+

@@ -1,0 +1,108 @@
+address,length,type,value,referenced_from_functions
+0040506e,12,unicode,null),00401590
+0040507d,6,string,null),00401590
+00405084,16,string,runtime error ,
+00405098,16,string,"TLOSS error
+",
+004050a8,16,string,"SING error
+",
+004050b8,16,string,"DOMAIN error
+",
+004050c8,40,string,"R6028
+- unable to initialize heap
+",
+004050f0,56,string,"R6027
+- not enough space for lowio initialization
+",
+00405128,56,string,"R6026
+- not enough space for stdio initialization
+",
+00405160,40,string,"R6025
+- pure virtual function call
+",
+00405188,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+004051c0,44,string,"R6019
+- unable to open console device
+",
+004051ec,36,string,"R6018
+- unexpected heap error
+",
+00405210,48,string,"R6017
+- unexpected multithread lock error
+",
+00405240,44,string,"R6016
+- not enough space for thread data
+",
+0040526c,36,string,"
+abnormal program termination
+",
+00405290,44,string,"R6009
+- not enough space for environment
+",00402fb0;00406264
+004052bc,44,string,"R6008
+- not enough space for arguments
+",
+004052e8,40,string,"R6002
+- floating point not loaded
+",
+00405310,37,string,Microsoft Visual C++ Runtime Library,00402fb0
+0040533c,28,string,"Runtime Error!
+
+Program: ",00402fb0
+0040535c,24,string,<program name unknown>,00402fb0
+00405374,19,string,GetLastActivePopup,00403f70
+00405388,16,string,GetActiveWindow,00403f70
+00405398,12,string,MessageBoxA,00403f70
+004053a4,11,string,user32.dll,00403f70
+00406030,25,string,RedCat Internet pagina's,00401090
+00406050,9,string,settings,00401000;00401040
+00406060,9,string,internet,00401000;00401040
+00406070,12,string,RedCat.ini,00401090
+00406080,22,string,RedCat.ini not found.,00401090
+0040a1a6,22,TerminatedCString,GetPrivateProfileIntA,
+0040a1be,27,TerminatedCString,WritePrivateProfileStringA,
+0040a1dc,12,TerminatedCString,CloseHandle,
+0040a1ea,12,TerminatedCString,CreateFileA,
+0040a1f8,19,TerminatedCString,GetModuleFileNameA,
+0040a20c,13,TerminatedCString,KERNEL32.dll,
+0040a21c,17,TerminatedCString,CheckRadioButton,
+0040a230,19,TerminatedCString,IsDlgButtonChecked,
+0040a246,12,TerminatedCString,MessageBoxA,
+0040a254,10,TerminatedCString,EndDialog,
+0040a260,16,TerminatedCString,DialogBoxParamA,
+0040a270,11,TerminatedCString,USER32.dll,
+0040a27e,17,TerminatedCString,GetModuleHandleA,
+0040a292,16,TerminatedCString,GetStartupInfoA,
+0040a2a4,16,TerminatedCString,GetCommandLineA,
+0040a2b6,11,TerminatedCString,GetVersion,
+0040a2c4,12,TerminatedCString,ExitProcess,
+0040a2d2,17,TerminatedCString,TerminateProcess,
+0040a2e6,18,TerminatedCString,GetCurrentProcess,
+0040a2fa,25,TerminatedCString,UnhandledExceptionFilter,
+0040a316,24,TerminatedCString,FreeEnvironmentStringsA,
+0040a330,24,TerminatedCString,FreeEnvironmentStringsW,
+0040a34a,22,TerminatedCString,GetEnvironmentStrings,
+0040a362,23,TerminatedCString,GetEnvironmentStringsW,
+0040a37c,20,TerminatedCString,WideCharToMultiByte,
+0040a392,10,TerminatedCString,GetCPInfo,
+0040a39e,7,TerminatedCString,GetACP,
+0040a3a8,9,TerminatedCString,GetOEMCP,
+0040a3b4,15,TerminatedCString,SetHandleCount,
+0040a3c6,13,TerminatedCString,GetStdHandle,
+0040a3d6,12,TerminatedCString,GetFileType,
+0040a3e4,12,TerminatedCString,HeapDestroy,
+0040a3f2,11,TerminatedCString,HeapCreate,
+0040a400,12,TerminatedCString,VirtualFree,
+0040a40e,10,TerminatedCString,RtlUnwind,
+0040a41a,10,TerminatedCString,WriteFile,
+0040a426,13,TerminatedCString,GetLastError,
+0040a436,15,TerminatedCString,SetFilePointer,
+0040a448,9,TerminatedCString,HeapFree,
+0040a454,10,TerminatedCString,HeapAlloc,
+0040a460,13,TerminatedCString,VirtualAlloc,
+0040a470,15,TerminatedCString,GetProcAddress,
+0040a482,13,TerminatedCString,LoadLibraryA,
+0040a492,13,TerminatedCString,SetStdHandle,
+0040a4a2,17,TerminatedCString,FlushFileBuffers,

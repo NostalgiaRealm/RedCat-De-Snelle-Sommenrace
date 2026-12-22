@@ -1,0 +1,38 @@
+[
+  {
+    "Id": 1,
+    "Groep": 3,
+    "Aantal_Antwoorden": 9,
+    "Aantal_Vragen": 3
+  },
+  {
+    "Id": 2,
+    "Groep": 4,
+    "Aantal_Antwoorden": 0,
+    "Aantal_Vragen": 0
+  },
+  {
+    "Id": 3,
+    "Groep": 5,
+    "Aantal_Antwoorden": 0,
+    "Aantal_Vragen": 0
+  },
+  {
+    "Id": 4,
+    "Groep": 6,
+    "Aantal_Antwoorden": 0,
+    "Aantal_Vragen": 0
+  },
+  {
+    "Id": 5,
+    "Groep": 7,
+    "Aantal_Antwoorden": 0,
+    "Aantal_Vragen": 0
+  },
+  {
+    "Id": 6,
+    "Groep": 8,
+    "Aantal_Antwoorden": 0,
+    "Aantal_Vragen": 0
+  }
+]

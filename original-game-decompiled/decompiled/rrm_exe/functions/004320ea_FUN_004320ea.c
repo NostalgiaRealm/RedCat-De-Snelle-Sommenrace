@@ -1,0 +1,22 @@
+
+/* ==== FUN_004320ea @ 004320ea ==== 
+ * signature: undefined4 __thiscall FUN_004320ea(void * this, undefined4 param_1, undefined4 param_2, undefined4 param_3)
+ * body: 004320ea-0043214c
+ */
+
+undefined4 __thiscall
+FUN_004320ea(void *this,undefined4 param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  if ((DAT_0047c9c8 != 0) &&
+     (iVar1 = (**(code **)(*DAT_0047c994 + 0x40))(DAT_0047c994,param_1,param_2,param_3,0,this),
+     iVar1 != 0)) {
+    FUN_0042ef30(iVar1);
+    FUN_004265ba((byte *)s__s__d____error_set_listener_posi_0046e730);
+  }
+  return 0;
+}
+
+

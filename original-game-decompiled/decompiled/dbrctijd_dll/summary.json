@@ -1,0 +1,23 @@
+{
+ "program": "dBRctijd.dll",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "10000000",
+ "ghidra_version": "12.1.4",
+ "functions": 1775,
+ "decompiled": 1775,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 949,
+ "instructions": 36097,
+ "executable_bytes": 110592,
+ "executable_bytes_without_instructions": 4531,
+ "gap_padding_bytes": 3967,
+ "gap_defined_data_bytes": 504,
+ "gap_ambiguous_bytes": 12,
+ "instruction_bytes_outside_functions": 87,
+ "unreachable_after_noreturn_regions": 3,
+ "unreachable_after_noreturn_bytes": 74,
+ "error_bookmarks": 8
+}

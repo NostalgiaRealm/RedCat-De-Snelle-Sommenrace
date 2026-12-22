@@ -1,0 +1,360 @@
+{
+  "archives": {
+    "rcs": {
+      "members": 2753,
+      "payload_bytes": 86399285,
+      "types": {
+        ".fnt": 37,
+        ".pcx": 315,
+        ".pcl": 74,
+        ".tga": 174,
+        ".d3d": 1816,
+        ".wav": 337
+      }
+    },
+    "rc": {
+      "members": 207,
+      "payload_bytes": 1638421,
+      "types": {
+        ".frame": 207
+      }
+    },
+    "rcmfiles": {
+      "members": 314,
+      "payload_bytes": 54754632,
+      "types": {
+        ".tga": 18,
+        ".fnt": 4,
+        ".wav": 292
+      }
+    },
+    "rcmanim": {
+      "members": 501,
+      "payload_bytes": 42221121,
+      "types": {
+        ".frame": 501
+      }
+    }
+  },
+  "tracks": {
+    "0": {
+      "chunks": 281,
+      "rails": 562,
+      "waypoints": 1384,
+      "object_definitions": 53,
+      "objects": 281,
+      "trailing_objects": 0,
+      "paths": 14,
+      "points": 119,
+      "rmp_header": 4673,
+      "triggers": {
+        "WeaponType2": [
+          0,
+          5,
+          6,
+          7,
+          96,
+          97,
+          98,
+          223,
+          224,
+          225,
+          226
+        ],
+        "StartPosition": [
+          1
+        ],
+        "FinishPosition": [
+          1
+        ],
+        "FinishValid": [
+          2
+        ],
+        "WeaponType3": [
+          61,
+          62,
+          63,
+          64,
+          65,
+          66,
+          67,
+          68
+        ],
+        "Sum": [
+          116
+        ],
+        "Answer": [
+          166
+        ],
+        "WeaponType1": [
+          176,
+          177,
+          178,
+          179,
+          180
+        ],
+        "Zipper": [
+          277
+        ]
+      },
+      "planes": [
+        1743,
+        2157,
+        261,
+        887
+      ],
+      "plane_indices": {
+        "0 2 1 0 3 2": 1806,
+        "3 2 1 3 1 0": 2867,
+        "0 1 2 0 2 3": 375
+      }
+    },
+    "1": {
+      "chunks": 281,
+      "rails": 1120,
+      "waypoints": 1351,
+      "object_definitions": 65,
+      "objects": 274,
+      "trailing_objects": 0,
+      "paths": 19,
+      "points": 103,
+      "rmp_header": 6224,
+      "triggers": {
+        "zerochunkmarker": [
+          0
+        ],
+        "StartPosition": [
+          1
+        ],
+        "FinishPosition": [
+          1
+        ],
+        "FinishValid": [
+          2
+        ],
+        "WeaponType1": [
+          17,
+          40,
+          41,
+          42,
+          161,
+          209
+        ],
+        "WeaponType2": [
+          74,
+          220,
+          221,
+          222,
+          223,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260,
+          261
+        ],
+        "Sum": [
+          81
+        ],
+        "BonusStart": [
+          96
+        ],
+        "BonusEnd": [
+          109
+        ],
+        "Answer": [
+          141
+        ],
+        "Zipper": [
+          279
+        ]
+      },
+      "planes": [
+        1526,
+        4016,
+        282,
+        737
+      ],
+      "plane_indices": {
+        "3 2 1 3 1 0": 3782,
+        "0 2 1 0 3 2": 2442,
+        "0 1 2 0 2 3": 337
+      }
+    },
+    "2": {
+      "chunks": 281,
+      "rails": 1120,
+      "waypoints": 1323,
+      "object_definitions": 72,
+      "objects": 312,
+      "trailing_objects": 2,
+      "paths": 3,
+      "points": 33,
+      "rmp_header": 6227,
+      "triggers": {
+        "zerochunkmarker": [
+          0
+        ],
+        "StartPosition": [
+          1
+        ],
+        "FinishPosition": [
+          1
+        ],
+        "FinishValid": [
+          2
+        ],
+        "WeaponType1": [
+          39,
+          40,
+          41,
+          42,
+          43,
+          154,
+          155,
+          156,
+          162,
+          163,
+          164,
+          170,
+          171,
+          172,
+          244,
+          245,
+          246,
+          268,
+          269,
+          270
+        ],
+        "WeaponType2": [
+          54,
+          55,
+          56,
+          70,
+          71,
+          72,
+          73,
+          204,
+          205,
+          206,
+          215,
+          216,
+          217
+        ],
+        "Sum": [
+          81
+        ],
+        "BonusStart": [
+          96
+        ],
+        "BonusEnd": [
+          109
+        ],
+        "Answer": [
+          141
+        ],
+        "Zipper": [
+          252
+        ]
+      },
+      "planes": [
+        1514,
+        4016,
+        280,
+        757
+      ],
+      "plane_indices": {
+        "3 2 1 3 1 0": 3782,
+        "0 2 1 0 3 2": 2445,
+        "0 1 2 0 2 3": 340
+      }
+    },
+    "3": {
+      "chunks": 281,
+      "rails": 574,
+      "waypoints": 1348,
+      "object_definitions": 80,
+      "objects": 303,
+      "trailing_objects": 0,
+      "paths": 7,
+      "points": 47,
+      "rmp_header": 4689,
+      "triggers": {
+        "WeaponType2": [
+          0,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          96,
+          97,
+          98,
+          182,
+          183,
+          184
+        ],
+        "StartPosition": [
+          1
+        ],
+        "FinishPosition": [
+          1
+        ],
+        "FinishValid": [
+          2
+        ],
+        "WeaponType1": [
+          19,
+          20,
+          21
+        ],
+        "Sum": [
+          116
+        ],
+        "Answer": [
+          166
+        ],
+        "WeaponType3": [
+          223,
+          224,
+          225
+        ],
+        "Zipper": [
+          278
+        ]
+      },
+      "planes": [
+        1686,
+        2227,
+        264,
+        887
+      ],
+      "plane_indices": {
+        "0 2 1 0 3 2": 1822,
+        "3 2 1 3 1 0": 2867,
+        "0 1 2 0 2 3": 375
+      }
+    }
+  },
+  "cues": {
+    "snd_rows": 282,
+    "events": 201,
+    "unresolved": [
+      [
+        "Portugal",
+        483,
+        "",
+        "HIT_BY_RC",
+        "PAOLGW"
+      ]
+    ]
+  },
+  "animation": {
+    "clips": 296,
+    "clips_missing_frames": 0
+  }
+}

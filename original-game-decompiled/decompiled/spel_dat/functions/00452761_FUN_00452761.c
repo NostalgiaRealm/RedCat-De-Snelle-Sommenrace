@@ -1,0 +1,19 @@
+
+/* ==== FUN_00452761 @ 00452761 ==== 
+ * signature: int __stdcall FUN_00452761(undefined4 param_1, undefined4 param_2, int param_3, int param_4)
+ * body: 00452761-0045276f
+ */
+
+int FUN_00452761(undefined4 param_1,undefined4 param_2,int param_3,int param_4)
+
+{
+  int iVar1;
+  
+  iVar1 = *(int *)(*(int *)(DAT_005360cc + 8 + param_3 * 0xc) + 4 + param_4 * 8);
+  if ((iVar1 < 0) || (DAT_004c69bc < iVar1)) {
+    FUN_00483730((byte *)s__s__d___m_af_image____d___d_____I_004bc84c);
+  }
+  return iVar1;
+}
+
+

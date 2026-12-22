@@ -1,0 +1,458 @@
+{
+  "tables": {
+    "Antwoord": {
+      "page": 19,
+      "rows": 1248,
+      "indexes": [
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 29,
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "vraag_id",
+          "type": 0,
+          "flags": 0,
+          "page": 52,
+          "columns": [
+            "Vraag_Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Antwoord_Tekst",
+        "Vraag_Id"
+      ]
+    },
+    "DataDiskette": {
+      "page": 57,
+      "rows": 0,
+      "indexes": [
+        {
+          "name": "Paragraaf_Id",
+          "type": 0,
+          "flags": 0,
+          "page": 59,
+          "columns": [
+            "Paragraaf_Id"
+          ]
+        },
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 60,
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "Speler_Id",
+          "type": 0,
+          "flags": 0,
+          "page": 61,
+          "columns": [
+            "Speler_Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Nieuw",
+        "Paragraaf_Id",
+        "Speler_Id"
+      ]
+    },
+    "Dbase_Versie": {
+      "page": 62,
+      "rows": 0,
+      "indexes": [
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 64,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "DbVersie_Nummer",
+        "Versie_Nummer",
+        "Spel_Naam"
+      ]
+    },
+    "Hoofdstuk": {
+      "page": 70,
+      "rows": 4,
+      "indexes": [
+        {
+          "name": "Nummer",
+          "type": 0,
+          "flags": 1,
+          "page": 73,
+          "columns": [
+            "Nummer"
+          ]
+        },
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 74,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Naam",
+        "Nummer"
+      ]
+    },
+    "HtmlBinaries": {
+      "page": 75,
+      "rows": 264,
+      "indexes": [
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 2311,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "ResBinary"
+      ]
+    },
+    "HtmlData": {
+      "page": 2314,
+      "rows": 264,
+      "indexes": [
+        {
+          "name": "FileName",
+          "type": 0,
+          "flags": 1,
+          "page": 2322,
+          "columns": [
+            "FileName"
+          ]
+        },
+        {
+          "name": "HtmlDataType",
+          "type": 0,
+          "flags": 0,
+          "page": 2326,
+          "columns": [
+            "Type"
+          ]
+        },
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 2327,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "FileName",
+        "Type",
+        "Media",
+        "CP",
+        "SearchTerms",
+        "Binary"
+      ]
+    },
+    "HtmlMedia": {
+      "page": 2330,
+      "rows": 3,
+      "indexes": [
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 2333,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "ResStorage"
+      ]
+    },
+    "Level": {
+      "page": 2338,
+      "rows": 12,
+      "indexes": [
+        {
+          "name": "Level",
+          "type": 0,
+          "flags": 1,
+          "page": 2341,
+          "columns": [
+            "Level"
+          ]
+        },
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 2342,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Naam",
+        "Level"
+      ]
+    },
+    "Paragraaf": {
+      "page": 2353,
+      "rows": 64,
+      "indexes": [
+        {
+          "name": "Groep_Id",
+          "type": 0,
+          "flags": 0,
+          "page": 2377,
+          "columns": [
+            "Groep_Id"
+          ]
+        },
+        {
+          "name": "Hoofdstuk_Id",
+          "type": 0,
+          "flags": 0,
+          "page": 2378,
+          "columns": [
+            "Hoofdstuk_Id"
+          ]
+        },
+        {
+          "name": "Nummer",
+          "type": 0,
+          "flags": 0,
+          "page": 2379,
+          "columns": [
+            "Nummer"
+          ]
+        },
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 2380,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Naam",
+        "Tekst",
+        "Nummer",
+        "Hoofdstuk_Id",
+        "Groep_Id",
+        "IsDataDiskette"
+      ]
+    },
+    "Speler": {
+      "page": 2381,
+      "rows": 0,
+      "indexes": [
+        {
+          "name": "Groep_id",
+          "type": 0,
+          "flags": 0,
+          "page": 2383,
+          "columns": [
+            "Groep"
+          ]
+        },
+        {
+          "name": "id",
+          "type": 0,
+          "flags": 0,
+          "page": 2384,
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "Level_id",
+          "type": 0,
+          "flags": 0,
+          "page": 2385,
+          "columns": [
+            "Level"
+          ]
+        },
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 2386,
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "Slot_Nummer",
+          "type": 0,
+          "flags": 1,
+          "page": 2387,
+          "columns": [
+            "Slot_Nummer"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Naam",
+        "Score",
+        "Level",
+        "Sub_Level",
+        "Groep",
+        "Slot_Nummer",
+        "Schade",
+        "Aantal_Specials",
+        "Aantal_Items",
+        "Aantal_Gemaakte_Vragen",
+        "Aantal_Goede_Antwoorden",
+        "Total_Specials",
+        "Total_Items",
+        "Total_Gemaakte_Vragen",
+        "Total_Goede_Antwoorden"
+      ]
+    },
+    "Groep": {
+      "page": 65,
+      "rows": 6,
+      "indexes": [
+        {
+          "name": "groep",
+          "type": 0,
+          "flags": 1,
+          "page": 68,
+          "columns": [
+            "Groep"
+          ]
+        },
+        {
+          "name": "Primairy Key",
+          "type": 1,
+          "flags": 9,
+          "page": 69,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Groep",
+        "Aantal_Antwoorden",
+        "Aantal_Vragen"
+      ]
+    },
+    "HtmlTypes": {
+      "page": 2334,
+      "rows": 3,
+      "indexes": [
+        {
+          "name": "PrimaryKey",
+          "type": 1,
+          "flags": 9,
+          "page": 2337,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "ResTypeName"
+      ]
+    },
+    "Vraag": {
+      "page": 2388,
+      "rows": 272,
+      "indexes": [
+        {
+          "name": "groep_id",
+          "type": 0,
+          "flags": 0,
+          "page": 2398,
+          "columns": [
+            "Groep_Id"
+          ]
+        },
+        {
+          "name": "juiste_antw_id",
+          "type": 0,
+          "flags": 0,
+          "page": 2401,
+          "columns": [
+            "Juiste_Antw_Id"
+          ]
+        },
+        {
+          "name": "Paragraaf_Id",
+          "type": 0,
+          "flags": 0,
+          "page": 2402,
+          "columns": [
+            "Paragraaf_Id"
+          ]
+        },
+        {
+          "name": "Primairy Key",
+          "type": 1,
+          "flags": 9,
+          "page": 2403,
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "columns": [
+        "Id",
+        "Vraag_Tekst",
+        "Juiste_Antw_Id",
+        "Groep_Id",
+        "Paragraaf_Id"
+      ]
+    }
+  },
+  "code_page": 1252,
+  "lang_id": 1043,
+  "page_size": 2048,
+  "source": "RRRData/rrrdata.dat",
+  "sha256": "394b875ea4cdf4c975334c46dccf4df903d6f2b41a1f61fa3a98478e344ce75f",
+  "size": 4958208,
+  "format": "JET3",
+  "reader": "mdbtools v1.0.1",
+  "queries": []
+}

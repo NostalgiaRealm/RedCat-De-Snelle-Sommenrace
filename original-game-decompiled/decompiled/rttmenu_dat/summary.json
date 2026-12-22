@@ -1,0 +1,23 @@
+{
+ "program": "rttmenu.dat",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 2723,
+ "decompiled": 2723,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 2400,
+ "instructions": 93088,
+ "executable_bytes": 307200,
+ "executable_bytes_without_instructions": 18889,
+ "gap_padding_bytes": 11050,
+ "gap_defined_data_bytes": 1440,
+ "gap_ambiguous_bytes": 4323,
+ "instruction_bytes_outside_functions": 26,
+ "unreachable_after_noreturn_regions": 5,
+ "unreachable_after_noreturn_bytes": 26,
+ "error_bookmarks": 25
+}

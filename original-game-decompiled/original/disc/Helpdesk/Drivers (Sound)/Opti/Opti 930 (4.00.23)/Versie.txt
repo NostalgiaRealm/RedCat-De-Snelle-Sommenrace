@@ -1,0 +1,4 @@
+Versie 4.00.23
+datum 20/03/96
+Exe is zelfextracting
+Volg verder de aanwijzingen in Readme.txt

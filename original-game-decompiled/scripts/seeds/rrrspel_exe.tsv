@@ -1,0 +1,4 @@
+address	name	method
+00478180		manual: start of x87 branch fragment from first pass
+0047aa3c		manual: x87 helper targeted by two direct calls, starts after RET
+004781d6	block:00478189	conditional x87 branch with caller state

@@ -1,0 +1,5 @@
+# Disc images, Windows-1252 sources, CRLF records and Ghidra databases
+# must round-trip without line-ending conversion or keyword expansion.
+original-game-decompiled/** -text
+*.bin -text
+*.png -text

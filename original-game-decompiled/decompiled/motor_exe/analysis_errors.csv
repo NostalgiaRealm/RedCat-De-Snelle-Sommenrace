@@ -1,0 +1,10 @@
+address,category,comment
+00401640,Bad Instruction,Failed to disassemble at 00401640 due to conflicting data at 00401640 (flow from 0040163d)
+004023fc,Bad Instruction,Failed to disassemble at 004023fc due to conflicting data at 004023fc (flow from 004023f9)
+00402468,Bad Instruction,Failed to disassemble at 00402468 due to conflicting data at 00402468 (flow from 00402466)
+00402594,Bad Instruction,Failed to disassemble at 00402594 due to conflicting data at 00402594 (flow from 00402591)
+00402600,Bad Instruction,Failed to disassemble at 00402600 due to conflicting data at 00402600 (flow from 004025fe)
+004046fc,Bad Instruction,Failed to disassemble at 004046fc due to conflicting data at 004046fc (flow from 004046f9)
+00404768,Bad Instruction,Failed to disassemble at 00404768 due to conflicting data at 00404768 (flow from 00404766)
+00404894,Bad Instruction,Failed to disassemble at 00404894 due to conflicting data at 00404894 (flow from 00404891)
+00404900,Bad Instruction,Failed to disassemble at 00404900 due to conflicting data at 00404900 (flow from 004048fe)

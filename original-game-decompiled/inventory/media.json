@@ -1,0 +1,14 @@
+{
+  "iso": "Redcat - Rekenen 2 - De Snelle Sommenrace.iso",
+  "bytes": 629868544,
+  "iso_sha256": "960f67f01b5ffbf571a8d56fa66da499eb15fed8c19db18326ee65fa51516dc1",
+  "bin_sha256": "c7011f8bcb28ff8ececa2513d634e3a55abf192c2450dc09ff8f597f31ea3556",
+  "mode1_sectors": 307553,
+  "cue": "FILE \"Redcat.bin\" BINARY\n  TRACK 01 MODE1/2352\n    INDEX 01 00:00:00\n",
+  "disc_files": 1975,
+  "collection_files": 1974,
+  "matching": 1974,
+  "different": [
+    "Leesmij.GID"
+  ]
+}

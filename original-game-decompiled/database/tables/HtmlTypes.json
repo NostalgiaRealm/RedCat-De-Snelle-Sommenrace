@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "ResTypeName": "Image"
+  },
+  {
+    "Id": 2,
+    "ResTypeName": "Movie"
+  },
+  {
+    "Id": 3,
+    "ResTypeName": "Page"
+  }
+]

@@ -1,0 +1,91 @@
+
+/* ==== FUN_0046d6b0 @ 0046d6b0 ==== 
+ * signature: uint __cdecl FUN_0046d6b0(char * param_1, uint param_2, uint param_3, int * param_4)
+ * body: 0046d6b0-0046d7f5
+ */
+
+uint __cdecl FUN_0046d6b0(char *param_1,uint param_2,uint param_3,int *param_4)
+
+{
+  int *piVar1;
+  int *piVar2;
+  int iVar3;
+  int *piVar4;
+  uint uVar5;
+  int *piVar6;
+  int *piVar7;
+  char *pcVar8;
+  char *pcVar9;
+  
+  piVar1 = param_4;
+  piVar6 = (int *)(param_3 * param_2);
+  if (piVar6 == (int *)0x0) {
+    return 0;
+  }
+  piVar7 = piVar6;
+  if ((param_4[3] & 0x10cU) == 0) {
+    param_4 = (int *)0x1000;
+  }
+  else {
+    param_4 = (int *)param_4[6];
+  }
+  do {
+    if (((piVar1[3] & 0x108U) == 0) || (piVar2 = (int *)piVar1[1], piVar2 == (int *)0x0)) {
+      if (piVar7 < param_4) {
+        uVar5 = FUN_004710b0((int)*param_1,piVar1);
+        if (uVar5 == 0xffffffff) goto LAB_0046d7e4;
+        param_4 = (int *)piVar1[6];
+        param_1 = param_1 + 1;
+        piVar7 = (int *)((int)piVar7 - 1);
+        if ((int)param_4 < 1) {
+          param_4 = (int *)0x1;
+        }
+      }
+      else {
+        if (((piVar1[3] & 0x108U) != 0) && (iVar3 = FUN_00470fb0(piVar1), iVar3 != 0)) {
+LAB_0046d7e4:
+          return (uint)((int)piVar6 - (int)piVar7) / param_2;
+        }
+        piVar2 = piVar7;
+        if (param_4 != (int *)0x0) {
+          piVar2 = (int *)((int)piVar7 - (uint)piVar7 % (uint)param_4);
+        }
+        piVar4 = (int *)FUN_004711e0(piVar1[4],param_1,(uint)piVar2);
+        if (piVar4 == (int *)0xffffffff) {
+LAB_0046d7c9:
+          piVar1[3] = piVar1[3] | 0x20;
+          return (uint)((int)piVar6 - (int)piVar7) / param_2;
+        }
+        piVar7 = (int *)((int)piVar7 - (int)piVar4);
+        param_1 = param_1 + (int)piVar4;
+        if (piVar4 < piVar2) goto LAB_0046d7c9;
+      }
+    }
+    else {
+      if (piVar7 < piVar2) {
+        piVar2 = piVar7;
+      }
+      piVar7 = (int *)((int)piVar7 - (int)piVar2);
+      pcVar8 = param_1;
+      pcVar9 = (char *)*piVar1;
+      for (uVar5 = (uint)piVar2 >> 2; uVar5 != 0; uVar5 = uVar5 - 1) {
+        *(undefined4 *)pcVar9 = *(undefined4 *)pcVar8;
+        pcVar8 = pcVar8 + 4;
+        pcVar9 = pcVar9 + 4;
+      }
+      for (uVar5 = (uint)piVar2 & 3; uVar5 != 0; uVar5 = uVar5 - 1) {
+        *pcVar9 = *pcVar8;
+        pcVar8 = pcVar8 + 1;
+        pcVar9 = pcVar9 + 1;
+      }
+      param_1 = param_1 + (int)piVar2;
+      piVar1[1] = piVar1[1] - (int)piVar2;
+      *piVar1 = *piVar1 + (int)piVar2;
+    }
+    if (piVar7 == (int *)0x0) {
+      return param_3;
+    }
+  } while( true );
+}
+
+

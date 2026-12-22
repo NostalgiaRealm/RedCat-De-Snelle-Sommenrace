@@ -1,0 +1,25 @@
+
+/* ==== FUN_004777f0 @ 004777f0 ==== 
+ * signature: undefined __fastcall FUN_004777f0(int param_1)
+ * body: 004777f0-00477839
+ */
+
+void __fastcall FUN_004777f0(int param_1)
+
+{
+  void *local_c;
+  code *pcStack_8;
+  undefined4 local_4;
+  
+  pcStack_8 = FUN_0049edab;
+  local_c = ExceptionList;
+  local_4 = 0;
+  ExceptionList = &local_c;
+  FUN_00478270(param_1);
+  local_4 = 0xffffffff;
+  FUN_00480980((undefined4 *)(param_1 + 0x14));
+  ExceptionList = local_c;
+  return;
+}
+
+

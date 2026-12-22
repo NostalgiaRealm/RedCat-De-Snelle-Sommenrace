@@ -1,0 +1,13 @@
+[autorun]
+open=autorun.exe
+icon=autorun.exe,0
+
+[Application Info]
+Appname=Redcat Rekenen 2
+AppVersion=1
+AppLanguage=NL
+Execute=Setup.exe
+AppWindowName= Redcat Motor
+AppMutex=
+ExecuteParams=	
+

@@ -1,0 +1,134 @@
+{
+  "RRRData/intro.avi": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "cinepak",
+        "codec_tag_string": "cvid",
+        "width": 320,
+        "height": 200,
+        "pix_fmt": "rgb24",
+        "r_frame_rate": "15/1",
+        "duration": "98.066667",
+        "nb_frames": "1471"
+      },
+      {
+        "codec_name": "adpcm_ms",
+        "codec_tag_string": "[2][0][0][0]",
+        "sample_rate": "22050",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "nb_frames": "2137"
+      }
+    ],
+    "bytes": 18124230,
+    "sha256": "6e1a793ae6e6b9de22f89aca34827e879cf21c4aaa8fae0ec200bad1b2f7d2fe",
+    "v_sample": {
+      "bytes": 192000,
+      "sha256": "9912a3d6e4cf03faecb1c208f56abbf7012d7495aeb13374f007da4905dde8f2"
+    },
+    "a_sample": {
+      "bytes": 44100,
+      "sha256": "cb795d877d4e5e80602e1a75763e50d98df46a95daf1f5050781414b7665188c"
+    }
+  },
+  "RRRData/intro.mov": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "smackvideo",
+        "codec_tag_string": "SMK2",
+        "width": 320,
+        "height": 240,
+        "pix_fmt": "pal8",
+        "r_frame_rate": "50000/3333",
+        "duration": "127.853880"
+      },
+      {
+        "codec_name": "smackaudio",
+        "codec_tag_string": "SMKA",
+        "sample_rate": "22050",
+        "channels": 1,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "bytes": 21316776,
+    "sha256": "edaa775fb24715f25ca9f1b5683102344c8985515a6f74d0a7da3cf4f7edca04",
+    "v_sample": {
+      "bytes": 230400,
+      "sha256": "2a589ae1f2fa2a6328223ff195a29c9244bec633dca49139f6f231e1d79c0eb2"
+    },
+    "a_sample": {
+      "bytes": 44100,
+      "sha256": "6e517664506a25e0f9c852a33b1f2102f85a32ecdca9b9d7926276ace608d41f"
+    }
+  },
+  "RTTMenu/Shelltro.avi": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "cinepak",
+        "codec_tag_string": "cvid",
+        "width": 320,
+        "height": 200,
+        "pix_fmt": "rgb24",
+        "r_frame_rate": "15/1",
+        "duration": "104.333333",
+        "nb_frames": "1565"
+      },
+      {
+        "codec_name": "adpcm_ms",
+        "codec_tag_string": "[2][0][0][0]",
+        "sample_rate": "22050",
+        "channels": 1,
+        "r_frame_rate": "0/0",
+        "nb_frames": "2273"
+      }
+    ],
+    "bytes": 18605926,
+    "sha256": "5786c7e856627cde79a1240f0af5660e9bab6766f1dbaa733123942df0d06d10",
+    "v_sample": {
+      "bytes": 192000,
+      "sha256": "73852ce376749474e9c4d00bca8e9e0baaf770b8c6f7f6c998df9832ebfc6269"
+    },
+    "a_sample": {
+      "bytes": 44100,
+      "sha256": "51d70d0f38856ddf0e649d9716b619c4222369712b06d6b38e1b6805556b8f4f"
+    }
+  },
+  "RTTMenu/Shelltro.mov": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "smackvideo",
+        "codec_tag_string": "SMK2",
+        "width": 320,
+        "height": 192,
+        "pix_fmt": "pal8",
+        "r_frame_rate": "50000/3333",
+        "duration": "78.525480"
+      },
+      {
+        "codec_name": "smackaudio",
+        "codec_tag_string": "SMKA",
+        "sample_rate": "22050",
+        "channels": 1,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "bytes": 12032420,
+    "sha256": "a38c631632d18c3c64476dc64ce81d738d6cd0825c07f88facf5453d05a7039c",
+    "v_sample": {
+      "bytes": 184320,
+      "sha256": "1e068373f5932e207c2f1ff7030fb16f5deaf752a64add62145615c2aea25090"
+    },
+    "a_sample": {
+      "bytes": 44100,
+      "sha256": "84de866942745c718f5dbcb64f6ba1baf2a4d894730bdd63098023b7e9052cb8"
+    }
+  }
+}

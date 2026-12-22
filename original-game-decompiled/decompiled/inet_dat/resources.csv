@@ -1,0 +1,3 @@
+type,name,lang,size,file,note
+BITMAP,103,2057,20864,resources/BITMAP/BITMAP_103_2057.dib,
+DIALOG,101,2057,950,resources/DIALOG/DIALOG_101_2057.bin,

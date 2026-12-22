@@ -1,0 +1,580 @@
+program,file_offset,string_va,section,literal,archive,indices,dword_reference_vas
+RRRData/spel.dat,689092,0x4a83c4,.data,PICTURE.PCX,rcs,,0x4138c1
+RRRData/spel.dat,704600,0x4ac058,.data,lo_fnt3.fnt,rcs,10,0x41cf26 0x41cf71 0x41cfb9 0x41d032 0x41f46b 0x41f4ca 0x41f503 0x41f53d 0x41f577 0x41f5b0 0x41f5ea 0x41f624 0x41f65d 0x41f697 0x41f6d1 0x41f70a 0x41f744 0x41fcb6 0x41fd01 0x41fd66 0x41fdb1 0x41fdfc 0x41fe7a 0x41ff0e 0x41ffa2 0x420036 0x420098 0x4200dd 0x42011e 0x420167 0x4201d5 0x42027e 0x4202e0 0x420325 0x420366 0x4203af 0x42047f 0x4204fa 0x420545 0x420592 0x420625 0x420673 0x4206ba 0x42074f 0x4207ca 0x420815 0x42087c 0x4208f7 0x420942 0x42098f 0x420a22 0x420a70 0x420ab8 0x420b51 0x420b9f 0x420be6 0x420c44 0x420c8c 0x420d10 0x420d5b 0x420da6 0x420df0 0x420eb6 0x420f4d 0x420fce 0x4210fa 0x4211e8 0x42135e 0x421466 0x45193a 0x45196f 0x45199c 0x451b2c 0x451b62 0x451b8f
+RRRData/spel.dat,704748,0x4ac0ec,.data,lomid.fnt,rcs,19,
+RRRData/spel.dat,704896,0x4ac180,.data,logeel.fnt,rcs,17,
+RRRData/spel.dat,705044,0x4ac214,.data,lo_geld.fnt,rcs,14,
+RRRData/spel.dat,705192,0x4ac2a8,.data,lo_vlag.fnt,rcs,16,
+RRRData/spel.dat,705340,0x4ac33c,.data,lo_bts.fnt,rcs,7,
+RRRData/spel.dat,705488,0x4ac3d0,.data,lo_fnt1.fnt,rcs,8,
+RRRData/spel.dat,705636,0x4ac464,.data,marc10.fnt,rcs,20,
+RRRData/spel.dat,705784,0x4ac4f8,.data,slider13.fnt,rcs,29,
+RRRData/spel.dat,705932,0x4ac58c,.data,slider15.fnt,rcs,30,
+RRRData/spel.dat,706080,0x4ac620,.data,lo_fnt1.fnt,rcs,8,
+RRRData/spel.dat,706228,0x4ac6b4,.data,lo_fnt2.fnt,rcs,9,
+RRRData/spel.dat,706376,0x4ac748,.data,lo_fnt4.fnt,rcs,11,
+RRRData/spel.dat,706524,0x4ac7dc,.data,lo_fnt1.fnt,rcs,8,
+RRRData/spel.dat,706672,0x4ac870,.data,lo_fnt8.fnt,rcs,12,
+RRRData/spel.dat,706820,0x4ac904,.data,lo_fnt9.fnt,rcs,13,
+RRRData/spel.dat,706968,0x4ac998,.data,lo_fnt1.fnt,rcs,8,
+RRRData/spel.dat,707116,0x4aca2c,.data,csans0a.fnt,rcs,32,
+RRRData/spel.dat,707264,0x4acac0,.data,csans0.fnt,rcs,33,
+RRRData/spel.dat,707412,0x4acb54,.data,csans1a.fnt,rcs,34,
+RRRData/spel.dat,707560,0x4acbe8,.data,csans1.fnt,rcs,31,
+RRRData/spel.dat,707708,0x4acc7c,.data,csans2a.fnt,rcs,36,
+RRRData/spel.dat,707856,0x4acd10,.data,csans2.fnt,rcs,35,
+RRRData/spel.dat,708004,0x4acda4,.data,olfnt03.fnt,rcs,23,
+RRRData/spel.dat,708152,0x4ace38,.data,himid.fnt,rcs,6,
+RRRData/spel.dat,708300,0x4acecc,.data,higeel.fnt,rcs,4,
+RRRData/spel.dat,708448,0x4acf60,.data,hi_geld.fnt,rcs,1,
+RRRData/spel.dat,708596,0x4acff4,.data,hi_vlag.fnt,rcs,3,
+RRRData/spel.dat,708744,0x4ad088,.data,hi_bts.fnt,rcs,0,
+RRRData/spel.dat,708892,0x4ad11c,.data,olfnt07.fnt,rcs,26,
+RRRData/spel.dat,709040,0x4ad1b0,.data,marc10.fnt,rcs,20,
+RRRData/spel.dat,709188,0x4ad244,.data,slider13.fnt,rcs,29,
+RRRData/spel.dat,709336,0x4ad2d8,.data,slider15.fnt,rcs,30,
+RRRData/spel.dat,709484,0x4ad36c,.data,olfnt01.fnt,rcs,21,
+RRRData/spel.dat,709632,0x4ad400,.data,olfnt02.fnt,rcs,22,
+RRRData/spel.dat,709780,0x4ad494,.data,olfnt04.fnt,rcs,24,
+RRRData/spel.dat,709928,0x4ad528,.data,olfnt06.fnt,rcs,25,
+RRRData/spel.dat,710076,0x4ad5bc,.data,olfnt08.fnt,rcs,27,
+RRRData/spel.dat,710224,0x4ad650,.data,olfnt09.fnt,rcs,28,
+RRRData/spel.dat,710372,0x4ad6e4,.data,lo_fnt1.fnt,rcs,8,
+RRRData/spel.dat,710520,0x4ad778,.data,csans0a.fnt,rcs,32,
+RRRData/spel.dat,710668,0x4ad80c,.data,csans0.fnt,rcs,33,
+RRRData/spel.dat,710816,0x4ad8a0,.data,csans1a.fnt,rcs,34,
+RRRData/spel.dat,710964,0x4ad934,.data,csans1.fnt,rcs,31,
+RRRData/spel.dat,711112,0x4ad9c8,.data,csans2a.fnt,rcs,36,
+RRRData/spel.dat,711260,0x4ada5c,.data,csans2.fnt,rcs,35,
+RRRData/spel.dat,712196,0x4ade04,.data,S_SFX.PCX,rcs,117 165,0x42186b
+RRRData/spel.dat,715616,0x4aeb60,.data,.tga,rcs,,0x4226ae
+RRRData/spel.dat,717064,0x4af108,.data,image_0%d.tga,rcs,,0x4232af
+RRRData/spel.dat,717080,0x4af118,.data,image_0%d.pcx,rcs,,0x423330
+RRRData/spel.dat,717096,0x4af128,.data,image_0%d.pcx,rcs,,0x423384
+RRRData/spel.dat,717964,0x4af48c,.data,loradar.pcx,rcs,115,0x423e7f
+RRRData/spel.dat,717976,0x4af498,.data,hiradar.pcx,rcs,113,0x423e78
+RRRData/spel.dat,718640,0x4af730,.data,S_SFX.PCX,rcs,117 165,
+RRRData/spel.dat,719256,0x4af998,.data,S_SFX.PCX,rcs,117 165,0x425c7b
+RRRData/spel.dat,719764,0x4afb94,.data,S_SFX.PCX,rcs,117 165,0x426912
+RRRData/spel.dat,719893,0x4afc15,.data,Resource.ind,rcs,,0x426e1f 0x426e5f 0x42741f
+RRRData/spel.dat,719909,0x4afc25,.data,Resource.img,rcs,,0x426dfc 0x426e06 0x426e40 0x426e81 0x427409
+RRRData/spel.dat,719937,0x4afc41,.data,Pallow.pcx,rcs,,0x42702d 0x427051 0x4274b4 0x4274be
+RRRData/spel.dat,719953,0x4afc51,.data,Palhigh.pcx,rcs,,0x42703e 0x4274cc 0x4274d6
+RRRData/spel.dat,720756,0x4aff74,.data,.img,rcs,,0x426e4c
+RRRData/spel.dat,720764,0x4aff7c,.data,.ind,rcs,,0x426e2c
+RRRData/spel.dat,722944,0x4b0800,.data,intro.mov,rcs,,0x4273ec
+RRRData/spel.dat,723532,0x4b0a4c,.data,char_rc.pcx,rcs,37,0x427878
+RRRData/spel.dat,728152,0x4b1c58,.data,%s.pcx,rcs,,0x428e88
+RRRData/spel.dat,728160,0x4b1c60,.data,%s.pcx,rcs,,0x428eb2
+RRRData/spel.dat,728168,0x4b1c68,.data,%s.pcx,rcs,,0x428ed9
+RRRData/spel.dat,728176,0x4b1c70,.data,%s.pcx,rcs,,0x428f00
+RRRData/spel.dat,728184,0x4b1c78,.data,%s.pcx,rcs,,0x428f2a
+RRRData/spel.dat,728192,0x4b1c80,.data,%s.pcx,rcs,,0x428f51
+RRRData/spel.dat,729524,0x4b21b4,.data,%s.wav,rcs,,0x4293e9
+RRRData/spel.dat,730172,0x4b243c,.data,back1.pcx,rcs,105,
+RRRData/spel.dat,730184,0x4b2448,.data,back2.pcx,rcs,106,
+RRRData/spel.dat,730196,0x4b2454,.data,back3.pcx,rcs,107,
+RRRData/spel.dat,730208,0x4b2460,.data,back4.pcx,rcs,108,
+RRRData/spel.dat,730220,0x4b246c,.data,back5.pcx,rcs,109,
+RRRData/spel.dat,730232,0x4b2478,.data,back6.pcx,rcs,110,
+RRRData/spel.dat,730244,0x4b2484,.data,back7.pcx,rcs,111,
+RRRData/spel.dat,730796,0x4b26ac,.data,init.pcx,rcs,114,0x429e4a
+RRRData/spel.dat,731148,0x4b280c,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,731164,0x4b281c,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,731232,0x4b2860,.data,.d3d,rcs,,0x42a48c
+RRRData/spel.dat,731248,0x4b2870,.data,.tga,rcs,,0x42a565
+RRRData/spel.dat,731256,0x4b2878,.data,.pcx,rcs,,0x42a5bc
+RRRData/spel.dat,742176,0x4b5320,.data,s_shadow.PCX,rcs,118 166,0x43a15c
+RRRData/spel.dat,742264,0x4b5378,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742352,0x4b53d0,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742440,0x4b5428,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742528,0x4b5480,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742616,0x4b54d8,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742704,0x4b5530,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742792,0x4b5588,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742880,0x4b55e0,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,742968,0x4b5638,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,743056,0x4b5690,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,743144,0x4b56e8,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,743232,0x4b5740,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,743320,0x4b5798,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,743408,0x4b57f0,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,743496,0x4b5848,.data,s_shadow.PCX,rcs,118 166,
+RRRData/spel.dat,744196,0x4b5b04,.data,txt%02d.pcx,rcs,,0x43a33b
+RRRData/spel.dat,745540,0x4b6044,.data,lvl%2.2d_%2.2d.pcx,rcs,,0x43aaea
+RRRData/spel.dat,747744,0x4b68e0,.data,rc.img,rcs,,0x43ab71
+RRRData/spel.dat,747828,0x4b6934,.data,rc.img,rcs,,0x43abe4
+RRRData/spel.dat,747968,0x4b69c0,.data,rc.ind,rcs,,0x43ac77
+RRRData/spel.dat,747976,0x4b69c8,.data,rc.img,rcs,,0x43ac8a
+RRRData/spel.dat,748168,0x4b6a88,.data,rc.ind,rcs,,0x43ad57
+RRRData/spel.dat,748176,0x4b6a90,.data,rc.img,rcs,,0x43ad6a
+RRRData/spel.dat,748368,0x4b6b50,.data,rc.ind,rcs,,0x43ae37
+RRRData/spel.dat,748376,0x4b6b58,.data,rc.img,rcs,,0x43ae4a
+RRRData/spel.dat,748568,0x4b6c18,.data,rc.ind,rcs,,0x43af17
+RRRData/spel.dat,748576,0x4b6c20,.data,rc.img,rcs,,0x43af2a
+RRRData/spel.dat,748768,0x4b6ce0,.data,rc.ind,rcs,,0x43aff7
+RRRData/spel.dat,748776,0x4b6ce8,.data,rc.img,rcs,,0x43b00a
+RRRData/spel.dat,750556,0x4b73dc,.data,etappe%d.pth,rcs,,0x43cbb0
+RRRData/spel.dat,757508,0x4b8f04,.data,%s%04d.d3d,rcs,,0x44693f
+RRRData/spel.dat,757716,0x4b8fd4,.data,.pcx,rcs,,0x446f83
+RRRData/spel.dat,765344,0x4bada0,.data,.tga,rcs,,0x44e7fd
+RRRData/spel.dat,765408,0x4bade0,.data,.pcx,rcs,,0x44e8a7
+RRRData/spel.dat,765428,0x4badf4,.data,.pcx,rcs,,0x44e91d
+RRRData/spel.dat,771360,0x4bc520,.data,char_rc.pcx,rcs,37,0x44fa4b
+RRRData/spel.dat,771372,0x4bc52c,.data,char_rc.pcx,rcs,37,0x44fb4a
+RRRData/spel.dat,773112,0x4bcbf8,.data,.pcx,rcs,,
+RRRData/spel.dat,773120,0x4bcc00,.data,.pcx,rcs,,
+RRRData/spel.dat,773128,0x4bcc08,.data,.tga,rcs,,
+RRRData/spel.dat,773604,0x4bcde4,.data,.pcx,rcs,,0x4536fb 0x453724
+RRRData/spel.dat,773720,0x4bce58,.data,.tga,rcs,,0x453a90
+RRRData/spel.dat,773936,0x4bcf30,.data,.tga,rcs,,0x453d45
+RRRData/spel.dat,775008,0x4bd360,.data,.tga,rcs,,0x4548de
+RRRData/spel.dat,775092,0x4bd3b4,.data,.pcx,rcs,,0x45495e
+RRRData/spel.dat,775488,0x4bd540,.data,.pcx,rcs,,0x454e98 0x454ea5 0x454ed0 0x454eed 0x47791b
+RRRData/spel.dat,775496,0x4bd548,.data,.tga,rcs,,0x454e5a 0x454e7b 0x4778b6
+RRRData/spel.dat,778808,0x4be238,.data,click4.wav,rcs,2488,0x456f09
+RRRData/spel.dat,778820,0x4be244,.data,click4.wav,rcs,2488,0x456ee8
+RRRData/spel.dat,778832,0x4be250,.data,click4.wav,rcs,2488,0x456f10
+RRRData/spel.dat,780012,0x4be6ec,.data,char_rc.d3d,rcs,616,0x459029
+RRRData/spel.dat,780328,0x4be828,.data,.pcx,rcs,,0x4593ed 0x459416
+RRRData/spel.dat,780652,0x4be96c,.data,key_bck.pcx,rcs,278,0x45c8ef 0x45c92f
+RRRData/spel.dat,780664,0x4be978,.data,joy_bck.pcx,rcs,277,0x45c952 0x45c996
+RRRData/spel.dat,780676,0x4be984,.data,pad_bck.pcx,rcs,256,0x45c9b9 0x45c9fd
+RRRData/spel.dat,780688,0x4be990,.data,key_back.pcl,rcs,424,0x45ca7f 0x45cabf
+RRRData/spel.dat,780704,0x4be9a0,.data,joy_back.pcl,rcs,423,0x45cae2 0x45cb26
+RRRData/spel.dat,780720,0x4be9b0,.data,pad_back.pcl,rcs,425,0x45cb49 0x45cb8d
+RRRData/spel.dat,783036,0x4bf2bc,.data,click4.wav,rcs,2488,0x4600ce 0x460174
+RRRData/rrm.exe,373656,0x45b398,.rdata,Wait.tga,rcs,565,0x4011b6 0x4011c7
+RRRData/rrm.exe,373720,0x45b3d8,.rdata,ijs1.wav,rcs,2419,0x4013fb 0x40141a
+RRRData/rrm.exe,373832,0x45b448,.rdata,Click4.wav,rcs,2488,0x4031df 0x403483 0x40373b 0x403a6c 0x403c33 0x403df5
+RRRData/rrm.exe,374064,0x45b530,.rdata,bos2.wav,rcs,2417,0x405794 0x4057b3
+RRRData/rrm.exe,374076,0x45b53c,.rdata,Click4.wav,rcs,2488,0x4059bd 0x405a3d
+RRRData/rrm.exe,374088,0x45b548,.rdata,Click4.wav,rcs,2488,0x405edd 0x405f5d
+RRRData/rrm.exe,374112,0x45b560,.rdata,Click4.wav,rcs,2488,0x406734 0x406814 0x4068b4 0x406954 0x4069f4 0x406a94 0x406b34 0x406bd4 0x406c74 0x406d14 0x406db4 0x406e54 0x406ef4
+RRRData/rrm.exe,374176,0x45b5a0,.rdata,Click4.wav,rcs,2488,0x40a176 0x40a216 0x40a27d 0x40a2dd 0x40a443 0x40ae1d 0x40aeba 0x40b0fd 0x40b19a 0x40b3dd 0x40b47a 0x40b6bd 0x40b754 0x40b9de
+RRRData/rrm.exe,374188,0x45b5ac,.rdata,fout2.wav,rcs,2438,0x40acba 0x40b040 0x40b321 0x40b603 0x40b8ec
+RRRData/rrm.exe,374812,0x45b81c,.rdata,Click4.wav,rcs,2488,
+RRRData/rrm.exe,374824,0x45b828,.rdata,rr1.wav,rcs,2561,0x40f029
+RRRData/rrm.exe,374932,0x45b894,.rdata,Click4.wav,rcs,2488,0x410c7d 0x410f41 0x4110e2 0x41128b 0x413b31
+RRRData/rrm.exe,374944,0x45b8a0,.rdata,edugd.wav,rcs,2692,0x4109a0 0x4109ea
+RRRData/rrm.exe,374956,0x45b8ac,.rdata,eduft.wav,rcs,2691,0x410a90
+RRRData/rrm.exe,375556,0x45bb04,.rdata,rcs.img,rcs,,0x41a91d
+RRRData/rrm.exe,408808,0x463ce8,.data,inrac08.wav,rcs,2443,0x405e47
+RRRData/rrm.exe,409284,0x463ec4,.data,rr%d.wav,rcs,,0x406367
+RRRData/rrm.exe,409812,0x4640d4,.data,inrac06.wav,rcs,2442,0x4064b1
+RRRData/rrm.exe,409824,0x4640e0,.data,inrac07.wav,rcs,2441,0x406491
+RRRData/rrm.exe,413160,0x464de8,.data,kut4.wav,rcs,2549,0x40a354
+RRRData/rrm.exe,413172,0x464df4,.data,kut3.wav,rcs,2548,0x40a341
+RRRData/rrm.exe,413184,0x464e00,.data,kut1.wav,rcs,2546,0x40a32c
+RRRData/rrm.exe,413196,0x464e0c,.data,sus1.wav,rcs,2573,0x40b002 0x40b2e3 0x40b5c5 0x40b8a1
+RRRData/rrm.exe,415156,0x4655b4,.data,eut.wav,rcs,2502,0x410a49 0x418a2c
+RRRData/rrm.exe,419504,0x4666b0,.data,%s.img,rcs,,0x41a828
+RRRData/rrm.exe,419512,0x4666b8,.data,%s.ind,rcs,,0x41a7c1
+RRRData/motor.exe,28784,0x407070,.data,%s%sDATA\INTRO.MOV,rcs,,0x401352
+RRRData/motor.exe,29168,0x4071f0,.data,%sRTTMENU\OUTTRO.MOV,rcs,,0x40161b
+RRRData/game.exe,534312,0x483728,.data,PICTURE.PCX,rcs,,0x413b4d
+RRRData/game.exe,550248,0x487568,.data,lo_fnt3.fnt,rcs,10,0x41b9c8 0x41ba15 0x41ba5f 0x41bada 0x41e030 0x41e091 0x41e0cc 0x41e108 0x41e144 0x41e17f 0x41e1bb 0x41e1f7 0x41e232 0x41e26e 0x41e2aa 0x41e2e5 0x41e321 0x41ecdb 0x41ed2b 0x41ed98 0x41ede8 0x41ee38 0x41eec2 0x41ef58 0x41efee 0x41f084 0x41f0e8 0x41f12f 0x41f172 0x41f1bd 0x41f23a 0x41f2e8 0x41f34c 0x41f393 0x41f3d6 0x41f421 0x41f507 0x41f584 0x41f5d4 0x41f623 0x41f6b8 0x41f708 0x41f751 0x41f7f7 0x41f874 0x41f8c4 0x41f933 0x41f9b0 0x41fa00 0x41fa4f 0x41fae4 0x41fb34 0x41fb7e 0x41fc19 0x41fc69 0x41fcb2 0x41fd12 0x41fd5c 0x41fde5 0x41fe35 0x41fe85 0x41fed1 0x41ffa8 0x420044 0x4200c7 0x4201ec 0x4202da 0x420450 0x42055b
+RRRData/game.exe,550396,0x4875fc,.data,lomid.fnt,rcs,19,
+RRRData/game.exe,550544,0x487690,.data,logeel.fnt,rcs,17,
+RRRData/game.exe,550692,0x487724,.data,lo_geld.fnt,rcs,14,
+RRRData/game.exe,550840,0x4877b8,.data,lo_vlag.fnt,rcs,16,
+RRRData/game.exe,550988,0x48784c,.data,lo_bts.fnt,rcs,7,
+RRRData/game.exe,551136,0x4878e0,.data,lo_fnt1.fnt,rcs,8,
+RRRData/game.exe,551284,0x487974,.data,marc10.fnt,rcs,20,
+RRRData/game.exe,551432,0x487a08,.data,slider13.fnt,rcs,29,
+RRRData/game.exe,551580,0x487a9c,.data,slider15.fnt,rcs,30,
+RRRData/game.exe,551728,0x487b30,.data,lo_fnt1.fnt,rcs,8,
+RRRData/game.exe,551876,0x487bc4,.data,lo_fnt2.fnt,rcs,9,
+RRRData/game.exe,552024,0x487c58,.data,lo_fnt4.fnt,rcs,11,
+RRRData/game.exe,552172,0x487cec,.data,lo_fnt1.fnt,rcs,8,
+RRRData/game.exe,552320,0x487d80,.data,lo_fnt8.fnt,rcs,12,
+RRRData/game.exe,552468,0x487e14,.data,lo_fnt9.fnt,rcs,13,
+RRRData/game.exe,552616,0x487ea8,.data,lo_fnt1.fnt,rcs,8,
+RRRData/game.exe,552764,0x487f3c,.data,olfnt03.fnt,rcs,23,
+RRRData/game.exe,552912,0x487fd0,.data,himid.fnt,rcs,6,
+RRRData/game.exe,553060,0x488064,.data,higeel.fnt,rcs,4,
+RRRData/game.exe,553208,0x4880f8,.data,hi_geld.fnt,rcs,1,
+RRRData/game.exe,553356,0x48818c,.data,hi_vlag.fnt,rcs,3,
+RRRData/game.exe,553504,0x488220,.data,hi_bts.fnt,rcs,0,
+RRRData/game.exe,553652,0x4882b4,.data,olfnt07.fnt,rcs,26,
+RRRData/game.exe,553800,0x488348,.data,marc10.fnt,rcs,20,
+RRRData/game.exe,553948,0x4883dc,.data,slider13.fnt,rcs,29,
+RRRData/game.exe,554096,0x488470,.data,slider15.fnt,rcs,30,
+RRRData/game.exe,554244,0x488504,.data,olfnt01.fnt,rcs,21,
+RRRData/game.exe,554392,0x488598,.data,olfnt02.fnt,rcs,22,
+RRRData/game.exe,554540,0x48862c,.data,olfnt04.fnt,rcs,24,
+RRRData/game.exe,554688,0x4886c0,.data,olfnt06.fnt,rcs,25,
+RRRData/game.exe,554836,0x488754,.data,olfnt08.fnt,rcs,27,
+RRRData/game.exe,554984,0x4887e8,.data,olfnt09.fnt,rcs,28,
+RRRData/game.exe,555132,0x48887c,.data,lo_fnt1.fnt,rcs,8,
+RRRData/game.exe,556076,0x488c2c,.data,S_SFX.PCX,rcs,117 165,0x42097b
+RRRData/game.exe,559496,0x489988,.data,.tga,rcs,,0x42198e
+RRRData/game.exe,561460,0x48a134,.data,loradar.pcx,rcs,115,0x42308f
+RRRData/game.exe,561472,0x48a140,.data,hiradar.pcx,rcs,113,0x423088
+RRRData/game.exe,562136,0x48a3d8,.data,S_SFX.PCX,rcs,117 165,0x424086
+RRRData/game.exe,562752,0x48a640,.data,S_SFX.PCX,rcs,117 165,0x4250bb
+RRRData/game.exe,563260,0x48a83c,.data,S_SFX.PCX,rcs,117 165,0x425db2
+RRRData/game.exe,563389,0x48a8bd,.data,Resource.ind,rcs,,0x426250 0x426290 0x42688b
+RRRData/game.exe,563405,0x48a8cd,.data,Resource.img,rcs,,0x42622d 0x426237 0x426271 0x4262b1 0x426875
+RRRData/game.exe,563433,0x48a8e9,.data,Pallow.pcx,rcs,,0x42644d 0x426471 0x426934 0x426941 0x42695c
+RRRData/game.exe,563449,0x48a8f9,.data,Palhigh.pcx,rcs,,0x426461 0x42694f
+RRRData/game.exe,564252,0x48ac1c,.data,.img,rcs,,0x42627d
+RRRData/game.exe,564260,0x48ac24,.data,.ind,rcs,,0x42625d
+RRRData/game.exe,566440,0x48b4a8,.data,intro.smk,rcs,,0x426852
+RRRData/game.exe,571472,0x48c850,.data,%s.pcx,rcs,,0x428280
+RRRData/game.exe,571480,0x48c858,.data,%s.pcx,rcs,,0x4282b0
+RRRData/game.exe,571488,0x48c860,.data,%s.pcx,rcs,,0x4282e0
+RRRData/game.exe,571496,0x48c868,.data,%s.pcx,rcs,,0x428310
+RRRData/game.exe,571504,0x48c870,.data,%s.pcx,rcs,,0x428340
+RRRData/game.exe,571512,0x48c878,.data,%s.pcx,rcs,,0x428370
+RRRData/game.exe,572788,0x48cd74,.data,%s.wav,rcs,,0x4287a2
+RRRData/game.exe,573300,0x48cf74,.data,back1.pcx,rcs,105,
+RRRData/game.exe,573312,0x48cf80,.data,back2.pcx,rcs,106,
+RRRData/game.exe,573324,0x48cf8c,.data,back3.pcx,rcs,107,
+RRRData/game.exe,573336,0x48cf98,.data,back4.pcx,rcs,108,
+RRRData/game.exe,573348,0x48cfa4,.data,back5.pcx,rcs,109,
+RRRData/game.exe,573360,0x48cfb0,.data,back6.pcx,rcs,110,
+RRRData/game.exe,573372,0x48cfbc,.data,back7.pcx,rcs,111,
+RRRData/game.exe,573924,0x48d1e4,.data,init.pcx,rcs,114,0x42920a
+RRRData/game.exe,574508,0x48d42c,.data,LORADAR.PCX,rcs,115,0x429ad4
+RRRData/game.exe,574520,0x48d438,.data,HIRADAR.PCX,rcs,113,0x429ac1
+RRRData/game.exe,581728,0x48f060,.data,RACER02.PCX,rcs,,0x430edc
+RRRData/game.exe,581816,0x48f0b8,.data,RACER01.PCX,rcs,,
+RRRData/game.exe,581904,0x48f110,.data,RACER02.PCX,rcs,,
+RRRData/game.exe,581992,0x48f168,.data,RACER01.PCX,rcs,,
+RRRData/game.exe,582080,0x48f1c0,.data,RACER02.PCX,rcs,,
+RRRData/game.exe,582168,0x48f218,.data,RACER01.PCX,rcs,,
+RRRData/game.exe,582256,0x48f270,.data,RACER01.PCX,rcs,,
+RRRData/game.exe,582344,0x48f2c8,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/game.exe,582432,0x48f320,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/game.exe,582520,0x48f378,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/game.exe,582608,0x48f3d0,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/game.exe,582696,0x48f428,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/game.exe,582784,0x48f480,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/game.exe,582872,0x48f4d8,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/game.exe,582960,0x48f530,.data,CARS01.PCX,rcs,,
+RRRData/game.exe,583048,0x48f588,.data,RACER02.PCX,rcs,,
+RRRData/game.exe,586740,0x4903f4,.data,rc.img,rcs,,0x4314b1
+RRRData/game.exe,586824,0x490448,.data,rc.img,rcs,,0x431524
+RRRData/game.exe,586964,0x4904d4,.data,rc.ind,rcs,,0x4315ba
+RRRData/game.exe,586972,0x4904dc,.data,rc.img,rcs,,0x4315cd
+RRRData/game.exe,587164,0x49059c,.data,rc.ind,rcs,,0x4316aa
+RRRData/game.exe,587172,0x4905a4,.data,rc.img,rcs,,0x4316bd
+RRRData/game.exe,587364,0x490664,.data,rc.ind,rcs,,0x43179a
+RRRData/game.exe,587372,0x49066c,.data,rc.img,rcs,,0x4317ad
+RRRData/game.exe,587564,0x49072c,.data,rc.ind,rcs,,0x43188a
+RRRData/game.exe,587572,0x490734,.data,rc.img,rcs,,0x43189d
+RRRData/game.exe,589336,0x490e18,.data,etappe%d.pth,rcs,,0x4330c1
+RRRData/game.exe,611644,0x49653c,.data,.pcx,rcs,,0x452cd5
+RRRData/game.exe,611652,0x496544,.data,.tga,rcs,,0x452d0d
+RRRData/rrrspel.exe,558008,0x48a7b8,.data,PICTURE.PCX,rcs,,0x413e41
+RRRData/rrrspel.exe,574008,0x48e638,.data,lo_fnt3.fnt,rcs,10,0x41beb8 0x41bf05 0x41bf4f 0x41bfca 0x41e520 0x41e581 0x41e5bc 0x41e5f8 0x41e634 0x41e66f 0x41e6ab 0x41e6e7 0x41e722 0x41e75e 0x41e79a 0x41e7d5 0x41e811 0x41f1db 0x41f22b 0x41f298 0x41f2e8 0x41f338 0x41f3c2 0x41f458 0x41f4ee 0x41f584 0x41f5e8 0x41f62f 0x41f672 0x41f6bd 0x41f73a 0x41f7e8 0x41f84c 0x41f893 0x41f8d6 0x41f921 0x41fa07 0x41fa84 0x41fad4 0x41fb23 0x41fbb8 0x41fc08 0x41fc51 0x41fcf7 0x41fd74 0x41fdc4 0x41fe33 0x41feb0 0x41ff00 0x41ff4f 0x41ffe4 0x420034 0x42007e 0x420119 0x420169 0x4201b2 0x420212 0x42025c 0x4202e5 0x420335 0x420385 0x4203d1 0x4204a8 0x420544 0x4205c7 0x4206ec 0x4207da 0x420950 0x420a5b 0x438b71 0x438bec
+RRRData/rrrspel.exe,574156,0x48e6cc,.data,lomid.fnt,rcs,19,
+RRRData/rrrspel.exe,574304,0x48e760,.data,logeel.fnt,rcs,17,
+RRRData/rrrspel.exe,574452,0x48e7f4,.data,lo_geld.fnt,rcs,14,
+RRRData/rrrspel.exe,574600,0x48e888,.data,lo_vlag.fnt,rcs,16,
+RRRData/rrrspel.exe,574748,0x48e91c,.data,lo_bts.fnt,rcs,7,
+RRRData/rrrspel.exe,574896,0x48e9b0,.data,lo_fnt1.fnt,rcs,8,
+RRRData/rrrspel.exe,575044,0x48ea44,.data,marc10.fnt,rcs,20,
+RRRData/rrrspel.exe,575192,0x48ead8,.data,slider13.fnt,rcs,29,
+RRRData/rrrspel.exe,575340,0x48eb6c,.data,slider15.fnt,rcs,30,
+RRRData/rrrspel.exe,575488,0x48ec00,.data,lo_fnt1.fnt,rcs,8,
+RRRData/rrrspel.exe,575636,0x48ec94,.data,lo_fnt2.fnt,rcs,9,
+RRRData/rrrspel.exe,575784,0x48ed28,.data,lo_fnt4.fnt,rcs,11,
+RRRData/rrrspel.exe,575932,0x48edbc,.data,lo_fnt1.fnt,rcs,8,
+RRRData/rrrspel.exe,576080,0x48ee50,.data,lo_fnt8.fnt,rcs,12,
+RRRData/rrrspel.exe,576228,0x48eee4,.data,lo_fnt9.fnt,rcs,13,
+RRRData/rrrspel.exe,576376,0x48ef78,.data,lo_fnt1.fnt,rcs,8,
+RRRData/rrrspel.exe,576524,0x48f00c,.data,olfnt03.fnt,rcs,23,
+RRRData/rrrspel.exe,576672,0x48f0a0,.data,himid.fnt,rcs,6,
+RRRData/rrrspel.exe,576820,0x48f134,.data,higeel.fnt,rcs,4,
+RRRData/rrrspel.exe,576968,0x48f1c8,.data,hi_geld.fnt,rcs,1,
+RRRData/rrrspel.exe,577116,0x48f25c,.data,hi_vlag.fnt,rcs,3,
+RRRData/rrrspel.exe,577264,0x48f2f0,.data,hi_bts.fnt,rcs,0,
+RRRData/rrrspel.exe,577412,0x48f384,.data,olfnt07.fnt,rcs,26,
+RRRData/rrrspel.exe,577560,0x48f418,.data,marc10.fnt,rcs,20,
+RRRData/rrrspel.exe,577708,0x48f4ac,.data,slider13.fnt,rcs,29,
+RRRData/rrrspel.exe,577856,0x48f540,.data,slider15.fnt,rcs,30,
+RRRData/rrrspel.exe,578004,0x48f5d4,.data,olfnt01.fnt,rcs,21,
+RRRData/rrrspel.exe,578152,0x48f668,.data,olfnt02.fnt,rcs,22,
+RRRData/rrrspel.exe,578300,0x48f6fc,.data,olfnt04.fnt,rcs,24,
+RRRData/rrrspel.exe,578448,0x48f790,.data,olfnt06.fnt,rcs,25,
+RRRData/rrrspel.exe,578596,0x48f824,.data,olfnt08.fnt,rcs,27,
+RRRData/rrrspel.exe,578744,0x48f8b8,.data,olfnt09.fnt,rcs,28,
+RRRData/rrrspel.exe,578892,0x48f94c,.data,lo_fnt1.fnt,rcs,8,
+RRRData/rrrspel.exe,579836,0x48fcfc,.data,S_SFX.PCX,rcs,117 165,0x420eab
+RRRData/rrrspel.exe,583256,0x490a58,.data,.tga,rcs,,0x421eae
+RRRData/rrrspel.exe,585220,0x491204,.data,loradar.pcx,rcs,115,0x4235af
+RRRData/rrrspel.exe,585232,0x491210,.data,hiradar.pcx,rcs,113,0x4235a8
+RRRData/rrrspel.exe,585896,0x4914a8,.data,S_SFX.PCX,rcs,117 165,0x4245e6
+RRRData/rrrspel.exe,586512,0x491710,.data,S_SFX.PCX,rcs,117 165,0x42564b
+RRRData/rrrspel.exe,587020,0x49190c,.data,S_SFX.PCX,rcs,117 165,0x426342
+RRRData/rrrspel.exe,587149,0x49198d,.data,Resource.ind,rcs,,0x4267e0 0x426820 0x426e1b
+RRRData/rrrspel.exe,587165,0x49199d,.data,Resource.img,rcs,,0x4267bd 0x4267c7 0x426801 0x426841 0x426e05
+RRRData/rrrspel.exe,587193,0x4919b9,.data,Pallow.pcx,rcs,,0x4269dd 0x426a01 0x426ec4 0x426ed1 0x426eec
+RRRData/rrrspel.exe,587209,0x4919c9,.data,Palhigh.pcx,rcs,,0x4269f1 0x426edf
+RRRData/rrrspel.exe,588012,0x491cec,.data,.img,rcs,,0x42680d
+RRRData/rrrspel.exe,588020,0x491cf4,.data,.ind,rcs,,0x4267ed
+RRRData/rrrspel.exe,590200,0x492578,.data,intro.mov,rcs,,0x426de2
+RRRData/rrrspel.exe,595236,0x493924,.data,%s.pcx,rcs,,0x428840
+RRRData/rrrspel.exe,595244,0x49392c,.data,%s.pcx,rcs,,0x428870
+RRRData/rrrspel.exe,595252,0x493934,.data,%s.pcx,rcs,,0x4288a0
+RRRData/rrrspel.exe,595260,0x49393c,.data,%s.pcx,rcs,,0x4288d0
+RRRData/rrrspel.exe,595268,0x493944,.data,%s.pcx,rcs,,0x428900
+RRRData/rrrspel.exe,595276,0x49394c,.data,%s.pcx,rcs,,0x428930
+RRRData/rrrspel.exe,596568,0x493e58,.data,%s.wav,rcs,,0x428d82
+RRRData/rrrspel.exe,597084,0x49405c,.data,back1.pcx,rcs,105,
+RRRData/rrrspel.exe,597096,0x494068,.data,back2.pcx,rcs,106,
+RRRData/rrrspel.exe,597108,0x494074,.data,back3.pcx,rcs,107,
+RRRData/rrrspel.exe,597120,0x494080,.data,back4.pcx,rcs,108,
+RRRData/rrrspel.exe,597132,0x49408c,.data,back5.pcx,rcs,109,
+RRRData/rrrspel.exe,597144,0x494098,.data,back6.pcx,rcs,110,
+RRRData/rrrspel.exe,597156,0x4940a4,.data,back7.pcx,rcs,111,
+RRRData/rrrspel.exe,597708,0x4942cc,.data,init.pcx,rcs,114,0x42981a
+RRRData/rrrspel.exe,598292,0x494514,.data,LORADAR.PCX,rcs,115,0x42a0e4
+RRRData/rrrspel.exe,598304,0x494520,.data,HIRADAR.PCX,rcs,113,0x42a0d1
+RRRData/rrrspel.exe,605512,0x496148,.data,RACER02.PCX,rcs,,0x43188c
+RRRData/rrrspel.exe,605600,0x4961a0,.data,RACER01.PCX,rcs,,
+RRRData/rrrspel.exe,605688,0x4961f8,.data,RACER02.PCX,rcs,,
+RRRData/rrrspel.exe,605776,0x496250,.data,RACER01.PCX,rcs,,
+RRRData/rrrspel.exe,605864,0x4962a8,.data,RACER02.PCX,rcs,,
+RRRData/rrrspel.exe,605952,0x496300,.data,RACER01.PCX,rcs,,
+RRRData/rrrspel.exe,606040,0x496358,.data,RACER01.PCX,rcs,,
+RRRData/rrrspel.exe,606128,0x4963b0,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/rrrspel.exe,606216,0x496408,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/rrrspel.exe,606304,0x496460,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/rrrspel.exe,606392,0x4964b8,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/rrrspel.exe,606480,0x496510,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/rrrspel.exe,606568,0x496568,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/rrrspel.exe,606656,0x4965c0,.data,a_TRFFC1.PCX,rcs,119,
+RRRData/rrrspel.exe,606744,0x496618,.data,CARS01.PCX,rcs,,
+RRRData/rrrspel.exe,606832,0x496670,.data,RACER02.PCX,rcs,,
+RRRData/rrrspel.exe,610524,0x4974dc,.data,rc.img,rcs,,0x431eb1
+RRRData/rrrspel.exe,610608,0x497530,.data,rc.img,rcs,,0x431f24
+RRRData/rrrspel.exe,610748,0x4975bc,.data,rc.ind,rcs,,0x431fba
+RRRData/rrrspel.exe,610756,0x4975c4,.data,rc.img,rcs,,0x431fcd
+RRRData/rrrspel.exe,610948,0x497684,.data,rc.ind,rcs,,0x4320aa
+RRRData/rrrspel.exe,610956,0x49768c,.data,rc.img,rcs,,0x4320bd
+RRRData/rrrspel.exe,611148,0x49774c,.data,rc.ind,rcs,,0x43219a
+RRRData/rrrspel.exe,611156,0x497754,.data,rc.img,rcs,,0x4321ad
+RRRData/rrrspel.exe,611348,0x497814,.data,rc.ind,rcs,,0x43228a
+RRRData/rrrspel.exe,611356,0x49781c,.data,rc.img,rcs,,0x43229d
+RRRData/rrrspel.exe,613120,0x497f00,.data,etappe%d.pth,rcs,,0x433ac1
+RRRData/rrrspel.exe,615296,0x498780,.data,%s%04d.d3d,rcs,,0x437d98
+RRRData/rrrspel.exe,636916,0x49dbf4,.data,.pcx,rcs,,0x457659
+RRRData/rrrspel.exe,636924,0x49dbfc,.data,.tga,rcs,,0x457691
+RTTMenu/rttmenu.dat,336256,0x452180,.data,dctest.fnt,rcmfiles,3,0x401056 0x40bcee
+RTTMenu/rttmenu.dat,336404,0x452214,.data,tekto14.fnt,rcmfiles,5,0x401a6f 0x401eaa 0x402269 0x402292 0x403441 0x4034b0 0x4035a4 0x403eac 0x403efa 0x404047 0x404121 0x404268 0x4042b1 0x404390 0x409c60 0x409d5b 0x40a0e7 0x40b9a0 0x40c2a0 0x40c70d 0x40c747 0x40dda8 0x40dddf 0x40dea5 0x40dedf 0x40e484 0x40f170 0x40f1aa 0x40f42d 0x40f478 0x40f4b0 0x40f52b 0x40f565 0x40f5a3 0x40f5db 0x40fde0 0x40fec7 0x40ffed 0x410033 0x41006d 0x4102cf 0x410309 0x410350 0x410388 0x410470 0x4104a8 0x41056e 0x4105a8 0x4108be 0x4108f8 0x410a35 0x410a6b 0x411090 0x413c5d 0x418a60
+RTTMenu/rttmenu.dat,336552,0x4522a8,.data,tekto10.fnt,rcmfiles,4,0x4030e1 0x403107
+RTTMenu/rttmenu.dat,336700,0x45233c,.data,tekto17.fnt,rcmfiles,6,0x4030fa 0x4034d8 0x40409a 0x404110 0x409d20 0x40a0a9
+RTTMenu/rttmenu.dat,338348,0x4529ac,.data,s001.wav,rcmfiles,246,0x402364
+RTTMenu/rttmenu.dat,338360,0x4529b8,.data,s001.wav,rcmfiles,246,0x4023a9
+RTTMenu/rttmenu.dat,338372,0x4529c4,.data,src001.wav,rcmfiles,265,0x4023e4
+RTTMenu/rttmenu.dat,338400,0x4529e0,.data,x%da.wav,rcmfiles,,0x402615
+RTTMenu/rttmenu.dat,338412,0x4529ec,.data,x1spel.wav,rcmfiles,306,0x402627
+RTTMenu/rttmenu.dat,338432,0x452a00,.data,x2over.wav,rcmfiles,308,0x402689
+RTTMenu/rttmenu.dat,338444,0x452a0c,.data,s001.wav,rcmfiles,246,0x4026fb
+RTTMenu/rttmenu.dat,338456,0x452a18,.data,s001.wav,rcmfiles,246,0x40273b
+RTTMenu/rttmenu.dat,342800,0x453b10,.data,S001.wav,rcmfiles,246,0x4028ae
+RTTMenu/rttmenu.dat,342812,0x453b1c,.data,s001.wav,rcmfiles,246,0x4028b5
+RTTMenu/rttmenu.dat,343152,0x453c70,.data,HLP020.WAV,rcmfiles,50,0x402a02
+RTTMenu/rttmenu.dat,343164,0x453c7c,.data,HLP021.WAV,rcmfiles,51,0x402a3c
+RTTMenu/rttmenu.dat,343176,0x453c88,.data,HLP022.WAV,rcmfiles,52,0x402a76
+RTTMenu/rttmenu.dat,343188,0x453c94,.data,HLP023.WAV,rcmfiles,53,0x402ab0
+RTTMenu/rttmenu.dat,343200,0x453ca0,.data,HLP024.WAV,rcmfiles,54,0x402aea
+RTTMenu/rttmenu.dat,343212,0x453cac,.data,HLP017.WAV,rcmfiles,47,0x402b18
+RTTMenu/rttmenu.dat,343224,0x453cb8,.data,HLP019.WAV,rcmfiles,49,0x402b6a
+RTTMenu/rttmenu.dat,343236,0x453cc4,.data,HLP017.WAV,rcmfiles,47,0x402b92
+RTTMenu/rttmenu.dat,343400,0x453d68,.data,SRC005.wav,rcmfiles,269,0x402e7b
+RTTMenu/rttmenu.dat,345112,0x454418,.data,s020.wav,rcmfiles,260,0x403918
+RTTMenu/rttmenu.dat,345124,0x454424,.data,s020.wav,rcmfiles,260,0x403961
+RTTMenu/rttmenu.dat,345136,0x454430,.data,s011.wav,rcmfiles,258,0x403a20
+RTTMenu/rttmenu.dat,345148,0x45443c,.data,S004.wav,rcmfiles,249,0x403a4c
+RTTMenu/rttmenu.dat,345160,0x454448,.data,s019.wav,rcmfiles,259,0x403a5d
+RTTMenu/rttmenu.dat,345812,0x4546d4,.data,s011.wav,rcmfiles,258,0x404538
+RTTMenu/rttmenu.dat,345824,0x4546e0,.data,S004.wav,rcmfiles,249,0x40456a
+RTTMenu/rttmenu.dat,345836,0x4546ec,.data,swk001.wav,rcmfiles,302,0x404679
+RTTMenu/rttmenu.dat,345848,0x4546f8,.data,swk002.wav,rcmfiles,303,0x4046f3
+RTTMenu/rttmenu.dat,345860,0x454704,.data,swk003.wav,rcmfiles,304,0x4046fa
+RTTMenu/rttmenu.dat,346256,0x454890,.data,o%da0.wav,rcmfiles,,0x405452
+RTTMenu/rttmenu.dat,346272,0x4548a0,.data,o%da%d.wav,rcmfiles,,0x4054c6
+RTTMenu/rttmenu.dat,346292,0x4548b4,.data,o%da%d0.wav,rcmfiles,,0x405525
+RTTMenu/rttmenu.dat,346360,0x4548f8,.data,o%da%d0%s.wav,rcmfiles,,0x405b39
+RTTMenu/rttmenu.dat,350880,0x455aa0,.data,mn20a.tga,rcmfiles,310,0x40a14d
+RTTMenu/rttmenu.dat,350968,0x455af8,.data,s001.wav,rcmfiles,246,0x40a233
+RTTMenu/rttmenu.dat,350980,0x455b04,.data,s001.wav,rcmfiles,246,0x40a250
+RTTMenu/rttmenu.dat,352212,0x455fd4,.data,menu11a.tga,rcmfiles,,0x40ad31
+RTTMenu/rttmenu.dat,352404,0x456094,.data,credits.tga,rcmfiles,311,0x40ade7
+RTTMenu/rttmenu.dat,352588,0x45614c,.data,mn23a.tga,rcmfiles,312,0x40af1e
+RTTMenu/rttmenu.dat,352868,0x456264,.data,mn05a.tga,rcmfiles,14,0x40af81
+RTTMenu/rttmenu.dat,352984,0x4562d8,.data,s003.wav,rcmfiles,248,0x40b074
+RTTMenu/rttmenu.dat,352996,0x4562e4,.data,s001.wav,rcmfiles,246,0x40b090
+RTTMenu/rttmenu.dat,353536,0x456500,.data,HLP042.wav,rcmfiles,72,
+RTTMenu/rttmenu.dat,353805,0x45660d,.data,HLP043.wav,rcmfiles,73,
+RTTMenu/rttmenu.dat,354074,0x45671a,.data,HLP041.wav,rcmfiles,71,
+RTTMenu/rttmenu.dat,354343,0x456827,.data,HLP038.wav,rcmfiles,68,
+RTTMenu/rttmenu.dat,354612,0x456934,.data,HLP039.wav,rcmfiles,69,
+RTTMenu/rttmenu.dat,354881,0x456a41,.data,HLP040.wav,rcmfiles,70,
+RTTMenu/rttmenu.dat,355150,0x456b4e,.data,HLP044.wav,rcmfiles,74,
+RTTMenu/rttmenu.dat,355688,0x456d68,.data,HLP042.wav,rcmfiles,72,
+RTTMenu/rttmenu.dat,356226,0x456f82,.data,HLP041.wav,rcmfiles,71,
+RTTMenu/rttmenu.dat,356495,0x45708f,.data,HLP038.wav,rcmfiles,68,
+RTTMenu/rttmenu.dat,356764,0x45719c,.data,HLP039.wav,rcmfiles,69,
+RTTMenu/rttmenu.dat,357033,0x4572a9,.data,HLP040.wav,rcmfiles,70,
+RTTMenu/rttmenu.dat,357302,0x4573b6,.data,HLP044.wav,rcmfiles,74,
+RTTMenu/rttmenu.dat,357848,0x4575d8,.data,mn04ap.tga,rcmfiles,13,0x40b12a
+RTTMenu/rttmenu.dat,358148,0x457704,.data,shlmus22.wav,rcmfiles,313,0x40b4ec
+RTTMenu/rttmenu.dat,358164,0x457714,.data,HLP036.wav,rcmfiles,66,0x40b51c
+RTTMenu/rttmenu.dat,358176,0x457720,.data,s010.wav,rcmfiles,257,0x40b613
+RTTMenu/rttmenu.dat,358188,0x45772c,.data,adieu.wav,rcmfiles,19,0x40b672
+RTTMenu/rttmenu.dat,358200,0x457738,.data,S009.wav,rcmfiles,256,0x40b6aa
+RTTMenu/rttmenu.dat,358212,0x457744,.data,S004.wav,rcmfiles,249,0x40b6fd
+RTTMenu/rttmenu.dat,358224,0x457750,.data,S007.wav,rcmfiles,254,0x40b71c
+RTTMenu/rttmenu.dat,358236,0x45775c,.data,SRC001.wav,rcmfiles,265,0x40b74a
+RTTMenu/rttmenu.dat,358248,0x457768,.data,S008.wav,rcmfiles,255,0x40b7ed
+RTTMenu/rttmenu.dat,358260,0x457774,.data,S007.wav,rcmfiles,254,0x40b859
+RTTMenu/rttmenu.dat,358272,0x457780,.data,S007.wav,rcmfiles,254,0x40b8cb
+RTTMenu/rttmenu.dat,358284,0x45778c,.data,shlmus22.wav,rcmfiles,313,0x40b910
+RTTMenu/rttmenu.dat,358560,0x4578a0,.data,mn17a.tga,rcmfiles,16,0x40b991
+RTTMenu/rttmenu.dat,358680,0x457918,.data,S003.wav,rcmfiles,248,0x40bad1
+RTTMenu/rttmenu.dat,358692,0x457924,.data,s001.wav,rcmfiles,246,0x40baeb
+RTTMenu/rttmenu.dat,360808,0x458168,.data,mn03a.tga,rcmfiles,11,0x40bcdf
+RTTMenu/rttmenu.dat,360968,0x458208,.data,HLP030.wav,rcmfiles,60,0x40be1c
+RTTMenu/rttmenu.dat,360980,0x458214,.data,S004.wav,rcmfiles,249,0x40bf1d
+RTTMenu/rttmenu.dat,360992,0x458220,.data,S003.wav,rcmfiles,248,0x40bf3f
+RTTMenu/rttmenu.dat,361004,0x45822c,.data,s001.wav,rcmfiles,246,0x40bf81
+RTTMenu/rttmenu.dat,361016,0x458238,.data,s020.wav,rcmfiles,260,0x40c034
+RTTMenu/rttmenu.dat,364824,0x459118,.data,HLP007.WAV,rcmfiles,37,0x40c94c
+RTTMenu/rttmenu.dat,364836,0x459124,.data,HLP017.WAV,rcmfiles,47,0x40c974
+RTTMenu/rttmenu.dat,364848,0x459130,.data,s001.wav,rcmfiles,246,0x40ca13
+RTTMenu/rttmenu.dat,364860,0x45913c,.data,SRC005.wav,rcmfiles,269,0x40ca26
+RTTMenu/rttmenu.dat,364872,0x459148,.data,s001.wav,rcmfiles,246,0x40cacf
+RTTMenu/rttmenu.dat,364884,0x459154,.data,SRC006.wav,rcmfiles,270,0x40cb19
+RTTMenu/rttmenu.dat,364896,0x459160,.data,SRC007.wav,rcmfiles,271,0x40cb2a
+RTTMenu/rttmenu.dat,364908,0x45916c,.data,SRC008.wav,rcmfiles,272,0x40cb60
+RTTMenu/rttmenu.dat,364920,0x459178,.data,SRC008_1.wav,rcmfiles,273,0x40cb71
+RTTMenu/rttmenu.dat,364936,0x459188,.data,HLP004.WAV,rcmfiles,34,0x40cc5e
+RTTMenu/rttmenu.dat,364948,0x459194,.data,HLP130.WAV,rcmfiles,76,0x40cc98
+RTTMenu/rttmenu.dat,364960,0x4591a0,.data,HLP131.WAV,rcmfiles,77,0x40ccc0
+RTTMenu/rttmenu.dat,364972,0x4591ac,.data,HLP133.WAV,rcmfiles,79,0x40cce8
+RTTMenu/rttmenu.dat,364984,0x4591b8,.data,HLP132.WAV,rcmfiles,78,0x40cd10
+RTTMenu/rttmenu.dat,364996,0x4591c4,.data,HLP017.WAV,rcmfiles,47,0x40cd38
+RTTMenu/rttmenu.dat,365008,0x4591d0,.data,s001.wav,rcmfiles,246,0x40ce0a
+RTTMenu/rttmenu.dat,365020,0x4591dc,.data,SRC005.wav,rcmfiles,269,0x40ce1d
+RTTMenu/rttmenu.dat,365032,0x4591e8,.data,s001.wav,rcmfiles,246,0x40cec9
+RTTMenu/rttmenu.dat,365044,0x4591f4,.data,s004.wav,rcmfiles,249,0x40cef6
+RTTMenu/rttmenu.dat,365056,0x459200,.data,s004.wav,rcmfiles,249,0x40cf4d
+RTTMenu/rttmenu.dat,365068,0x45920c,.data,s004.wav,rcmfiles,249,0x40cf8f
+RTTMenu/rttmenu.dat,365080,0x459218,.data,s001.wav,rcmfiles,246,0x40cfa1
+RTTMenu/rttmenu.dat,365092,0x459224,.data,s004.wav,rcmfiles,249,0x40d00c
+RTTMenu/rttmenu.dat,365104,0x459230,.data,s004.wav,rcmfiles,249,0x40d047
+RTTMenu/rttmenu.dat,365116,0x45923c,.data,s001.wav,rcmfiles,246,0x40d14e
+RTTMenu/rttmenu.dat,365128,0x459248,.data,s001.wav,rcmfiles,246,0x40d23b
+RTTMenu/rttmenu.dat,365396,0x459354,.data,SRC002.wav,rcmfiles,266,0x40d606
+RTTMenu/rttmenu.dat,365408,0x459360,.data,SRC003.wav,rcmfiles,267,0x40d620
+RTTMenu/rttmenu.dat,365420,0x45936c,.data,S004.wav,rcmfiles,249,0x40d631
+RTTMenu/rttmenu.dat,365432,0x459378,.data,SRC004.wav,rcmfiles,268,0x40d64b
+RTTMenu/rttmenu.dat,365444,0x459384,.data,S004.wav,rcmfiles,249,0x40d65c
+RTTMenu/rttmenu.dat,365456,0x459390,.data,HLP134.WAV,rcmfiles,80,0x40d9a9
+RTTMenu/rttmenu.dat,365468,0x45939c,.data,HLP008.WAV,rcmfiles,38,0x40d9d1
+RTTMenu/rttmenu.dat,365480,0x4593a8,.data,HLP010.WAV,rcmfiles,40,0x40d9f9
+RTTMenu/rttmenu.dat,365492,0x4593b4,.data,HLP011.WAV,rcmfiles,41,0x40da21
+RTTMenu/rttmenu.dat,365504,0x4593c0,.data,HLP017.WAV,rcmfiles,47,0x40da49
+RTTMenu/rttmenu.dat,365516,0x4593cc,.data,s001.wav,rcmfiles,246,0x40dafd
+RTTMenu/rttmenu.dat,365528,0x4593d8,.data,SRC005.wav,rcmfiles,269,0x40db10
+RTTMenu/rttmenu.dat,365540,0x4593e4,.data,s001.wav,rcmfiles,246,0x40dbbc
+RTTMenu/rttmenu.dat,365552,0x4593f0,.data,s020.wav,rcmfiles,260,0x40dd4e
+RTTMenu/rttmenu.dat,365564,0x4593fc,.data,s020.wav,rcmfiles,260,0x40dd69
+RTTMenu/rttmenu.dat,367528,0x459ba8,.data,HLP035.wav,rcmfiles,65,
+RTTMenu/rttmenu.dat,367797,0x459cb5,.data,HLP034.wav,rcmfiles,64,
+RTTMenu/rttmenu.dat,368066,0x459dc2,.data,HLP032.wav,rcmfiles,62,
+RTTMenu/rttmenu.dat,369176,0x45a218,.data,s020.wav,rcmfiles,260,0x40e223
+RTTMenu/rttmenu.dat,369328,0x45a2b0,.data,mn02a.tga,rcmfiles,10,0x40e475
+RTTMenu/rttmenu.dat,369416,0x45a308,.data,s001.wav,rcmfiles,246,0x40e6d6
+RTTMenu/rttmenu.dat,369428,0x45a314,.data,s001.wav,rcmfiles,246,0x40e7fa
+RTTMenu/rttmenu.dat,369452,0x45a32c,.data,s004.wav,rcmfiles,249,0x40eb04
+RTTMenu/rttmenu.dat,369464,0x45a338,.data,s001.wav,rcmfiles,246,0x40eb16
+RTTMenu/rttmenu.dat,369476,0x45a344,.data,s004.wav,rcmfiles,249,0x40eb90
+RTTMenu/rttmenu.dat,369488,0x45a350,.data,s004.wav,rcmfiles,249,0x40ebe4
+RTTMenu/rttmenu.dat,370380,0x45a6cc,.data,s020.wav,rcmfiles,260,0x40f109
+RTTMenu/rttmenu.dat,370392,0x45a6d8,.data,s020.wav,rcmfiles,260,0x40f126
+RTTMenu/rttmenu.dat,370740,0x45a834,.data,HLP015.WAV,rcmfiles,45,0x40f649
+RTTMenu/rttmenu.dat,370752,0x45a840,.data,HLP017.WAV,rcmfiles,47,0x40f671
+RTTMenu/rttmenu.dat,370764,0x45a84c,.data,s001.wav,rcmfiles,246,0x40f715
+RTTMenu/rttmenu.dat,370776,0x45a858,.data,s001.wav,rcmfiles,246,0x40f779
+RTTMenu/rttmenu.dat,370788,0x45a864,.data,HLP012.WAV,rcmfiles,42,0x40f885
+RTTMenu/rttmenu.dat,370800,0x45a870,.data,HLP018.WAV,rcmfiles,48,0x40f8ad
+RTTMenu/rttmenu.dat,370812,0x45a87c,.data,HLP017.WAV,rcmfiles,47,0x40f8d5
+RTTMenu/rttmenu.dat,370824,0x45a888,.data,s001.wav,rcmfiles,246,0x40f988
+RTTMenu/rttmenu.dat,370836,0x45a894,.data,s001.wav,rcmfiles,246,0x40f9ff
+RTTMenu/rttmenu.dat,372260,0x45ae24,.data,HLP026.WAV,rcmfiles,56,0x41061a
+RTTMenu/rttmenu.dat,372272,0x45ae30,.data,HLP025.WAV,rcmfiles,55,0x410642
+RTTMenu/rttmenu.dat,372284,0x45ae3c,.data,HLP017.WAV,rcmfiles,47,0x41066a
+RTTMenu/rttmenu.dat,372296,0x45ae48,.data,s001.wav,rcmfiles,246,0x410727
+RTTMenu/rttmenu.dat,372308,0x45ae54,.data,s001.wav,rcmfiles,246,0x410764
+RTTMenu/rttmenu.dat,372320,0x45ae60,.data,SRC005.wav,rcmfiles,269,0x410791
+RTTMenu/rttmenu.dat,372332,0x45ae6c,.data,s001.wav,rcmfiles,246,0x410826
+RTTMenu/rttmenu.dat,372368,0x45ae90,.data,s020.wav,rcmfiles,260,0x4109ad
+RTTMenu/rttmenu.dat,372380,0x45ae9c,.data,s020.wav,rcmfiles,260,0x4109ca
+RTTMenu/rttmenu.dat,372436,0x45aed4,.data,HLP028.WAV,rcmfiles,58,0x410aea
+RTTMenu/rttmenu.dat,372448,0x45aee0,.data,HLP017.WAV,rcmfiles,47,0x410b12
+RTTMenu/rttmenu.dat,372460,0x45aeec,.data,s001.wav,rcmfiles,246,0x410bc0
+RTTMenu/rttmenu.dat,372472,0x45aef8,.data,s001.wav,rcmfiles,246,0x410bfd
+RTTMenu/rttmenu.dat,372484,0x45af04,.data,SRC005.wav,rcmfiles,269,0x410c12
+RTTMenu/rttmenu.dat,372496,0x45af10,.data,s001.wav,rcmfiles,246,0x410ce5
+RTTMenu/rttmenu.dat,372792,0x45b038,.data,mn16a.tga,rcmfiles,15,0x411081
+RTTMenu/rttmenu.dat,372912,0x45b0b0,.data,s003.wav,rcmfiles,248,0x4111eb
+RTTMenu/rttmenu.dat,372924,0x45b0bc,.data,s001.wav,rcmfiles,246,0x41120c
+RTTMenu/rttmenu.dat,373568,0x45b340,.data,rcmfiles.img,rcmfiles,,0x411701
+RTTMenu/rttmenu.dat,373644,0x45b38c,.data,wacht.tga,rcmfiles,2,0x411725
+RTTMenu/rttmenu.dat,374928,0x45b890,.data,rcmfiles.ind,rcmfiles,,0x412b0a
+RTTMenu/rttmenu.dat,374944,0x45b8a0,.data,rcmfiles.img,rcmfiles,,0x412b14
+RTTMenu/rttmenu.dat,375064,0x45b918,.data,shlmus22.wav,rcmfiles,313,0x412be1
+RTTMenu/rttmenu.dat,377392,0x45c230,.data,mn18a.tga,rcmfiles,17,0x413c31
+RTTMenu/rttmenu.dat,377592,0x45c2f8,.data,s001.wav,rcmfiles,246,0x413d76
+RTTMenu/rttmenu.dat,377604,0x45c304,.data,s001.wav,rcmfiles,246,0x413d92
+RTTMenu/rttmenu.dat,384404,0x45dd94,.data,rcmanim.img,rcmfiles,,0x413df4
+RTTMenu/rttmenu.dat,384492,0x45ddec,.data,rcmanim.img,rcmfiles,,0x413e5e
+RTTMenu/rttmenu.dat,384632,0x45de78,.data,rcmanim.ind,rcmfiles,,0x413ef0
+RTTMenu/rttmenu.dat,384644,0x45de84,.data,rcmanim.img,rcmfiles,,0x413f03
+RTTMenu/rttmenu.dat,384832,0x45df40,.data,rcmanim.ind,rcmfiles,,0x413fd1
+RTTMenu/rttmenu.dat,384844,0x45df4c,.data,rcmanim.img,rcmfiles,,0x413fe4
+RTTMenu/rttmenu.dat,385032,0x45e008,.data,rcmanim.ind,rcmfiles,,0x4140b2
+RTTMenu/rttmenu.dat,385044,0x45e014,.data,rcmanim.img,rcmfiles,,0x4140c5
+RTTMenu/rttmenu.dat,385232,0x45e0d0,.data,rcmanim.ind,rcmfiles,,0x414193
+RTTMenu/rttmenu.dat,385244,0x45e0dc,.data,rcmanim.img,rcmfiles,,0x4141a6
+RTTMenu/rttmenu.dat,385432,0x45e198,.data,rcmanim.ind,rcmfiles,,0x414274
+RTTMenu/rttmenu.dat,385444,0x45e1a4,.data,rcmanim.img,rcmfiles,,0x414287
+RTTMenu/rttmenu.dat,385632,0x45e260,.data,rcmanim.ind,rcmfiles,,0x414355
+RTTMenu/rttmenu.dat,385644,0x45e26c,.data,rcmanim.img,rcmfiles,,0x414368
+RTTMenu/rttmenu.dat,385832,0x45e328,.data,rcmanim.ind,rcmfiles,,0x414436
+RTTMenu/rttmenu.dat,385844,0x45e334,.data,rcmanim.img,rcmfiles,,0x414449
+RTTMenu/rttmenu.dat,386032,0x45e3f0,.data,rcmanim.ind,rcmfiles,,0x414517
+RTTMenu/rttmenu.dat,386044,0x45e3fc,.data,rcmanim.img,rcmfiles,,0x41452a
+RTTMenu/rttmenu.dat,386232,0x45e4b8,.data,rcmanim.ind,rcmfiles,,0x4145f8
+RTTMenu/rttmenu.dat,386244,0x45e4c4,.data,rcmanim.img,rcmfiles,,0x41460b
+RTTMenu/rttmenu.dat,386432,0x45e580,.data,rcmanim.ind,rcmfiles,,0x4146d9
+RTTMenu/rttmenu.dat,386444,0x45e58c,.data,rcmanim.img,rcmfiles,,0x4146ec
+RTTMenu/rttmenu.dat,386632,0x45e648,.data,rcmanim.ind,rcmfiles,,0x4147ba
+RTTMenu/rttmenu.dat,386644,0x45e654,.data,rcmanim.img,rcmfiles,,0x4147cd
+RTTMenu/rttmenu.dat,386832,0x45e710,.data,rcmanim.ind,rcmfiles,,0x41489b
+RTTMenu/rttmenu.dat,386844,0x45e71c,.data,rcmanim.img,rcmfiles,,0x4148ae
+RTTMenu/rttmenu.dat,387032,0x45e7d8,.data,rcmanim.ind,rcmfiles,,0x41497c
+RTTMenu/rttmenu.dat,387044,0x45e7e4,.data,rcmanim.img,rcmfiles,,0x41498f
+RTTMenu/rttmenu.dat,387232,0x45e8a0,.data,rcmanim.ind,rcmfiles,,0x414a5d
+RTTMenu/rttmenu.dat,387244,0x45e8ac,.data,rcmanim.img,rcmfiles,,0x414a70
+RTTMenu/rttmenu.dat,387432,0x45e968,.data,rcmanim.ind,rcmfiles,,0x414b3e
+RTTMenu/rttmenu.dat,387444,0x45e974,.data,rcmanim.img,rcmfiles,,0x414b51
+RTTMenu/rttmenu.dat,387632,0x45ea30,.data,rcmanim.ind,rcmfiles,,0x414c1f
+RTTMenu/rttmenu.dat,387644,0x45ea3c,.data,rcmanim.img,rcmfiles,,0x414c32
+RTTMenu/rttmenu.dat,387964,0x45eb7c,.data,mn19a.tga,rcmfiles,18,0x414cc7
+RTTMenu/rttmenu.dat,388056,0x45ebd8,.data,s001.wav,rcmfiles,246,0x414daa
+RTTMenu/rttmenu.dat,388068,0x45ebe4,.data,s003.wav,rcmfiles,248,0x414dc6
+RTTMenu/rttmenu.dat,388572,0x45eddc,.data,s011.wav,rcmfiles,258,0x416596
+RTTMenu/rttmenu.dat,388584,0x45ede8,.data,s019.wav,rcmfiles,259,0x4165a5
+RTTMenu/rttmenu.dat,394444,0x4604cc,.data,s001.wav,rcmfiles,246,0x41c9e4
+RTTMenu/RedCat.dat,32880,0x408070,.data,%s%sDATA\INTRO.MOV,rcmfiles,,0x40133d
+RTTMenu/RedCat.dat,32900,0x408084,.data,%s%sDATA\INTRO.AVI,rcmfiles,,0x401313 0x401365
+RTTMenu/RedCat.dat,33272,0x4081f8,.data,%sRTTMENU\OUTTRO.MOV,rcmfiles,,0x4016d1
+RTTMenu/RedCat.dat,33320,0x408228,.data,%sRTTMENU\SHELLTRO.MOV,rcmfiles,,0x4015d1
+RTTMenu/RedCat.dat,33344,0x408240,.data,%sRTTMENU\SHELLTRO.AVI,rcmfiles,,0x4015a0 0x4015ea

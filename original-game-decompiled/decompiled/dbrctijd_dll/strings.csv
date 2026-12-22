@@ -1,0 +1,1152 @@
+address,length,type,value,referenced_from_functions
+1001c790,8,string,CObject,1001c778
+1001c7b0,23,string,CNotSupportedException,1001c798
+1001c7e0,17,string,CMemoryException,1001c7c8
+1001c810,12,string,CException,
+1001c868,14,string,COleException,1001c850
+1001c890,8,string,DISPLAY,1000d970
+1001c898,9,string,combobox,100189b0
+1001c8e8,15,string,CTempGdiObject,1001c8d0
+1001c910,8,string,CTempDC,1001c8f8
+1001c930,11,string,CGdiObject,1001c918
+1001c978,15,string,CUserException,1001c960
+1001c9a0,19,string,CResourceException,1001c988
+1001cb10,9,string,CTempWnd,1001caf8
+1001cde8,17,string,AfxOldWndProc423,10016264;1001643f
+1001cdfc,10,string,AfxWnd42s,10016789;10017f3c
+1001ce08,17,string,AfxControlBar42s,10017f3c
+1001ce1c,15,string,AfxMDIFrame42s,10017f3c
+1001ce2c,18,string,AfxFrameOrView42s,10017f3c
+1001ce40,17,string,AfxOleControl42s,10017f3c
+1001ce54,16,string,GetMonitorInfoA,1000d7d7
+1001ce64,20,string,EnumDisplayMonitors,1000d7d7
+1001ce78,17,string,MonitorFromPoint,1000d7d7
+1001ce8c,16,string,MonitorFromRect,1000d7d7
+1001ce9c,18,string,MonitorFromWindow,1000d7d7
+1001ceb0,17,string,GetSystemMetrics,1000d7d7
+1001cec4,7,string,USER32,1000d7d7
+1001cecc,21,string,commctrl_DragListMsg,10015cdb
+1001cfb8,21,string,InitCommonControlsEx,10017ec5
+1001cfd0,13,string,COMCTL32.DLL,10017ec5
+1001d0c0,13,string,CMapPtrToPtr,1001d0a8
+1001d100,12,string,CCmdTarget,
+1001d210,10,string,CTempMenu,1001d1f8
+1001d238,6,string,CMenu,1001d220
+1001d2c0,8,string,H:mm:ss,1002bf98
+1001d2c8,20,string,"dddd, MMMM dd, yyyy",1002bf94
+1001d2dc,7,string,M/d/yy,1002bf90
+1001d2ec,9,string,December,1002bf84
+1001d2f8,9,string,November,1002bf80
+1001d304,8,string,October,1002bf7c
+1001d30c,10,string,September,1002bf78
+1001d318,7,string,August,1002bf74
+1001d330,6,string,April,1002bf64
+1001d338,6,string,March,1002bf60
+1001d340,9,string,February,1002bf5c
+1001d34c,8,string,January,1002bf58
+1001d384,9,string,Saturday,1002bf24
+1001d390,7,string,Friday,1002bf20
+1001d398,9,string,Thursday,1002bf1c
+1001d3a4,10,string,Wednesday,1002bf18
+1001d3b0,8,string,Tuesday,1002bf14
+1001d3b8,7,string,Monday,1002bf10
+1001d3c0,7,string,Sunday,1002bf0c
+1001d4be,12,unicode,null),100103b1
+1001d4cd,6,string,null),100103b1
+1001d4d4,16,string,runtime error ,
+1001d4e8,16,string,"TLOSS error
+",
+1001d4f8,16,string,"SING error
+",
+1001d508,16,string,"DOMAIN error
+",
+1001d518,40,string,"R6028
+- unable to initialize heap
+",
+1001d540,56,string,"R6027
+- not enough space for lowio initialization
+",
+1001d578,56,string,"R6026
+- not enough space for stdio initialization
+",
+1001d5b0,40,string,"R6025
+- pure virtual function call
+",
+1001d5d8,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+1001d610,44,string,"R6019
+- unable to open console device
+",
+1001d63c,36,string,"R6018
+- unexpected heap error
+",
+1001d660,48,string,"R6017
+- unexpected multithread lock error
+",
+1001d690,44,string,"R6016
+- not enough space for thread data
+",
+1001d6bc,36,string,"
+abnormal program termination
+",
+1001d6e0,44,string,"R6009
+- not enough space for environment
+",100115c8;1002c364
+1001d70c,44,string,"R6008
+- not enough space for arguments
+",
+1001d738,40,string,"R6002
+- floating point not loaded
+",
+1001d760,37,string,Microsoft Visual C++ Runtime Library,100115c8
+1001d78c,26,string,"Runtime Error!
+
+Program: ",100115c8
+1001d7ac,23,string,<program name unknown>,100115c8
+1001d7d6,30,string,GAIsProcessorFeaturePresent,
+1001d7f4,9,string,KERNEL32,1001176b
+1001d800,6,string,e+000,10011892
+1001d84c,8,string,floor,
+1001d8bc,24,string,SunMonTueWedThuFriSat,
+1001d8d4,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+1001d92c,19,string,GetLastActivePopup,1001392f
+1001d940,16,string,GetActiveWindow,1001392f
+1001d950,12,string,MessageBoxA,1001392f
+1001d95c,11,string,user32.dll,1001392f
+1001d968,7,string,1#QNAN,10014c8f
+1001d970,6,string,1#INF,10014c8f
+1001d978,6,string,1#IND,10014c8f
+1001d980,7,string,1#SNAN,10014c8f
+10022f62,26,TerminatedCString,InitializeCriticalSection,
+10022f7e,21,TerminatedCString,LeaveCriticalSection,
+10022f96,13,TerminatedCString,GetTickCount,
+10022fa6,21,TerminatedCString,EnterCriticalSection,
+10022fbc,13,TerminatedCString,KERNEL32.dll,
+10022fcc,10,TerminatedCString,wsprintfA,
+10022fd6,11,TerminatedCString,USER32.dll,
+10022fe2,13,TerminatedCString,OLEAUT32.dll,
+10022ff2,33,TerminatedCString,?GetNoMatch@CdbRecordset@@QAEHXZ,
+10023016,45,TerminatedCString,?Seek@CdbRecordset@@QAAXPBDJVCOleVariant@@ZZ,
+10023046,34,TerminatedCString,?SetIndex@CdbRecordset@@QAEXPBD@Z,
+1002306a,31,TerminatedCString,?Update@CdbRecordset@@QAEXFF@Z,
+1002308c,47,TerminatedCString,?SetField@CdbRecordset@@QAEXJPAUtagVARIANT@@@Z,
+100230be,47,TerminatedCString,?GetField@CdbRecordset@@QAE?AVCOleVariant@@J@Z,
+100230f0,27,TerminatedCString,?Edit@CdbRecordset@@QAEXXZ,
+1002310e,29,TerminatedCString,?AddNew@CdbRecordset@@QAEXXZ,
+1002312e,29,TerminatedCString,?GetEOF@CdbRecordset@@QAEHXZ,
+1002314e,29,TerminatedCString,?GetBOF@CdbRecordset@@QAEHXZ,
+1002316e,31,TerminatedCString,?MoveNext@CdbRecordset@@QAEXXZ,
+10023190,35,TerminatedCString,?MovePrevious@CdbRecordset@@QAEXXZ,
+100231b6,22,TerminatedCString,??0CdbBSTR@@QAE@PAG@Z,
+100231ce,49,TerminatedCString,?GetInterface@CdbOleObject@@QBEPAUIUnknown@@HH@Z,
+10023202,40,TerminatedCString,?OnInterfaceChange@CdbOleObject@@UAEXXZ,
+1002322c,24,TerminatedCString,??0CdbOleObject@@QAE@XZ,
+10023246,33,TerminatedCString,??4CdbOleObject@@QAEAAV0@AAV0@@Z,
+1002326a,24,TerminatedCString,??1CdbOleObject@@UAE@XZ,
+10023284,37,TerminatedCString,?Refresh@CdbStaticCollection@@UAEXXZ,
+100232ac,39,TerminatedCString,?Delete@CdbStaticCollection@@UAEXPBD@Z,
+100232d6,52,TerminatedCString,?ObAppend@CdbStaticCollection@@UAEXAAVCdbObject@@@Z,
+1002330c,38,TerminatedCString,?GetCount@CdbStaticCollection@@UAEJXZ,
+10023334,50,TerminatedCString,?ObItem@CdbStaticCollection@@UAE?AVCdbObject@@J@Z,
+10023368,52,TerminatedCString,?ObItem@CdbStaticCollection@@UAE?AVCdbObject@@PBD@Z,
+1002339e,38,TerminatedCString,?Refresh@CdbDynamicCollection@@UAEXXZ,
+100233c6,40,TerminatedCString,?Delete@CdbDynamicCollection@@UAEXPBD@Z,
+100233f0,53,TerminatedCString,?ObAppend@CdbDynamicCollection@@UAEXAAVCdbObject@@@Z,
+10023428,39,TerminatedCString,?GetCount@CdbDynamicCollection@@UAEJXZ,
+10023452,51,TerminatedCString,?ObItem@CdbDynamicCollection@@UAE?AVCdbObject@@J@Z,
+10023488,53,TerminatedCString,?ObItem@CdbDynamicCollection@@UAE?AVCdbObject@@PBD@Z,
+100234c0,32,TerminatedCString,?Refresh@CdbConnections@@UAEXXZ,
+100234e2,33,TerminatedCString,?GetCount@CdbConnections@@UAEJXZ,
+10023506,45,TerminatedCString,?ObItem@CdbIndexFields@@UAE?AVCdbObject@@J@Z,
+10023536,47,TerminatedCString,?ObItem@CdbIndexFields@@UAE?AVCdbObject@@PBD@Z,
+10023568,31,TerminatedCString,??0CdbDBEngine@@QAE@HHPBD00J@Z,
+1002358a,49,TerminatedCString,?GetField@CdbRecordset@@QAE?AVCOleVariant@@PBD@Z,
+100235be,49,TerminatedCString,?SetField@CdbRecordset@@QAEXPBDPAUtagVARIANT@@@Z,
+100235f2,25,TerminatedCString,??0CdbException@@QAE@J@Z,
+1002360e,42,TerminatedCString,??ACdbWorkspaces@@QAE?AVCdbWorkspace@@J@Z,
+1002363a,44,TerminatedCString,??ACdbWorkspaces@@QAE?AVCdbWorkspace@@PBD@Z,
+10023668,40,TerminatedCString,??ACdbDatabases@@QAE?AVCdbDatabase@@J@Z,
+10023692,42,TerminatedCString,??ACdbDatabases@@QAE?AVCdbDatabase@@PBD@Z,
+100236be,40,TerminatedCString,??ACdbTableDefs@@QAE?AVCdbTableDef@@J@Z,
+100236e8,42,TerminatedCString,??ACdbTableDefs@@QAE?AVCdbTableDef@@PBD@Z,
+10023714,40,TerminatedCString,??ACdbQueryDefs@@QAE?AVCdbQueryDef@@J@Z,
+1002373e,42,TerminatedCString,??ACdbQueryDefs@@QAE?AVCdbQueryDef@@PBD@Z,
+1002376a,34,TerminatedCString,??ACdbFields@@QAE?AVCdbField@@J@Z,
+1002378e,36,TerminatedCString,??ACdbFields@@QAE?AVCdbField@@PBD@Z,
+100237b4,34,TerminatedCString,??ACdbGroups@@QAE?AVCdbGroup@@J@Z,
+100237d8,36,TerminatedCString,??ACdbGroups@@QAE?AVCdbGroup@@PBD@Z,
+100237fe,32,TerminatedCString,??ACdbUsers@@QAE?AVCdbUser@@J@Z,
+10023820,34,TerminatedCString,??ACdbUsers@@QAE?AVCdbUser@@PBD@Z,
+10023844,40,TerminatedCString,??ACdbDocuments@@QAE?AVCdbDocument@@J@Z,
+1002386e,42,TerminatedCString,??ACdbDocuments@@QAE?AVCdbDocument@@PBD@Z,
+1002389a,44,TerminatedCString,?GetChunk@CdbField@@QAE?AVCOleVariant@@JJ@Z,
+100238c8,33,TerminatedCString,??4CdbRecordset@@QAEAAV0@ABV0@@Z,
+100238ec,57,TerminatedCString,?OpenRecordset@CdbDatabase@@QAE?AVCdbRecordset@@PBDJJJ@Z,
+10023928,24,TerminatedCString,??0CdbRecordset@@QAE@XZ,
+10023942,29,TerminatedCString,?Delete@CdbRecordset@@QAEXXZ,
+10023962,37,TerminatedCString,?GetRecordCount@CdbRecordset@@QAEJXZ,
+1002398a,32,TerminatedCString,?MoveFirst@CdbRecordset@@QAEXXZ,
+100239ac,32,TerminatedCString,?MoveLast@CdbRecordset@@QAEXJ@Z,
+100239ce,28,TerminatedCString,?FieldSize@CdbField@@QAEJXZ,
+100239ec,51,TerminatedCString,?GetDescription@CdbLastOLEError@@QAE?AVCString@@XZ,
+10023a22,27,TerminatedCString,??0CdbLastOLEError@@QAE@XZ,
+10023a40,32,TerminatedCString,??4CdbDatabase@@QAEAAV0@ABV0@@Z,
+10023a62,55,TerminatedCString,?OpenDatabase@CdbDBEngine@@QAE?AVCdbDatabase@@PBDJH0@Z,
+10023a9c,23,TerminatedCString,??0CdbDatabase@@QAE@XZ,
+10023ab6,27,TerminatedCString,?Close@CdbDatabase@@QAEXXZ,
+10023ad2,11,TerminatedCString,ddao35.dll,
+10023ade,13,TerminatedCString,COMCTL32.dll,
+10023aee,20,TerminatedCString,MultiByteToWideChar,
+10023b04,9,TerminatedCString,lstrlenA,
+10023b10,13,TerminatedCString,GlobalUnlock,
+10023b20,11,TerminatedCString,GlobalLock,
+10023b2e,20,TerminatedCString,WideCharToMultiByte,
+10023b44,13,TerminatedCString,GetLastError,
+10023b54,10,TerminatedCString,lstrcpynA,
+10023b60,21,TerminatedCString,InterlockedDecrement,
+10023b78,10,TerminatedCString,LocalFree,
+10023b84,15,TerminatedCString,FormatMessageA,
+10023b96,12,TerminatedCString,GlobalAlloc,
+10023ba4,11,TerminatedCString,GlobalFree,
+10023bb2,9,TerminatedCString,lstrcmpA,
+10023bbe,10,TerminatedCString,lstrcmpiA,
+10023bca,12,TerminatedCString,GlobalFlags,
+10023bd8,19,TerminatedCString,GetModuleFileNameA,
+10023bee,11,TerminatedCString,GetVersion,
+10023bfc,22,TerminatedCString,DeleteCriticalSection,
+10023c14,11,TerminatedCString,LocalAlloc,
+10023c22,9,TerminatedCString,TlsAlloc,
+10023c2e,13,TerminatedCString,GlobalHandle,
+10023c3e,14,TerminatedCString,GlobalReAlloc,
+10023c4e,12,TerminatedCString,TlsSetValue,
+10023c5c,13,TerminatedCString,LocalReAlloc,
+10023c6c,12,TerminatedCString,TlsGetValue,
+10023c7a,18,TerminatedCString,GetProcessVersion,
+10023c8e,15,TerminatedCString,GetProcAddress,
+10023ca0,17,TerminatedCString,GetModuleHandleA,
+10023cb4,9,TerminatedCString,lstrcpyA,
+10023cc0,17,TerminatedCString,GlobalDeleteAtom,
+10023cd4,16,TerminatedCString,GlobalFindAtomA,
+10023ce6,15,TerminatedCString,GlobalAddAtomA,
+10023cf8,19,TerminatedCString,GlobalGetAtomNameA,
+10023d0e,19,TerminatedCString,GetCurrentThreadId,
+10023d24,9,TerminatedCString,lstrcatA,
+10023d30,12,TerminatedCString,FreeLibrary,
+10023d3e,13,TerminatedCString,LoadLibraryA,
+10023d4e,12,TerminatedCString,CloseHandle,
+10023d5c,10,TerminatedCString,GetCPInfo,
+10023d68,9,TerminatedCString,GetOEMCP,
+10023d74,18,TerminatedCString,GetCurrentProcess,
+10023d88,12,TerminatedCString,CreateFileA,
+10023d96,9,TerminatedCString,ReadFile,
+10023da2,10,TerminatedCString,WriteFile,
+10023dae,15,TerminatedCString,SetFilePointer,
+10023dc0,17,TerminatedCString,FlushFileBuffers,
+10023dd4,13,TerminatedCString,SetEndOfFile,
+10023de4,10,TerminatedCString,RtlUnwind,
+10023df0,15,TerminatedCString,RaiseException,
+10023e02,16,TerminatedCString,GetCommandLineA,
+10023e14,10,TerminatedCString,HeapAlloc,
+10023e20,9,TerminatedCString,HeapFree,
+10023e2c,12,TerminatedCString,HeapReAlloc,
+10023e3a,9,TerminatedCString,HeapSize,
+10023e46,7,TerminatedCString,GetACP,
+10023e50,12,TerminatedCString,ExitProcess,
+10023e5e,17,TerminatedCString,TerminateProcess,
+10023e72,28,TerminatedCString,SetUnhandledExceptionFilter,
+10023e90,12,TerminatedCString,HeapDestroy,
+10023e9e,11,TerminatedCString,HeapCreate,
+10023eac,12,TerminatedCString,VirtualFree,
+10023eba,15,TerminatedCString,SetHandleCount,
+10023ecc,13,TerminatedCString,GetStdHandle,
+10023edc,12,TerminatedCString,GetFileType,
+10023eea,16,TerminatedCString,GetStartupInfoA,
+10023efc,24,TerminatedCString,FreeEnvironmentStringsA,
+10023f16,24,TerminatedCString,FreeEnvironmentStringsW,
+10023f30,22,TerminatedCString,GetEnvironmentStrings,
+10023f48,23,TerminatedCString,GetEnvironmentStringsW,
+10023f62,26,TerminatedCString,DisableThreadLibraryCalls,
+10023f7e,13,TerminatedCString,VirtualAlloc,
+10023f8e,14,TerminatedCString,IsBadWritePtr,
+10023f9e,13,TerminatedCString,LCMapStringA,
+10023fae,13,TerminatedCString,LCMapStringW,
+10023fbe,15,TerminatedCString,GetStringTypeA,
+10023fd0,15,TerminatedCString,GetStringTypeW,
+10023fe2,13,TerminatedCString,IsBadReadPtr,
+10023ff2,13,TerminatedCString,IsBadCodePtr,
+10024002,13,TerminatedCString,SetStdHandle,
+10024012,15,TerminatedCString,GetWindowTextA,
+10024024,14,TerminatedCString,GetMenuItemID,
+10024034,13,TerminatedCString,GetMenuState,
+10024044,11,TerminatedCString,GetSubMenu,
+10024052,17,TerminatedCString,GetMenuItemCount,
+10024066,12,TerminatedCString,LoadStringA,
+10024074,14,TerminatedCString,GetClassNameA,
+10024084,15,TerminatedCString,GetWindowLongA,
+10024096,9,TerminatedCString,PtInRect,
+100240a2,14,TerminatedCString,GetWindowRect,
+100240b2,13,TerminatedCString,GetDlgCtrlID,
+100240c2,10,TerminatedCString,GetWindow,
+100240ce,15,TerminatedCString,ClientToScreen,
+100240e0,15,TerminatedCString,SetWindowTextA,
+100240f2,13,TerminatedCString,SendMessageA,
+10024102,10,TerminatedCString,GetParent,
+1002410e,9,TerminatedCString,GetFocus,
+1002411a,9,TerminatedCString,SetFocus,
+10024126,13,TerminatedCString,EnableWindow,
+10024136,12,TerminatedCString,MessageBoxA,
+10024144,16,TerminatedCString,IsWindowEnabled,
+10024156,19,TerminatedCString,GetLastActivePopup,
+1002416c,20,TerminatedCString,UnhookWindowsHookEx,
+10024182,17,TerminatedCString,GetSystemMetrics,
+10024196,12,TerminatedCString,LoadCursorA,
+100241a4,17,TerminatedCString,GetSysColorBrush,
+100241b8,12,TerminatedCString,GetSysColor,
+100241c6,10,TerminatedCString,ReleaseDC,
+100241d2,6,TerminatedCString,GetDC,
+100241da,11,TerminatedCString,GetDlgItem,
+100241e8,15,TerminatedCString,SetWindowLongA,
+100241fa,13,TerminatedCString,SetWindowPos,
+1002420a,15,TerminatedCString,TabbedTextOutA,
+1002421c,10,TerminatedCString,DrawTextA,
+10024228,12,TerminatedCString,GrayStringA,
+10024236,19,TerminatedCString,GetWindowPlacement,
+1002424c,9,TerminatedCString,IsIconic,
+10024258,22,TerminatedCString,SystemParametersInfoA,
+10024270,23,TerminatedCString,RegisterWindowMessageA,
+1002428a,20,TerminatedCString,SetForegroundWindow,
+100242a0,20,TerminatedCString,GetForegroundWindow,
+100242b6,14,TerminatedCString,GetMessagePos,
+100242c6,15,TerminatedCString,GetMessageTime,
+100242d8,12,TerminatedCString,RemovePropA,
+100242e6,16,TerminatedCString,CallWindowProcA,
+100242f8,9,TerminatedCString,GetPropA,
+10024304,9,TerminatedCString,SetPropA,
+10024310,14,TerminatedCString,GetClassLongA,
+10024320,15,TerminatedCString,CallNextHookEx,
+10024332,18,TerminatedCString,SetWindowsHookExA,
+10024346,16,TerminatedCString,CreateWindowExA,
+10024358,14,TerminatedCString,DestroyWindow,
+10024368,15,TerminatedCString,DefWindowProcA,
+1002437a,12,TerminatedCString,GetKeyState,
+10024388,8,TerminatedCString,GetMenu,
+10024392,15,TerminatedCString,RegisterClassA,
+100243a4,14,TerminatedCString,GetClassInfoA,
+100243b4,9,TerminatedCString,WinHelpA,
+100243c0,11,TerminatedCString,GetCapture,
+100243ce,13,TerminatedCString,GetTopWindow,
+100243de,9,TerminatedCString,CopyRect,
+100243ea,14,TerminatedCString,GetClientRect,
+100243fa,19,TerminatedCString,AdjustWindowRectEx,
+10024410,17,TerminatedCString,DispatchMessageA,
+10024424,13,TerminatedCString,PeekMessageA,
+10024434,16,TerminatedCString,MapWindowPoints,
+10024446,13,TerminatedCString,PostMessageA,
+10024456,10,TerminatedCString,LoadIconA,
+10024462,18,TerminatedCString,GetNextDlgTabItem,
+10024476,15,TerminatedCString,EnableMenuItem,
+10024488,14,TerminatedCString,CheckMenuItem,
+10024498,19,TerminatedCString,SetMenuItemBitmaps,
+100244ae,12,TerminatedCString,ModifyMenuA,
+100244bc,12,TerminatedCString,LoadBitmapA,
+100244ca,27,TerminatedCString,GetMenuCheckMarkDimensions,
+100244e8,16,TerminatedCString,PostQuitMessage,
+100244fa,12,TerminatedCString,DestroyMenu,
+10024508,14,TerminatedCString,GetDeviceCaps,
+10024518,13,TerminatedCString,DeleteObject,
+10024528,9,TerminatedCString,DeleteDC,
+10024534,7,TerminatedCString,SaveDC,
+1002453e,10,TerminatedCString,RestoreDC,
+1002454a,13,TerminatedCString,SelectObject,
+1002455a,15,TerminatedCString,GetStockObject,
+1002456c,11,TerminatedCString,SetBkColor,
+1002457a,13,TerminatedCString,SetTextColor,
+1002458a,11,TerminatedCString,SetMapMode,
+10024598,17,TerminatedCString,SetViewportOrgEx,
+100245ac,20,TerminatedCString,OffsetViewportOrgEx,
+100245c2,17,TerminatedCString,SetViewportExtEx,
+100245d6,19,TerminatedCString,ScaleViewportExtEx,
+100245ec,15,TerminatedCString,SetWindowExtEx,
+100245fe,17,TerminatedCString,ScaleWindowExtEx,
+10024612,11,TerminatedCString,GetClipBox,
+10024620,10,TerminatedCString,PtVisible,
+1002462c,12,TerminatedCString,RectVisible,
+1002463a,9,TerminatedCString,TextOutA,
+10024646,12,TerminatedCString,ExtTextOutA,
+10024654,7,TerminatedCString,Escape,
+1002465e,11,TerminatedCString,GetObjectA,
+1002466c,13,TerminatedCString,CreateBitmap,
+1002467a,10,TerminatedCString,GDI32.dll,
+10024686,13,TerminatedCString,ClosePrinter,
+10024696,20,TerminatedCString,DocumentPropertiesA,
+100246ac,13,TerminatedCString,OpenPrinterA,
+100246ba,13,TerminatedCString,WINSPOOL.DRV,
+100246c8,13,string,comdlg32.dll,
+100246d6,14,string,ADVAPI32.dll,
+100246e4,12,string,SHELL32.dll,
+100246f0,12,string,ole32.dll,
+10025434,13,TerminatedCString,dBRctijd.dll,1002470c
+10025441,26,TerminatedCString,??0CSyncLock@@QAE@ABV0@@Z,10024c60
+1002545b,21,TerminatedCString,??0CSyncLock@@QAE@XZ,10024c64
+10025470,25,TerminatedCString,??0CdbCollection@@QAE@XZ,10024c68
+10025489,26,TerminatedCString,??0CdbConnections@@QAE@XZ,10024c6c
+100254a3,25,TerminatedCString,??0CdbContainers@@QAE@XZ,10024c70
+100254bc,24,TerminatedCString,??0CdbDatabases@@QAE@XZ,10024c74
+100254d4,24,TerminatedCString,??0CdbDocuments@@QAE@XZ,10024c78
+100254ec,32,TerminatedCString,??0CdbDynamicCollection@@QAE@XZ,10024c7c
+1002550c,21,TerminatedCString,??0CdbErrors@@QAE@XZ,10024c80
+10025521,21,TerminatedCString,??0CdbFields@@QAE@XZ,10024c84
+10025536,21,TerminatedCString,??0CdbGroups@@QAE@XZ,10024c88
+1002554b,26,TerminatedCString,??0CdbIndexFields@@QAE@XZ,10024c8c
+10025565,22,TerminatedCString,??0CdbIndexes@@QAE@XZ,10024c90
+1002557b,25,TerminatedCString,??0CdbParameters@@QAE@XZ,10024c94
+10025594,25,TerminatedCString,??0CdbProperties@@QAE@XZ,10024c98
+100255ad,24,TerminatedCString,??0CdbQueryDefs@@QAE@XZ,10024c9c
+100255c5,25,TerminatedCString,??0CdbRecordsets@@QAE@XZ,10024ca0
+100255de,24,TerminatedCString,??0CdbRelations@@QAE@XZ,10024ca4
+100255f6,31,TerminatedCString,??0CdbStaticCollection@@QAE@XZ,10024ca8
+10025615,24,TerminatedCString,??0CdbTableDefs@@QAE@XZ,10024cac
+1002562d,20,TerminatedCString,??0CdbUsers@@QAE@XZ,10024cb0
+10025641,25,TerminatedCString,??0CdbWorkspaces@@QAE@XZ,10024cb4
+1002565a,27,TerminatedCString,??0c_antwoord@@QAE@ABV0@@Z,10024cb8
+10025675,26,TerminatedCString,??0c_antwoord@@QAE@PAD0@Z,10024cbc
+1002568f,28,TerminatedCString,??0c_basetable@@QAE@ABV0@@Z,10024cc0
+100256ab,27,TerminatedCString,??0c_basetable@@QAE@PAD0@Z,10024cc4
+100256c6,22,TerminatedCString,??0c_database@@QAE@XZ,10024cc8
+100256dc,31,TerminatedCString,??0c_datadiskette@@QAE@ABV0@@Z,10024ccc
+100256fb,30,TerminatedCString,??0c_datadiskette@@QAE@PAD0@Z,10024cd0
+10025719,31,TerminatedCString,??0c_dbase_versie@@QAE@ABV0@@Z,10024cd4
+10025738,30,TerminatedCString,??0c_dbase_versie@@QAE@PAD0@Z,10024cd8
+10025756,24,TerminatedCString,??0c_groep@@QAE@ABV0@@Z,10024cdc
+1002576e,23,TerminatedCString,??0c_groep@@QAE@PAD0@Z,10024ce0
+10025785,28,TerminatedCString,??0c_hoofdstuk@@QAE@ABV0@@Z,10024ce4
+100257a1,27,TerminatedCString,??0c_hoofdstuk@@QAE@PAD0@Z,10024ce8
+100257bc,31,TerminatedCString,??0c_htmlbinaries@@QAE@ABV0@@Z,10024cec
+100257db,30,TerminatedCString,??0c_htmlbinaries@@QAE@PAD0@Z,10024cf0
+100257f9,27,TerminatedCString,??0c_htmldata@@QAE@ABV0@@Z,10024cf4
+10025814,26,TerminatedCString,??0c_htmldata@@QAE@PAD0@Z,10024cf8
+1002582e,28,TerminatedCString,??0c_htmlmedia@@QAE@ABV0@@Z,10024cfc
+1002584a,27,TerminatedCString,??0c_htmlmedia@@QAE@PAD0@Z,10024d00
+10025865,28,TerminatedCString,??0c_htmltypes@@QAE@ABV0@@Z,10024d04
+10025881,27,TerminatedCString,??0c_htmltypes@@QAE@PAD0@Z,10024d08
+1002589c,24,TerminatedCString,??0c_level@@QAE@ABV0@@Z,10024d0c
+100258b4,23,TerminatedCString,??0c_level@@QAE@PAD0@Z,10024d10
+100258cb,28,TerminatedCString,??0c_paragraaf@@QAE@ABV0@@Z,10024d14
+100258e7,27,TerminatedCString,??0c_paragraaf@@QAE@PAD0@Z,10024d18
+10025902,20,TerminatedCString,??0c_redcat@@QAE@XZ,10024d1c
+10025916,25,TerminatedCString,??0c_speler@@QAE@ABV0@@Z,10024d20
+1002592f,24,TerminatedCString,??0c_speler@@QAE@PAD0@Z,10024d24
+10025947,24,TerminatedCString,??0c_vraag@@QAE@ABV0@@Z,10024d28
+1002595f,23,TerminatedCString,??0c_vraag@@QAE@PAD0@Z,10024d2c
+10025976,21,TerminatedCString,??1CSyncLock@@UAE@XZ,10024d30
+1002598b,23,TerminatedCString,??1CdbBookmark@@QAE@XZ,10024d34
+100259a2,25,TerminatedCString,??1CdbCollection@@UAE@XZ,10024d38
+100259bb,25,TerminatedCString,??1CdbConnection@@UAE@XZ,10024d3c
+100259d4,26,TerminatedCString,??1CdbConnections@@UAE@XZ,10024d40
+100259ee,24,TerminatedCString,??1CdbContainer@@UAE@XZ,10024d44
+10025a06,25,TerminatedCString,??1CdbContainers@@UAE@XZ,10024d48
+10025a1f,23,TerminatedCString,??1CdbDBEngine@@UAE@XZ,10024d4c
+10025a36,23,TerminatedCString,??1CdbDatabase@@UAE@XZ,10024d50
+10025a4d,24,TerminatedCString,??1CdbDatabases@@UAE@XZ,10024d54
+10025a65,23,TerminatedCString,??1CdbDocument@@UAE@XZ,10024d58
+10025a7c,24,TerminatedCString,??1CdbDocuments@@UAE@XZ,10024d5c
+10025a94,32,TerminatedCString,??1CdbDynamicCollection@@UAE@XZ,10024d60
+10025ab4,20,TerminatedCString,??1CdbError@@UAE@XZ,10024d64
+10025ac8,21,TerminatedCString,??1CdbErrors@@UAE@XZ,10024d68
+10025add,20,TerminatedCString,??1CdbField@@UAE@XZ,10024d6c
+10025af1,21,TerminatedCString,??1CdbFields@@UAE@XZ,10024d70
+10025b06,24,TerminatedCString,??1CdbGetRowsEx@@UAE@XZ,10024d74
+10025b1e,20,TerminatedCString,??1CdbGroup@@UAE@XZ,10024d78
+10025b32,21,TerminatedCString,??1CdbGroups@@UAE@XZ,10024d7c
+10025b47,20,TerminatedCString,??1CdbIndex@@UAE@XZ,10024d80
+10025b5b,26,TerminatedCString,??1CdbIndexFields@@UAE@XZ,10024d84
+10025b75,22,TerminatedCString,??1CdbIndexes@@UAE@XZ,10024d88
+10025b8b,27,TerminatedCString,??1CdbLastOLEError@@UAE@XZ,10024d8c
+10025ba6,21,TerminatedCString,??1CdbObject@@UAE@XZ,10024d90
+10025bbb,24,TerminatedCString,??1CdbParameter@@UAE@XZ,10024d94
+10025bd3,25,TerminatedCString,??1CdbParameters@@UAE@XZ,10024d98
+10025bec,25,TerminatedCString,??1CdbProperties@@UAE@XZ,10024d9c
+10025c05,23,TerminatedCString,??1CdbProperty@@UAE@XZ,10024da0
+10025c1c,23,TerminatedCString,??1CdbQueryDef@@UAE@XZ,10024da4
+10025c33,24,TerminatedCString,??1CdbQueryDefs@@UAE@XZ,10024da8
+10025c4b,24,TerminatedCString,??1CdbRecordset@@UAE@XZ,10024dac
+10025c63,25,TerminatedCString,??1CdbRecordsets@@UAE@XZ,10024db0
+10025c7c,23,TerminatedCString,??1CdbRelation@@UAE@XZ,10024db4
+10025c93,24,TerminatedCString,??1CdbRelations@@UAE@XZ,10024db8
+10025cab,31,TerminatedCString,??1CdbStaticCollection@@UAE@XZ,10024dbc
+10025cca,23,TerminatedCString,??1CdbTableDef@@UAE@XZ,10024dc0
+10025ce1,24,TerminatedCString,??1CdbTableDefs@@UAE@XZ,10024dc4
+10025cf9,19,TerminatedCString,??1CdbUser@@UAE@XZ,10024dc8
+10025d0c,20,TerminatedCString,??1CdbUsers@@UAE@XZ,10024dcc
+10025d20,24,TerminatedCString,??1CdbWorkspace@@UAE@XZ,10024dd0
+10025d38,25,TerminatedCString,??1CdbWorkspaces@@UAE@XZ,10024dd4
+10025d51,22,TerminatedCString,??1c_antwoord@@QAE@XZ,10024dd8
+10025d67,23,TerminatedCString,??1c_basetable@@QAE@XZ,10024ddc
+10025d7e,22,TerminatedCString,??1c_database@@QAE@XZ,10024de0
+10025d94,26,TerminatedCString,??1c_datadiskette@@QAE@XZ,10024de4
+10025dae,26,TerminatedCString,??1c_dbase_versie@@QAE@XZ,10024de8
+10025dc8,19,TerminatedCString,??1c_groep@@QAE@XZ,10024dec
+10025ddb,23,TerminatedCString,??1c_hoofdstuk@@QAE@XZ,10024df0
+10025df2,26,TerminatedCString,??1c_htmlbinaries@@QAE@XZ,10024df4
+10025e0c,22,TerminatedCString,??1c_htmldata@@QAE@XZ,10024df8
+10025e22,23,TerminatedCString,??1c_htmlmedia@@QAE@XZ,10024dfc
+10025e39,23,TerminatedCString,??1c_htmltypes@@QAE@XZ,10024e00
+10025e50,19,TerminatedCString,??1c_level@@QAE@XZ,10024e04
+10025e63,23,TerminatedCString,??1c_paragraaf@@QAE@XZ,10024e08
+10025e7a,20,TerminatedCString,??1c_redcat@@QAE@XZ,10024e0c
+10025e8e,20,TerminatedCString,??1c_speler@@QAE@XZ,10024e10
+10025ea2,19,TerminatedCString,??1c_vraag@@QAE@XZ,10024e14
+10025eb5,30,TerminatedCString,??4CSyncLock@@QAEAAV0@ABV0@@Z,10024e18
+10025ed3,28,TerminatedCString,??4CdbBSTR@@QAEAAV0@ABV0@@Z,10024e1c
+10025eef,34,TerminatedCString,??4CdbCollection@@QAEAAV0@AAV0@@Z,10024e20
+10025f11,34,TerminatedCString,??4CdbContainers@@QAEAAV0@AAV0@@Z,10024e24
+10025f33,33,TerminatedCString,??4CdbDatabases@@QAEAAV0@AAV0@@Z,10024e28
+10025f54,33,TerminatedCString,??4CdbDocuments@@QAEAAV0@AAV0@@Z,10024e2c
+10025f75,41,TerminatedCString,??4CdbDynamicCollection@@QAEAAV0@AAV0@@Z,10024e30
+10025f9e,30,TerminatedCString,??4CdbErrors@@QAEAAV0@AAV0@@Z,10024e34
+10025fbc,33,TerminatedCString,??4CdbException@@QAEAAV0@ABV0@@Z,10024e38
+10025fdd,30,TerminatedCString,??4CdbFields@@QAEAAV0@AAV0@@Z,10024e3c
+10025ffb,30,TerminatedCString,??4CdbGroups@@QAEAAV0@AAV0@@Z,10024e40
+10026019,35,TerminatedCString,??4CdbIndexFields@@QAEAAV0@AAV0@@Z,10024e44
+1002603c,31,TerminatedCString,??4CdbIndexes@@QAEAAV0@AAV0@@Z,10024e48
+1002605b,36,TerminatedCString,??4CdbLastOLEError@@QAEAAV0@AAV0@@Z,10024e4c
+1002607f,30,TerminatedCString,??4CdbObject@@QAEAAV0@AAV0@@Z,10024e50
+1002609d,34,TerminatedCString,??4CdbParameters@@QAEAAV0@AAV0@@Z,10024e54
+100260bf,34,TerminatedCString,??4CdbProperties@@QAEAAV0@AAV0@@Z,10024e58
+100260e1,33,TerminatedCString,??4CdbQueryDefs@@QAEAAV0@AAV0@@Z,10024e5c
+10026102,34,TerminatedCString,??4CdbRecordsets@@QAEAAV0@AAV0@@Z,10024e60
+10026124,33,TerminatedCString,??4CdbRelations@@QAEAAV0@AAV0@@Z,10024e64
+10026145,40,TerminatedCString,??4CdbStaticCollection@@QAEAAV0@AAV0@@Z,10024e68
+1002616d,33,TerminatedCString,??4CdbTableDefs@@QAEAAV0@AAV0@@Z,10024e6c
+1002618e,29,TerminatedCString,??4CdbUsers@@QAEAAV0@AAV0@@Z,10024e70
+100261ab,34,TerminatedCString,??4CdbWorkspaces@@QAEAAV0@AAV0@@Z,10024e74
+100261cd,31,TerminatedCString,??4c_antwoord@@QAEAAV0@ABV0@@Z,10024e78
+100261ec,32,TerminatedCString,??4c_basetable@@QAEAAV0@ABV0@@Z,10024e7c
+1002620c,31,TerminatedCString,??4c_database@@QAEAAV0@ABV0@@Z,10024e80
+1002622b,35,TerminatedCString,??4c_datadiskette@@QAEAAV0@ABV0@@Z,10024e84
+1002624e,35,TerminatedCString,??4c_dbase_versie@@QAEAAV0@ABV0@@Z,10024e88
+10026271,28,TerminatedCString,??4c_groep@@QAEAAV0@ABV0@@Z,10024e8c
+1002628d,32,TerminatedCString,??4c_hoofdstuk@@QAEAAV0@ABV0@@Z,10024e90
+100262ad,35,TerminatedCString,??4c_htmlbinaries@@QAEAAV0@ABV0@@Z,10024e94
+100262d0,31,TerminatedCString,??4c_htmldata@@QAEAAV0@ABV0@@Z,10024e98
+100262ef,32,TerminatedCString,??4c_htmlmedia@@QAEAAV0@ABV0@@Z,10024e9c
+1002630f,32,TerminatedCString,??4c_htmltypes@@QAEAAV0@ABV0@@Z,10024ea0
+1002632f,28,TerminatedCString,??4c_level@@QAEAAV0@ABV0@@Z,10024ea4
+1002634b,32,TerminatedCString,??4c_paragraaf@@QAEAAV0@ABV0@@Z,10024ea8
+1002636b,29,TerminatedCString,??4c_redcat@@QAEAAV0@ABV0@@Z,10024eac
+10026388,29,TerminatedCString,??4c_speler@@QAEAAV0@ABV0@@Z,10024eb0
+100263a5,28,TerminatedCString,??4c_vraag@@QAEAAV0@ABV0@@Z,10024eb4
+100263c1,41,TerminatedCString,??ACdbConnection@@QAE?AVCdbQueryDef@@J@Z,10024eb8
+100263ea,43,TerminatedCString,??ACdbConnection@@QAE?AVCdbQueryDef@@PBD@Z,10024ebc
+10026415,40,TerminatedCString,??ACdbContainer@@QAE?AVCdbDocument@@J@Z,10024ec0
+1002643d,42,TerminatedCString,??ACdbContainer@@QAE?AVCdbDocument@@PBD@Z,10024ec4
+10026467,40,TerminatedCString,??ACdbDBEngine@@QAE?AVCdbWorkspace@@J@Z,10024ec8
+1002648f,42,TerminatedCString,??ACdbDBEngine@@QAE?AVCdbWorkspace@@PBD@Z,10024ecc
+100264b9,39,TerminatedCString,??ACdbDatabase@@QAE?AVCdbTableDef@@J@Z,10024ed0
+100264e0,41,TerminatedCString,??ACdbDatabase@@QAE?AVCdbTableDef@@PBD@Z,10024ed4
+10026509,32,TerminatedCString,??ACdbGroup@@QAE?AVCdbUser@@J@Z,10024ed8
+10026529,34,TerminatedCString,??ACdbGroup@@QAE?AVCdbUser@@PBD@Z,10024edc
+1002654b,33,TerminatedCString,??ACdbIndex@@QAE?AVCdbField@@J@Z,10024ee0
+1002656c,35,TerminatedCString,??ACdbIndex@@QAE?AVCdbField@@PBD@Z,10024ee4
+1002658f,36,TerminatedCString,??ACdbQueryDef@@QAE?AVCdbField@@J@Z,10024ee8
+100265b3,38,TerminatedCString,??ACdbQueryDef@@QAE?AVCdbField@@PBD@Z,10024eec
+100265d9,37,TerminatedCString,??ACdbRecordset@@QAE?AVCdbField@@J@Z,10024ef0
+100265fe,39,TerminatedCString,??ACdbRecordset@@QAE?AVCdbField@@PBD@Z,10024ef4
+10026625,36,TerminatedCString,??ACdbRelation@@QAE?AVCdbField@@J@Z,10024ef8
+10026649,38,TerminatedCString,??ACdbRelation@@QAE?AVCdbField@@PBD@Z,10024efc
+1002666f,36,TerminatedCString,??ACdbTableDef@@QAE?AVCdbField@@J@Z,10024f00
+10026693,38,TerminatedCString,??ACdbTableDef@@QAE?AVCdbField@@PBD@Z,10024f04
+100266b9,32,TerminatedCString,??ACdbUser@@QAE?AVCdbGroup@@J@Z,10024f08
+100266d9,34,TerminatedCString,??ACdbUser@@QAE?AVCdbGroup@@PBD@Z,10024f0c
+100266fb,40,TerminatedCString,??ACdbWorkspace@@QAE?AVCdbDatabase@@J@Z,10024f10
+10026723,42,TerminatedCString,??ACdbWorkspace@@QAE?AVCdbDatabase@@PBD@Z,10024f14
+1002674d,36,TerminatedCString,??BCdbOleObject@@QAEPAUIUnknown@@XZ,10024f18
+10026771,19,TerminatedCString,??_7CSyncLock@@6B@,10024f1c
+10026784,23,TerminatedCString,??_7CdbCollection@@6B@,10024f20
+1002679b,24,TerminatedCString,??_7CdbConnections@@6B@,10024f24
+100267b3,23,TerminatedCString,??_7CdbContainers@@6B@,10024f28
+100267ca,22,TerminatedCString,??_7CdbDatabases@@6B@,10024f2c
+100267e0,22,TerminatedCString,??_7CdbDocuments@@6B@,10024f30
+100267f6,30,TerminatedCString,??_7CdbDynamicCollection@@6B@,10024f34
+10026814,19,TerminatedCString,??_7CdbErrors@@6B@,10024f38
+10026827,19,TerminatedCString,??_7CdbFields@@6B@,10024f3c
+1002683a,19,TerminatedCString,??_7CdbGroups@@6B@,10024f40
+1002684d,24,TerminatedCString,??_7CdbIndexFields@@6B@,10024f44
+10026865,20,TerminatedCString,??_7CdbIndexes@@6B@,10024f48
+10026879,23,TerminatedCString,??_7CdbParameters@@6B@,10024f4c
+10026890,23,TerminatedCString,??_7CdbProperties@@6B@,10024f50
+100268a7,22,TerminatedCString,??_7CdbQueryDefs@@6B@,10024f54
+100268bd,23,TerminatedCString,??_7CdbRecordsets@@6B@,10024f58
+100268d4,22,TerminatedCString,??_7CdbRelations@@6B@,10024f5c
+100268ea,29,TerminatedCString,??_7CdbStaticCollection@@6B@,10024f60
+10026907,22,TerminatedCString,??_7CdbTableDefs@@6B@,10024f64
+1002691d,18,TerminatedCString,??_7CdbUsers@@6B@,10024f68
+1002692f,23,TerminatedCString,??_7CdbWorkspaces@@6B@,10024f6c
+10026946,20,TerminatedCString,??_FCdbBSTR@@QAEXXZ,10024f70
+1002695a,24,TerminatedCString,??_FCdbDBEngine@@QAEXXZ,10024f74
+10026972,27,TerminatedCString,?Acquire@CSyncLock@@UAEXXZ,10024f78
+1002698d,29,TerminatedCString,?Exists@CdbOleObject@@QAEHXZ,10024f7c
+100269aa,58,TerminatedCString,?GetField@CdbRecordset@@QAE?AVCOleVariant@@AAVCString@@@Z,10024f80
+100269e4,49,TerminatedCString,?GetFieldV@CdbRecordset@@QAEXAAVCOleVariant@@0@Z,10024f84
+10026a15,27,TerminatedCString,?Release@CSyncLock@@UAEXXZ,10024f88
+10026a30,52,TerminatedCString,?SetDBEngine@CdbWorkspaces@@QAEXPAU_DAODBEngine@@@Z,10024f8c
+10026a64,58,TerminatedCString,?SetField@CdbRecordset@@QAEXAAVCString@@PAUtagVARIANT@@@Z,10024f90
+10026a9e,63,TerminatedCString,?SetFieldV@CdbRecordset@@QAEXAAVCOleVariant@@PAUtagVARIANT@@@Z,10024f94
+10026add,54,TerminatedCString,?SetWorkspace@CdbConnections@@QAEXPAUDAOWorkspace@@@Z,10024f98
+10026b13,35,TerminatedCString,?close_database@c_database@@QAEXXZ,10024f9c
+10026b36,31,TerminatedCString,?close_redcat@c_redcat@@QAEXXZ,10024fa0
+10026b55,26,TerminatedCString,?del@c_basetable@@QAEHH@Z,10024fa4
+10026b6f,42,TerminatedCString,?execute_sql_query@c_basetable@@QAEHPAD@Z,10024fa8
+10026b99,28,TerminatedCString,?exist@c_basetable@@QAEHH@Z,10024fac
+10026bb5,38,TerminatedCString,?exist_filename@c_htmldata@@QAEHPAD@Z,10024fb0
+10026bdb,30,TerminatedCString,?exist_groep@c_groep@@QAEHH@Z,10024fb4
+10026bf9,30,TerminatedCString,?exist_level@c_level@@QAEHH@Z,10024fb8
+10026c17,35,TerminatedCString,?exist_nummer@c_hoofdstuk@@QAEHH@Z,10024fbc
+10026c3a,37,TerminatedCString,?exist_slot_nummer@c_speler@@QAEHH@Z,10024fc0
+10026c5f,50,TerminatedCString,?filename_to_primary_key@c_htmldata@@QAEHPADPAH@Z,10024fc4
+10026c91,61,TerminatedCString,?get_current_record@c_antwoord@@QAEHPAUantwoord_record_t@@@Z,10024fc8
+10026cce,69,TerminatedCString,?get_current_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z,10024fcc
+10026d13,69,TerminatedCString,?get_current_record@c_dbase_versie@@QAEHPAUdbase_versie_record_t@@@Z,10024fd0
+10026d58,55,TerminatedCString,?get_current_record@c_groep@@QAEHPAUgroep_record_t@@@Z,10024fd4
+10026d8f,63,TerminatedCString,?get_current_record@c_hoofdstuk@@QAEHPAUhoofdstuk_record_t@@@Z,10024fd8
+10026dce,69,TerminatedCString,?get_current_record@c_htmlbinaries@@QAEHPAUhtmlbinaries_record_t@@@Z,10024fdc
+10026e13,61,TerminatedCString,?get_current_record@c_htmldata@@QAEHPAUhtmldata_record_t@@@Z,10024fe0
+10026e50,63,TerminatedCString,?get_current_record@c_htmlmedia@@QAEHPAUhtmlmedia_record_t@@@Z,10024fe4
+10026e8f,63,TerminatedCString,?get_current_record@c_htmltypes@@QAEHPAUhtmltypes_record_t@@@Z,10024fe8
+10026ece,55,TerminatedCString,?get_current_record@c_level@@QAEHPAUlevel_record_t@@@Z,10024fec
+10026f05,63,TerminatedCString,?get_current_record@c_paragraaf@@QAEHPAUparagraaf_record_t@@@Z,10024ff0
+10026f44,57,TerminatedCString,?get_current_record@c_speler@@QAEHPAUspeler_record_t@@@Z,10024ff4
+10026f7d,55,TerminatedCString,?get_current_record@c_vraag@@QAEHPAUvraag_record_t@@@Z,10024ff8
+10026fb4,65,TerminatedCString,?get_current_record_sql@c_antwoord@@QAEHPAUantwoord_record_t@@@Z,10024ffc
+10026ff5,73,TerminatedCString,?get_current_record_sql@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z,10025000
+1002703e,73,TerminatedCString,?get_current_record_sql@c_dbase_versie@@QAEHPAUdbase_versie_record_t@@@Z,10025004
+10027087,59,TerminatedCString,?get_current_record_sql@c_groep@@QAEHPAUgroep_record_t@@@Z,10025008
+100270c2,67,TerminatedCString,?get_current_record_sql@c_hoofdstuk@@QAEHPAUhoofdstuk_record_t@@@Z,1002500c
+10027105,73,TerminatedCString,?get_current_record_sql@c_htmlbinaries@@QAEHPAUhtmlbinaries_record_t@@@Z,10025010
+1002714e,65,TerminatedCString,?get_current_record_sql@c_htmldata@@QAEHPAUhtmldata_record_t@@@Z,10025014
+1002718f,67,TerminatedCString,?get_current_record_sql@c_htmlmedia@@QAEHPAUhtmlmedia_record_t@@@Z,10025018
+100271d2,67,TerminatedCString,?get_current_record_sql@c_htmltypes@@QAEHPAUhtmltypes_record_t@@@Z,1002501c
+10027215,59,TerminatedCString,?get_current_record_sql@c_level@@QAEHPAUlevel_record_t@@@Z,10025020
+10027250,67,TerminatedCString,?get_current_record_sql@c_paragraaf@@QAEHPAUparagraaf_record_t@@@Z,10025024
+10027293,61,TerminatedCString,?get_current_record_sql@c_speler@@QAEHPAUspeler_record_t@@@Z,10025028
+100272d0,59,TerminatedCString,?get_current_record_sql@c_vraag@@QAEHPAUvraag_record_t@@@Z,1002502c
+1002730b,40,TerminatedCString,?get_field_size@c_basetable@@IAEHJPAJ@Z,10025030
+10027333,50,TerminatedCString,?get_memo_resbinary@c_htmlbinaries@@QAEHPADJPAJ@Z,10025034
+10027365,51,TerminatedCString,?get_memo_resbinary_size@c_htmlbinaries@@QAEHPAJ@Z,10025038
+10027398,43,TerminatedCString,?get_memo_tekst@c_paragraaf@@QAEHPADJPAJ@Z,1002503c
+100273c3,44,TerminatedCString,?get_memo_tekst_size@c_paragraaf@@QAEHPAJ@Z,10025040
+100273ef,38,TerminatedCString,?get_record_count@c_basetable@@QAEHXZ,10025044
+10027415,42,TerminatedCString,?groep_to_primary_key@c_groep@@QAEHHPAH@Z,10025048
+1002743f,42,TerminatedCString,?level_to_primary_key@c_level@@QAEHHPAH@Z,1002504c
+10027469,55,TerminatedCString,?load_record@c_antwoord@@QAEHHPAUantwoord_record_t@@@Z,10025050
+100274a0,63,TerminatedCString,?load_record@c_datadiskette@@QAEHHPAUdatadiskette_record_t@@@Z,10025054
+100274df,63,TerminatedCString,?load_record@c_dbase_versie@@QAEHHPAUdbase_versie_record_t@@@Z,10025058
+1002751e,49,TerminatedCString,?load_record@c_groep@@QAEHHPAUgroep_record_t@@@Z,1002505c
+1002754f,57,TerminatedCString,?load_record@c_hoofdstuk@@QAEHHPAUhoofdstuk_record_t@@@Z,10025060
+10027588,63,TerminatedCString,?load_record@c_htmlbinaries@@QAEHHPAUhtmlbinaries_record_t@@@Z,10025064
+100275c7,55,TerminatedCString,?load_record@c_htmldata@@QAEHHPAUhtmldata_record_t@@@Z,10025068
+100275fe,57,TerminatedCString,?load_record@c_htmlmedia@@QAEHHPAUhtmlmedia_record_t@@@Z,1002506c
+10027637,57,TerminatedCString,?load_record@c_htmltypes@@QAEHHPAUhtmltypes_record_t@@@Z,10025070
+10027670,49,TerminatedCString,?load_record@c_level@@QAEHHPAUlevel_record_t@@@Z,10025074
+100276a1,57,TerminatedCString,?load_record@c_paragraaf@@QAEHHPAUparagraaf_record_t@@@Z,10025078
+100276da,51,TerminatedCString,?load_record@c_speler@@QAEHHPAUspeler_record_t@@@Z,1002507c
+1002770d,49,TerminatedCString,?load_record@c_vraag@@QAEHHPAUvraag_record_t@@@Z,10025080
+1002773e,32,TerminatedCString,?move_first@c_basetable@@QAEHXZ,10025084
+1002775e,36,TerminatedCString,?move_first_groep@c_speler@@QAEHH@Z,10025088
+10027782,42,TerminatedCString,?move_first_groep_id@c_paragraaf@@QAEHH@Z,1002508c
+100277ac,38,TerminatedCString,?move_first_groep_id@c_vraag@@QAEHH@Z,10025090
+100277d2,46,TerminatedCString,?move_first_hoofdstuk_id@c_paragraaf@@QAEHH@Z,10025094
+10027800,33,TerminatedCString,?move_first_id@c_speler@@QAEHH@Z,10025098
+10027821,44,TerminatedCString,?move_first_juiste_antw_id@c_vraag@@QAEHH@Z,1002509c
+1002784d,36,TerminatedCString,?move_first_level@c_speler@@QAEHH@Z,100250a0
+10027871,40,TerminatedCString,?move_first_nummer@c_paragraaf@@QAEHH@Z,100250a4
+10027899,49,TerminatedCString,?move_first_paragraaf_id@c_datadiskette@@QAEHH@Z,100250a8
+100278ca,42,TerminatedCString,?move_first_paragraaf_id@c_vraag@@QAEHH@Z,100250ac
+100278f4,46,TerminatedCString,?move_first_speler_id@c_datadiskette@@QAEHH@Z,100250b0
+10027922,36,TerminatedCString,?move_first_sql@c_basetable@@QAEHXZ,100250b4
+10027946,41,TerminatedCString,?move_first_vraag_id@c_antwoord@@QAEHH@Z,100250b8
+1002796f,31,TerminatedCString,?move_last@c_basetable@@QAEHXZ,100250bc
+1002798e,35,TerminatedCString,?move_last_sql@c_basetable@@QAEHXZ,100250c0
+100279b1,31,TerminatedCString,?move_next@c_basetable@@QAEHXZ,100250c4
+100279d0,35,TerminatedCString,?move_next_groep@c_speler@@QAEHH@Z,100250c8
+100279f3,41,TerminatedCString,?move_next_groep_id@c_paragraaf@@QAEHH@Z,100250cc
+10027a1c,37,TerminatedCString,?move_next_groep_id@c_vraag@@QAEHH@Z,100250d0
+10027a41,45,TerminatedCString,?move_next_hoofdstuk_id@c_paragraaf@@QAEHH@Z,100250d4
+10027a6e,32,TerminatedCString,?move_next_id@c_speler@@QAEHH@Z,100250d8
+10027a8e,43,TerminatedCString,?move_next_juiste_antw_id@c_vraag@@QAEHH@Z,100250dc
+10027ab9,35,TerminatedCString,?move_next_level@c_speler@@QAEHH@Z,100250e0
+10027adc,39,TerminatedCString,?move_next_nummer@c_paragraaf@@QAEHH@Z,100250e4
+10027b03,48,TerminatedCString,?move_next_paragraaf_id@c_datadiskette@@QAEHH@Z,100250e8
+10027b33,41,TerminatedCString,?move_next_paragraaf_id@c_vraag@@QAEHH@Z,100250ec
+10027b5c,45,TerminatedCString,?move_next_speler_id@c_datadiskette@@QAEHH@Z,100250f0
+10027b89,35,TerminatedCString,?move_next_sql@c_basetable@@QAEHXZ,100250f4
+10027bac,40,TerminatedCString,?move_next_vraag_id@c_antwoord@@QAEHH@Z,100250f8
+10027bd4,35,TerminatedCString,?move_previous@c_basetable@@QAEHXZ,100250fc
+10027bf7,39,TerminatedCString,?move_previous_groep@c_speler@@QAEHH@Z,10025100
+10027c1e,45,TerminatedCString,?move_previous_groep_id@c_paragraaf@@QAEHH@Z,10025104
+10027c4b,41,TerminatedCString,?move_previous_groep_id@c_vraag@@QAEHH@Z,10025108
+10027c74,49,TerminatedCString,?move_previous_hoofdstuk_id@c_paragraaf@@QAEHH@Z,1002510c
+10027ca5,36,TerminatedCString,?move_previous_id@c_speler@@QAEHH@Z,10025110
+10027cc9,47,TerminatedCString,?move_previous_juiste_antw_id@c_vraag@@QAEHH@Z,10025114
+10027cf8,39,TerminatedCString,?move_previous_level@c_speler@@QAEHH@Z,10025118
+10027d1f,43,TerminatedCString,?move_previous_nummer@c_paragraaf@@QAEHH@Z,1002511c
+10027d4a,52,TerminatedCString,?move_previous_paragraaf_id@c_datadiskette@@QAEHH@Z,10025120
+10027d7e,45,TerminatedCString,?move_previous_paragraaf_id@c_vraag@@QAEHH@Z,10025124
+10027dab,49,TerminatedCString,?move_previous_speler_id@c_datadiskette@@QAEHH@Z,10025128
+10027ddc,39,TerminatedCString,?move_previous_sql@c_basetable@@QAEHXZ,1002512c
+10027e03,44,TerminatedCString,?move_previous_vraag_id@c_antwoord@@QAEHH@Z,10025130
+10027e2f,47,TerminatedCString,?nummer_to_primary_key@c_hoofdstuk@@QAEHHPAH@Z,10025134
+10027e5e,37,TerminatedCString,?open_database@c_database@@QAEXPAD@Z,10025138
+10027e83,33,TerminatedCString,?open_redcat@c_redcat@@QAEHPAD@Z,1002513c
+10027ea4,47,TerminatedCString,?open_table@c_basetable@@QAEHPAVc_database@@@Z,10025140
+10027ed3,48,TerminatedCString,?primary_key_to_filename@c_htmldata@@QAEHHPAD@Z,10025144
+10027f03,42,TerminatedCString,?primary_key_to_groep@c_groep@@QAEHHPAH@Z,10025148
+10027f2d,42,TerminatedCString,?primary_key_to_level@c_level@@QAEHHPAH@Z,1002514c
+10027f57,47,TerminatedCString,?primary_key_to_nummer@c_hoofdstuk@@QAEHHPAH@Z,10025150
+10027f86,49,TerminatedCString,?primary_key_to_slot_nummer@c_speler@@QAEHHPAH@Z,10025154
+10027fb7,55,TerminatedCString,?save_record@c_antwoord@@QAEHPAUantwoord_record_t@@H@Z,10025158
+10027fee,63,TerminatedCString,?save_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@H@Z,1002515c
+1002802d,63,TerminatedCString,?save_record@c_dbase_versie@@QAEHPAUdbase_versie_record_t@@H@Z,10025160
+1002806c,49,TerminatedCString,?save_record@c_groep@@QAEHPAUgroep_record_t@@H@Z,10025164
+1002809d,57,TerminatedCString,?save_record@c_hoofdstuk@@QAEHPAUhoofdstuk_record_t@@H@Z,10025168
+100280d6,63,TerminatedCString,?save_record@c_htmlbinaries@@QAEHPAUhtmlbinaries_record_t@@H@Z,1002516c
+10028115,67,TerminatedCString,?save_record@c_htmlbinaries@@QAEHPAUhtmlbinaries_record_t@@HPBDJ@Z,10025170
+10028158,55,TerminatedCString,?save_record@c_htmldata@@QAEHPAUhtmldata_record_t@@H@Z,10025174
+1002818f,57,TerminatedCString,?save_record@c_htmlmedia@@QAEHPAUhtmlmedia_record_t@@H@Z,10025178
+100281c8,57,TerminatedCString,?save_record@c_htmltypes@@QAEHPAUhtmltypes_record_t@@H@Z,1002517c
+10028201,49,TerminatedCString,?save_record@c_level@@QAEHPAUlevel_record_t@@H@Z,10025180
+10028232,57,TerminatedCString,?save_record@c_paragraaf@@QAEHPAUparagraaf_record_t@@H@Z,10025184
+1002826b,51,TerminatedCString,?save_record@c_speler@@QAEHPAUspeler_record_t@@H@Z,10025188
+1002829e,49,TerminatedCString,?save_record@c_vraag@@QAEHPAUvraag_record_t@@H@Z,1002518c
+100282cf,35,TerminatedCString,?set_daodb_debugmsg_state@@YAXHH@Z,10025190
+100282f2,49,TerminatedCString,?slot_nummer_to_primary_key@c_speler@@QAEHHPAH@Z,10025194
+100290a8,20,char[20],.?AVCdbException@@,
+100290bc,32,string,"%s[%d]:Error setting index[%s]
+",1000110e;100016f1;10002bbe;100031d1;10003491;1000378e;10003dde;100043d9;100044e9;100045fa;1000473e;10004cf9;10004e09;10004f1a;100050de;10005a8e;100063a3;10006536;10006670;100067de;10006e0e;1000740e;100079b9;10007ac9;10007bda;10007d1e;10008451;10008711;100089d1;1000961e;1000a1c9;1000a2d9;1000a3ea;1000a4f1;1000a7b1;1000aa71;1000ad8e;1000b461;1000b721;1000b9e1;1000c010
+100290dc,29,string,"%s[%d] error getting record
+",10001000;10002ab0;10003680;10003cd0;10004630;10004fa0;10005950;100066a0;10006cd0;10007300;10007c10;10009510;1000ac80
+100290fc,55,string,"%s[%d] No match found searching antwoord-table key %d
+",10001000;10001140
+10029134,60,string,"%s[%d] : antwoord-table not opened while using load_record
+",10001000
+10029170,40,string,D:\work\RC_tijd\Dbase\prog\antwoord.cpp,10001000;1000110e;10001140;100011c2;10001320;10001347;1000136e;100013a0;1000149a;100014d0;100015d1;10001620;100016f1;10001720;100017d5;10001800;100018b5
+10029198,44,string,"%s[%d]:Error setting and seeking index[%s]
+",1000136e;10002e1d;100039ed;1000403d;1000499b;100052ea;1000553d;10005e42;10006a3a;1000706a;1000766b;10007ff0;10009a76;1000b042
+100291c4,43,string,"%s[%d]:Error reading auto-inc fields [%s]
+",10001347;10002df6;100039c6;10004016;10004974;100052c3;10005516;10005e1b;10006a13;10007043;10007644;10007fc9;10009a4f;1000b01b
+100291f0,46,string,"%s[%d]:Error setting fields and updating[%s]
+",10001320;10002dcf;1000399f;10003fef;1000494d;1000529c;100054ef;10005df4;100069ec;1000701c;1000761d;10007fa2;10009a28;1000aff4
+10029220,54,string,"%s[%d] : Trying to save a record with a NULL string!
+",10001140;10004770;10005ac0;10006810;10006e40;10007440;10007d50;10009650;1000adc0
+10029258,37,string,"%s[%d]:Error adding new record [%s]
+",100011c2;10002c72;10003842;10003e92;100047f2;100051ac;100053c2;10005b48;100068ac;10006edc;100074c2;10007dd2;100096d2;1000ae42
+10029280,46,string,"%s[%d] : Illegal record pointer as parameter
+",10001140;10002bf0;100037c0;10003e10;10004770;10005110;10005320;10005ac0;10006810;10006e40;10007440;10007d50;10009650;1000adc0
+100292b0,53,string,"%s[%d] : antwoord-table not opened while using SAVE
+",10001140
+100292e8,33,string,"%s[%d]:Error getting fields[%s]
+",1000149a;10002f69;10003b39;10004189;10004ac4;1000563a;10006047;10006b57;10007187;10007784;1000818c;10009d9c;1000b1c0
+1002930c,67,string,"%s[%d] : antwoord-table not opened while using get_current_record
+",100013a0
+10029350,37,string,"%s[%d]:Error getting sql fields[%s]
+",100015d1;100030b0;10003c80;100042d0;10004beb;10005734;10006264;10006c6f;1000729f;100078ab;10008333;1000a0e9;1000b347
+10029378,66,string,"%s[%d] : No sql statement executed while calling load_sql_record
+",100014d0;10002f90;10003b60;100041b0;10004af0;10005670;10006070;10006b80;100071b0;100077b0;100081c0;10009dd0;1000b1f0
+100293bc,9,string,vraag_id,10001620
+100293c8,62,string,"%s[%d] : antwoord-table not opened while move_first_vraag_id
+",10001620
+10029408,30,string,"%s[%d]:Error moving next[%s]
+",100017d5;100032b5;10003575;10008535;100087f5;10008ab5;1000a5d5;1000a894;1000ab55;1000b545;1000b805;1000bac5;1000c450
+10029428,67,string,"%s[%d] : antwoord-table not opened while using move_next_vraag_id
+",10001720
+1002946c,34,string,"%s[%d]:Error moving previous[%s]
+",100018b5;10003395;10003655;10008615;100088d5;10008b95;1000a6b5;1000a974;1000ac35;1000b625;1000b8e5;1000bba5;1000c530
+10029490,71,string,"%s[%d] : antwoord-table not opened while using move_previous_vraag_id
+",10001800
+100294d8,59,string,"%s[%d] No match found searching datadiskette-table key %d
+",10002ab0;10002bf0
+10029514,64,string,"%s[%d] : datadiskette-table not opened while using load_record
+",10002ab0
+10029554,44,string,D:\work\RC_tijd\Dbase\prog\datadiskette.cpp,10002ab0;10002bbe;10002bf0;10002c72;10002dcf;10002df6;10002e1d;10002e50;10002f69;10002f90;100030b0;10003100;100031d1;10003200;100032b5;100032e0;10003395;100033c0;10003491;100034c0;10003575;100035a0;10003655
+10029580,57,string,"%s[%d] : datadiskette-table not opened while using SAVE
+",10002bf0
+100295bc,71,string,"%s[%d] : datadiskette-table not opened while using get_current_record
+",10002e50
+10029604,13,string,Paragraaf_Id,10003100;1000b910
+10029614,70,string,"%s[%d] : datadiskette-table not opened while move_first_paragraaf_id
+",10003100
+1002965c,75,string,"%s[%d] : datadiskette-table not opened while using move_next_paragraaf_id
+",10003200
+100296a8,79,string,"%s[%d] : datadiskette-table not opened while using move_previous_paragraaf_id
+",100032e0
+100296f8,10,string,Speler_Id,100033c0
+10029704,67,string,"%s[%d] : datadiskette-table not opened while move_first_speler_id
+",100033c0
+10029748,72,string,"%s[%d] : datadiskette-table not opened while using move_next_speler_id
+",100034c0
+10029790,76,string,"%s[%d] : datadiskette-table not opened while using move_previous_speler_id
+",100035a0
+100297dc,59,string,"%s[%d] No match found searching dbase_versie-table key %d
+",10003680;100037c0
+10029818,64,string,"%s[%d] : dbase_versie-table not opened while using load_record
+",10003680
+10029858,44,string,D:\work\RC_tijd\Dbase\prog\dbase_versie.cpp,10003680;1000378e;100037c0;10003842;1000399f;100039c6;100039ed;10003a20;10003b39;10003b60;10003c80
+10029884,57,string,"%s[%d] : dbase_versie-table not opened while using SAVE
+",100037c0
+100298c0,71,string,"%s[%d] : dbase_versie-table not opened while using get_current_record
+",10003a20
+10029908,52,string,"%s[%d] No match found searching groep-table key %d
+",10003cd0;10003e10
+1002993c,57,string,"%s[%d] : groep-table not opened while using load_record
+",10003cd0
+10029978,37,string,D:\work\RC_tijd\Dbase\prog\groep.cpp,10003cd0;10003dde;10003e10;10003e92;10003fef;10004016;1000403d;10004070;10004189;100041b0;100042d0;10004320;100043d9;10004400;100044e9;10004510;100045fa
+100299a0,50,string,"%s[%d] : groep-table not opened while using SAVE
+",10003e10
+100299d4,64,string,"%s[%d] : groep-table not opened while using get_current_record
+",10004070
+10029a14,6,string,groep,10004320;10004400
+10029a1c,57,string,"%s[%d] : groep-table not opened while using exits_groep
+",10004320
+10029a58,66,string,"%s[%d] : groep-table not opened while using groep_to_primary_key
+",10004400
+10029a9c,13,string,Primairy Key,10004510;10008e80;1002a910;1002a934
+10029aac,66,string,"%s[%d] : groep-table not opened while using primary_key_to_groep
+",10004510
+10029af0,56,string,"%s[%d] No match found searching hoofdstuk-table key %d
+",10004630;10004770
+10029b28,61,string,"%s[%d] : hoofdstuk-table not opened while using load_record
+",10004630
+10029b68,41,string,D:\work\RC_tijd\Dbase\prog\hoofdstuk.cpp,10004630;1000473e;10004770;100047f2;1000494d;10004974;1000499b;100049d0;10004ac4;10004af0;10004beb;10004c40;10004cf9;10004d20;10004e09;10004e30;10004f1a
+10029b94,54,string,"%s[%d] : hoofdstuk-table not opened while using SAVE
+",10004770
+10029bcc,68,string,"%s[%d] : hoofdstuk-table not opened while using get_current_record
+",100049d0
+10029c10,7,string,Nummer,10004c40;10004d20;10008900
+10029c18,62,string,"%s[%d] : hoofdstuk-table not opened while using exits_nummer
+",10004c40
+10029c58,71,string,"%s[%d] : hoofdstuk-table not opened while using nummer_to_primary_key
+",10004d20
+10029ca0,11,string,PrimaryKey,10004e30;10006560;10007af0;10008e80;1000a300;1002a904;1002a908;1002a90c;1002a914;1002a918;1002a91c;1002a920;1002a924;1002a928;1002a92c;1002a930
+10029cac,71,string,"%s[%d] : hoofdstuk-table not opened while using primary_key_to_nummer
+",10004e30
+10029cf4,59,string,"%s[%d] No match found searching htmlbinaries-table key %d
+",10004fa0;10005110;10005320
+10029d30,64,string,"%s[%d] : htmlbinaries-table not opened while using load_record
+",10004fa0
+10029d70,44,string,D:\work\RC_tijd\Dbase\prog\htmlbinaries.cpp,10004fa0;100050de;10005110;100051ac;1000529c;100052c3;100052ea;10005320;100053c2;100054ef;10005516;1000553d;10005570;1000563a;10005670;10005734;100057f0;10005929
+10029d9c,57,string,"%s[%d] : htmlbinaries-table not opened while using SAVE
+",10005110;10005320
+10029dd8,71,string,"%s[%d] : htmlbinaries-table not opened while using get_current_record
+",10005570
+10029e20,48,string,"%s[%d]:Error getting string from memofield[%s]
+",10005929;10008cce
+10029e50,30,string,"%s[%d]:Buffer size too short
+",100057f0
+10029e70,48,string,"%s[%d]:Error getting memo field (unknown size)
+",100057f0;10008bd0
+10029ea0,55,string,"%s[%d] : table not opened while retrieving memo field
+",100057f0;10008bd0
+10029ed8,55,string,"%s[%d] No match found searching htmldata-table key %d
+",10005950;10005ac0
+10029f10,60,string,"%s[%d] : htmldata-table not opened while using load_record
+",10005950
+10029f4c,40,string,D:\work\RC_tijd\Dbase\prog\htmldata.cpp,10005950;10005a8e;10005ac0;10005b48;10005df4;10005e1b;10005e42;10005e70;10006047;10006070;10006264;10006290;100063a3;100063d0;10006536;10006560;10006670
+10029f74,53,string,"%s[%d] : htmldata-table not opened while using SAVE
+",10005ac0
+10029fac,67,string,"%s[%d] : htmldata-table not opened while using get_current_record
+",10005e70
+10029ff0,9,string,FileName,10006290;100063d0
+10029ffc,63,string,"%s[%d] : htmldata-table not opened while using exits_filename
+",10006290
+1002a03c,25,string,"%s[%d] : (%s) No match?
+",100063d0
+1002a058,33,string,"%s[%d] : (%s) string to variant
+",100063d0
+1002a07c,72,string,"%s[%d] : htmldata-table not opened while using filename_to_primary_key
+",100063d0
+1002a0c4,72,string,"%s[%d] : htmldata-table not opened while using primary_key_to_filename
+",10006560
+1002a10c,56,string,"%s[%d] No match found searching htmlmedia-table key %d
+",100066a0;10006810
+1002a144,61,string,"%s[%d] : htmlmedia-table not opened while using load_record
+",100066a0
+1002a184,41,string,D:\work\RC_tijd\Dbase\prog\htmlmedia.cpp,100066a0;100067de;10006810;100068ac;100069ec;10006a13;10006a3a;10006a60;10006b57;10006b80;10006c6f
+1002a1b0,54,string,"%s[%d] : htmlmedia-table not opened while using SAVE
+",10006810
+1002a1e8,68,string,"%s[%d] : htmlmedia-table not opened while using get_current_record
+",10006a60
+1002a22c,56,string,"%s[%d] No match found searching htmltypes-table key %d
+",10006cd0;10006e40
+1002a264,61,string,"%s[%d] : htmltypes-table not opened while using load_record
+",10006cd0
+1002a2a4,41,string,D:\work\RC_tijd\Dbase\prog\htmltypes.cpp,10006cd0;10006e0e;10006e40;10006edc;1000701c;10007043;1000706a;10007090;10007187;100071b0;1000729f
+1002a2d0,54,string,"%s[%d] : htmltypes-table not opened while using SAVE
+",10006e40
+1002a308,68,string,"%s[%d] : htmltypes-table not opened while using get_current_record
+",10007090
+1002a34c,52,string,"%s[%d] No match found searching level-table key %d
+",10007300;10007440
+1002a380,57,string,"%s[%d] : level-table not opened while using load_record
+",10007300
+1002a3bc,37,string,D:\work\RC_tijd\Dbase\prog\level.cpp,10007300;1000740e;10007440;100074c2;1000761d;10007644;1000766b;10007690;10007784;100077b0;100078ab;10007900;100079b9;100079e0;10007ac9;10007af0;10007bda
+1002a3e4,50,string,"%s[%d] : level-table not opened while using SAVE
+",10007440
+1002a418,64,string,"%s[%d] : level-table not opened while using get_current_record
+",10007690
+1002a458,6,string,Level,10007900;100079e0;10008e80;1002a8f4
+1002a460,57,string,"%s[%d] : level-table not opened while using exits_level
+",10007900
+1002a49c,66,string,"%s[%d] : level-table not opened while using level_to_primary_key
+",100079e0
+1002a4e0,66,string,"%s[%d] : level-table not opened while using primary_key_to_level
+",10007af0
+1002a524,56,string,"%s[%d] No match found searching paragraaf-table key %d
+",10007c10;10007d50
+1002a55c,61,string,"%s[%d] : paragraaf-table not opened while using load_record
+",10007c10
+1002a59c,41,string,D:\work\RC_tijd\Dbase\prog\paragraaf.cpp,10007c10;10007d1e;10007d50;10007dd2;10007fa2;10007fc9;10007ff0;10008020;1000818c;100081c0;10008333;10008380;10008451;10008480;10008535;10008560;10008615;10008640;10008711;10008740;100087f5;10008820;100088d5;10008900;100089d1;10008a00;10008ab5;10008ae0;10008b95;10008bd0;10008cce
+1002a5c8,54,string,"%s[%d] : paragraaf-table not opened while using SAVE
+",10007d50
+1002a600,68,string,"%s[%d] : paragraaf-table not opened while using get_current_record
+",10008020
+1002a644,9,string,Groep_Id,10008380
+1002a650,63,string,"%s[%d] : paragraaf-table not opened while move_first_groep_id
+",10008380
+1002a690,68,string,"%s[%d] : paragraaf-table not opened while using move_next_groep_id
+",10008480
+1002a6d4,72,string,"%s[%d] : paragraaf-table not opened while using move_previous_groep_id
+",10008560
+1002a71c,13,string,Hoofdstuk_Id,10008640
+1002a72c,67,string,"%s[%d] : paragraaf-table not opened while move_first_hoofdstuk_id
+",10008640
+1002a770,72,string,"%s[%d] : paragraaf-table not opened while using move_next_hoofdstuk_id
+",10008740
+1002a7b8,76,string,"%s[%d] : paragraaf-table not opened while using move_previous_hoofdstuk_id
+",10008820
+1002a804,61,string,"%s[%d] : paragraaf-table not opened while move_first_nummer
+",10008900
+1002a844,66,string,"%s[%d] : paragraaf-table not opened while using move_next_nummer
+",10008a00
+1002a888,70,string,"%s[%d] : paragraaf-table not opened while using move_previous_nummer
+",10008ae0
+1002a938,6,string,Vraag,10008e80;1002a900
+1002a940,7,string,Speler,10008e80;1002a8fc
+1002a948,10,string,Paragraaf,10008e80;1002a8f8
+1002a954,10,string,HtmlTypes,10008e80;1002a8f0
+1002a960,10,string,HtmlMedia,10008e80;1002a8ec
+1002a96c,9,string,HtmlData,10008e80;1002a8e8
+1002a978,13,string,HtmlBinaries,10008e80;1002a8e4
+1002a988,10,string,Hoofdstuk,10008e80;1002a8e0
+1002a994,6,string,Groep,10008e80;1002a8dc
+1002a99c,13,string,Dbase_Versie,10008e80;1002a8d8
+1002a9ac,13,string,DataDiskette,10008e80;1002a8d4
+1002a9bc,9,string,Antwoord,10008e80;1002a8d0
+1002a9c8,27,string,"%s[%d]:new vraag failed!!
+",10008e80
+1002a9e4,28,string,"%s[%d]:new speler failed!!
+",10008e80
+1002aa00,31,string,"%s[%d]:new paragraaf failed!!
+",10008e80
+1002aa20,27,string,"%s[%d]:new level failed!!
+",10008e80
+1002aa3c,31,string,"%s[%d]:new htmltypes failed!!
+",10008e80
+1002aa5c,31,string,"%s[%d]:new htmlmedia failed!!
+",10008e80
+1002aa7c,30,string,"%s[%d]:new htmldata failed!!
+",10008e80
+1002aa9c,34,string,"%s[%d]:new htmlbinaries failed!!
+",10008e80
+1002aac0,31,string,"%s[%d]:new hoofdstuk failed!!
+",10008e80
+1002aae0,27,string,"%s[%d]:new groep failed!!
+",10008e80
+1002aafc,34,string,"%s[%d]:new dbase_versie failed!!
+",10008e80
+1002ab20,34,string,"%s[%d]:new datadiskette failed!!
+",10008e80
+1002ab44,30,string,"%s[%d]:new antwoord failed!!
+",10008e80
+1002ab64,30,string,"%s[%d]:new database failed!!
+",10008e80
+1002ab84,38,string,D:\work\RC_tijd\Dbase\prog\redcat.cpp,10008e80
+1002abac,53,string,"%s[%d] No match found searching speler-table key %d
+",10009510;10009650
+1002abe4,58,string,"%s[%d] : speler-table not opened while using load_record
+",10009510
+1002ac20,38,string,D:\work\RC_tijd\Dbase\prog\speler.cpp,10009510;1000961e;10009650;100096d2;10009a28;10009a4f;10009a76;10009aa0;10009d9c;10009dd0;1000a0e9;1000a110;1000a1c9;1000a1f0;1000a2d9;1000a300;1000a3ea;1000a420;1000a4f1;1000a520;1000a5d5;1000a600;1000a6b5;1000a6e0;1000a7b1;1000a7e0;1000a894;1000a8c0;1000a974;1000a9a0;1000aa71;1000aaa0;1000ab55;1000ab80;1000ac35
+1002ac48,51,string,"%s[%d] : speler-table not opened while using SAVE
+",10009650
+1002ac7c,65,string,"%s[%d] : speler-table not opened while using get_current_record
+",10009aa0
+1002acc0,12,string,Slot_Nummer,1000a110;1000a1f0
+1002accc,64,string,"%s[%d] : speler-table not opened while using exits_slot_nummer
+",1000a110
+1002ad0c,73,string,"%s[%d] : speler-table not opened while using slot_nummer_to_primary_key
+",1000a1f0
+1002ad58,73,string,"%s[%d] : speler-table not opened while using primary_key_to_slot_nummer
+",1000a300
+1002ada4,9,string,Groep_id,1000a420
+1002adb0,57,string,"%s[%d] : speler-table not opened while move_first_groep
+",1000a420
+1002adec,62,string,"%s[%d] : speler-table not opened while using move_next_groep
+",1000a520
+1002ae2c,66,string,"%s[%d] : speler-table not opened while using move_previous_groep
+",1000a600
+1002ae74,54,string,"%s[%d] : speler-table not opened while move_first_id
+",1000a6e0
+1002aeac,59,string,"%s[%d] : speler-table not opened while using move_next_id
+",1000a7e0
+1002aee8,63,string,"%s[%d] : speler-table not opened while using move_previous_id
+",1000a8c0
+1002af28,9,string,Level_id,1000a9a0
+1002af34,57,string,"%s[%d] : speler-table not opened while move_first_level
+",1000a9a0
+1002af70,62,string,"%s[%d] : speler-table not opened while using move_next_level
+",1000aaa0
+1002afb0,66,string,"%s[%d] : speler-table not opened while using move_previous_level
+",1000ab80
+1002aff4,52,string,"%s[%d] No match found searching vraag-table key %d
+",1000ac80;1000adc0
+1002b028,57,string,"%s[%d] : vraag-table not opened while using load_record
+",1000ac80
+1002b064,37,string,D:\work\RC_tijd\Dbase\prog\vraag.cpp,1000ac80;1000ad8e;1000adc0;1000ae42;1000aff4;1000b01b;1000b042;1000b070;1000b1c0;1000b1f0;1000b347;1000b390;1000b461;1000b490;1000b545;1000b570;1000b625;1000b650;1000b721;1000b750;1000b805;1000b830;1000b8e5;1000b910;1000b9e1;1000ba10;1000bac5;1000baf0;1000bba5
+1002b08c,50,string,"%s[%d] : vraag-table not opened while using SAVE
+",1000adc0
+1002b0c0,64,string,"%s[%d] : vraag-table not opened while using get_current_record
+",1000b070
+1002b100,9,string,groep_id,1000b390
+1002b10c,59,string,"%s[%d] : vraag-table not opened while move_first_groep_id
+",1000b390
+1002b148,64,string,"%s[%d] : vraag-table not opened while using move_next_groep_id
+",1000b490
+1002b188,68,string,"%s[%d] : vraag-table not opened while using move_previous_groep_id
+",1000b570
+1002b1cc,15,string,juiste_antw_id,1000b650
+1002b1dc,65,string,"%s[%d] : vraag-table not opened while move_first_juiste_antw_id
+",1000b650
+1002b220,70,string,"%s[%d] : vraag-table not opened while using move_next_juiste_antw_id
+",1000b750
+1002b268,74,string,"%s[%d] : vraag-table not opened while using move_previous_juiste_antw_id
+",1000b830
+1002b2b4,63,string,"%s[%d] : vraag-table not opened while move_first_paragraaf_id
+",1000b910
+1002b2f4,68,string,"%s[%d] : vraag-table not opened while using move_next_paragraaf_id
+",1000ba10
+1002b338,72,string,"%s[%d] : vraag-table not opened while using move_previous_paragraaf_id
+",1000baf0
+1002b384,24,string,SELECT * FROM [%s] %s,1000c560;1002b380
+1002b39c,36,string,"%s[%d] : Destruction of table [%s]
+",1000bcd0
+1002b3c0,43,string,D:\work\RC_tijd\Dbase\dBbasicProg\base.cpp,1000bcd0;1000bd80;1000beff;1000bf30;1000c010;1000c040;1000c141;1000c170;1000c220;1000c2d0;1000c300;1000c3a0;1000c450;1000c480;1000c530;1000c560;1000c73d;1000c770;1000c814;1000c840;1000c8e0;1000c990;1000c9c0;1000ca70;1000caa0;1000cb7b
+1002b3ec,29,string,"%s[%d] : %s table name [%s]
+",1000beff
+1002b40c,39,string,"%s[%d] : table sucesfully opened [%s]
+",1000bd80
+1002b434,50,string,"%s[%d] : Database not opened while opening table
+",1000bd80;1000c560
+1002b468,54,string,"%s[%d] : Database does not exist while opening table
+",1000bd80;1000c560
+1002b4a0,36,string,"%s[%d] : Already opened table [%s]
+",1000bd80
+1002b4c4,29,string,"%s[%d] : Opening table [%s]
+",1000bd80
+1002b4e4,45,string,"%s[%d] : table not opened while using EXIST
+",1000bf30
+1002b514,45,string,"%s[%d]:Error seeking and deleting index[%s]
+",1000c141
+1002b544,46,string,"%s[%d] No match found searching table key %d
+",1000c040
+1002b574,36,string,"%s[%d] : delete failed in table %s
+",1000c040
+1002b598,42,string,"%s[%d] : get_record_count() of %s failed
+",1000c170
+1002b5c4,37,string,"%s[%d]:Error moving to first id[%s]
+",1000c2d0
+1002b5ec,59,string,"%s[%d] : table not opened while moving to first speler_id
+",1000c220
+1002b628,48,string,"%s[%d] : table not opened while moving to last
+",1000c300
+1002b658,48,string,"%s[%d] : table not opened while moving to next
+",1000c3a0
+1002b688,52,string,"%s[%d] : table not opened while moving to previous
+",1000c480
+1002b6bc,13,string,"%s[%d] : %s
+",1000c73d
+1002b6cc,33,string,"%s[%d] : SQL query is te lang!!
+",1000c560
+1002b6f0,36,string,"%s[%d] : SQL query string is NULL!
+",1000c560
+1002b714,38,string,"%s[%d]:Error moving to first sql[%s]
+",1000c814
+1002b73c,54,string,"%s[%d] : table not opened while moving to first sql 
+",1000c770
+1002b774,49,string,"%s[%d] : table not opened while moving last sql
+",1000c840
+1002b7a8,34,string,"%s[%d]:Error moving next sql[%s]
+",1000c990;1000ca70
+1002b7cc,52,string,"%s[%d] : table not opened while moving to next sql
+",1000c8e0
+1002b800,56,string,"%s[%d] : table not opened while moving to previous sql
+",1000c9c0
+1002b838,51,string,"%s[%d]: Error getting FieldSize from field %d[%s]
+",1000cb7b
+1002b86c,54,string,"%s[%d]: table not opened while retrieving field size
+",1000caa0
+1002b8a4,13,string,T(%8.8lx) - ,1000cc40
+1002b8b4,10,string,debug.txt,1000cc40
+1002b8c4,18,string,"Error 0x%lx : %s
+",1000cd20
+1002b900,35,string,"%s[%d]:Error opening database[%s]
+",1000cf55
+1002b924,36,string,"%s[%d] : Error creating dbDatabase
+",1000ce00
+1002b948,34,string,"%s[%d] : Error creating dbEngine
+",1000ce00
+1002b96c,47,string,D:\work\RC_tijd\Dbase\dBbasicProg\DATABASE.cpp,1000ce00;1000cf55
+1002b99c,32,string,"%s(%d) : Could not access data
+",1000d070
+1002b9bc,46,string,D:\work\RC_tijd\Dbase\dBbasicProg\variant.cpp,1000d070;1000d110
+1002b9ec,32,string,"%s(%d) : Error accessing array
+",1000d110
+1002ba0c,31,string,"%s(%d) : Error creating array
+",1000d110
+1002ba38,20,char[20],.PAVCException@@,
+1002ba58,20,char[20],.PAVCOleException@@,
+1002ba78,8,char[8],.PAX,
+1002ba88,16,char[16],.PAVCObject@@,
+1002baa0,24,char[24],.PAVCSimpleException@@,
+1002bac0,24,char[24],.PAVCMemoryException@@,
+1002bae0,16,char[16],.?AVCObject@@,
+1002baf8,20,char[20],.?AVCException@@,
+1002bb18,24,char[24],.?AVCSimpleException@@,
+1002bb38,24,char[24],.?AVCMemoryException@@,
+1002bb58,32,char[32],.?AVCNotSupportedException@@,
+1002bb98,20,char[20],.?AVCOleException@@,
+1002bbb8,24,char[24],.?AVCNoTrackObject@@,
+1002bbd8,20,char[20],.?AUCThreadData@@,
+1002bbf8,24,char[24],.?AV_AFX_THREAD_STATE@@,
+1002bc18,24,char[24],.?AVAFX_MODULE_STATE@@,
+1002bc38,32,char[32],.?AVAFX_MODULE_THREAD_STATE@@,
+1002bc60,32,char[32],.?AV_AFX_BASE_MODULE_STATE@@,
+1002bc88,12,char[12],.?AVCDC@@,
+1002bca0,20,char[20],.?AVCGdiObject@@,
+1002bcc0,16,char[16],.?AVCTempDC@@,
+1002bcd8,24,char[24],.?AVCTempGdiObject@@,
+1002bcf8,28,char[28],.?AVCResourceException@@,
+1002bd20,24,char[24],.?AVCUserException@@,
+1002bd40,20,char[20],.?AVCCmdTarget@@,
+1002bd60,12,char[12],.?AVCWnd@@,
+1002bd78,16,char[16],.?AVCCmdUI@@,
+1002bd90,20,char[20],.?AVCTestCmdUI@@,
+1002bdb0,16,char[16],.?AVCTempWnd@@,
+1002bdc8,24,char[24],.?AV_AFX_CTL3D_STATE@@,
+1002bde8,20,char[20],.?AVCMapPtrToPtr@@,
+1002be08,20,char[20],.?AVCHandleMap@@,
+1002be38,24,char[24],.?AV_AFX_WIN_STATE@@,
+1002be58,12,char[12],.?AVCMenu@@,
+1002be70,16,char[16],.?AVCTempMenu@@,
+1002be88,16,char[16],.?AVtype_info@@,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

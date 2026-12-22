@@ -1,0 +1,1 @@
+This file contains GravUtil Version 4.0, a joystick calibration / testing program by Advanced Gravis. It is a DOS - based program (works in a FULL-Screen DOS BOX under Win 95) that allows you to test the operation of your joystick / gamepad / GrIP.

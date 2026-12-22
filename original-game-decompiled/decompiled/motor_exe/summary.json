@@ -1,0 +1,23 @@
+{
+ "program": "motor.exe",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 159,
+ "decompiled": 159,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 130,
+ "instructions": 6848,
+ "executable_bytes": 20480,
+ "executable_bytes_without_instructions": 1122,
+ "gap_padding_bytes": 539,
+ "gap_defined_data_bytes": 224,
+ "gap_ambiguous_bytes": 34,
+ "instruction_bytes_outside_functions": 4,
+ "unreachable_after_noreturn_regions": 2,
+ "unreachable_after_noreturn_bytes": 4,
+ "error_bookmarks": 9
+}

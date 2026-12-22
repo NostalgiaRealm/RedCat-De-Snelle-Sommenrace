@@ -1,0 +1,25 @@
+
+/* ==== FUN_004751e6 @ 004751e6 ==== 
+ * signature: undefined4 __stdcall FUN_004751e6(void)
+ * body: 004751e6-00475210
+ */
+
+/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */
+
+undefined4 FUN_004751e6(void)
+
+{
+  int iVar1;
+  int unaff_EBP;
+  
+  iVar1 = *(int *)(unaff_EBP + -0x18);
+  *(undefined4 *)(unaff_EBP + -0x2c) = 0;
+  *(undefined4 *)(iVar1 + -4) = 0xffffffff;
+  *(int *)(iVar1 + -8) = unaff_EBP + -0x10;
+  *(undefined4 *)(iVar1 + -0xc) = 0x4751fb;
+  __local_unwind2(*(int *)(iVar1 + -8),*(int *)(iVar1 + -4));
+  ExceptionList = *(void **)(unaff_EBP + -0x10);
+  return 0;
+}
+
+

@@ -1,0 +1,23 @@
+{
+ "program": "game.exe",
+ "language": "x86:LE:32:default",
+ "compiler_spec": "windows",
+ "image_base": "00400000",
+ "ghidra_version": "12.1.4",
+ "functions": 2862,
+ "decompiled": 2862,
+ "assembly_only": 0,
+ "retried": 0,
+ "decompiled_with_fallback_style": 0,
+ "strings": 3349,
+ "instructions": 151192,
+ "executable_bytes": 506880,
+ "executable_bytes_without_instructions": 24344,
+ "gap_padding_bytes": 14491,
+ "gap_defined_data_bytes": 975,
+ "gap_ambiguous_bytes": 5553,
+ "instruction_bytes_outside_functions": 815,
+ "unreachable_after_noreturn_regions": 16,
+ "unreachable_after_noreturn_bytes": 1646,
+ "error_bookmarks": 31
+}

@@ -1,0 +1,578 @@
+[
+  {
+    "Id": 1,
+    "Naam": "Prehistorie",
+    "Tekst": "De aarde bestaat al heel, heel lang. Ooit was de aarde bedekt met grote varens en bomen. Er leefden toen enorm grote dieren: de dinosaurussen. Ze stierven plotseling uit. Pas veel en veel later komen de eerste mensen.\r\nDe mammoet is het grootste landdier dat in leeft in de tijd van de eerste mensen. Een mammoet lijkt op een harige olifant, maar dan nog groter. Later sterft ook de mammoet uit. \r\nHet duurt nog duizenden jaren voordat de mensen leren schrijven. De tijd voor die geschreven berichten noemen we de prehistorie of voorgeschiedenis.",
+    "Nummer": 0,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 1,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 2,
+    "Naam": "De jaartelling",
+    "Tekst": "Al duizenden jaren tellen mensen de jaren die zijn voorbijgegeaan. Dat noemen we de jaartelling. Niet alle landen tellen op dezelfde manier. In Nederland hebben we de Christelijke jaartelling. Christus was een belangrijk persoon. Omdat hij zoveel voor de mensen betekende begonnen de Christenen de tijd opnieuw te tellen. Ze noemen het jaar waarin hij geboren is, het jaar nul. Daarom zeggen we ook: het was zoveel jaar voor, of zoveel jaar na Christus. De prehistorie was duizenden jaren voor Christus. We leven nu zo'n tweeduizend jaar na Christus.",
+    "Nummer": 1,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 3,
+    "Naam": "Voorwerpen",
+    "Tekst": "Mensen in de prehistorie konden niet schrijven. Ze lieten tekeningen achter op wanden van grotten.  Ook zijn voorwerpen gevonden zoals vazen, potten, messen, naalden, botten, scherven en pijlpunten. Daardoor weten we toch nog iets over hun leven. Het oudste gereedschap van de mens is de handbijl. Daarmee kun je snijden en graven.",
+    "Nummer": 2,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 1,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 4,
+    "Naam": "Jagers en Verzamelaars",
+    "Tekst": "De eerste mensen in ons land waren jagers en verzamelaars. Ze droegen kleren van dierenhuiden. Ze leefden in hutten van dierenvellen en in de winter soms in grotten.  Ze leefden in groepen. Zo'n groep noemden ze een stam. In een stam had iedereen een aparte taak. De één was jager, de ander kleermaker. De mensen leefden van fruit, bessen, wortels en van jagen op wilde dieren. Als het eten op een plek op was, of als het winter was, gingen die dieren ergens anders voedsel zoeken. De mensen trokken achter de dieren aan. Bij het jagen werkten ze steeds slimmer samen. Ze jaagden ook op grote dieren, zoals mammoeten.",
+    "Nummer": 3,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 5,
+    "Naam": "Dieren",
+    "Tekst": "In de prehistorie leefden dieren in Nederland die nu niet meer voorkomen. Er leefden wolven, beren, oerossen (dat zijn wilde runderen) en zelfs elanden. Ook het landschap was anders. In plaats van weilanden zag je uitgestrekte heidevelden, dicht begroeide oerbossen, veenplassen en moeras. Je kunt uit de prehistorie ook nu nog schelpen, blaadjes en vissen vinden. Alleen zijn ze na duizenden jaren helemaal van steen geworden! De versteende resten van planten en dieren noem je fossielen. Als je zelf niet zo'n speurneus bent, kun je in speciale winkels ook fossielen kopen.",
+    "Nummer": 4,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 6,
+    "Naam": "Drie tijdperken",
+    "Tekst": "De prehistorie is verdeeld in drie tijdperken: \r\n\r\n1. de steentijd   (tot  1600 voor Christus)\r\n2. de bronstijd   (1600 tot 600 voor Christus)\r\n3. de ijzertijd     (na 600 voor Christus)\r\n\r\nIn de steentijd maakten mensen wapens, gereedschap en andere voorwerpen van steen, in de bronstijd van brons en in de ijzertijd van ijzer. Makkelijk te onthouden dus!",
+    "Nummer": 5,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 1,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 7,
+    "Naam": "De steentijd",
+    "Tekst": "Steen, meestal vuursteen, was 2½ miljoen jaar geleden het belangrijkste materiaal om wapens en werktuigen mee te maken. \r\nHet eerste gereedschap dat de mens leerde maken was de handbijl. \r\nDe handbijl werd gebruikt om vlees te snijden en eetbare wortels uit te graven. De handbijl is meer dan een miljoen jaar gebruikt!",
+    "Nummer": 6,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 8,
+    "Naam": "Hunebedden",
+    "Tekst": "De hunebedden werden tussen 3500 en 2700 jaar voor Chistus gemaakt. De hunebedbouwers leefden van de jacht, landbouw en visserij. Het gebied waar ze woonden heet nu Drenthe. Hunebedden werden gemaakt van enorme stenen, die we zwerfkeien noemen. De hunebedbouwers geloofden in een leven na de dood, in het hiernamaals. De Hunebedden waren hun begraafplaatsen. De hunebedbouwers stapelden de zwerfkeien op elkaar en vulden de tussenruimte op met aarde en kleinere stenen. De dode mensen kregen aardewerken voorwerpen mee in hun graf, en soms sierraden en wapens.",
+    "Nummer": 7,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 9,
+    "Naam": "Koepelgraven",
+    "Tekst": "Iets later dan de hunebedden, ongeveer 2300 jaar voor Christus, werden op de Veluwe weer andere graven gemaakt. Dat waren koepelgraven. Zo'n graf was een soort ronde hut in de vorm van een koepel, waarover zand werd geschept. Na verloop van tijd stortte de hut in en bleef een kleine heuvel achter in het landschap.",
+    "Nummer": 8,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 6,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 10,
+    "Naam": "De Germanen",
+    "Tekst": "600 voor Christus kwamen de Germanen ons land binnen. De Germanen waren jagers, boeren en vissers. De Germanen waren verdeeld in drie stammen: Friezen, Tubanten en Kaninefaten. In Nederland leefden ook Bataven. De Bataven waren geen Germanen, maar Kelten, een andere stam.\r\n\r\nDe Friezen gingen in het noorden wonen, de Tubanten op de plek die nu Twente heet, de Bataven in de tegenwoordige Betuwe en de Kaninefaten leefden in de duinstreek.",
+    "Nummer": 9,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 11,
+    "Naam": "De goden van de Germanen",
+    "Tekst": "De Germanen hadden niet één god, maar een hele verzameling goden. \r\nDie goden woonden in de hemel, het Walhalla. Daar kwamen volgens hun geloof ook de Germaanse strijders, die in een gevecht gedood werden. De Germanen brachten offers voor hun Goden op heilige plaatsen in het bos. Wodan was de beleangrijkste god. De vrouw van Wodan was Freya. Donar zorgde voor de donder en de bliksem. Bij onweer dachten de Germanen dat Donar zijn hamer door de lucht slingerde. Tiwaz was de god van de oorlog.\r\nJe hoort de namen van deze goden terug in de dagen van de week:\r\ndinsdag (Tiwaz), woensdag (Wodan), donderdag (Donar) en vrijdag (Freya).",
+    "Nummer": 10,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 12,
+    "Naam": "De woningen van de Germanen",
+    "Tekst": "De Germanen leefden in eenvoudige woningen. Eerst werden palen in de grond gezet waartussen een vlechtwerk van takken kwam.\r\nDe wanden werden met leem bestreken. In de woningen zaten geen ramen. \r\nHet dak was van riet. In het dak zat een gat als schoorsteen.",
+    "Nummer": 11,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 13,
+    "Naam": "De bronstijd",
+    "Tekst": "Als de Germanen in ons land komen wonen, hebben ze ook allerlei bronzen voorwerpen bij zich. Zo begint in Nederland de bronstijd. Brons is gemaakt van koper en een beetje tin. Het was veel harder en sterker dan de andere metalen die de mensen al ontdekt hadden. Brons had veel voordelen: een bot bronzen mes kon je opnieuw slijpen, je kon scherpere punten maken en je kon brons altijd weer omsmelten tot iets anders. Probeer dat maar eens met een steen!",
+    "Nummer": 12,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 14,
+    "Naam": "De ijzertijd",
+    "Tekst": "In deze tijd werden alle voorwerpen van ijzer gemaakt.\r\nHet was nog harder en scherper dan brons.\r\nIn de ijzertijd gingen de mensen steeds meer op een vaste plek wonen. \r\nZe hadden geleerd planten te kweken en dieren te temmen.\r\nZe hoefden niet meer achter wilde dieren aan te jagen.\r\nHet vlees liep naast hun huis! Veel makkelijker dus.\r\nDe mensen waren van jagers en verzamelaars dus boeren geworden!\r\nDe ijzertijd is afgelopen als de Romeinen ons land veroveren.",
+    "Nummer": 13,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 15,
+    "Naam": "Urnen",
+    "Tekst": "In de ijzertijd ging men de doden cremeren (verbranden) in plaats van begraven.\r\nDe as die overbleef, werd bewaard in een urn. Een urn is een stenen pot. De urn werd onder een zandheuveltje bedekt. Op urnenvelden stonden vaak heel veel urnen dicht bij elkaar.",
+    "Nummer": 14,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 5,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 16,
+    "Naam": "Wateroverlast",
+    "Tekst": "In de prehistorie bestond ons land uit grote heidevelden, bossen en moerassen.\r\nEr waren in die tijd nog geen dijken aan zee en langs de rivieren. Overstromingen kwamen vaak voor. De Friezen maakten daarom hoge heuvels. Op die heuvels bouwden ze hun huizen. Zo woonden ze lekker droog. Zo'n speciale heuvel noem je een terp. Sommige mensen noemen ze ook wel ward. Je ziet ze nu nog in Groningen en Friesland.",
+    "Nummer": 15,
+    "Hoofdstuk_Id": 1,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 18,
+    "Naam": "De Romeinen",
+    "Tekst": "De inwoners van het Romeinse Rijk werden Romeinen genoemd naar de hoofdstad Rome. Dit is nog steeds de hoofdstad van Italië. De Romeinen hadden veel macht. De senatoren en de consuls waren eerst de baas en namen alle beslissingen. Later kreeg de keizer steeds meer macht.  De Romeinen waren heel slim en modern. In het hele Romeinse rijk lagen verharde wegen die allemaal naar Rome leidden. Hun taal, wetenschap en cultuur waren hoog ontwikkeld. Ze hadden de grootste legers en de beste wapens. Ze veroverden bijna heel Europa, het Midden Oosten en noord Afrika en bleven daar honderden jaren de baas.",
+    "Nummer": 0,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 1,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 19,
+    "Naam": "Rome",
+    "Tekst": "Rome was een stad vol paleizen, tempels, markten, badhuizen en theaters. Een echte wereldstad! Het was altijd druk op straat. De steden in het Romeinse Rijk werden allemaal volgens hetzelfde plan gebouwd. Ze hadden al waterleiding en riolering. Rijke mensen hadden centraal verwarmde huizen. Op de vloeren lagen vaak schitterend ingelegde tegelmozaïeken. Ook hadden ze prachtige voorwerpen van bewerkt glas, metaal, been en klei. De arme inwoners van Rome kregen elke maand gratis graan waar ze brood van konden bakken. Ook konden ze, net als de rijke inwoners, het theater bezoeken. De rijken hadden wel veel betere zitplaatsen.",
+    "Nummer": 1,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 3,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 20,
+    "Naam": "De senaat en de consuls",
+    "Tekst": "In het begin werd Rome bestuurd door een koning. Later kwam de Senaat. In de senaat zaten de rijkste en machtigste Romeinen. Zij namen alle belangrijke beslissingen. Naast de senatoren waren ook de twee consuls heel machtig. Samen bestuurden ze het rijk als een soort president. Toch werden ze nooit zo machtig als de senatoren, want ze mochten maar 1 jaar regeren. Ook Julius Caesar is consul geweest. Hij was geliefd bij de mensen. Hij gaf bijvoorbeeld aan 29.000 arme gezinnen een eigen boerderij.",
+    "Nummer": 2,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 3,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 21,
+    "Naam": "Gaius Julius Caesar",
+    "Tekst": "Caesar leefde van 100 tot 44 voor Christus. Naar hem is de maand juli genoemd. Hij was een groot veldheer. Onder zijn leiding veroverden de Romeinen de meeste gebieden. Julius Caesar was de machtigste man van Europa. Veel mensen bewonderden Julius Caesar, maar sommige senatoren vonden dat hij te veel macht had gekregen. Na een ruzie werd hij door vier Romeinse senatoren aangevallen. Julius Caesar overleed ter plekke. Zijn opvolger, Augustus, gebruikte de achternaam van Julius, Caesar, daarna als erenaam. Hij zette Caesar achter zijn eigen naam. Van Caesar stamt het woord keizer af en ook het Russische woord 'Tsaar'.",
+    "Nummer": 3,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 1,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 22,
+    "Naam": "Het Colosseum",
+    "Tekst": "Romeinse gebouwen zijn te herkennen aan de ronde bogen. Een nog steeds bestaand gebouw uit de Romeinse tijd is het Colosseum in Rome. In het Colosseum werden wedstrijden gehouden, zoals wagenrennen, speerwerpen en worstelen. Er konden 45.000 toeschouwers in. De wedstrijden waren gratis voor de arme Romeinen. De keizers betaalden ervoor. Ze hoopten dat ze op deze manier populair werden bij het volk. De rijke Romeinen moesten wel betalen, maar zij hadden dan ook betere plaatsen. Het spannendst waren de gevechten van gladiatoren. Deze zwaardvechters vochten tegen wilde dieren of tegen elkaar.",
+    "Nummer": 4,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 23,
+    "Naam": "De schok",
+    "Tekst": "De Romeinen organiseerden alles heel precies. Dat deden ze ook in de landen die ze veroverden. Voor de mensen die daar woonden was dat soms een hele verandering. Stel je eens voor… Je leeft in een hutje op de hei als hertenjager. Je loopt rond in je beestenvel en opeens komen de Romeinen. \r\nZe spreken een andere taal en ze leggen verharde wegen aan. Ze bouwen grote stenen huizen met verwarming en rode dakpannen, en zelfs badhuizen. Ze gebruiken muntgeld en voeren hun eigen wetten in. Er komen zelfs rechtbanken! Daar hadden ze hier nog nooit van gehoord.",
+    "Nummer": 5,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 1,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 24,
+    "Naam": "De Romeinse beschaving",
+    "Tekst": "De Romeinen waren veel beter in plannen maken en organiseren dan de Germanen. Germanen droegen kleding van dierenhuiden en woonden in eenvoudige woningen, weet je nog? De Romeinen droegen kleren van stof. De Romeinen hadden betere wapens, konden lezen en schrijven en hadden een grote technische voorsprong! De Romeinen schreven ook over wat ze zagen in ons land. Zo weten we nu hoe het hier vroeger was. Met de komst van de Romeinen eindigt in Nederland de prehistorie.",
+    "Nummer": 6,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 1,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 25,
+    "Naam": "De Germanen en de Romeinen",
+    "Tekst": "De Germanen leerden heel veel van de Romeinen over huizen bouwen, wegen aanleggen en het land bebouwen. Ook leerden ze Latijn, dat is de taal van de Romeinen. In het Nederlands vinden we nog veel woorden die toen van de Romeinen zijn overgenomen. Woorden als muur, kelder, zolder, straat, vork, schrijven, koken, vrucht, haver en boter. De Germanen en de Romeinen werden nooit echte vrienden. De Germanen moesten belasting betalen aan de Romeinen. Ze noemden dat een schatting. Ook moesten de Germanen krijgers leveren om als soldaat dienst te doen in het Romeinse leger.",
+    "Nummer": 7,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 26,
+    "Naam": "Het Romeinse leger",
+    "Tekst": "De Romeinen waren al veel verder in hun ontwikkeling dan de volken om hen heen. Hierdoor waren ze erg machtig. Ze veroverden een gigantisch gebied met hun grote legers en hun moderne wapens. Onder aanvoering van Julius Caesar veroverden de Romeinen de meeste gebieden. Het Romeinse Rijk bestond uit het grootste deel van West-Europa, het Midden-Oosten en de noordkust van Afrika. In Nederland was de rivier de Rijn de grens van hun rijk. Daarboven woonden de Friezen.",
+    "Nummer": 8,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 27,
+    "Naam": "Het legioen",
+    "Tekst": "Het Romeinse leger bestond uit legioenen. In één legioen zaten zo'n 6000 soldaten! Een soldaat van een legioen noem je een legionair. De wapens waar de Romeinen mee vochten waren: speren, een schild en korte zwaarden. De legioensoldaten bouwden ook wegen en forten, om de veroverde gebieden te kunnen verdedigen. De officier, de aanvoerder van het legioen, droeg een pluim op zijn helm zodat de soldaten hem tijdens het vechten konden herkennen.",
+    "Nummer": 9,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 28,
+    "Naam": "Lange marsen",
+    "Tekst": "De Romeinse soldaten verplaatsten zich bij oorlog altijd te voet. Ze liepen vaak 35 en soms wel 75 kilometer op een dag. Daarbij droegen ze 40 kilo aan bagage en kleding: een leren harnas versterkt met metalen platen, een kort zwaard, een dolk, 1 of 2 lansen (speren) en een groot schild. Ook levensmiddelen, houten palen, een schop, een hamer en ander gereedschap werden meegedragen. Officieren gingen te paard. Caesar liep vaak te voet mee. Daarom was hij geliefd onder de legionairs. Na de mars moesten de soldaten een veilige legerplaats maken. Daarvoor moesten ze een 3 meter brede gracht graven, een wal maken van aarde en een borstwering (muur) maken van de meegedragen houten palen.",
+    "Nummer": 10,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 29,
+    "Naam": "Vestingen en handel",
+    "Tekst": "Op veel plaatsen werden vestingen gebouwd. In zo'n vesting gingen Romeinse soldaten wonen. Ze bewaakten het gebied en verdedigden het tegen aanvallen van andere volken. Door handel bij de vestingen ontstonden toen kleine plaatsjes zoals Keulen, Nijmegen, Maastricht en Utrecht. Eerst werden bijvoorbeeld mooie Romeinse spiegels of sieraden tegen Germaanse ossen geruild. Het begon met ruilhandel, dat waren de mensen gewend. Later kwam Romeins geld in omloop.",
+    "Nummer": 11,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 30,
+    "Naam": "Juliaanse kalender",
+    "Tekst": "Julius Caesar voerde veel nieuwe wetten en regels in. Eén daarvan was de nieuwe tijdrekening. De aarde draait in 365 dagen en 6 uur om de zon. Je houdt dus elk jaar zes uur over. Volgens de oude kalender moesten de Romeinen ze het oogstfeest vieren, terwijl ze in werkelijkheid nog niet hadden gezaaid! Caesar bedacht dus het schrikkeljaar. 4 keer 6 uur is 24 uur. Elke vier jaar maakten de 6 overgebleven uren dus 1 extra dag van 24 uur. De kortste maand is februari, met 28 dagen. Als extra dag koos Caesar 29 februari.",
+    "Nummer": 12,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 5,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 31,
+    "Naam": "Nieuwjaarsdag",
+    "Tekst": "Caesar verlengde niet alleen het jaar. Hij veranderde ook het tijdstip van de jaarwisseling. Caesar liet 1 januari uitroepen tot nieuwjaarsdag. Dat was vroeger 1 maart! Ook gaf hij de maanden het aantal dagen dat ze nu hebben. Bijvoorbeeld: januari 31, februari 28 (of 29), maart weer 31, april  30 dagen en ga zo maar verder. \r\nDe Romeinen noemden de nieuwe tijdrekening de Juliaanse tijdrekening, genoemd naar Julius Caesar dus. Ook werd zijn geboortemaand naar hem genoemd: juli!",
+    "Nummer": 13,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 5,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 32,
+    "Naam": "Pax Romana",
+    "Tekst": "Er was een hele lange periode van vrede in het Romeinse Rijk, ruim 200 jaar lang! Al de landen binnen het Romeinse rijk waren verenigd. Er waren geen oorlogen of opstanden binnen het rijk. Door de rust kwam de handel tot volle bloei. Die lange vredesperiode van meer dan tweehonderd jaar heet het Pax Romana.",
+    "Nummer": 14,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 6,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 33,
+    "Naam": "Het einde van het Romeinse Rijk",
+    "Tekst": "Na verloop van tijd gaat de macht van de Romeinen verslappen. Verschillende volken vallen het rijk aan. Eerst kunnen de Romeinen hun aanvallen nog afslaan. Maar later trekken onder andere de Goten en de Vandalen de grenzen over. De Romeinse troepen worden uit Europa teruggeroepen om Rome te helpen verdedigen. Het Romeinse rijk wordt steeds kleiner en verliest de macht. Als in 476 de Germanen Rome veroveren is het afgelopen voor de Romeinen. De Germaanse aanvoerder benoemt zichzelf tot koning van Italië. In Europa begint een onrustige periode met veel stammenoorlogen en grote volksverhuizingen. Het onrustige begin van de Middeleeuwen…",
+    "Nummer": 15,
+    "Hoofdstuk_Id": 2,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 34,
+    "Naam": "De Middeleeuwen",
+    "Tekst": "De Middeleeuwen zijn de periode tussen de Romeinen en de Renaissance, van 500 tot 1500 na Christus. Die midden-eeuwen noemen we daarom de Middeleeuwen. In de Middeleeuwen verdween veel van de Romeinse en Griekse cultuur. \r\nIn de Middeleeuwen zijn drie groepen (of standen) zeer belangrijk: \r\n1. de adel \r\n2. de geestelijkheid (kerk) \r\n3. de gewone mensen, burgers of boeren.",
+    "Nummer": 0,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 1,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 35,
+    "Naam": "De adel",
+    "Tekst": "Wat is nou een edele? Dat is iemand die veel land bezit. Hoe meer grond iemand had, hoe hoger 'van adel' hij was. Je kon bijvoorbeeld Hertog zijn, of Graaf. Alle edelen samen noem je de adel. Een edele beschermde de mensen die op zijn grondgebied woonden. In ruil daarvoor werkten ze op zijn land. Dat beschermen van al die mensen kon die edele natuurlijk niet in zijn eentje. Hij benoemde een heleboel dappere mannen tot ridder. De ridders hielpen hem en kregen als loon een stuk land. Zo werden zij ook edelen! Vanaf 1200 kon je een adellijke titel alleen nog maar erven: je vader moest  van adel zijn. Dat is nog steeds zo.",
+    "Nummer": 1,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 2,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 36,
+    "Naam": "De geestelijkheid",
+    "Tekst": "Alle monniken, nonnen, priesters, bisschoppen en de paus samen noemen we de geestelijkheid. De katholieke kerk werd in de middeleeuwen in West –Europa het belangrijkste geloof. Aan het hoofd stond de bisschop van Rome, de paus. Hij was heel machtig. Naast de adel had ook de kerk veel grond. De bisschoppen en de kloosters waren dus ook grootgrondbezitters. De nonnen en de monniken woonden in kloosters. Ze werkten hard. Ze schreven boeken en geschriften over. Soms waren ze heel lang met één boek bezig. De hoofdletters werden vaak versierd, een heel precies karwei: echt monnikenwerk. Ze schreven ook op wat om ze heen gebeurde. Nonnen en monniken gaven ook les en verzorgden zieken en gewonden in het gasthuis.",
+    "Nummer": 2,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 2,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 37,
+    "Naam": "De burgers",
+    "Tekst": "Burgers zijn de gewone mensen die in de stad woonden. Een stad was vroeger een vieze bende. De straten waren onverhard en bij regen werd het een grote modderboel. Kippen, varkens en honden liepen los op straat. De mensen in de stad hadden geen riool. Overal lag afval en vuil en het stonk. Het stadhuis en de kerken waren van steen, maar gewone huizen waren van hout en stro. Brand was een ramp: de vlammen sloegen snel over en zo kon in korte tijd de halve stad afbranden. Doordat het zo vies was, waren er veel besmettelijk ziekten. De ergste was de pest. Hieraan sterft in de veertiende eeuw een derde van alle mensen in Europa. De pest werd ook wel de zwarte dood genoemd.",
+    "Nummer": 3,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 38,
+    "Naam": "De boeren",
+    "Tekst": "Er waren twee soorten boeren. De vrije boeren en lijfeigenen. Vrije boeren hadden een eigen boerderij en grond, maar kregen geen bescherming en steun van een adellijke heer. Lijfeigenen waren eigenlijk slaven van de heer. De kerk was daar tegen en daarom werden ze later in de Middeleeuwen de 'horigen' van de edelman. De horigen werkten voor een edelman. De horigen mochten niet zomaar verhuizen, ze \"hoorden\" bij hun heer die ze moesten gehoorzamen. Hij was de eigenaar van de grond en de boerderij. Later werden de horigen pachter. Ze kregen de grond nu van de heer in bruikleen. Ze moesten pacht betalen in de vorm van een groot deel van de oogst of veel geld.",
+    "Nummer": 4,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 39,
+    "Naam": "Een ridder",
+    "Tekst": "Een ridder was een sterke vechtersbaas die op een paard strijd leverde. Ridder werd je niet zomaar, het was zwaar en vuil werk! Wie ridder wilde worden, moest eerst bij een edelman leren vechten en de Ridderlijke tradities leren. Op je twaalfde kon je dan schildknaap worden. Je moest de edelman gehoorzaam zijn en hem helpen door zijn wapens schoon te maken en zijn paard verzorgen. Uiteindelijk kreeg je een ridderzwaard omgehangen door de edelman. Dan was je eindelijk ridder! Vanaf 1200 krijgt het ridderschap erkenning van de kerk. Dan willen ook jonge edelen graag ridder worden. Een schildknaap van adel noemden ze een edelknaap.",
+    "Nummer": 5,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 1,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 40,
+    "Naam": "Het wapenschild van de ridder",
+    "Tekst": "Op het slagveld was de ridder onherkenbaar door zijn harnas: een wapenuitrusting die zijn lichaam en hoofd bedekte. Nu wist hij niet of hij tegen de andere ridder moest vechten of hem juist moest helpen. Daarom moest elke ridder een eigen wapen kiezen. Dat wapen was een tekening die op zijn schild werd gezet: het wapenschild. De ene ridder koos rood-witte blokjes en de andere koos een dier, zoals een leeuw of een adelaar. Door het wapenschild wisten iedereen of de ridder een vriend of een vijand was. Het wapenschild werd doorgegeven van vader op zoon.",
+    "Nummer": 6,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 41,
+    "Naam": "Het Middeleeuwse kasteel",
+    "Tekst": "De edelman woonde in een kasteel, ook wel slot of burcht genoemd. Dat is een groot versterkt huis met bijvoorbeeld dikke buitenmuren met een stevige poort en soms een gracht om de buitenmuur heen. In het kasteel woonden ook vaak soldaten om het kasteel te verdedigden. Het kasteel was het middelpunt van het leven op het platteland. Er was handel op de markt, een rechtbank en er waren feesten. Dan kwamen ook minstreels, rondtrekkende muzikanten en acrobaten. Op een toernooi probeerden ridders te paard elkaar met een lans uit het zadel stoten. Zo bleven de ridders fit en verleerden het vechten niet. Dat ging er ruw aan toe!",
+    "Nummer": 7,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 42,
+    "Naam": "Karel de Grote",
+    "Tekst": "Zo'n 11 eeuwen geleden leefde Karel de Grote. Hij was een grote, blonde man met een baard. Karel was een groot krijgsheer. Hij veroverde bijna heel Europa! Hij wilde dat de mensen in zijn rijk zich tot het Christendom bekeerden. Karel liet overal kerken bouwen. Hij moedigde zijn vazallen aan te leren lezen en schrijven. Zelf kon hij eerst ook niet lezen en schrijven. Hij leerde nog wel lezen, maar leren schrijven lukte niet meer. Wel kon hij zes verschillende talen spreken. Hij wist ook veel van de astrologie: sterrenkunde. Als hij sterft in 814 is hij de machtigste man van Europa. Daarom werd hij Karel de Grote genoemd!",
+    "Nummer": 8,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 1,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 43,
+    "Naam": "Het leenstelsel",
+    "Tekst": "Karel de Grote had zo'n groot rijk dat het onmogelijk was om alleen te besturen. Hij verdeelde zijn land in stukken: gouwen en marken. Marken waren de gebieden aan de grenzen van het rijk. De andere gebieden heten gouwen. Zo'n gouw of mark leende Karel hij uit aan een vazal of leenman. Deze leenman zweerde trouw aan Karel. Hij moest beloven het gebied naar eer en geweten te besturen. Hij inde belasting en leverde soldaten voor het leger. In ruil gaf de koning bescherming. Karel trekt  van kasteel naar kasteel en leeft van de belasting. Dat was toen geen geld, maar bijvoorbeeld graan, wijn en bier, vlees. Karel was heel geliefd. De mensen mochten zelfs commentaar leveren. Dat was nieuw voor die tijd!",
+    "Nummer": 9,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 44,
+    "Naam": "Ridder Roeland",
+    "Tekst": "Er is een beroemd verhaal over een ridder uit het leger van Karel de Grote. De ridder heette Roeland. Hij was de lievelingsridder van Karel. Karel de Grote en zijn leger voerden strijd tegen de Saracenen in de Pyreneeën. Een andere leenman was erg jaloers op Roeland. Hij wilde ook de lieveling van Karel zijn. Hij liep naar de vijand over en pleegde verraad. Roeland ging voorop in de strijd. Roeland had afgesproken dat hij op zijn hoorn zou blazen als er gevaar dreigde. Karel zou hem dan komen helpen. Ridder Roeland liep in de val. Hij besloot om niet op de hoorn te blazen, om Karel niet in gevaar te brengen. Ridder Roeland werd gedood. Maar Karel de Grote overleefde en won de strijd.",
+    "Nummer": 10,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 45,
+    "Naam": "De gilden",
+    "Tekst": "Een gilde was een club van mensen met hetzelfde beroep. Er waren bijvoorbeeld gilden van timmerlieden, zadelmakers, lakenwevers, vatenmakers, hoefsmeden, bierbrouwers, vissers en broodbakkers. Alleen als je lid was van het gilde mocht je werken in de stad. Het belangrijkste was dat iedereen gelijke kansen kreeg en zich aan dezelfde afspraken hield. Alle lonen, prijzen en werktijden waren hetzelfde. De gildeleden hielpen elkaar als er iemand ziek werd.",
+    "Nummer": 11,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 46,
+    "Naam": "De meesterproef",
+    "Tekst": "Als je een vak wilde leren werd je eerst leerling. Daarvoor moest je geld betalen: leergeld. Na een paar jaar goed werk kreeg je een leerbrief, dat is een soort rapport. Je kreeg nu loon betaald en werd gezel genoemd. Later mocht je de meesterproef afleggen. Een timmerman moest dan bijvoorbeeld een heel mooie kast maken. De deken, de leider van het gilde, keek samen met een paar meesters naar de kast. Als zij het goed wonden werd je meester in je vak genoemd. Vakmanschap is meesterschap, zeiden ze dan. Dan mocht je zelf leerlingen aannemen en een eigen winkel beginnen.",
+    "Nummer": 12,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 47,
+    "Naam": "De boekdrukkunst",
+    "Tekst": "De uitvinder van de Boekdrukkunst was of de Duitser Johannes Gutenberg, of de Haarlemmer Laurens Janszoon Coster. Ze bedachten metalen drukletters. Daarmee kon een bladzijde van een boek in één keer gedrukt worden, zo vaak als je wilde. Het was het begin van de boekdrukkunst. Dat ging een stuk sneller dan overschijven. Het was een geweldige uitvinding! Er kwamen niet alleen veel meer boeken, maar ze werden ook veel goedkoper. Het eerste boek dat gedrukt werd, was natuurlijk de Bijbel. In het Latijn, zoals alle belangrijke boeken en geschriften in die tijd.",
+    "Nummer": 13,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 48,
+    "Naam": "De schout en schepenen",
+    "Tekst": "De schout was de baas van de rechtbank. De schepenen waren de rechters. Overal waren andere wetten en straffen. In de ene stad werd voor een diefstal je hand afgehakt, in een andere werd de dief gebrandmerkt. De rechters wilden dat iedereen kon zien dat je beter niet kon stelen. Misdadigers die niet bekenden, werden op de pijnbank vastgebonden. Dan gaven ze bijna altijd wel toe, ook als ze onschuldig waren.",
+    "Nummer": 14,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 5,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 49,
+    "Naam": "Haringkaken",
+    "Tekst": "De Zeeuw Willem Beukelszoon vond het haringkaken uit. Haringkaken is een speciale manier om de vis schoon te maken en te zouten. Hierdoor is de vis langer houdbaar. De schoongemaakte en gezouten vis werd in vaten verpakt, die de Hollanders naar de Oostzeegebieden brachten. Daar vulden ze hun schip met hout en graan. Daarmee vaarden ze naar Frankrijk, Spanje of Portugal. Daar ruilden ze het hout en graan om voor zout. Daarmee werd in Holland de vis weer gezouten, in vaten verpakt en naar de Oostzeegebieden gebracht. En zo was het kringetje rond.",
+    "Nummer": 15,
+    "Hoofdstuk_Id": 3,
+    "Groep_Id": 6,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 51,
+    "Naam": "De Renaissance",
+    "Tekst": "Renaissance is een Frans woord. Het betekent wedergeboorte. Deze tijd wordt zo genoemd omdat veel ideeën uit de Romeinse en de Griekse tijd terugkomen. In de Middeleeuwen zijn de mensen veel uit de kunst en de wetenschap vergeten. In de Middeleeuwen leefden de mensen braaf en oppassend. Ze deden alles voor God, in de hoop zo in de hemel te komen. Hun levensleus was: gedenk te sterven. Beetje somber, niet waar?\r\nIn de Renaissance gaan de mensen heel anders denken en doen. Natuurlijk deden ze nog steeds hun best om in de hemel te komen, maar ze wilden nu ook genieten. Pluk de dag was hun levensmotto! De Renaissance begint in Italië en verspreidt zich snel over Europa.",
+    "Nummer": 0,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 1,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 52,
+    "Naam": "Maarten Luther (1483-1584)",
+    "Tekst": "De kerk had nog steeds heel veel macht. Veel mensen vonden dat het anders moest. Ook Maarten Luther had andere ideëen over de kerk. Hij schreef ze allemaal op en hing deze stellingen aan de kerkdeur in Wittenberg in Duitsland. Ze werden snel weggehaald. In dezelfde tijd bedacht iemand de boekdrukkunst. Vanaf nu kon je in korte tijd duizenden boeken laten drukken! Maarten Luther zette zijn ideëen in een boek. Veel mensen konden het boek nu lezen. Wie vond dat Luther gelijk had ging weg uit de Katholiek Kerk. Deze mensen noem je Hervormd of Protestant. Een andere geleerde die de Katholieke kerk aanviel was de Fransman Johannes Calvijn. In de Nederlanden had Calvijn de meeste aanhangers.",
+    "Nummer": 1,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 53,
+    "Naam": "Luther in de ban",
+    "Tekst": "De splitsing in de kerk zorgde voor strijd en onrust in heel Europa. Karel de Vijfde, de grote vorst in die tijd, vond dat niet goed. Daarom moest Luther zijn woorden terug nemen. Maar dat deed Luther niet. Hij werd in de ban gedaan. Dat betekende dat iedereen hem ongestraft mocht doden. Luther verstopte zich. In zijn schuilplaats vertaalde hij de Bijbel in het Duits. Vroeger  was de Bijbel alleen maar in het Latijn geschreven. Gewone mensen konden geen Latijn lezen. Voor de uitleg van de bijbel waren ze afhankelijk van de Katholieke kerk. Dankzij Luthers vertaling konden veel meer gewone mensen de Bijbel zelf lezen.",
+    "Nummer": 2,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 54,
+    "Naam": "De hagenpreken",
+    "Tekst": "De Nederlanden waren in die tijd van de Katholieke Spaanse koning Philips de tweede. Hij was streng gelovig en liet iedereen die niet katholiek was ter dood veroordelen. Het verzet tegen de Spaanse koning werd natuurlijk steeds groter. Hervormde predikanten preekten stiekum in de open lucht. Deze verboden preken noemde men hagenpreken. Die hagenpreken moesten wel buiten want alleen de katholieken mochten kerken bouwen. Hun kerken waren rijk versierd met goud, zilver, mooie beelden en prachtige ramen. De kerk was rijk en machtig, en liet dat ook zien. Gewone mensen waren straatarm. Al die rijkdom van de kerk was niet leuk om te zien als je zelf niet genoeg gegeten had.",
+    "Nummer": 3,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 5,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 55,
+    "Naam": "De Beeldenstorm",
+    "Tekst": "Later kwamen in Vlaanderen de Hervormden in opstand tegen de Katholieke kerk en haar rijkdom. Ze hadden zelf in de bijbel kunnen lezen dat je geen beelden mocht aanbidden. De kerk stond er vol mee. Ze drongen de kerken binnen, gooiden de beelden stuk, vernielden de altaren en de ramen en roofden alles wat ze te pakken konden krijgen. Deze opstand noemen we de 'Beeldenstorm'. De beeldenstorm sloeg over naar Holland en Zeeland, waar Willem van Oranje stadhouder was. In die tijd was Philips de tweede de Spaanse koning. Philips stuurde een leger onder bevel van de hertog van Alva. Duizenden Hervormden vluchtten naar Duitsland. Willem was ook hervormd. Hij leidde daarom de opstand tegen Spanje.",
+    "Nummer": 4,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 6,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 56,
+    "Naam": "Willem van Oranje (1533 - 1584)",
+    "Tekst": "Willem van Nassau werd geboren op een kasteel Dillenburg, in Nassau te Duitsland. \r\nToen hij elf was erfde hij veel land in de Nederlanden en ook het prinsdom Oranje. Zo werd hij Willem van Oranje. De koning van Spanje was toen Karel de Vijfde. Karel de vijfde was de vader van de latere koning Phillips de tweede. Karel zag het wel zitten met de jonge Willem van Oranje. Daarom zorgde hij dat Willem een goede opvoeding en opleiding kreeg. Later  benoemde Karel Willem zelfs tot stadhouder van de gewesten Holland, Zeeland en Utrecht. Karel hoopte dat Willem van Oranje hem en Spanje altijd trouw zou helpen.",
+    "Nummer": 5,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 1,
+    "IsDataDiskette": 0
+  },
+  {
+    "Id": 57,
+    "Naam": "De Watergeuzen veroveren Den Briel",
+    "Tekst": "De watergeuzen waren ruwe kerels, die leefden van zeeroverij en aanvallen op Spaanse schepen. Vele Hervormden waren voor de komst van Alva in het land naar zee gevlucht en sloten zich bij de watergeuzen aan. Op 1 april 1572 deden de Watergeuzen een aanval op Den Briel. Ze waren het eigenlijk niet eens van plan geweest. De wind stond verkeerd en blies ze naar Den Briel.\r\nZe veroverden de stad en besloten te blijven. Vandaar de uitdrukking: 'Op 1 april verloor Alva zijn bril (=Den Briel)'. Aan het einde van 1572 waren de meeste steden in Holland en Zeeland in opstand gekomen. Prins Willem van Oranje ging naar deze gebieden en gaf leiding aan het verzet.",
+    "Nummer": 6,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 5,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 58,
+    "Naam": "De moord op Willem van Oranje (1584)",
+    "Tekst": "De Spaanse koning Philips II, de zoon van Karel de Vijfde, sprak de ban over Willem uit. Hij gaf opdracht Willem van Oranje te vermoorden! De moordenaar kon op een flinke beloning rekenen. Willem de Zwijger, zoals hij ook werd genoemd, woonde in die tijd op het 'Prinsenhof' in Delft. 's Avonds na het eten liep hij naar zijn werkkamer. Bij de trap had de moordenaar zich verstopt. Hij schoot de prins neer. Willem van Oranje's laatste woorden waren: 'Mijn God, heb medelijden met mij en met dit arme volk!'. Toen stierf hij. De moordenaar, Balthasar Gerards, werd opgepakt en ter dood gebracht. Willems zoon Maurits werd de nieuwe legeraanvoerder tegen de Spanjaarden.",
+    "Nummer": 7,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 59,
+    "Naam": "Ontdekkingsreizen",
+    "Tekst": "De Portugezen waren de eersten die naar Indië en China gingen. Ze moesten helemaal om Afrika heen varen. Omdat mensen toen dachten dat de aarde zo plat was als een pannekoek. De zeelieden waren enorme waaghalzen: stel je voor dat ze over de rand van de wereld heen zouden varen! De Portugezen waren slim: ze hielden de route geheim en haalden specerijen (peper, nootmuskaat, kaneel en kruidnagelen) uit het verre oosten. Die specerijen verkochten ze duur verder aan andere Europese landen. Iedereen wilde ze wel hebben. Dankzij het zout bleef de vis en het vlees langer goed, maar het ging natuurlijk vooral om de smaak. De specerijen waren peperduur, dus besloten de Hollanders om zelf de weg te gaan zoeken.",
+    "Nummer": 8,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 60,
+    "Naam": "Christopher Columbus (1451-1506)",
+    "Tekst": "Iedereen was jaloers op het succes en de rijkdom van Portugal. Ze stuurden zelf schepen om de weg naar India en China te vinden. De Spaanse Koningin stuurde Christopher Columbus. Hij besloot niet naar het oosten, maar om naar het westen te varen. Zo ontdekte hij in 1492 Amerika. Alleen dacht Columbus zelf dat het Indië was. Hij noemde de bewonders daarom Indianen. Uit Amerika bracht Columbus goud en nieuwe handelswaar mee, zoals zonnebloemen, aardappelen, tabak en rubber. Door al die ontdekkingreizen ontdekten de mensen dat de aarde rond was. Een wetenschapper, Copernicus, beweerde ook nog dat de wereld om de zon heen draaide. Hij had gelijk, maar de meeste mensen geloofden er niets van!",
+    "Nummer": 9,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 61,
+    "Naam": "De overwintering op Nova Zembla",
+    "Tekst": "Natuurlijk gingen ook de Hollanders op zoek naar een route naar de Oost. Maar de reis om Kaap de Goede Hoop heen durrde erg lang. In 1596  werd met twee schepen een expeditie naar het noorden ondernomen door Willem Barentsz en Jacob van Heemskerck. Ze vroren vast in het ijs en moesten de winter doorbrengen op het eiland Nova Zembla. Van scheepshout bouwden ze een grote hut die ze 'Het Behouden Huys' noemden. Door de vreselijke kou en het slechte eten stierven verschillende mannen. Toen het zomer werd en het ijs begon te smelten, gingen ze in een paar open boten terug naar huis. Tijdens de terugtocht stierf Barentsz. De anderen kwamen veilig thuis. De tocht naar Indië door het hoge noorden was mislukt.",
+    "Nummer": 10,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 4,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 62,
+    "Naam": "De V.O.C.",
+    "Tekst": "Een reis naar Indië kostte veel geld. Daarom legden verschillende kooplieden het geld bijeen voor een tocht. Als de schepen terugkwamen deelden ze de winst van de verkochte lading. Zulke verenigingen van kooplieden heetten Compagnieën van Verre. In 1602 vormden de een grote groep Nederlandse kooplieden samen de Verenigde Oost-Indische Compagnie (de V.O.C.). Van 1600 tot 1800 was de V.O.C. het grootste handels- en scheepvaartbedrijf ter wereld. Drie keer per jaar ging een vloot naar Nederlands Indië om koopwaar te halen. Dat ging wel eens mis. Het V.O.C.-schip 'de Amsterdam' zonk op haar eerste reis…",
+    "Nummer": 11,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 63,
+    "Naam": "De W.I.C.",
+    "Tekst": "In 1621 werd nog een Compagnie opgericht: de West-Indische Compagnie. Zij voeren naar de overzeese gebieden in de West: Suriname en Curaçao, Aruba, Bonaire, St. Eustatius, St. Maarten en Saba. Dat waren toen de Nederlandse Antillen. Het hoofdbedrijf van de W.I.C. was echter niet de handel maar de kaapvaart, met name op de Spanjaarden. Met een paar goed bewapende oorlogschepen werd dan een vloot overvallen die al volgeladen zat met allerlei kostbaarheden. Een admiraal die hierdoor heel beroemd is geworden is Piet Heyn.",
+    "Nummer": 12,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 64,
+    "Naam": "Piet Heyn (1577-1629)",
+    "Tekst": "Niet alleen de Hollanders maar ook de Portugezen, Spanjaarden en Engelsen wilden overzee zaken doen. Daardoor was er veel ruzie. De beroemdste admiraal in dienst van de Hollandse vloot was Piet Heyn. In 1629 versloeg hij de Spanjaarden bij Cuba. Hierbij maakte hij grote hoeveelheden zilver buit. De verovering van de Spaanse zilvervloot maakte Piet Heyn beroemd. Er is zelfs een liedje over dat nu nog steeds gezongen wordt: \"… Piet Heyn zijn naam is klein, zijn daden benne groot, zijn daden benne groot. Hij heeft gewonnen de zilvervloot…\".",
+    "Nummer": 13,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 2,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 65,
+    "Naam": "De gouden eeuw (1600-1700)",
+    "Tekst": "Na het verdrijven van de Spanjaarden brak in de Nederlanden een periode van grote bloei aan. Het handelsgebied omvatte bijna de hele wereld. De Nederlanden waren een supermacht en schatrijk. Belangrijke schrijvers waren Joost van den Vondel, Cats en Hooft. Rijke kooplieden kochten schilderijen van schilders als Rembrandt van Rijn, Johannes Vermeer en Jan Steen. Ze hingen de schilderijen op in hun nieuwe herenhuizen. Want de Gouden Eeuw is niet alleen de bloeitijd van de handel, maar ook van de kunst. Vooral van de schilderkunst. In Amsterdam wordt een prachtig stadhuis gebouwd door bouwmeester Jacob van Campen. Na 1800 werd het gebruikt als koninklijk paleis en dat is het nu nog: het Paleis op de Dam.",
+    "Nummer": 14,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 3,
+    "IsDataDiskette": 1
+  },
+  {
+    "Id": 66,
+    "Naam": "Rembrandt van Rijn (1606-1669)",
+    "Tekst": "Rembrandt van Rijn is vooral bekend bij zijn voornaam. Als jongetje kon hij al prachtig tekenen. Rembrandt schilderde meestal in opdracht van rijke mensen portretten, landschappen en Bijbelse taferelen. Door zijn nieuwe stijl en vooral dankzij de manier waarop hij licht gebruikte werd hij wereldberoemd. Toch werd hij zelf niet rijk van zijn werk. Zijn beroemdste werk is 'De Nachtwacht', die hangt in het Rijksmuseum in Amsterdam.",
+    "Nummer": 15,
+    "Hoofdstuk_Id": 4,
+    "Groep_Id": 1,
+    "IsDataDiskette": 1
+  }
+]

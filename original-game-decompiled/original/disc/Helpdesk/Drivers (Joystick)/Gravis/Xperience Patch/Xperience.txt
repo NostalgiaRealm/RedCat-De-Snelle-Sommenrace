@@ -1,0 +1,4 @@
+A minor bug in the initial release (1.0) of the Xperience software prevented full Windows 98
+compatibility. The symptom is a miscalibration of Xterminator's D-pads. If you experience this
+problem, you can correct it very easily by running this patch program Xterm98.exe. See
+README.TXT for more information.

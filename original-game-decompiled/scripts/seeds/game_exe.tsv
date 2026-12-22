@@ -1,0 +1,4 @@
+address	name	method
+00473440		manual: start of x87 branch fragment from first pass
+00475cfc		manual: x87 helper targeted by two direct calls, starts after RET
+00473496	block:00473449	manual: x87 JNZ target with live caller frame

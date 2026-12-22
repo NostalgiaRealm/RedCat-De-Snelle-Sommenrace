@@ -1,0 +1,989 @@
+{
+  "sections": {
+    "ch01pa01": {
+      "file": "hoofdstuk1.html",
+      "offset": 397,
+      "end": 734,
+      "title": "Erbij tot 20",
+      "groups": [
+        3
+      ],
+      "picture": "20veld.jpg",
+      "targets": []
+    },
+    "ch01pa02": {
+      "file": "hoofdstuk1.html",
+      "offset": 738,
+      "end": 1084,
+      "title": "Eraf tot 20",
+      "groups": [
+        3
+      ],
+      "picture": "20veld.jpg",
+      "targets": []
+    },
+    "ch01pa03": {
+      "file": "hoofdstuk1.html",
+      "offset": 1088,
+      "end": 1530,
+      "title": "Erbij tot 100",
+      "groups": [
+        4
+      ],
+      "picture": "100veld.jpg",
+      "targets": []
+    },
+    "ch01pa04": {
+      "file": "hoofdstuk1.html",
+      "offset": 1534,
+      "end": 1960,
+      "title": "Eraf tot 100",
+      "groups": [
+        4
+      ],
+      "picture": "100veld.jpg",
+      "targets": []
+    },
+    "ch01pa05": {
+      "file": "hoofdstuk1.html",
+      "offset": 1964,
+      "end": 2115,
+      "title": "Tafelsommen",
+      "groups": [
+        4
+      ],
+      "picture": "redcat5.jpg",
+      "targets": []
+    },
+    "ch01pa06": {
+      "file": "hoofdstuk1.html",
+      "offset": 2119,
+      "end": 2358,
+      "title": "De tafel van 1",
+      "groups": [
+        4
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa07": {
+      "file": "hoofdstuk1.html",
+      "offset": 2362,
+      "end": 2588,
+      "title": "De tafel van 2",
+      "groups": [
+        4
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa08": {
+      "file": "hoofdstuk1.html",
+      "offset": 2592,
+      "end": 2819,
+      "title": "De tafel van 3",
+      "groups": [
+        4
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa09": {
+      "file": "hoofdstuk1.html",
+      "offset": 2823,
+      "end": 3051,
+      "title": "De tafel van 4",
+      "groups": [
+        4
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa10": {
+      "file": "hoofdstuk1.html",
+      "offset": 3055,
+      "end": 3284,
+      "title": "De tafel van 5",
+      "groups": [
+        4
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa11": {
+      "file": "hoofdstuk1.html",
+      "offset": 3288,
+      "end": 3517,
+      "title": "De tafel van 6",
+      "groups": [
+        4
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa12": {
+      "file": "hoofdstuk1.html",
+      "offset": 3521,
+      "end": 3763,
+      "title": "De tafel van 10",
+      "groups": [
+        4
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa13": {
+      "file": "hoofdstuk1.html",
+      "offset": 3767,
+      "end": 4302,
+      "title": "Erbij en eraf tot 1000",
+      "groups": [
+        5
+      ],
+      "picture": "1000veld.jpg",
+      "targets": []
+    },
+    "ch01pa14": {
+      "file": "hoofdstuk1.html",
+      "offset": 4306,
+      "end": 4474,
+      "title": "Tafelsommen",
+      "groups": [
+        5
+      ],
+      "picture": "redcat5.jpg",
+      "targets": []
+    },
+    "ch01pa15": {
+      "file": "hoofdstuk1.html",
+      "offset": 4478,
+      "end": 4700,
+      "title": "De tafel van 7",
+      "groups": [
+        5
+      ],
+      "picture": "",
+      "targets": []
+    },
+    "ch01pa16": {
+      "file": "hoofdstuk1.html",
+      "offset": 4704,
+      "end": 4916,
+      "title": "De tafel van 8",
+      "groups": [
+        5
+      ],
+      "picture": "",
+      "targets": []
+    },
+    "ch01pa17": {
+      "file": "hoofdstuk1.html",
+      "offset": 4920,
+      "end": 5132,
+      "title": "De tafel van 9",
+      "groups": [
+        5
+      ],
+      "picture": "",
+      "targets": []
+    },
+    "ch01pa18": {
+      "file": "hoofdstuk1.html",
+      "offset": 5136,
+      "end": 5722,
+      "title": "Optellen en aftrekken boven de 1000",
+      "groups": [
+        6
+      ],
+      "picture": "redcat2.jpg",
+      "targets": []
+    },
+    "ch01pa19": {
+      "file": "hoofdstuk1.html",
+      "offset": 5726,
+      "end": 5869,
+      "title": "Tafelsommen",
+      "groups": [
+        6
+      ],
+      "picture": "redcat5.jpg",
+      "targets": []
+    },
+    "ch01pa20": {
+      "file": "hoofdstuk1.html",
+      "offset": 5873,
+      "end": 6130,
+      "title": "Tafel van 11",
+      "groups": [
+        6
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    },
+    "ch01pa21": {
+      "file": "hoofdstuk1.html",
+      "offset": 6134,
+      "end": 6374,
+      "title": "Tafel van 12",
+      "groups": [
+        6
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    },
+    "ch01pa22": {
+      "file": "hoofdstuk1.html",
+      "offset": 6378,
+      "end": 6683,
+      "title": "Deelsommen",
+      "groups": [
+        6
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    },
+    "ch01pa23": {
+      "file": "hoofdstuk1.html",
+      "offset": 6685,
+      "end": 7032,
+      "title": "Optellen en aftrekken tot 1000",
+      "groups": [
+        7
+      ],
+      "picture": "redcat2.jpg",
+      "targets": []
+    },
+    "ch01pa24": {
+      "file": "hoofdstuk1.html",
+      "offset": 7034,
+      "end": 7287,
+      "title": "Optellen en aftrekken tot 100.000",
+      "groups": [
+        7
+      ],
+      "picture": "NAAM VAN PLAATJE",
+      "targets": []
+    },
+    "ch01pa25": {
+      "file": "hoofdstuk1.html",
+      "offset": 7291,
+      "end": 7415,
+      "title": "Tafelsommen",
+      "groups": [
+        7
+      ],
+      "picture": "redcat5.jpg",
+      "targets": []
+    },
+    "ch01pa26": {
+      "file": "hoofdstuk1.html",
+      "offset": 7419,
+      "end": 7675,
+      "title": "Tafel van 13",
+      "groups": [
+        7
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    },
+    "ch01pa27": {
+      "file": "hoofdstuk1.html",
+      "offset": 7679,
+      "end": 7919,
+      "title": "Tafel van 14",
+      "groups": [
+        7
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    },
+    "ch01pa28": {
+      "file": "hoofdstuk1.html",
+      "offset": 7923,
+      "end": 8164,
+      "title": "Tafel van 15",
+      "groups": [
+        7
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    },
+    "ch01pa29": {
+      "file": "hoofdstuk1.html",
+      "offset": 8168,
+      "end": 8592,
+      "title": "Optellen en aftrekken tot 1 miljoen",
+      "groups": [
+        8
+      ],
+      "picture": "redcat2.jpg",
+      "targets": []
+    },
+    "ch01pa30": {
+      "file": "hoofdstuk1.html",
+      "offset": 8596,
+      "end": 9006,
+      "title": "Vermenigvuldigen en delen",
+      "groups": [
+        8
+      ],
+      "picture": "redcat5.jpg",
+      "targets": []
+    },
+    "ch02pa01": {
+      "file": "hoofdstuk2.html",
+      "offset": 393,
+      "end": 669,
+      "title": "Sommen met een verhaal",
+      "groups": [
+        3
+      ],
+      "picture": "redcat1.jpg",
+      "targets": [
+        "ch01pa01"
+      ]
+    },
+    "ch02pa02": {
+      "file": "hoofdstuk2.html",
+      "offset": 673,
+      "end": 1237,
+      "title": "Verdubbelen en de helft",
+      "groups": [
+        4
+      ],
+      "picture": "redcat5.jpg",
+      "targets": [
+        "ch01pa03"
+      ]
+    },
+    "ch02pa03": {
+      "file": "hoofdstuk2.html",
+      "offset": 1241,
+      "end": 1821,
+      "title": "Grote en kleine getallen",
+      "groups": [
+        5
+      ],
+      "picture": "redcat2.jpg",
+      "targets": [
+        "ch01pa12"
+      ]
+    },
+    "ch02pa04": {
+      "file": "hoofdstuk2.html",
+      "offset": 1823,
+      "end": 2236,
+      "title": "Positieschema",
+      "groups": [
+        6
+      ],
+      "picture": "pos_schema_6249.jpg",
+      "targets": []
+    },
+    "ch02pa05": {
+      "file": "hoofdstuk2.html",
+      "offset": 2240,
+      "end": 2683,
+      "title": "Positieschema",
+      "groups": [
+        7
+      ],
+      "picture": "pos_schema_12342.jpg",
+      "targets": [
+        "ch04pa04"
+      ]
+    },
+    "ch02pa06": {
+      "file": "hoofdstuk2.html",
+      "offset": 2685,
+      "end": 3129,
+      "title": "Procenten",
+      "groups": [
+        7
+      ],
+      "picture": "redcat5.jpg",
+      "targets": []
+    },
+    "ch02pa07": {
+      "file": "hoofdstuk2.html",
+      "offset": 3133,
+      "end": 3384,
+      "title": "Positieschema met kommagetallen",
+      "groups": [
+        8
+      ],
+      "picture": "pos_schema_kommagetallen.jpg",
+      "targets": []
+    },
+    "ch03pa01": {
+      "file": "hoofdstuk3.html",
+      "offset": 404,
+      "end": 672,
+      "title": "Ongeveer-sommen",
+      "groups": [
+        3
+      ],
+      "picture": "redcat1.jpg",
+      "targets": [
+        "ch01pa01"
+      ]
+    },
+    "ch03pa02": {
+      "file": "hoofdstuk3.html",
+      "offset": 676,
+      "end": 1081,
+      "title": "Schatten van getallen",
+      "groups": [
+        4
+      ],
+      "picture": "naam van plaatje",
+      "targets": [
+        "ch01pa03"
+      ]
+    },
+    "ch03pa03": {
+      "file": "hoofdstuk3.html",
+      "offset": 1083,
+      "end": 1610,
+      "title": "Is gelijk aan/is ongeveer",
+      "groups": [
+        5
+      ],
+      "picture": "redcat5.jpg",
+      "targets": [
+        "ch01pa03",
+        "ch01pa12"
+      ]
+    },
+    "ch03pa04": {
+      "file": "hoofdstuk3.html",
+      "offset": 1614,
+      "end": 1859,
+      "title": "Is ongeveer teken",
+      "groups": [
+        6,
+        7,
+        8
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    },
+    "ch04pa01": {
+      "file": "hoofdstuk4.html",
+      "offset": 393,
+      "end": 738,
+      "title": "De dagen van de week",
+      "groups": [
+        3
+      ],
+      "picture": "redcat3.jpg",
+      "targets": []
+    },
+    "ch04pa02": {
+      "file": "hoofdstuk4.html",
+      "offset": 742,
+      "end": 1367,
+      "title": "De digitale klok",
+      "groups": [
+        4
+      ],
+      "picture": "clock.jpg",
+      "targets": []
+    },
+    "ch04pa03": {
+      "file": "hoofdstuk4.html",
+      "offset": 1371,
+      "end": 1729,
+      "title": "De maanden van het jaar",
+      "groups": [
+        4
+      ],
+      "picture": "seizoenen.jpg",
+      "targets": []
+    },
+    "ch04pa04": {
+      "file": "hoofdstuk4.html",
+      "offset": 1731,
+      "end": 2306,
+      "title": "De euro",
+      "groups": [
+        5
+      ],
+      "picture": "euro_munten.jpg",
+      "targets": []
+    },
+    "ch04pa05": {
+      "file": "hoofdstuk4.html",
+      "offset": 2308,
+      "end": 2784,
+      "title": "Metriek stelsel (eenvoudig)",
+      "groups": [
+        5
+      ],
+      "picture": "redcat4.jpg",
+      "targets": []
+    },
+    "ch04pa06": {
+      "file": "hoofdstuk4.html",
+      "offset": 2788,
+      "end": 3132,
+      "title": "Tijd",
+      "groups": [
+        6
+      ],
+      "picture": "redcat3.jpg",
+      "targets": []
+    },
+    "ch04pa07": {
+      "file": "hoofdstuk4.html",
+      "offset": 3136,
+      "end": 3782,
+      "title": "Metriek stelsel",
+      "groups": [
+        6
+      ],
+      "picture": "km-mm.jpg",
+      "targets": []
+    },
+    "ch04pa08": {
+      "file": "hoofdstuk4.html",
+      "offset": 3786,
+      "end": 4370,
+      "title": "Metriek stelsel",
+      "groups": [
+        7
+      ],
+      "picture": "km-mm.jpg",
+      "targets": []
+    },
+    "ch04pa09": {
+      "file": "hoofdstuk4.html",
+      "offset": 4372,
+      "end": 4913,
+      "title": "Romeinse cijfers",
+      "groups": [
+        8
+      ],
+      "picture": "naam van plaatje",
+      "targets": []
+    }
+  },
+  "index": [
+    {
+      "group": 3,
+      "target": "ch01pa01",
+      "offset": 978,
+      "label": "Erbij tot 20",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 3,
+      "target": "ch01pa02",
+      "offset": 1075,
+      "label": "Eraf tot 20",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 3,
+      "target": "ch02pa01",
+      "offset": 1242,
+      "label": "Sommen met een verhaal",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 3,
+      "target": "ch03pa01",
+      "offset": 1427,
+      "label": "Ongeveer-sommen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 3,
+      "target": "ch04pa01",
+      "offset": 1598,
+      "label": "De dagen van de week",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa03",
+      "offset": 978,
+      "label": "Erbij tot 100",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa04",
+      "offset": 1076,
+      "label": "Eraf tot 100",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa05",
+      "offset": 1175,
+      "label": "Tafelsommen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa06",
+      "offset": 1273,
+      "label": "De tafel van 1",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa07",
+      "offset": 1372,
+      "label": "De tafel van 2",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa08",
+      "offset": 1473,
+      "label": "De tafel van 3",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa09",
+      "offset": 1572,
+      "label": "De tafel van 4",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa10",
+      "offset": 1673,
+      "label": "De tafel van 5",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa11",
+      "offset": 1772,
+      "label": "De tafel van 6",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch01pa12",
+      "offset": 1873,
+      "label": "De tafel van 10",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch02pa02",
+      "offset": 2044,
+      "label": "Verdubbelen en de helft",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch03pa02",
+      "offset": 2232,
+      "label": "Schatten van getallen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch04pa02",
+      "offset": 2409,
+      "label": "De digitale klok",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 4,
+      "target": "ch04pa03",
+      "offset": 2510,
+      "label": "De maanden van het jaar",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch01pa13",
+      "offset": 978,
+      "label": "Erbij en eraf tot 1000",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch01pa14",
+      "offset": 1085,
+      "label": "Tafelsommen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch01pa15",
+      "offset": 1183,
+      "label": "De tafel van 7",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch01pa16",
+      "offset": 1282,
+      "label": "De tafel van 8",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch01pa17",
+      "offset": 1383,
+      "label": "De tafel van 9",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch02pa03",
+      "offset": 1553,
+      "label": "Grote en kleine getallen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch03pa03",
+      "offset": 1742,
+      "label": "Is gelijk aan/is ongeveer",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch04pa04",
+      "offset": 1923,
+      "label": "De euro",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 5,
+      "target": "ch04pa05",
+      "offset": 2015,
+      "label": "Metriek stelsel (eenvoudig)",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch01pa18",
+      "offset": 978,
+      "label": "Optellen en aftrekken boven de 1000",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch01pa19",
+      "offset": 1100,
+      "label": "Tafelsommen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch01pa20",
+      "offset": 1198,
+      "label": "Tafel van 11",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch01pa21",
+      "offset": 1295,
+      "label": "Tafel van 12",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch01pa22",
+      "offset": 1394,
+      "label": "Deelsommen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch02pa04",
+      "offset": 1560,
+      "label": "Positieschema",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch03pa04",
+      "offset": 1738,
+      "label": "Is ongeveer teken",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch04pa06",
+      "offset": 1911,
+      "label": "Tijd",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 6,
+      "target": "ch04pa07",
+      "offset": 2002,
+      "label": "Metriek stelsel",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch01pa23",
+      "offset": 978,
+      "label": "Optellen en aftrekken tot 1000",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch01pa24",
+      "offset": 1095,
+      "label": "Optellen en aftrekken tot 100.000",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch01pa25",
+      "offset": 1215,
+      "label": "Tafelsommen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch01pa26",
+      "offset": 1313,
+      "label": "Tafel van 13",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch01pa27",
+      "offset": 1410,
+      "label": "Tafel van 14",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch01pa28",
+      "offset": 1509,
+      "label": "Tafel van 15",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch02pa05",
+      "offset": 1677,
+      "label": "Positieschema",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch02pa06",
+      "offset": 1777,
+      "label": "Procenten",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch03pa04",
+      "offset": 1951,
+      "label": "Is ongeveer teken",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 7,
+      "target": "ch04pa08",
+      "offset": 2124,
+      "label": "Metriek stelsel",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 8,
+      "target": "ch01pa29",
+      "offset": 978,
+      "label": "Optellen en aftrekken tot 1 miljoen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 8,
+      "target": "ch01pa30",
+      "offset": 1100,
+      "label": "Vermenigvuldigen en delen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 8,
+      "target": "ch02pa07",
+      "offset": 1281,
+      "label": "Positieschema met kommagetallen",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 8,
+      "target": "ch03pa04",
+      "offset": 1477,
+      "label": "Is ongeveer teken",
+      "group_matches": true,
+      "title_matches": true
+    },
+    {
+      "group": 8,
+      "target": "ch04pa09",
+      "offset": 1650,
+      "label": "Romeinse cijfers",
+      "group_matches": true,
+      "title_matches": true
+    }
+  ]
+}

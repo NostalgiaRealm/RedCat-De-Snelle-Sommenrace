@@ -1,0 +1,6242 @@
+[
+  {
+    "Id": 24,
+    "Antwoord_Tekst": "Als een harige olifant, maar dan groter.",
+    "Vraag_Id": 15
+  },
+  {
+    "Id": 25,
+    "Antwoord_Tekst": "Als een dinosaurus, maar dan kleiner.",
+    "Vraag_Id": 15
+  },
+  {
+    "Id": 26,
+    "Antwoord_Tekst": "Als een tijger met grote slagtanden.",
+    "Vraag_Id": 15
+  },
+  {
+    "Id": 27,
+    "Antwoord_Tekst": "Als een groot hert met een dikke vacht.",
+    "Vraag_Id": 15
+  },
+  {
+    "Id": 28,
+    "Antwoord_Tekst": "Lezen en schrijven.",
+    "Vraag_Id": 16
+  },
+  {
+    "Id": 29,
+    "Antwoord_Tekst": "Eten koken.",
+    "Vraag_Id": 16
+  },
+  {
+    "Id": 30,
+    "Antwoord_Tekst": "Hard hollen.",
+    "Vraag_Id": 16
+  },
+  {
+    "Id": 31,
+    "Antwoord_Tekst": "Jagen.",
+    "Vraag_Id": 16
+  },
+  {
+    "Id": 32,
+    "Antwoord_Tekst": "Tot enkele duizenden jaren voor Christus",
+    "Vraag_Id": 17
+  },
+  {
+    "Id": 33,
+    "Antwoord_Tekst": "Vanaf het jaar 1 tot 1600 na Christus",
+    "Vraag_Id": 17
+  },
+  {
+    "Id": 34,
+    "Antwoord_Tekst": "Vele duizenden jaren na Christus",
+    "Vraag_Id": 17
+  },
+  {
+    "Id": 35,
+    "Antwoord_Tekst": "Van 1550 tot 1913 na Christus",
+    "Vraag_Id": 17
+  },
+  {
+    "Id": 37,
+    "Antwoord_Tekst": "De oermensen lieten voorwerpen achter",
+    "Vraag_Id": 18
+  },
+  {
+    "Id": 38,
+    "Antwoord_Tekst": "De oermensen schreven het op in boeken",
+    "Vraag_Id": 18
+  },
+  {
+    "Id": 39,
+    "Antwoord_Tekst": "De oermensen schreven het op stenen",
+    "Vraag_Id": 18
+  },
+  {
+    "Id": 40,
+    "Antwoord_Tekst": "De Germanen schreven het op in boeken",
+    "Vraag_Id": 18
+  },
+  {
+    "Id": 41,
+    "Antwoord_Tekst": "Vazen, potten, messen, naalden, botten en pijlen",
+    "Vraag_Id": 19
+  },
+  {
+    "Id": 42,
+    "Antwoord_Tekst": "Potten, zwaarden, naalden, vazen en dolken",
+    "Vraag_Id": 19
+  },
+  {
+    "Id": 43,
+    "Antwoord_Tekst": "Pijlpunten, boeken, potten, naalden, messen en vazen",
+    "Vraag_Id": 19
+  },
+  {
+    "Id": 44,
+    "Antwoord_Tekst": "Stenen huizen, potten, vazen, messen en botten",
+    "Vraag_Id": 19
+  },
+  {
+    "Id": 45,
+    "Antwoord_Tekst": "Ze maakten tekeningen op de wanden",
+    "Vraag_Id": 20
+  },
+  {
+    "Id": 46,
+    "Antwoord_Tekst": "Ze hingen er dierenhuiden tegenaan",
+    "Vraag_Id": 20
+  },
+  {
+    "Id": 47,
+    "Antwoord_Tekst": "Ze hakten er een raam in",
+    "Vraag_Id": 20
+  },
+  {
+    "Id": 48,
+    "Antwoord_Tekst": "Koken en afwassen",
+    "Vraag_Id": 20
+  },
+  {
+    "Id": 49,
+    "Antwoord_Tekst": "Ze maakten er een altaartje voor hun goden",
+    "Vraag_Id": 20
+  },
+  {
+    "Id": 50,
+    "Antwoord_Tekst": "De handbijl",
+    "Vraag_Id": 21
+  },
+  {
+    "Id": 51,
+    "Antwoord_Tekst": "De kookpot",
+    "Vraag_Id": 21
+  },
+  {
+    "Id": 52,
+    "Antwoord_Tekst": "Het zwaard",
+    "Vraag_Id": 21
+  },
+  {
+    "Id": 53,
+    "Antwoord_Tekst": "De hakbijl",
+    "Vraag_Id": 21
+  },
+  {
+    "Id": 54,
+    "Antwoord_Tekst": "Snijden en graven",
+    "Vraag_Id": 22
+  },
+  {
+    "Id": 55,
+    "Antwoord_Tekst": "Mammoeten doden",
+    "Vraag_Id": 22
+  },
+  {
+    "Id": 56,
+    "Antwoord_Tekst": "Bomen omhakken",
+    "Vraag_Id": 22
+  },
+  {
+    "Id": 57,
+    "Antwoord_Tekst": "Vuur maken",
+    "Vraag_Id": 22
+  },
+  {
+    "Id": 58,
+    "Antwoord_Tekst": "Jagers en verzamelaars",
+    "Vraag_Id": 23
+  },
+  {
+    "Id": 59,
+    "Antwoord_Tekst": "boeren",
+    "Vraag_Id": 23
+  },
+  {
+    "Id": 60,
+    "Antwoord_Tekst": "ridders",
+    "Vraag_Id": 23
+  },
+  {
+    "Id": 61,
+    "Antwoord_Tekst": "Romeinen",
+    "Vraag_Id": 23
+  },
+  {
+    "Id": 62,
+    "Antwoord_Tekst": "Germanen",
+    "Vraag_Id": 23
+  },
+  {
+    "Id": 63,
+    "Antwoord_Tekst": "Een stam",
+    "Vraag_Id": 24
+  },
+  {
+    "Id": 64,
+    "Antwoord_Tekst": "een troep",
+    "Vraag_Id": 24
+  },
+  {
+    "Id": 65,
+    "Antwoord_Tekst": "een dorp",
+    "Vraag_Id": 24
+  },
+  {
+    "Id": 66,
+    "Antwoord_Tekst": "een oergroep",
+    "Vraag_Id": 24
+  },
+  {
+    "Id": 67,
+    "Antwoord_Tekst": "Een legioen",
+    "Vraag_Id": 24
+  },
+  {
+    "Id": 68,
+    "Antwoord_Tekst": "door samenwerking",
+    "Vraag_Id": 25
+  },
+  {
+    "Id": 69,
+    "Antwoord_Tekst": "doordat ze heel sterk waren",
+    "Vraag_Id": 25
+  },
+  {
+    "Id": 70,
+    "Antwoord_Tekst": "door hard en lang werken",
+    "Vraag_Id": 25
+  },
+  {
+    "Id": 71,
+    "Antwoord_Tekst": "doordat er veel dieren waren",
+    "Vraag_Id": 25
+  },
+  {
+    "Id": 72,
+    "Antwoord_Tekst": "doordat ze eten kregen van de Romeinen",
+    "Vraag_Id": 25
+  },
+  {
+    "Id": 73,
+    "Antwoord_Tekst": "een groep mensen die bij elkaar leefden",
+    "Vraag_Id": 26
+  },
+  {
+    "Id": 74,
+    "Antwoord_Tekst": "een kudde mammoeten",
+    "Vraag_Id": 26
+  },
+  {
+    "Id": 75,
+    "Antwoord_Tekst": "wortels van een oerboom",
+    "Vraag_Id": 26
+  },
+  {
+    "Id": 76,
+    "Antwoord_Tekst": "een soort gereedschap",
+    "Vraag_Id": 26
+  },
+  {
+    "Id": 77,
+    "Antwoord_Tekst": "een familie oerossen",
+    "Vraag_Id": 26
+  },
+  {
+    "Id": 78,
+    "Antwoord_Tekst": "ze hadden dierenhuiden aan",
+    "Vraag_Id": 27
+  },
+  {
+    "Id": 79,
+    "Antwoord_Tekst": "ze waren gewoon naakt",
+    "Vraag_Id": 27
+  },
+  {
+    "Id": 80,
+    "Antwoord_Tekst": "ze droegen kleren van stof",
+    "Vraag_Id": 27
+  },
+  {
+    "Id": 81,
+    "Antwoord_Tekst": "ze hadden kleren van boombladeren",
+    "Vraag_Id": 27
+  },
+  {
+    "Id": 82,
+    "Antwoord_Tekst": "ze droegen een soort wollen vesten",
+    "Vraag_Id": 27
+  },
+  {
+    "Id": 83,
+    "Antwoord_Tekst": "door slim samen te werken",
+    "Vraag_Id": 28
+  },
+  {
+    "Id": 84,
+    "Antwoord_Tekst": "doordat ze veel sterker waren",
+    "Vraag_Id": 28
+  },
+  {
+    "Id": 85,
+    "Antwoord_Tekst": "door hun goede wapens",
+    "Vraag_Id": 28
+  },
+  {
+    "Id": 86,
+    "Antwoord_Tekst": "door ze eerst te temmen",
+    "Vraag_Id": 28
+  },
+  {
+    "Id": 87,
+    "Antwoord_Tekst": "ze konden ze niet aan",
+    "Vraag_Id": 28
+  },
+  {
+    "Id": 88,
+    "Antwoord_Tekst": "fruit, bessen en wortels",
+    "Vraag_Id": 29
+  },
+  {
+    "Id": 89,
+    "Antwoord_Tekst": "fruit, groenten en bladeren",
+    "Vraag_Id": 29
+  },
+  {
+    "Id": 90,
+    "Antwoord_Tekst": "aardappelen en groenten",
+    "Vraag_Id": 29
+  },
+  {
+    "Id": 91,
+    "Antwoord_Tekst": "gras en wortels",
+    "Vraag_Id": 29
+  },
+  {
+    "Id": 92,
+    "Antwoord_Tekst": "bladeren van bomen en struiken",
+    "Vraag_Id": 29
+  },
+  {
+    "Id": 93,
+    "Antwoord_Tekst": "ze aten het vlees en gebruikten de huiden voor kleren en hutten",
+    "Vraag_Id": 30
+  },
+  {
+    "Id": 94,
+    "Antwoord_Tekst": "ze temden ze om ze later op te eten",
+    "Vraag_Id": 30
+  },
+  {
+    "Id": 95,
+    "Antwoord_Tekst": "ze temden ze om ze te kunnen melken",
+    "Vraag_Id": 30
+  },
+  {
+    "Id": 96,
+    "Antwoord_Tekst": "ze brachten ze naar de dierentuin",
+    "Vraag_Id": 30
+  },
+  {
+    "Id": 97,
+    "Antwoord_Tekst": "van wat ze verzamelden en van de jacht op wilde dieren",
+    "Vraag_Id": 31
+  },
+  {
+    "Id": 98,
+    "Antwoord_Tekst": "van de handel en visserij",
+    "Vraag_Id": 31
+  },
+  {
+    "Id": 99,
+    "Antwoord_Tekst": "van de visserij en de meubelmakerij",
+    "Vraag_Id": 31
+  },
+  {
+    "Id": 100,
+    "Antwoord_Tekst": "van de landbouw",
+    "Vraag_Id": 31
+  },
+  {
+    "Id": 101,
+    "Antwoord_Tekst": "van de veeteelt",
+    "Vraag_Id": 31
+  },
+  {
+    "Id": 102,
+    "Antwoord_Tekst": "ze volgden de wilde dieren op hun trektochten",
+    "Vraag_Id": 32
+  },
+  {
+    "Id": 103,
+    "Antwoord_Tekst": "hun woonplaatsen raakten vervuild",
+    "Vraag_Id": 32
+  },
+  {
+    "Id": 104,
+    "Antwoord_Tekst": "het fruit aan de bomen en de struiken raakte op",
+    "Vraag_Id": 32
+  },
+  {
+    "Id": 105,
+    "Antwoord_Tekst": "ze volgden het mooie weer",
+    "Vraag_Id": 32
+  },
+  {
+    "Id": 106,
+    "Antwoord_Tekst": "nomaden",
+    "Vraag_Id": 33
+  },
+  {
+    "Id": 107,
+    "Antwoord_Tekst": "een stam",
+    "Vraag_Id": 33
+  },
+  {
+    "Id": 108,
+    "Antwoord_Tekst": "jagers",
+    "Vraag_Id": 33
+  },
+  {
+    "Id": 109,
+    "Antwoord_Tekst": "indianen",
+    "Vraag_Id": 33
+  },
+  {
+    "Id": 110,
+    "Antwoord_Tekst": "verzamelaars",
+    "Vraag_Id": 33
+  },
+  {
+    "Id": 111,
+    "Antwoord_Tekst": "oerossen",
+    "Vraag_Id": 33
+  },
+  {
+    "Id": 112,
+    "Antwoord_Tekst": "iedereen had zijn eigen taak",
+    "Vraag_Id": 34
+  },
+  {
+    "Id": 113,
+    "Antwoord_Tekst": "iedereen wisselde steeds van taak",
+    "Vraag_Id": 34
+  },
+  {
+    "Id": 114,
+    "Antwoord_Tekst": "er werd over gestemd",
+    "Vraag_Id": 34
+  },
+  {
+    "Id": 115,
+    "Antwoord_Tekst": "een paar sterke mensen deden alles",
+    "Vraag_Id": 34
+  },
+  {
+    "Id": 116,
+    "Antwoord_Tekst": "in hutten van dierenvellen en soms in grotten en holen",
+    "Vraag_Id": 35
+  },
+  {
+    "Id": 117,
+    "Antwoord_Tekst": "in bomen die hol waren",
+    "Vraag_Id": 35
+  },
+  {
+    "Id": 118,
+    "Antwoord_Tekst": "alleen maar in grotten en holen",
+    "Vraag_Id": 35
+  },
+  {
+    "Id": 119,
+    "Antwoord_Tekst": "in hutten van takken en blad en soms in grotten",
+    "Vraag_Id": 35
+  },
+  {
+    "Id": 120,
+    "Antwoord_Tekst": "in nesten van grote vogels",
+    "Vraag_Id": 35
+  },
+  {
+    "Id": 121,
+    "Antwoord_Tekst": "in boomhutten",
+    "Vraag_Id": 35
+  },
+  {
+    "Id": 122,
+    "Antwoord_Tekst": "in grotten en holen",
+    "Vraag_Id": 36
+  },
+  {
+    "Id": 123,
+    "Antwoord_Tekst": "in hutten van takken en bladeren",
+    "Vraag_Id": 36
+  },
+  {
+    "Id": 124,
+    "Antwoord_Tekst": "in stenen huizen",
+    "Vraag_Id": 36
+  },
+  {
+    "Id": 125,
+    "Antwoord_Tekst": "in boomhutten",
+    "Vraag_Id": 36
+  },
+  {
+    "Id": 126,
+    "Antwoord_Tekst": "bij de Germanen",
+    "Vraag_Id": 36
+  },
+  {
+    "Id": 127,
+    "Antwoord_Tekst": "ze waren op zoek naar voedsel",
+    "Vraag_Id": 37
+  },
+  {
+    "Id": 128,
+    "Antwoord_Tekst": "ze gingen achter de oermensen aan",
+    "Vraag_Id": 37
+  },
+  {
+    "Id": 129,
+    "Antwoord_Tekst": "ze sloegen op de vlucht voor de dinosaurussen",
+    "Vraag_Id": 37
+  },
+  {
+    "Id": 130,
+    "Antwoord_Tekst": "ze gingen op vakantie",
+    "Vraag_Id": 37
+  },
+  {
+    "Id": 131,
+    "Antwoord_Tekst": "wilde runderen",
+    "Vraag_Id": 38
+  },
+  {
+    "Id": 132,
+    "Antwoord_Tekst": "runderen die de oermensen in kuddes hielden",
+    "Vraag_Id": 38
+  },
+  {
+    "Id": 133,
+    "Antwoord_Tekst": "grote herten met een dikke vacht",
+    "Vraag_Id": 38
+  },
+  {
+    "Id": 134,
+    "Antwoord_Tekst": "de leiders van de oermensen",
+    "Vraag_Id": 38
+  },
+  {
+    "Id": 135,
+    "Antwoord_Tekst": "de vrouwtjes van de mammoet",
+    "Vraag_Id": 38
+  },
+  {
+    "Id": 136,
+    "Antwoord_Tekst": "wolven, beren, oerossen, elanden",
+    "Vraag_Id": 39
+  },
+  {
+    "Id": 137,
+    "Antwoord_Tekst": "varkens, oerossen, ijsberen",
+    "Vraag_Id": 39
+  },
+  {
+    "Id": 138,
+    "Antwoord_Tekst": "oerberen, oerossen, wolven, tijgers",
+    "Vraag_Id": 39
+  },
+  {
+    "Id": 139,
+    "Antwoord_Tekst": "oerberen, kippen, mammoeten",
+    "Vraag_Id": 39
+  },
+  {
+    "Id": 140,
+    "Antwoord_Tekst": "uitgestrekte heidevelden met grote dichte bossen en moerassen",
+    "Vraag_Id": 40
+  },
+  {
+    "Id": 141,
+    "Antwoord_Tekst": "uitgestrekte ijsvlaktes met woeste steppes en moerassen",
+    "Vraag_Id": 40
+  },
+  {
+    "Id": 142,
+    "Antwoord_Tekst": "uitgestrekte heidevelden met hoge bergen en moerassen",
+    "Vraag_Id": 40
+  },
+  {
+    "Id": 143,
+    "Antwoord_Tekst": "uitgestrekte bossen met woestijn en toendra's",
+    "Vraag_Id": 40
+  },
+  {
+    "Id": 144,
+    "Antwoord_Tekst": "fossielen",
+    "Vraag_Id": 41
+  },
+  {
+    "Id": 145,
+    "Antwoord_Tekst": "zadels voor mammoeten",
+    "Vraag_Id": 41
+  },
+  {
+    "Id": 146,
+    "Antwoord_Tekst": "oermensen in grotten",
+    "Vraag_Id": 41
+  },
+  {
+    "Id": 147,
+    "Antwoord_Tekst": "fietsen van oermensen",
+    "Vraag_Id": 41
+  },
+  {
+    "Id": 148,
+    "Antwoord_Tekst": "vuurplaatsen bij holen en grotten",
+    "Vraag_Id": 41
+  },
+  {
+    "Id": 149,
+    "Antwoord_Tekst": "fossielen",
+    "Vraag_Id": 42
+  },
+  {
+    "Id": 150,
+    "Antwoord_Tekst": "skeletten",
+    "Vraag_Id": 42
+  },
+  {
+    "Id": 151,
+    "Antwoord_Tekst": "hiëroglyfen",
+    "Vraag_Id": 42
+  },
+  {
+    "Id": 152,
+    "Antwoord_Tekst": "grottekeningen",
+    "Vraag_Id": 42
+  },
+  {
+    "Id": 153,
+    "Antwoord_Tekst": "oerossen",
+    "Vraag_Id": 42
+  },
+  {
+    "Id": 154,
+    "Antwoord_Tekst": "vuursteen",
+    "Vraag_Id": 43
+  },
+  {
+    "Id": 155,
+    "Antwoord_Tekst": "hardhout",
+    "Vraag_Id": 43
+  },
+  {
+    "Id": 156,
+    "Antwoord_Tekst": "steen en ijzer",
+    "Vraag_Id": 43
+  },
+  {
+    "Id": 157,
+    "Antwoord_Tekst": "botten van wilde dieren",
+    "Vraag_Id": 43
+  },
+  {
+    "Id": 158,
+    "Antwoord_Tekst": "tanden van roofdieren",
+    "Vraag_Id": 43
+  },
+  {
+    "Id": 159,
+    "Antwoord_Tekst": "om vlees mee te snijden en wortels op te graven",
+    "Vraag_Id": 44
+  },
+  {
+    "Id": 160,
+    "Antwoord_Tekst": "om bossen mee te kappen",
+    "Vraag_Id": 44
+  },
+  {
+    "Id": 161,
+    "Antwoord_Tekst": "om houtjes voor het vuur te hakken",
+    "Vraag_Id": 44
+  },
+  {
+    "Id": 162,
+    "Antwoord_Tekst": "om grote dieren mee te doden",
+    "Vraag_Id": 44
+  },
+  {
+    "Id": 163,
+    "Antwoord_Tekst": "ja, langer dan een miljoen jaar",
+    "Vraag_Id": 45
+  },
+  {
+    "Id": 164,
+    "Antwoord_Tekst": "ja, ongeveer duizend jaar",
+    "Vraag_Id": 45
+  },
+  {
+    "Id": 165,
+    "Antwoord_Tekst": "ja, ongeveer honderd jaar",
+    "Vraag_Id": 45
+  },
+  {
+    "Id": 166,
+    "Antwoord_Tekst": "ja, ongeveer tien miljoen jaar",
+    "Vraag_Id": 45
+  },
+  {
+    "Id": 167,
+    "Antwoord_Tekst": "grafheuvels met enorme stenen op elkaar gestapeld",
+    "Vraag_Id": 46
+  },
+  {
+    "Id": 168,
+    "Antwoord_Tekst": "kleine grijze beestje die onder stenen leven",
+    "Vraag_Id": 46
+  },
+  {
+    "Id": 169,
+    "Antwoord_Tekst": "de hutten van de oermensen",
+    "Vraag_Id": 46
+  },
+  {
+    "Id": 170,
+    "Antwoord_Tekst": "slaapplaatsen in de rotsen",
+    "Vraag_Id": 46
+  },
+  {
+    "Id": 171,
+    "Antwoord_Tekst": "zwerfkeien",
+    "Vraag_Id": 47
+  },
+  {
+    "Id": 172,
+    "Antwoord_Tekst": "kiezels",
+    "Vraag_Id": 47
+  },
+  {
+    "Id": 173,
+    "Antwoord_Tekst": "bonken",
+    "Vraag_Id": 47
+  },
+  {
+    "Id": 174,
+    "Antwoord_Tekst": "hunen",
+    "Vraag_Id": 47
+  },
+  {
+    "Id": 175,
+    "Antwoord_Tekst": "om hun doden in te begraven",
+    "Vraag_Id": 48
+  },
+  {
+    "Id": 176,
+    "Antwoord_Tekst": "om op te slapen",
+    "Vraag_Id": 48
+  },
+  {
+    "Id": 177,
+    "Antwoord_Tekst": "om in te wonen",
+    "Vraag_Id": 48
+  },
+  {
+    "Id": 178,
+    "Antwoord_Tekst": "als toilet",
+    "Vraag_Id": 48
+  },
+  {
+    "Id": 179,
+    "Antwoord_Tekst": "als bergplaats voor hun kostbaarheden",
+    "Vraag_Id": 48
+  },
+  {
+    "Id": 180,
+    "Antwoord_Tekst": "Drenthe",
+    "Vraag_Id": 49
+  },
+  {
+    "Id": 181,
+    "Antwoord_Tekst": "Limburg",
+    "Vraag_Id": 49
+  },
+  {
+    "Id": 182,
+    "Antwoord_Tekst": "Atlantis",
+    "Vraag_Id": 49
+  },
+  {
+    "Id": 183,
+    "Antwoord_Tekst": "Flevoland",
+    "Vraag_Id": 49
+  },
+  {
+    "Id": 184,
+    "Antwoord_Tekst": "Overijssel",
+    "Vraag_Id": 49
+  },
+  {
+    "Id": 185,
+    "Antwoord_Tekst": "Gelderland",
+    "Vraag_Id": 49
+  },
+  {
+    "Id": 186,
+    "Antwoord_Tekst": "Veluwe",
+    "Vraag_Id": 50
+  },
+  {
+    "Id": 187,
+    "Antwoord_Tekst": "Drenthe",
+    "Vraag_Id": 50
+  },
+  {
+    "Id": 188,
+    "Antwoord_Tekst": "Twente",
+    "Vraag_Id": 50
+  },
+  {
+    "Id": 189,
+    "Antwoord_Tekst": "Betuwe",
+    "Vraag_Id": 50
+  },
+  {
+    "Id": 190,
+    "Antwoord_Tekst": "1",
+    "Vraag_Id": 51
+  },
+  {
+    "Id": 191,
+    "Antwoord_Tekst": "2",
+    "Vraag_Id": 51
+  },
+  {
+    "Id": 192,
+    "Antwoord_Tekst": "3",
+    "Vraag_Id": 51
+  },
+  {
+    "Id": 193,
+    "Antwoord_Tekst": "4",
+    "Vraag_Id": 51
+  },
+  {
+    "Id": 194,
+    "Antwoord_Tekst": "een hele stam",
+    "Vraag_Id": 51
+  },
+  {
+    "Id": 195,
+    "Antwoord_Tekst": "een hele familie",
+    "Vraag_Id": 51
+  },
+  {
+    "Id": 196,
+    "Antwoord_Tekst": "een klein hutje met zand erover",
+    "Vraag_Id": 52
+  },
+  {
+    "Id": 197,
+    "Antwoord_Tekst": "een mini hunebed",
+    "Vraag_Id": 52
+  },
+  {
+    "Id": 198,
+    "Antwoord_Tekst": "een stenen tempeltje",
+    "Vraag_Id": 52
+  },
+  {
+    "Id": 199,
+    "Antwoord_Tekst": "een piramide van takken",
+    "Vraag_Id": 52
+  },
+  {
+    "Id": 200,
+    "Antwoord_Tekst": "in het noorden",
+    "Vraag_Id": 53
+  },
+  {
+    "Id": 201,
+    "Antwoord_Tekst": "aan de kust",
+    "Vraag_Id": 53
+  },
+  {
+    "Id": 202,
+    "Antwoord_Tekst": "in de Betuwe",
+    "Vraag_Id": 53
+  },
+  {
+    "Id": 203,
+    "Antwoord_Tekst": "in Twente",
+    "Vraag_Id": 53
+  },
+  {
+    "Id": 205,
+    "Antwoord_Tekst": "in de Betuwe",
+    "Vraag_Id": 54
+  },
+  {
+    "Id": 206,
+    "Antwoord_Tekst": "aan de kust",
+    "Vraag_Id": 54
+  },
+  {
+    "Id": 207,
+    "Antwoord_Tekst": "in het noorden",
+    "Vraag_Id": 54
+  },
+  {
+    "Id": 208,
+    "Antwoord_Tekst": "in Twente",
+    "Vraag_Id": 54
+  },
+  {
+    "Id": 209,
+    "Antwoord_Tekst": "in Twente",
+    "Vraag_Id": 55
+  },
+  {
+    "Id": 210,
+    "Antwoord_Tekst": "aan de kust",
+    "Vraag_Id": 55
+  },
+  {
+    "Id": 211,
+    "Antwoord_Tekst": "in de Betuwe",
+    "Vraag_Id": 55
+  },
+  {
+    "Id": 212,
+    "Antwoord_Tekst": "in het noorden",
+    "Vraag_Id": 55
+  },
+  {
+    "Id": 213,
+    "Antwoord_Tekst": "aan de kust",
+    "Vraag_Id": 56
+  },
+  {
+    "Id": 214,
+    "Antwoord_Tekst": "in de Betuwe",
+    "Vraag_Id": 56
+  },
+  {
+    "Id": 215,
+    "Antwoord_Tekst": "in het noorden",
+    "Vraag_Id": 56
+  },
+  {
+    "Id": 216,
+    "Antwoord_Tekst": "in Twente",
+    "Vraag_Id": 56
+  },
+  {
+    "Id": 217,
+    "Antwoord_Tekst": "in een heleboel goden",
+    "Vraag_Id": 57
+  },
+  {
+    "Id": 218,
+    "Antwoord_Tekst": "in God",
+    "Vraag_Id": 57
+  },
+  {
+    "Id": 219,
+    "Antwoord_Tekst": "nergens in",
+    "Vraag_Id": 57
+  },
+  {
+    "Id": 220,
+    "Antwoord_Tekst": "in Christus",
+    "Vraag_Id": 57
+  },
+  {
+    "Id": 221,
+    "Antwoord_Tekst": "Walhalla",
+    "Vraag_Id": 58
+  },
+  {
+    "Id": 222,
+    "Antwoord_Tekst": "Poseidon",
+    "Vraag_Id": 58
+  },
+  {
+    "Id": 223,
+    "Antwoord_Tekst": "Nirvana",
+    "Vraag_Id": 58
+  },
+  {
+    "Id": 224,
+    "Antwoord_Tekst": "Davilex",
+    "Vraag_Id": 58
+  },
+  {
+    "Id": 225,
+    "Antwoord_Tekst": "Avis",
+    "Vraag_Id": 58
+  },
+  {
+    "Id": 226,
+    "Antwoord_Tekst": "alleen de dappere Germanen die in een gevecht omkwamen",
+    "Vraag_Id": 59
+  },
+  {
+    "Id": 227,
+    "Antwoord_Tekst": "alle Germanen",
+    "Vraag_Id": 59
+  },
+  {
+    "Id": 228,
+    "Antwoord_Tekst": "alleen de mannen",
+    "Vraag_Id": 59
+  },
+  {
+    "Id": 229,
+    "Antwoord_Tekst": "alleen de vrouwen",
+    "Vraag_Id": 59
+  },
+  {
+    "Id": 230,
+    "Antwoord_Tekst": "Wodan",
+    "Vraag_Id": 60
+  },
+  {
+    "Id": 231,
+    "Antwoord_Tekst": "Freya",
+    "Vraag_Id": 60
+  },
+  {
+    "Id": 232,
+    "Antwoord_Tekst": "Tiwaz",
+    "Vraag_Id": 60
+  },
+  {
+    "Id": 233,
+    "Antwoord_Tekst": "Donar",
+    "Vraag_Id": 60
+  },
+  {
+    "Id": 234,
+    "Antwoord_Tekst": "Freya",
+    "Vraag_Id": 61
+  },
+  {
+    "Id": 235,
+    "Antwoord_Tekst": "Hella",
+    "Vraag_Id": 61
+  },
+  {
+    "Id": 236,
+    "Antwoord_Tekst": "Tiwaz",
+    "Vraag_Id": 61
+  },
+  {
+    "Id": 237,
+    "Antwoord_Tekst": "Donar",
+    "Vraag_Id": 61
+  },
+  {
+    "Id": 238,
+    "Antwoord_Tekst": "voor onweer",
+    "Vraag_Id": 62
+  },
+  {
+    "Id": 239,
+    "Antwoord_Tekst": "voor regen",
+    "Vraag_Id": 62
+  },
+  {
+    "Id": 240,
+    "Antwoord_Tekst": "voor vuur",
+    "Vraag_Id": 62
+  },
+  {
+    "Id": 241,
+    "Antwoord_Tekst": "voor licht",
+    "Vraag_Id": 62
+  },
+  {
+    "Id": 242,
+    "Antwoord_Tekst": "voor goede oogst",
+    "Vraag_Id": 62
+  },
+  {
+    "Id": 243,
+    "Antwoord_Tekst": "voor veel kinderen",
+    "Vraag_Id": 62
+  },
+  {
+    "Id": 244,
+    "Antwoord_Tekst": "voor liefde",
+    "Vraag_Id": 62
+  },
+  {
+    "Id": 245,
+    "Antwoord_Tekst": "Woensdag",
+    "Vraag_Id": 63
+  },
+  {
+    "Id": 246,
+    "Antwoord_Tekst": "Donderdag",
+    "Vraag_Id": 63
+  },
+  {
+    "Id": 247,
+    "Antwoord_Tekst": "Vrijdag",
+    "Vraag_Id": 63
+  },
+  {
+    "Id": 248,
+    "Antwoord_Tekst": "Dinsdag",
+    "Vraag_Id": 63
+  },
+  {
+    "Id": 249,
+    "Antwoord_Tekst": "Zaterdag",
+    "Vraag_Id": 63
+  },
+  {
+    "Id": 250,
+    "Antwoord_Tekst": "Vrijdag",
+    "Vraag_Id": 64
+  },
+  {
+    "Id": 251,
+    "Antwoord_Tekst": "Donderdag",
+    "Vraag_Id": 64
+  },
+  {
+    "Id": 252,
+    "Antwoord_Tekst": "Dinsdag",
+    "Vraag_Id": 64
+  },
+  {
+    "Id": 253,
+    "Antwoord_Tekst": "Woensdag",
+    "Vraag_Id": 64
+  },
+  {
+    "Id": 254,
+    "Antwoord_Tekst": "Zaterdag",
+    "Vraag_Id": 64
+  },
+  {
+    "Id": 255,
+    "Antwoord_Tekst": "Donderdag",
+    "Vraag_Id": 65
+  },
+  {
+    "Id": 256,
+    "Antwoord_Tekst": "Vrijdag",
+    "Vraag_Id": 65
+  },
+  {
+    "Id": 257,
+    "Antwoord_Tekst": "Dinsdag",
+    "Vraag_Id": 65
+  },
+  {
+    "Id": 258,
+    "Antwoord_Tekst": "Woensdag",
+    "Vraag_Id": 65
+  },
+  {
+    "Id": 259,
+    "Antwoord_Tekst": "Zaterdag",
+    "Vraag_Id": 65
+  },
+  {
+    "Id": 260,
+    "Antwoord_Tekst": "Dinsdag",
+    "Vraag_Id": 66
+  },
+  {
+    "Id": 261,
+    "Antwoord_Tekst": "Donderdag",
+    "Vraag_Id": 66
+  },
+  {
+    "Id": 262,
+    "Antwoord_Tekst": "Vrijdag",
+    "Vraag_Id": 66
+  },
+  {
+    "Id": 263,
+    "Antwoord_Tekst": "Woensdag",
+    "Vraag_Id": 66
+  },
+  {
+    "Id": 264,
+    "Antwoord_Tekst": "Zaterdag",
+    "Vraag_Id": 66
+  },
+  {
+    "Id": 265,
+    "Antwoord_Tekst": "Tiwaz",
+    "Vraag_Id": 67
+  },
+  {
+    "Id": 266,
+    "Antwoord_Tekst": "Freya",
+    "Vraag_Id": 67
+  },
+  {
+    "Id": 267,
+    "Antwoord_Tekst": "Donar",
+    "Vraag_Id": 67
+  },
+  {
+    "Id": 268,
+    "Antwoord_Tekst": "Caesar",
+    "Vraag_Id": 67
+  },
+  {
+    "Id": 269,
+    "Antwoord_Tekst": "de god van de oorlog",
+    "Vraag_Id": 68
+  },
+  {
+    "Id": 270,
+    "Antwoord_Tekst": "de vrouw van Wodan",
+    "Vraag_Id": 68
+  },
+  {
+    "Id": 271,
+    "Antwoord_Tekst": "de god van de donder en bliksem",
+    "Vraag_Id": 68
+  },
+  {
+    "Id": 272,
+    "Antwoord_Tekst": "de voornaamste god",
+    "Vraag_Id": 68
+  },
+  {
+    "Id": 273,
+    "Antwoord_Tekst": "de voornaamste god",
+    "Vraag_Id": 69
+  },
+  {
+    "Id": 274,
+    "Antwoord_Tekst": "de vrouw van Wodan",
+    "Vraag_Id": 69
+  },
+  {
+    "Id": 275,
+    "Antwoord_Tekst": "de god van de donder en bliksem",
+    "Vraag_Id": 69
+  },
+  {
+    "Id": 276,
+    "Antwoord_Tekst": "de god van de wegenbouw",
+    "Vraag_Id": 69
+  },
+  {
+    "Id": 277,
+    "Antwoord_Tekst": "de vrouw van Wodan",
+    "Vraag_Id": 70
+  },
+  {
+    "Id": 278,
+    "Antwoord_Tekst": "de god van de donder en bliksem",
+    "Vraag_Id": 70
+  },
+  {
+    "Id": 279,
+    "Antwoord_Tekst": "de voornaamste god",
+    "Vraag_Id": 70
+  },
+  {
+    "Id": 280,
+    "Antwoord_Tekst": "de god van de oorlog",
+    "Vraag_Id": 70
+  },
+  {
+    "Id": 281,
+    "Antwoord_Tekst": "de god van de donder en bliksem",
+    "Vraag_Id": 71
+  },
+  {
+    "Id": 282,
+    "Antwoord_Tekst": "de vrouw van Wodan",
+    "Vraag_Id": 71
+  },
+  {
+    "Id": 283,
+    "Antwoord_Tekst": "de voornaamste god",
+    "Vraag_Id": 71
+  },
+  {
+    "Id": 284,
+    "Antwoord_Tekst": "de god van de oorlog",
+    "Vraag_Id": 71
+  },
+  {
+    "Id": 285,
+    "Antwoord_Tekst": "dat Donar zijn donderhamer door de lucht slingerde",
+    "Vraag_Id": 72
+  },
+  {
+    "Id": 286,
+    "Antwoord_Tekst": "dat Donar foto's van hen maakte",
+    "Vraag_Id": 72
+  },
+  {
+    "Id": 287,
+    "Antwoord_Tekst": "dat Wodan boos was op de andere goden",
+    "Vraag_Id": 72
+  },
+  {
+    "Id": 288,
+    "Antwoord_Tekst": "dat Donar en Tiwaz aan het vechten waren",
+    "Vraag_Id": 72
+  },
+  {
+    "Id": 289,
+    "Antwoord_Tekst": "dat Donar ze wat probeerde te vertellen",
+    "Vraag_Id": 72
+  },
+  {
+    "Id": 290,
+    "Antwoord_Tekst": "palen met vlechtwerk ertussen zonder ramen",
+    "Vraag_Id": 73
+  },
+  {
+    "Id": 291,
+    "Antwoord_Tekst": "witte stenen huizen met rode daken",
+    "Vraag_Id": 73
+  },
+  {
+    "Id": 292,
+    "Antwoord_Tekst": "hutten van dierenvellen",
+    "Vraag_Id": 73
+  },
+  {
+    "Id": 293,
+    "Antwoord_Tekst": "hutten van bladeren en boomschors",
+    "Vraag_Id": 73
+  },
+  {
+    "Id": 294,
+    "Antwoord_Tekst": "holen en grotten",
+    "Vraag_Id": 73
+  },
+  {
+    "Id": 295,
+    "Antwoord_Tekst": "boomhutten",
+    "Vraag_Id": 73
+  },
+  {
+    "Id": 296,
+    "Antwoord_Tekst": "de Germanen nemen het brons mee",
+    "Vraag_Id": 74
+  },
+  {
+    "Id": 297,
+    "Antwoord_Tekst": "de Romeinen nemen het brons mee",
+    "Vraag_Id": 74
+  },
+  {
+    "Id": 298,
+    "Antwoord_Tekst": "de Germanen ruilen brons met de Romeinen",
+    "Vraag_Id": 74
+  },
+  {
+    "Id": 299,
+    "Antwoord_Tekst": "de Romeinen ruilen brons met de oermensen",
+    "Vraag_Id": 74
+  },
+  {
+    "Id": 300,
+    "Antwoord_Tekst": "koper en een beetje tin",
+    "Vraag_Id": 75
+  },
+  {
+    "Id": 301,
+    "Antwoord_Tekst": "ijzer en een beetje koper",
+    "Vraag_Id": 75
+  },
+  {
+    "Id": 302,
+    "Antwoord_Tekst": "goud en een beetje tin",
+    "Vraag_Id": 75
+  },
+  {
+    "Id": 303,
+    "Antwoord_Tekst": "goud en een beetje zilver",
+    "Vraag_Id": 75
+  },
+  {
+    "Id": 304,
+    "Antwoord_Tekst": "koper en een beetje goud",
+    "Vraag_Id": 75
+  },
+  {
+    "Id": 305,
+    "Antwoord_Tekst": "Het is harder dan de metalen die ze al kenden",
+    "Vraag_Id": 76
+  },
+  {
+    "Id": 306,
+    "Antwoord_Tekst": "Het is mooier dan de metalen die ze al kenden",
+    "Vraag_Id": 76
+  },
+  {
+    "Id": 307,
+    "Antwoord_Tekst": "Het is zwaarder dan de metalen die ze al kenden",
+    "Vraag_Id": 76
+  },
+  {
+    "Id": 308,
+    "Antwoord_Tekst": "Het is lichter dan de metalen die ze al kenden",
+    "Vraag_Id": 76
+  },
+  {
+    "Id": 311,
+    "Antwoord_Tekst": "Rome",
+    "Vraag_Id": 78
+  },
+  {
+    "Id": 312,
+    "Antwoord_Tekst": "Amsterdam",
+    "Vraag_Id": 78
+  },
+  {
+    "Id": 313,
+    "Antwoord_Tekst": "Parijs",
+    "Vraag_Id": 78
+  },
+  {
+    "Id": 314,
+    "Antwoord_Tekst": "Venetië",
+    "Vraag_Id": 78
+  },
+  {
+    "Id": 315,
+    "Antwoord_Tekst": "Caesar",
+    "Vraag_Id": 78
+  },
+  {
+    "Id": 316,
+    "Antwoord_Tekst": "verharde wegen",
+    "Vraag_Id": 79
+  },
+  {
+    "Id": 317,
+    "Antwoord_Tekst": "senatoren",
+    "Vraag_Id": 79
+  },
+  {
+    "Id": 318,
+    "Antwoord_Tekst": "consuls",
+    "Vraag_Id": 79
+  },
+  {
+    "Id": 319,
+    "Antwoord_Tekst": "keizers",
+    "Vraag_Id": 79
+  },
+  {
+    "Id": 320,
+    "Antwoord_Tekst": "hetzelfde als Rome",
+    "Vraag_Id": 80
+  },
+  {
+    "Id": 321,
+    "Antwoord_Tekst": "allemaal weer totaal anders",
+    "Vraag_Id": 80
+  },
+  {
+    "Id": 322,
+    "Antwoord_Tekst": "behalve Rome waren er geen steden",
+    "Vraag_Id": 80
+  },
+  {
+    "Id": 323,
+    "Antwoord_Tekst": "de huizen hadden koepeldaken",
+    "Vraag_Id": 80
+  },
+  {
+    "Id": 324,
+    "Antwoord_Tekst": "van witte steen met centrale verwarming",
+    "Vraag_Id": 81
+  },
+  {
+    "Id": 325,
+    "Antwoord_Tekst": "houten palen met vlechtwerk ertussen zonder ramen",
+    "Vraag_Id": 81
+  },
+  {
+    "Id": 326,
+    "Antwoord_Tekst": "hutjes van dierenvellen",
+    "Vraag_Id": 81
+  },
+  {
+    "Id": 327,
+    "Antwoord_Tekst": "grote tenten van stof met een plavuizen vloer",
+    "Vraag_Id": 81
+  },
+  {
+    "Id": 328,
+    "Antwoord_Tekst": "centrale verwarming",
+    "Vraag_Id": 82
+  },
+  {
+    "Id": 329,
+    "Antwoord_Tekst": "stofzuiger",
+    "Vraag_Id": 82
+  },
+  {
+    "Id": 330,
+    "Antwoord_Tekst": "parachute",
+    "Vraag_Id": 82
+  },
+  {
+    "Id": 331,
+    "Antwoord_Tekst": "boekdrukkunst",
+    "Vraag_Id": 82
+  },
+  {
+    "Id": 332,
+    "Antwoord_Tekst": "electriciteit",
+    "Vraag_Id": 82
+  },
+  {
+    "Id": 333,
+    "Antwoord_Tekst": "het bestuur van het Romeinse rijk",
+    "Vraag_Id": 83
+  },
+  {
+    "Id": 334,
+    "Antwoord_Tekst": "het leger van het Romeinse rijk",
+    "Vraag_Id": 83
+  },
+  {
+    "Id": 335,
+    "Antwoord_Tekst": "de belangrijkste en machtigste man van het Rome",
+    "Vraag_Id": 83
+  },
+  {
+    "Id": 336,
+    "Antwoord_Tekst": "een beroemd gebouw in Rome",
+    "Vraag_Id": 83
+  },
+  {
+    "Id": 337,
+    "Antwoord_Tekst": "de rechtbank van het Romeinse rijk",
+    "Vraag_Id": 83
+  },
+  {
+    "Id": 338,
+    "Antwoord_Tekst": "alleen de allerrijkste en machtigste Romeinen",
+    "Vraag_Id": 84
+  },
+  {
+    "Id": 339,
+    "Antwoord_Tekst": "alleen de inwoners van Rome",
+    "Vraag_Id": 84
+  },
+  {
+    "Id": 340,
+    "Antwoord_Tekst": "alle Romeinen boven de 18 jaar",
+    "Vraag_Id": 84
+  },
+  {
+    "Id": 341,
+    "Antwoord_Tekst": "alleen de inwoners van Italië",
+    "Vraag_Id": 84
+  },
+  {
+    "Id": 342,
+    "Antwoord_Tekst": "een soort president voor 1 jaar",
+    "Vraag_Id": 85
+  },
+  {
+    "Id": 343,
+    "Antwoord_Tekst": "een legeraanvoerder",
+    "Vraag_Id": 85
+  },
+  {
+    "Id": 344,
+    "Antwoord_Tekst": "een zwaardvechter in de arena",
+    "Vraag_Id": 85
+  },
+  {
+    "Id": 345,
+    "Antwoord_Tekst": "een soldaat in het Romeinse leger",
+    "Vraag_Id": 85
+  },
+  {
+    "Id": 346,
+    "Antwoord_Tekst": "een bekend gebouw in Rome",
+    "Vraag_Id": 85
+  },
+  {
+    "Id": 347,
+    "Antwoord_Tekst": "2",
+    "Vraag_Id": 86
+  },
+  {
+    "Id": 348,
+    "Antwoord_Tekst": "3",
+    "Vraag_Id": 86
+  },
+  {
+    "Id": 349,
+    "Antwoord_Tekst": "1",
+    "Vraag_Id": 86
+  },
+  {
+    "Id": 350,
+    "Antwoord_Tekst": "4",
+    "Vraag_Id": 86
+  },
+  {
+    "Id": 351,
+    "Antwoord_Tekst": "12",
+    "Vraag_Id": 86
+  },
+  {
+    "Id": 352,
+    "Antwoord_Tekst": "24",
+    "Vraag_Id": 86
+  },
+  {
+    "Id": 353,
+    "Antwoord_Tekst": "hij gaf aan veel arme gezinnen een boerderijtje",
+    "Vraag_Id": 87
+  },
+  {
+    "Id": 354,
+    "Antwoord_Tekst": "hij gaf aan veel arme gezinnen een kudde geiten",
+    "Vraag_Id": 87
+  },
+  {
+    "Id": 355,
+    "Antwoord_Tekst": "hij gaf aan alle arme gezinnen gratis brood",
+    "Vraag_Id": 87
+  },
+  {
+    "Id": 356,
+    "Antwoord_Tekst": "hij gaf alle Romeinse kinderen een cadeautje",
+    "Vraag_Id": 87
+  },
+  {
+    "Id": 357,
+    "Antwoord_Tekst": "Gaius Julius",
+    "Vraag_Id": 88
+  },
+  {
+    "Id": 358,
+    "Antwoord_Tekst": "Julius Civilus",
+    "Vraag_Id": 88
+  },
+  {
+    "Id": 359,
+    "Antwoord_Tekst": "Julius Augustus",
+    "Vraag_Id": 88
+  },
+  {
+    "Id": 360,
+    "Antwoord_Tekst": "Gradus Juliaanus",
+    "Vraag_Id": 88
+  },
+  {
+    "Id": 361,
+    "Antwoord_Tekst": "Julius Nero",
+    "Vraag_Id": 88
+  },
+  {
+    "Id": 362,
+    "Antwoord_Tekst": "juli",
+    "Vraag_Id": 89
+  },
+  {
+    "Id": 363,
+    "Antwoord_Tekst": "juni",
+    "Vraag_Id": 89
+  },
+  {
+    "Id": 364,
+    "Antwoord_Tekst": "januari",
+    "Vraag_Id": 89
+  },
+  {
+    "Id": 365,
+    "Antwoord_Tekst": "mei",
+    "Vraag_Id": 89
+  },
+  {
+    "Id": 366,
+    "Antwoord_Tekst": "november",
+    "Vraag_Id": 89
+  },
+  {
+    "Id": 367,
+    "Antwoord_Tekst": "augustus",
+    "Vraag_Id": 89
+  },
+  {
+    "Id": 368,
+    "Antwoord_Tekst": "een groot veldheer en de machtigste man van Europa",
+    "Vraag_Id": 90
+  },
+  {
+    "Id": 369,
+    "Antwoord_Tekst": "iedereen vond hem aardig",
+    "Vraag_Id": 90
+  },
+  {
+    "Id": 370,
+    "Antwoord_Tekst": "de gewone mensen mochten hem niet",
+    "Vraag_Id": 90
+  },
+  {
+    "Id": 371,
+    "Antwoord_Tekst": "bij de senatoren was hij enorm populair",
+    "Vraag_Id": 90
+  },
+  {
+    "Id": 372,
+    "Antwoord_Tekst": "hij kon niet lezen en schrijven",
+    "Vraag_Id": 90
+  },
+  {
+    "Id": 373,
+    "Antwoord_Tekst": "hij werd doodgestoken",
+    "Vraag_Id": 91
+  },
+  {
+    "Id": 374,
+    "Antwoord_Tekst": "hij werd doodgeschoten",
+    "Vraag_Id": 91
+  },
+  {
+    "Id": 375,
+    "Antwoord_Tekst": "hij kreeg een hartaanval",
+    "Vraag_Id": 91
+  },
+  {
+    "Id": 376,
+    "Antwoord_Tekst": "hij is vergiftigd",
+    "Vraag_Id": 91
+  },
+  {
+    "Id": 377,
+    "Antwoord_Tekst": "hij stierf in zijn slaap",
+    "Vraag_Id": 91
+  },
+  {
+    "Id": 378,
+    "Antwoord_Tekst": "keizer",
+    "Vraag_Id": 92
+  },
+  {
+    "Id": 379,
+    "Antwoord_Tekst": "lezer",
+    "Vraag_Id": 92
+  },
+  {
+    "Id": 380,
+    "Antwoord_Tekst": "bazaar",
+    "Vraag_Id": 92
+  },
+  {
+    "Id": 381,
+    "Antwoord_Tekst": "colosseum",
+    "Vraag_Id": 92
+  },
+  {
+    "Id": 382,
+    "Antwoord_Tekst": "cassave",
+    "Vraag_Id": 92
+  },
+  {
+    "Id": 383,
+    "Antwoord_Tekst": "kiwi",
+    "Vraag_Id": 92
+  },
+  {
+    "Id": 384,
+    "Antwoord_Tekst": "tsaar",
+    "Vraag_Id": 93
+  },
+  {
+    "Id": 385,
+    "Antwoord_Tekst": "perestrojka",
+    "Vraag_Id": 93
+  },
+  {
+    "Id": 386,
+    "Antwoord_Tekst": "glasnost",
+    "Vraag_Id": 93
+  },
+  {
+    "Id": 387,
+    "Antwoord_Tekst": "pravda",
+    "Vraag_Id": 93
+  },
+  {
+    "Id": 388,
+    "Antwoord_Tekst": "nikita",
+    "Vraag_Id": 93
+  },
+  {
+    "Id": 389,
+    "Antwoord_Tekst": "aan de ronde bogen",
+    "Vraag_Id": 94
+  },
+  {
+    "Id": 390,
+    "Antwoord_Tekst": "aan de spierwitte stenen",
+    "Vraag_Id": 94
+  },
+  {
+    "Id": 391,
+    "Antwoord_Tekst": "aan de rode daken",
+    "Vraag_Id": 94
+  },
+  {
+    "Id": 392,
+    "Antwoord_Tekst": "aan de Romeinse cijfers op de gevel",
+    "Vraag_Id": 94
+  },
+  {
+    "Id": 393,
+    "Antwoord_Tekst": "Het Colosseum",
+    "Vraag_Id": 95
+  },
+  {
+    "Id": 394,
+    "Antwoord_Tekst": "De Eiffeltoren",
+    "Vraag_Id": 95
+  },
+  {
+    "Id": 395,
+    "Antwoord_Tekst": "De Notre Dame",
+    "Vraag_Id": 95
+  },
+  {
+    "Id": 396,
+    "Antwoord_Tekst": "De Big Ben",
+    "Vraag_Id": 95
+  },
+  {
+    "Id": 397,
+    "Antwoord_Tekst": "Villa Achterwerk",
+    "Vraag_Id": 95
+  },
+  {
+    "Id": 398,
+    "Antwoord_Tekst": "daar werden wedstrijden gehouden",
+    "Vraag_Id": 96
+  },
+  {
+    "Id": 399,
+    "Antwoord_Tekst": "daar was de rechtbank van Rome",
+    "Vraag_Id": 96
+  },
+  {
+    "Id": 400,
+    "Antwoord_Tekst": "daar was de senaat gevestigd",
+    "Vraag_Id": 96
+  },
+  {
+    "Id": 401,
+    "Antwoord_Tekst": "daar was het grootste zwembad van Rome",
+    "Vraag_Id": 96
+  },
+  {
+    "Id": 402,
+    "Antwoord_Tekst": "zwaardvechters in de arena",
+    "Vraag_Id": 97
+  },
+  {
+    "Id": 403,
+    "Antwoord_Tekst": "bestuurders van Rome",
+    "Vraag_Id": 97
+  },
+  {
+    "Id": 404,
+    "Antwoord_Tekst": "een soort krokodillen",
+    "Vraag_Id": 97
+  },
+  {
+    "Id": 405,
+    "Antwoord_Tekst": "centrale verwarmingen",
+    "Vraag_Id": 97
+  },
+  {
+    "Id": 406,
+    "Antwoord_Tekst": "soldaten in het Romeinse leger",
+    "Vraag_Id": 97
+  },
+  {
+    "Id": 412,
+    "Antwoord_Tekst": "ja, enorm veel",
+    "Vraag_Id": 99
+  },
+  {
+    "Id": 413,
+    "Antwoord_Tekst": "nee, ze lieten alles zoals het was",
+    "Vraag_Id": 99
+  },
+  {
+    "Id": 414,
+    "Antwoord_Tekst": "alleen voor de Kaninefaten",
+    "Vraag_Id": 99
+  },
+  {
+    "Id": 415,
+    "Antwoord_Tekst": "ja, een heel klein beetje",
+    "Vraag_Id": 99
+  },
+  {
+    "Id": 416,
+    "Antwoord_Tekst": "Latijn",
+    "Vraag_Id": 100
+  },
+  {
+    "Id": 417,
+    "Antwoord_Tekst": "Romeins",
+    "Vraag_Id": 100
+  },
+  {
+    "Id": 418,
+    "Antwoord_Tekst": "Caesars",
+    "Vraag_Id": 100
+  },
+  {
+    "Id": 419,
+    "Antwoord_Tekst": "Germaans",
+    "Vraag_Id": 100
+  },
+  {
+    "Id": 420,
+    "Antwoord_Tekst": "Senaat",
+    "Vraag_Id": 100
+  },
+  {
+    "Id": 421,
+    "Antwoord_Tekst": "Consul",
+    "Vraag_Id": 100
+  },
+  {
+    "Id": 422,
+    "Antwoord_Tekst": "rood",
+    "Vraag_Id": 101
+  },
+  {
+    "Id": 423,
+    "Antwoord_Tekst": "blauw",
+    "Vraag_Id": 101
+  },
+  {
+    "Id": 424,
+    "Antwoord_Tekst": "wit",
+    "Vraag_Id": 101
+  },
+  {
+    "Id": 425,
+    "Antwoord_Tekst": "zwart",
+    "Vraag_Id": 101
+  },
+  {
+    "Id": 426,
+    "Antwoord_Tekst": "groen",
+    "Vraag_Id": 101
+  },
+  {
+    "Id": 427,
+    "Antwoord_Tekst": "geel",
+    "Vraag_Id": 101
+  },
+  {
+    "Id": 428,
+    "Antwoord_Tekst": "ze droegen kleren van stof",
+    "Vraag_Id": 102
+  },
+  {
+    "Id": 429,
+    "Antwoord_Tekst": "ze droegen kleren van dierenvellen",
+    "Vraag_Id": 102
+  },
+  {
+    "Id": 430,
+    "Antwoord_Tekst": "ze liepen naakt",
+    "Vraag_Id": 102
+  },
+  {
+    "Id": 431,
+    "Antwoord_Tekst": "ze droegen dikke wollen vesten",
+    "Vraag_Id": 102
+  },
+  {
+    "Id": 432,
+    "Antwoord_Tekst": "ze droegen rokken van bananenbladeren",
+    "Vraag_Id": 102
+  },
+  {
+    "Id": 433,
+    "Antwoord_Tekst": "De Romeinen schreven het op",
+    "Vraag_Id": 103
+  },
+  {
+    "Id": 434,
+    "Antwoord_Tekst": "De Germanen schreven het op",
+    "Vraag_Id": 103
+  },
+  {
+    "Id": 435,
+    "Antwoord_Tekst": "De Romeinen lieten alleen voorwerpen achter",
+    "Vraag_Id": 103
+  },
+  {
+    "Id": 436,
+    "Antwoord_Tekst": "De ridders uit de Middeleeuwen schreven het op",
+    "Vraag_Id": 103
+  },
+  {
+    "Id": 437,
+    "Antwoord_Tekst": "de geschreven geschiedenis",
+    "Vraag_Id": 104
+  },
+  {
+    "Id": 438,
+    "Antwoord_Tekst": "een beroemd gebouw in Rome",
+    "Vraag_Id": 104
+  },
+  {
+    "Id": 439,
+    "Antwoord_Tekst": "een rijke en machtige Romein",
+    "Vraag_Id": 104
+  },
+  {
+    "Id": 440,
+    "Antwoord_Tekst": "een zwaardvechter",
+    "Vraag_Id": 104
+  },
+  {
+    "Id": 441,
+    "Antwoord_Tekst": "de Germanen leerden heel veel van de Romeinen",
+    "Vraag_Id": 105
+  },
+  {
+    "Id": 442,
+    "Antwoord_Tekst": "de Romeinen leerden heel veel van de Germanen",
+    "Vraag_Id": 105
+  },
+  {
+    "Id": 443,
+    "Antwoord_Tekst": "de Germanen leerden niets van de Romeinen",
+    "Vraag_Id": 105
+  },
+  {
+    "Id": 444,
+    "Antwoord_Tekst": "de Romeinen leerden niets van de Germanen",
+    "Vraag_Id": 105
+  },
+  {
+    "Id": 445,
+    "Antwoord_Tekst": "Latijn",
+    "Vraag_Id": 106
+  },
+  {
+    "Id": 446,
+    "Antwoord_Tekst": "Germaans",
+    "Vraag_Id": 106
+  },
+  {
+    "Id": 447,
+    "Antwoord_Tekst": "Nederlands",
+    "Vraag_Id": 106
+  },
+  {
+    "Id": 448,
+    "Antwoord_Tekst": "Duits",
+    "Vraag_Id": 106
+  },
+  {
+    "Id": 449,
+    "Antwoord_Tekst": "Italiaans",
+    "Vraag_Id": 106
+  },
+  {
+    "Id": 450,
+    "Antwoord_Tekst": "onder leiding van Caesar",
+    "Vraag_Id": 107
+  },
+  {
+    "Id": 451,
+    "Antwoord_Tekst": "onder leiding van Augustus\r\nonder leiding van Augustus\r\nonder leiding van Nero\r\nonder leiding van Wodan\r\nonder leiding van Tiwaz",
+    "Vraag_Id": 107
+  },
+  {
+    "Id": 452,
+    "Antwoord_Tekst": "onder leiding van Nero\r\nonder leiding van Augustus\r\nonder leiding van Nero\r\nonder leiding van Wodan\r\nonder leiding van Tiwaz",
+    "Vraag_Id": 107
+  },
+  {
+    "Id": 453,
+    "Antwoord_Tekst": "onder leiding van Wodan",
+    "Vraag_Id": 107
+  },
+  {
+    "Id": 454,
+    "Antwoord_Tekst": "onder leiding van Tiwaz",
+    "Vraag_Id": 107
+  },
+  {
+    "Id": 455,
+    "Antwoord_Tekst": "Rijn",
+    "Vraag_Id": 108
+  },
+  {
+    "Id": 456,
+    "Antwoord_Tekst": "Maas",
+    "Vraag_Id": 108
+  },
+  {
+    "Id": 457,
+    "Antwoord_Tekst": "Linge",
+    "Vraag_Id": 108
+  },
+  {
+    "Id": 458,
+    "Antwoord_Tekst": "Waal",
+    "Vraag_Id": 108
+  },
+  {
+    "Id": 459,
+    "Antwoord_Tekst": "Lek",
+    "Vraag_Id": 108
+  },
+  {
+    "Id": 460,
+    "Antwoord_Tekst": "legioenen",
+    "Vraag_Id": 109
+  },
+  {
+    "Id": 461,
+    "Antwoord_Tekst": "teams",
+    "Vraag_Id": 109
+  },
+  {
+    "Id": 462,
+    "Antwoord_Tekst": "arena's",
+    "Vraag_Id": 109
+  },
+  {
+    "Id": 463,
+    "Antwoord_Tekst": "troepen",
+    "Vraag_Id": 109
+  },
+  {
+    "Id": 464,
+    "Antwoord_Tekst": "6000 man",
+    "Vraag_Id": 110
+  },
+  {
+    "Id": 465,
+    "Antwoord_Tekst": "500 man",
+    "Vraag_Id": 110
+  },
+  {
+    "Id": 466,
+    "Antwoord_Tekst": "50 man",
+    "Vraag_Id": 110
+  },
+  {
+    "Id": 467,
+    "Antwoord_Tekst": "50.000 man",
+    "Vraag_Id": 110
+  },
+  {
+    "Id": 468,
+    "Antwoord_Tekst": "legionair",
+    "Vraag_Id": 111
+  },
+  {
+    "Id": 469,
+    "Antwoord_Tekst": "miljonair",
+    "Vraag_Id": 111
+  },
+  {
+    "Id": 470,
+    "Antwoord_Tekst": "biljonair",
+    "Vraag_Id": 111
+  },
+  {
+    "Id": 471,
+    "Antwoord_Tekst": "romeonair",
+    "Vraag_Id": 111
+  },
+  {
+    "Id": 472,
+    "Antwoord_Tekst": "officier",
+    "Vraag_Id": 111
+  },
+  {
+    "Id": 473,
+    "Antwoord_Tekst": "speren, korte zwaarden en schilden",
+    "Vraag_Id": 112
+  },
+  {
+    "Id": 474,
+    "Antwoord_Tekst": "knotsen, korte zwaarden en schilden",
+    "Vraag_Id": 112
+  },
+  {
+    "Id": 475,
+    "Antwoord_Tekst": "speren, knotsen en schilden",
+    "Vraag_Id": 112
+  },
+  {
+    "Id": 476,
+    "Antwoord_Tekst": "geweren, zwaarden en schilden",
+    "Vraag_Id": 112
+  },
+  {
+    "Id": 477,
+    "Antwoord_Tekst": "de aanvoerder van het legioen",
+    "Vraag_Id": 113
+  },
+  {
+    "Id": 478,
+    "Antwoord_Tekst": "een soldaat van het legioen",
+    "Vraag_Id": 113
+  },
+  {
+    "Id": 479,
+    "Antwoord_Tekst": "een zwaardvechter in de arena",
+    "Vraag_Id": 113
+  },
+  {
+    "Id": 480,
+    "Antwoord_Tekst": "een wild dier in de arena",
+    "Vraag_Id": 113
+  },
+  {
+    "Id": 481,
+    "Antwoord_Tekst": "een soldaat van het legioen",
+    "Vraag_Id": 114
+  },
+  {
+    "Id": 482,
+    "Antwoord_Tekst": "de aanvoerder van het legioen",
+    "Vraag_Id": 114
+  },
+  {
+    "Id": 483,
+    "Antwoord_Tekst": "iemand die tegen wilde dieren vecht",
+    "Vraag_Id": 114
+  },
+  {
+    "Id": 484,
+    "Antwoord_Tekst": "een boer die alleen koeien en kippen houdt",
+    "Vraag_Id": 114
+  },
+  {
+    "Id": 485,
+    "Antwoord_Tekst": "hij droeg een pluim op zijn helm",
+    "Vraag_Id": 115
+  },
+  {
+    "Id": 486,
+    "Antwoord_Tekst": "hij droeg een rode helm",
+    "Vraag_Id": 115
+  },
+  {
+    "Id": 487,
+    "Antwoord_Tekst": "hij had een koperen hoorn",
+    "Vraag_Id": 115
+  },
+  {
+    "Id": 488,
+    "Antwoord_Tekst": "hij had een groot zwaard",
+    "Vraag_Id": 115
+  },
+  {
+    "Id": 489,
+    "Antwoord_Tekst": "te voet",
+    "Vraag_Id": 116
+  },
+  {
+    "Id": 490,
+    "Antwoord_Tekst": "per kameel",
+    "Vraag_Id": 116
+  },
+  {
+    "Id": 491,
+    "Antwoord_Tekst": "per ezel",
+    "Vraag_Id": 116
+  },
+  {
+    "Id": 492,
+    "Antwoord_Tekst": "in huifkarren",
+    "Vraag_Id": 116
+  },
+  {
+    "Id": 493,
+    "Antwoord_Tekst": "met zeilboten",
+    "Vraag_Id": 116
+  },
+  {
+    "Id": 494,
+    "Antwoord_Tekst": "ze lieten zich dragen door de Germanen",
+    "Vraag_Id": 116
+  },
+  {
+    "Id": 495,
+    "Antwoord_Tekst": "tussen de 35 en 75 kilometer",
+    "Vraag_Id": 117
+  },
+  {
+    "Id": 496,
+    "Antwoord_Tekst": "tussen de 5 en 35 kilometer",
+    "Vraag_Id": 117
+  },
+  {
+    "Id": 497,
+    "Antwoord_Tekst": "ongeveer 5000 kilometer",
+    "Vraag_Id": 117
+  },
+  {
+    "Id": 498,
+    "Antwoord_Tekst": "tussen de 40 en de 110 kilometer",
+    "Vraag_Id": 117
+  },
+  {
+    "Id": 499,
+    "Antwoord_Tekst": "ongeveer 120 kilometer",
+    "Vraag_Id": 117
+  },
+  {
+    "Id": 500,
+    "Antwoord_Tekst": "40 kilo",
+    "Vraag_Id": 118
+  },
+  {
+    "Id": 501,
+    "Antwoord_Tekst": "50 kilo",
+    "Vraag_Id": 118
+  },
+  {
+    "Id": 502,
+    "Antwoord_Tekst": "30 kilo",
+    "Vraag_Id": 118
+  },
+  {
+    "Id": 503,
+    "Antwoord_Tekst": "20 kilo",
+    "Vraag_Id": 118
+  },
+  {
+    "Id": 504,
+    "Antwoord_Tekst": "15 kilo",
+    "Vraag_Id": 118
+  },
+  {
+    "Id": 505,
+    "Antwoord_Tekst": "60 kilo",
+    "Vraag_Id": 118
+  },
+  {
+    "Id": 506,
+    "Antwoord_Tekst": "leren harnas, kort zwaard en 1 of 2 lansen",
+    "Vraag_Id": 119
+  },
+  {
+    "Id": 507,
+    "Antwoord_Tekst": "metalen harnas, kort zwaard, 3 lansen",
+    "Vraag_Id": 119
+  },
+  {
+    "Id": 508,
+    "Antwoord_Tekst": "leren harnas, lang zwaard, 1 of 2 lansen",
+    "Vraag_Id": 119
+  },
+  {
+    "Id": 509,
+    "Antwoord_Tekst": "metalen harnas, lang zwaard, 1 of 2 lansen",
+    "Vraag_Id": 119
+  },
+  {
+    "Id": 510,
+    "Antwoord_Tekst": "te paard",
+    "Vraag_Id": 120
+  },
+  {
+    "Id": 511,
+    "Antwoord_Tekst": "in een draagstoel",
+    "Vraag_Id": 120
+  },
+  {
+    "Id": 512,
+    "Antwoord_Tekst": "te voet",
+    "Vraag_Id": 120
+  },
+  {
+    "Id": 513,
+    "Antwoord_Tekst": "in een huifkar",
+    "Vraag_Id": 120
+  },
+  {
+    "Id": 514,
+    "Antwoord_Tekst": "een mars",
+    "Vraag_Id": 121
+  },
+  {
+    "Id": 515,
+    "Antwoord_Tekst": "een vierdaagse",
+    "Vraag_Id": 121
+  },
+  {
+    "Id": 516,
+    "Antwoord_Tekst": "een voetreis",
+    "Vraag_Id": 121
+  },
+  {
+    "Id": 517,
+    "Antwoord_Tekst": "een uitstapje",
+    "Vraag_Id": 121
+  },
+  {
+    "Id": 518,
+    "Antwoord_Tekst": "gracht, aarden wal en een borstwering van palen",
+    "Vraag_Id": 122
+  },
+  {
+    "Id": 519,
+    "Antwoord_Tekst": "gracht, houten wal en een stenen muur",
+    "Vraag_Id": 122
+  },
+  {
+    "Id": 520,
+    "Antwoord_Tekst": "gracht, stenen muur en nog een gracht",
+    "Vraag_Id": 122
+  },
+  {
+    "Id": 521,
+    "Antwoord_Tekst": "een wal van aarde en een borstwering van palen",
+    "Vraag_Id": 122
+  },
+  {
+    "Id": 522,
+    "Antwoord_Tekst": "om het gebied bewaken en verdedigen",
+    "Vraag_Id": 123
+  },
+  {
+    "Id": 523,
+    "Antwoord_Tekst": "om de Germanen te leren bouwen",
+    "Vraag_Id": 123
+  },
+  {
+    "Id": 524,
+    "Antwoord_Tekst": "om de Friezen te leren zeilen",
+    "Vraag_Id": 123
+  },
+  {
+    "Id": 525,
+    "Antwoord_Tekst": "om de officieren in te laten wonen",
+    "Vraag_Id": 123
+  },
+  {
+    "Id": 526,
+    "Antwoord_Tekst": "door de handel bij de Romeinse vestingen",
+    "Vraag_Id": 124
+  },
+  {
+    "Id": 527,
+    "Antwoord_Tekst": "door de ossenhandel bij Germaanse dorpen",
+    "Vraag_Id": 124
+  },
+  {
+    "Id": 528,
+    "Antwoord_Tekst": "door de omloop van het Romeinse geld",
+    "Vraag_Id": 124
+  },
+  {
+    "Id": 529,
+    "Antwoord_Tekst": "door de geldhandel bij de Friese vestingen",
+    "Vraag_Id": 124
+  },
+  {
+    "Id": 530,
+    "Antwoord_Tekst": "Hij voerde het schrikkeljaar in",
+    "Vraag_Id": 125
+  },
+  {
+    "Id": 531,
+    "Antwoord_Tekst": "Hij maakte de dagen langer",
+    "Vraag_Id": 125
+  },
+  {
+    "Id": 532,
+    "Antwoord_Tekst": "Hij verminderde het aantal weekdagen",
+    "Vraag_Id": 125
+  },
+  {
+    "Id": 533,
+    "Antwoord_Tekst": "Hij liet iedereen langer uitslapen",
+    "Vraag_Id": 125
+  },
+  {
+    "Id": 534,
+    "Antwoord_Tekst": "365 dagen en zes uur",
+    "Vraag_Id": 126
+  },
+  {
+    "Id": 535,
+    "Antwoord_Tekst": "364 dagen",
+    "Vraag_Id": 126
+  },
+  {
+    "Id": 536,
+    "Antwoord_Tekst": "365 dagen en drie uur",
+    "Vraag_Id": 126
+  },
+  {
+    "Id": 537,
+    "Antwoord_Tekst": "een maand",
+    "Vraag_Id": 126
+  },
+  {
+    "Id": 538,
+    "Antwoord_Tekst": "366 dagen",
+    "Vraag_Id": 126
+  },
+  {
+    "Id": 539,
+    "Antwoord_Tekst": "29 februari",
+    "Vraag_Id": 127
+  },
+  {
+    "Id": 540,
+    "Antwoord_Tekst": "28 februari",
+    "Vraag_Id": 127
+  },
+  {
+    "Id": 541,
+    "Antwoord_Tekst": "31 december",
+    "Vraag_Id": 127
+  },
+  {
+    "Id": 542,
+    "Antwoord_Tekst": "31 april",
+    "Vraag_Id": 127
+  },
+  {
+    "Id": 543,
+    "Antwoord_Tekst": "365 dagen",
+    "Vraag_Id": 128
+  },
+  {
+    "Id": 544,
+    "Antwoord_Tekst": "24 uur",
+    "Vraag_Id": 128
+  },
+  {
+    "Id": 545,
+    "Antwoord_Tekst": "1 maand",
+    "Vraag_Id": 128
+  },
+  {
+    "Id": 546,
+    "Antwoord_Tekst": "1 kwartaal",
+    "Vraag_Id": 128
+  },
+  {
+    "Id": 547,
+    "Antwoord_Tekst": "12 uur",
+    "Vraag_Id": 128
+  },
+  {
+    "Id": 548,
+    "Antwoord_Tekst": "Het was toen de laatste dag van het jaar",
+    "Vraag_Id": 129
+  },
+  {
+    "Id": 549,
+    "Antwoord_Tekst": "Het was de verjaardag van Caesar",
+    "Vraag_Id": 129
+  },
+  {
+    "Id": 550,
+    "Antwoord_Tekst": "Het was de verjaardag van Christus",
+    "Vraag_Id": 129
+  },
+  {
+    "Id": 551,
+    "Antwoord_Tekst": "Het was een Germaanse feestdag",
+    "Vraag_Id": 129
+  },
+  {
+    "Id": 552,
+    "Antwoord_Tekst": "hij bepaalde het aantal dagen per maand",
+    "Vraag_Id": 130
+  },
+  {
+    "Id": 553,
+    "Antwoord_Tekst": "hij benoemde een nieuwe keizer",
+    "Vraag_Id": 130
+  },
+  {
+    "Id": 554,
+    "Antwoord_Tekst": "hij maakte de schoolvakanties langer",
+    "Vraag_Id": 130
+  },
+  {
+    "Id": 555,
+    "Antwoord_Tekst": "hij ruilde de zomer en de winter om",
+    "Vraag_Id": 130
+  },
+  {
+    "Id": 556,
+    "Antwoord_Tekst": "hij voerde de herfst en de lente in",
+    "Vraag_Id": 130
+  },
+  {
+    "Id": 557,
+    "Antwoord_Tekst": "de Juliaanse tijdrekening",
+    "Vraag_Id": 131
+  },
+  {
+    "Id": 558,
+    "Antwoord_Tekst": "de Gaiaanse tijdrekening",
+    "Vraag_Id": 131
+  },
+  {
+    "Id": 559,
+    "Antwoord_Tekst": "de Caesariaanse tijdrekening",
+    "Vraag_Id": 131
+  },
+  {
+    "Id": 560,
+    "Antwoord_Tekst": "de Germaanse tijdrekening",
+    "Vraag_Id": 131
+  },
+  {
+    "Id": 561,
+    "Antwoord_Tekst": "de Romeinse tijdrekening",
+    "Vraag_Id": 131
+  },
+  {
+    "Id": 562,
+    "Antwoord_Tekst": "ze noemden zijn geboortemaand juli",
+    "Vraag_Id": 132
+  },
+  {
+    "Id": 563,
+    "Antwoord_Tekst": "ze kroonden hem tot keizer",
+    "Vraag_Id": 132
+  },
+  {
+    "Id": 564,
+    "Antwoord_Tekst": "ze bouwden een paleis voor hem",
+    "Vraag_Id": 132
+  },
+  {
+    "Id": 565,
+    "Antwoord_Tekst": "ze gaven hem een kameel cadeau",
+    "Vraag_Id": 132
+  },
+  {
+    "Id": 566,
+    "Antwoord_Tekst": "een vredesperiode",
+    "Vraag_Id": 133
+  },
+  {
+    "Id": 567,
+    "Antwoord_Tekst": "een oorlogsperiode",
+    "Vraag_Id": 133
+  },
+  {
+    "Id": 568,
+    "Antwoord_Tekst": "de Middellandse Zee",
+    "Vraag_Id": 133
+  },
+  {
+    "Id": 569,
+    "Antwoord_Tekst": "het bestuur van Rome",
+    "Vraag_Id": 133
+  },
+  {
+    "Id": 570,
+    "Antwoord_Tekst": "het bestuur van het Romeinse rijk",
+    "Vraag_Id": 133
+  },
+  {
+    "Id": 571,
+    "Antwoord_Tekst": "ongeveer 200 jaar",
+    "Vraag_Id": 134
+  },
+  {
+    "Id": 572,
+    "Antwoord_Tekst": "ongeveer 20 jaar",
+    "Vraag_Id": 134
+  },
+  {
+    "Id": 573,
+    "Antwoord_Tekst": "ongeveer 2000 jaar",
+    "Vraag_Id": 134
+  },
+  {
+    "Id": 574,
+    "Antwoord_Tekst": "ongeveer 2 jaar",
+    "Vraag_Id": 134
+  },
+  {
+    "Id": 575,
+    "Antwoord_Tekst": "De Germanen veroveren Rome",
+    "Vraag_Id": 135
+  },
+  {
+    "Id": 576,
+    "Antwoord_Tekst": "De Romeinen veroveren ons land",
+    "Vraag_Id": 135
+  },
+  {
+    "Id": 577,
+    "Antwoord_Tekst": "De Romeinen stichten Rome",
+    "Vraag_Id": 135
+  },
+  {
+    "Id": 578,
+    "Antwoord_Tekst": "Christus wordt in Jeruzalem gekruisigd",
+    "Vraag_Id": 135
+  },
+  {
+    "Id": 579,
+    "Antwoord_Tekst": "Caesar wordt doodgestoken",
+    "Vraag_Id": 135
+  },
+  {
+    "Id": 580,
+    "Antwoord_Tekst": "er komt een periode vol oorlog en volksverhuizingen",
+    "Vraag_Id": 136
+  },
+  {
+    "Id": 581,
+    "Antwoord_Tekst": "er volgt een lange vrede van 200 jaar",
+    "Vraag_Id": 136
+  },
+  {
+    "Id": 582,
+    "Antwoord_Tekst": "de Germanen veroveren Europa",
+    "Vraag_Id": 136
+  },
+  {
+    "Id": 583,
+    "Antwoord_Tekst": "de Amerikanen ontdekken Europa",
+    "Vraag_Id": 136
+  },
+  {
+    "Id": 584,
+    "Antwoord_Tekst": "de vierde ijstijd breekt aan",
+    "Vraag_Id": 136
+  },
+  {
+    "Id": 585,
+    "Antwoord_Tekst": "van de val van het Romeinense Rijk tot de Renaissance",
+    "Vraag_Id": 137
+  },
+  {
+    "Id": 586,
+    "Antwoord_Tekst": "tussen de prehistorie en de Renaissance",
+    "Vraag_Id": 137
+  },
+  {
+    "Id": 587,
+    "Antwoord_Tekst": "tussen de prehistorie en de Romeinen",
+    "Vraag_Id": 137
+  },
+  {
+    "Id": 588,
+    "Antwoord_Tekst": "tussen de Renaissance en de Gouden Eeuw",
+    "Vraag_Id": 137
+  },
+  {
+    "Id": 589,
+    "Antwoord_Tekst": "adel, geestelijken, boeren en burgers",
+    "Vraag_Id": 138
+  },
+  {
+    "Id": 590,
+    "Antwoord_Tekst": "adel, vissers, boeren en burgers",
+    "Vraag_Id": 138
+  },
+  {
+    "Id": 591,
+    "Antwoord_Tekst": "adel, boeren,  monniken en nonnen",
+    "Vraag_Id": 138
+  },
+  {
+    "Id": 592,
+    "Antwoord_Tekst": "adel, ridders en andere rijke burgers",
+    "Vraag_Id": 138
+  },
+  {
+    "Id": 593,
+    "Antwoord_Tekst": "iemand die veel land bezit",
+    "Vraag_Id": 139
+  },
+  {
+    "Id": 594,
+    "Antwoord_Tekst": "iemand die heel dapper is",
+    "Vraag_Id": 139
+  },
+  {
+    "Id": 595,
+    "Antwoord_Tekst": "iemand die heel rijk is",
+    "Vraag_Id": 139
+  },
+  {
+    "Id": 596,
+    "Antwoord_Tekst": "iemand die goede daden doet",
+    "Vraag_Id": 139
+  },
+  {
+    "Id": 597,
+    "Antwoord_Tekst": "iemand die in God gelooft",
+    "Vraag_Id": 139
+  },
+  {
+    "Id": 598,
+    "Antwoord_Tekst": "kinderen van edelen",
+    "Vraag_Id": 140
+  },
+  {
+    "Id": 599,
+    "Antwoord_Tekst": "kinderen van edelen en monniken",
+    "Vraag_Id": 140
+  },
+  {
+    "Id": 600,
+    "Antwoord_Tekst": "alle dappere mannen",
+    "Vraag_Id": 140
+  },
+  {
+    "Id": 601,
+    "Antwoord_Tekst": "alleen kinderen van edelen",
+    "Vraag_Id": 140
+  },
+  {
+    "Id": 602,
+    "Antwoord_Tekst": "Hij beschermde ze",
+    "Vraag_Id": 141
+  },
+  {
+    "Id": 603,
+    "Antwoord_Tekst": "Hij betaalde ze geld",
+    "Vraag_Id": 141
+  },
+  {
+    "Id": 604,
+    "Antwoord_Tekst": "Hij maakte ze soms ridder",
+    "Vraag_Id": 141
+  },
+  {
+    "Id": 605,
+    "Antwoord_Tekst": "Hij gaf ze eten als ze honger hadden",
+    "Vraag_Id": 141
+  },
+  {
+    "Id": 606,
+    "Antwoord_Tekst": "Hij verzorgde ze als ze ziek waren",
+    "Vraag_Id": 141
+  },
+  {
+    "Id": 607,
+    "Antwoord_Tekst": "Alle dappere mannen",
+    "Vraag_Id": 142
+  },
+  {
+    "Id": 608,
+    "Antwoord_Tekst": "Alleen de zonen van ridders",
+    "Vraag_Id": 142
+  },
+  {
+    "Id": 609,
+    "Antwoord_Tekst": "Alleen de zonen van edelen",
+    "Vraag_Id": 142
+  },
+  {
+    "Id": 610,
+    "Antwoord_Tekst": "De zonen van edelen of van ridders",
+    "Vraag_Id": 142
+  },
+  {
+    "Id": 611,
+    "Antwoord_Tekst": "de monniken, nonnen, priesters, bisschoppen en de paus",
+    "Vraag_Id": 143
+  },
+  {
+    "Id": 612,
+    "Antwoord_Tekst": "de hemel van de Christenen",
+    "Vraag_Id": 143
+  },
+  {
+    "Id": 613,
+    "Antwoord_Tekst": "de paus en alle kardinalen",
+    "Vraag_Id": 143
+  },
+  {
+    "Id": 614,
+    "Antwoord_Tekst": "de monniken, nonnen en priesters",
+    "Vraag_Id": 143
+  },
+  {
+    "Id": 615,
+    "Antwoord_Tekst": "wat je bedenkt in je hersenen",
+    "Vraag_Id": 143
+  },
+  {
+    "Id": 616,
+    "Antwoord_Tekst": "dingen of mensen die heel erg grappig zijn",
+    "Vraag_Id": 143
+  },
+  {
+    "Id": 617,
+    "Antwoord_Tekst": "paus",
+    "Vraag_Id": 144
+  },
+  {
+    "Id": 618,
+    "Antwoord_Tekst": "president",
+    "Vraag_Id": 144
+  },
+  {
+    "Id": 619,
+    "Antwoord_Tekst": "keizer",
+    "Vraag_Id": 144
+  },
+  {
+    "Id": 620,
+    "Antwoord_Tekst": "koning",
+    "Vraag_Id": 144
+  },
+  {
+    "Id": 621,
+    "Antwoord_Tekst": "bisschop",
+    "Vraag_Id": 144
+  },
+  {
+    "Id": 622,
+    "Antwoord_Tekst": "monniken en nonnen",
+    "Vraag_Id": 145
+  },
+  {
+    "Id": 623,
+    "Antwoord_Tekst": "de arme mensen",
+    "Vraag_Id": 145
+  },
+  {
+    "Id": 624,
+    "Antwoord_Tekst": "de edelen",
+    "Vraag_Id": 145
+  },
+  {
+    "Id": 625,
+    "Antwoord_Tekst": "de paus en zijn hofhouding",
+    "Vraag_Id": 145
+  },
+  {
+    "Id": 626,
+    "Antwoord_Tekst": "de koningen",
+    "Vraag_Id": 145
+  },
+  {
+    "Id": 627,
+    "Antwoord_Tekst": "de priesters en bisschoppen",
+    "Vraag_Id": 145
+  },
+  {
+    "Id": 628,
+    "Antwoord_Tekst": "daar werden de zieke en gewonde mensen verzorgd",
+    "Vraag_Id": 146
+  },
+  {
+    "Id": 629,
+    "Antwoord_Tekst": "daar schreven de monniken hun boeken over",
+    "Vraag_Id": 146
+  },
+  {
+    "Id": 630,
+    "Antwoord_Tekst": "daar gaven de monniken en nonnen les",
+    "Vraag_Id": 146
+  },
+  {
+    "Id": 631,
+    "Antwoord_Tekst": "daar zeiden de monniken en nonnen hun gebeden",
+    "Vraag_Id": 146
+  },
+  {
+    "Id": 632,
+    "Antwoord_Tekst": "mensen die in de stad wonen",
+    "Vraag_Id": 147
+  },
+  {
+    "Id": 633,
+    "Antwoord_Tekst": "mensen die in een burcht wonen",
+    "Vraag_Id": 147
+  },
+  {
+    "Id": 634,
+    "Antwoord_Tekst": "mensen die op het platteland wonen",
+    "Vraag_Id": 147
+  },
+  {
+    "Id": 635,
+    "Antwoord_Tekst": "mensen die alleen vlees eten",
+    "Vraag_Id": 147
+  },
+  {
+    "Id": 636,
+    "Antwoord_Tekst": "mensen die in een klooster wonen",
+    "Vraag_Id": 147
+  },
+  {
+    "Id": 637,
+    "Antwoord_Tekst": "mensen die in een kasteel wonen",
+    "Vraag_Id": 147
+  },
+  {
+    "Id": 638,
+    "Antwoord_Tekst": "huizen van hout, maar kerken en stadhuis van steen",
+    "Vraag_Id": 148
+  },
+  {
+    "Id": 639,
+    "Antwoord_Tekst": "alle huizen en gebouwen waren van steen",
+    "Vraag_Id": 148
+  },
+  {
+    "Id": 640,
+    "Antwoord_Tekst": "alle huizen en gebouwen waren van hout",
+    "Vraag_Id": 148
+  },
+  {
+    "Id": 641,
+    "Antwoord_Tekst": "huizen van palen met vlechtwerk ertussen",
+    "Vraag_Id": 148
+  },
+  {
+    "Id": 642,
+    "Antwoord_Tekst": "witte stenen huizen met rode daken",
+    "Vraag_Id": 148
+  },
+  {
+    "Id": 643,
+    "Antwoord_Tekst": "een erge, besmettelijk ziekte",
+    "Vraag_Id": 149
+  },
+  {
+    "Id": 644,
+    "Antwoord_Tekst": "zo heet je als de mensen jou plagen",
+    "Vraag_Id": 149
+  },
+  {
+    "Id": 645,
+    "Antwoord_Tekst": "zo heet je als jij graag mensen plaagt",
+    "Vraag_Id": 149
+  },
+  {
+    "Id": 646,
+    "Antwoord_Tekst": "een ongevaarlijke ziekte",
+    "Vraag_Id": 149
+  },
+  {
+    "Id": 647,
+    "Antwoord_Tekst": "de zwarte dood",
+    "Vraag_Id": 150
+  },
+  {
+    "Id": 648,
+    "Antwoord_Tekst": "de zwarte ziekte",
+    "Vraag_Id": 150
+  },
+  {
+    "Id": 649,
+    "Antwoord_Tekst": "de rode dood",
+    "Vraag_Id": 150
+  },
+  {
+    "Id": 650,
+    "Antwoord_Tekst": "de rode hond",
+    "Vraag_Id": 150
+  },
+  {
+    "Id": 651,
+    "Antwoord_Tekst": "de zwarte hond",
+    "Vraag_Id": 150
+  },
+  {
+    "Id": 652,
+    "Antwoord_Tekst": "de bof",
+    "Vraag_Id": 150
+  },
+  {
+    "Id": 653,
+    "Antwoord_Tekst": "vrije boeren, horigen en lijfeigenen",
+    "Vraag_Id": 151
+  },
+  {
+    "Id": 654,
+    "Antwoord_Tekst": "veeboeren en groenteboeren",
+    "Vraag_Id": 151
+  },
+  {
+    "Id": 655,
+    "Antwoord_Tekst": "vrije boeren, horigen en gevangen boeren",
+    "Vraag_Id": 151
+  },
+  {
+    "Id": 656,
+    "Antwoord_Tekst": "veeboeren, horigen en lijfeigenen",
+    "Vraag_Id": 151
+  },
+  {
+    "Id": 657,
+    "Antwoord_Tekst": "een boer met een eigen boerderij en grond",
+    "Vraag_Id": 152
+  },
+  {
+    "Id": 658,
+    "Antwoord_Tekst": "een boer op vakantie",
+    "Vraag_Id": 152
+  },
+  {
+    "Id": 659,
+    "Antwoord_Tekst": "een boer die werkt voor de edelman",
+    "Vraag_Id": 152
+  },
+  {
+    "Id": 660,
+    "Antwoord_Tekst": "een boer die een soort slaaf was van de edelman",
+    "Vraag_Id": 152
+  },
+  {
+    "Id": 661,
+    "Antwoord_Tekst": "een boer die werkt voor de edelman",
+    "Vraag_Id": 153
+  },
+  {
+    "Id": 662,
+    "Antwoord_Tekst": "een boer met eigen boerderij en grond",
+    "Vraag_Id": 153
+  },
+  {
+    "Id": 663,
+    "Antwoord_Tekst": "een boer die een soort slaaf was van de edelman",
+    "Vraag_Id": 153
+  },
+  {
+    "Id": 664,
+    "Antwoord_Tekst": "een boer die goed luisterde naar de edelman",
+    "Vraag_Id": 153
+  },
+  {
+    "Id": 665,
+    "Antwoord_Tekst": "een boer die een soort slaaf was van de edelman",
+    "Vraag_Id": 154
+  },
+  {
+    "Id": 666,
+    "Antwoord_Tekst": "een boer met eigen boerderij en grond",
+    "Vraag_Id": 154
+  },
+  {
+    "Id": 667,
+    "Antwoord_Tekst": "een boer die werkt voor de edelman",
+    "Vraag_Id": 154
+  },
+  {
+    "Id": 668,
+    "Antwoord_Tekst": "een boer die ook tegelijk edelman was",
+    "Vraag_Id": 154
+  },
+  {
+    "Id": 669,
+    "Antwoord_Tekst": "boeren die grond huren van de edelman",
+    "Vraag_Id": 155
+  },
+  {
+    "Id": 670,
+    "Antwoord_Tekst": "boeren die enorm kunnen opscheppen ",
+    "Vraag_Id": 155
+  },
+  {
+    "Id": 671,
+    "Antwoord_Tekst": "boeren die een boerderij hebben maar geen grond",
+    "Vraag_Id": 155
+  },
+  {
+    "Id": 672,
+    "Antwoord_Tekst": "boeren die grond van de edelman hebben gekocht",
+    "Vraag_Id": 155
+  },
+  {
+    "Id": 673,
+    "Antwoord_Tekst": "boeren die vroeger slaaf waren",
+    "Vraag_Id": 155
+  },
+  {
+    "Id": 674,
+    "Antwoord_Tekst": "een deel van de oogst of een som geld",
+    "Vraag_Id": 157
+  },
+  {
+    "Id": 675,
+    "Antwoord_Tekst": "4 koeien, 8 vaten bier en 40 kilo hooi",
+    "Vraag_Id": 157
+  },
+  {
+    "Id": 676,
+    "Antwoord_Tekst": "ze moeten heel hard werken en soms ook vechten",
+    "Vraag_Id": 157
+  },
+  {
+    "Id": 677,
+    "Antwoord_Tekst": "1 van hun zonen moest soldaat worden in het leger",
+    "Vraag_Id": 157
+  },
+  {
+    "Id": 678,
+    "Antwoord_Tekst": "ze moesten helpen het kasteel te onderhouden",
+    "Vraag_Id": 157
+  },
+  {
+    "Id": 679,
+    "Antwoord_Tekst": "de lijfeigenen werden horigen",
+    "Vraag_Id": 158
+  },
+  {
+    "Id": 680,
+    "Antwoord_Tekst": "de lijfeigenen stierven allemaal",
+    "Vraag_Id": 158
+  },
+  {
+    "Id": 681,
+    "Antwoord_Tekst": "de lijfeigenen werden vrije boeren",
+    "Vraag_Id": 158
+  },
+  {
+    "Id": 682,
+    "Antwoord_Tekst": "de lijfeigenen werden edelen",
+    "Vraag_Id": 158
+  },
+  {
+    "Id": 683,
+    "Antwoord_Tekst": "de lijfeigenen werden slaven",
+    "Vraag_Id": 158
+  },
+  {
+    "Id": 684,
+    "Antwoord_Tekst": "een boerderij",
+    "Vraag_Id": 159
+  },
+  {
+    "Id": 685,
+    "Antwoord_Tekst": "nagel van een paard",
+    "Vraag_Id": 159
+  },
+  {
+    "Id": 686,
+    "Antwoord_Tekst": "een klooster",
+    "Vraag_Id": 159
+  },
+  {
+    "Id": 687,
+    "Antwoord_Tekst": "een kasteel",
+    "Vraag_Id": 159
+  },
+  {
+    "Id": 688,
+    "Antwoord_Tekst": "een kerk",
+    "Vraag_Id": 159
+  },
+  {
+    "Id": 689,
+    "Antwoord_Tekst": "een sterke vechtersbaas op een paard",
+    "Vraag_Id": 160
+  },
+  {
+    "Id": 690,
+    "Antwoord_Tekst": "een zwaardvechter in de arena",
+    "Vraag_Id": 160
+  },
+  {
+    "Id": 691,
+    "Antwoord_Tekst": "een geestelijke die in een klooster woont",
+    "Vraag_Id": 160
+  },
+  {
+    "Id": 692,
+    "Antwoord_Tekst": "een struikrover op een paard",
+    "Vraag_Id": 160
+  },
+  {
+    "Id": 693,
+    "Antwoord_Tekst": "een rondtrekkende muzikant",
+    "Vraag_Id": 160
+  },
+  {
+    "Id": 694,
+    "Antwoord_Tekst": "alleen de zonen van edelen",
+    "Vraag_Id": 161
+  },
+  {
+    "Id": 695,
+    "Antwoord_Tekst": "alleen de kinderen van edelen",
+    "Vraag_Id": 161
+  },
+  {
+    "Id": 696,
+    "Antwoord_Tekst": "alleen de mannen",
+    "Vraag_Id": 161
+  },
+  {
+    "Id": 697,
+    "Antwoord_Tekst": "iedereen die dat wilde",
+    "Vraag_Id": 161
+  },
+  {
+    "Id": 698,
+    "Antwoord_Tekst": "alle sterke en dappere boeren",
+    "Vraag_Id": 161
+  },
+  {
+    "Id": 699,
+    "Antwoord_Tekst": "een edelknaap",
+    "Vraag_Id": 162
+  },
+  {
+    "Id": 700,
+    "Antwoord_Tekst": "een edeltje",
+    "Vraag_Id": 162
+  },
+  {
+    "Id": 701,
+    "Antwoord_Tekst": "een edeljongen",
+    "Vraag_Id": 162
+  },
+  {
+    "Id": 702,
+    "Antwoord_Tekst": "een edeling",
+    "Vraag_Id": 162
+  },
+  {
+    "Id": 703,
+    "Antwoord_Tekst": "vechten en manieren",
+    "Vraag_Id": 163
+  },
+  {
+    "Id": 704,
+    "Antwoord_Tekst": "bekvechten",
+    "Vraag_Id": 163
+  },
+  {
+    "Id": 705,
+    "Antwoord_Tekst": "zwemmen en hardlopen",
+    "Vraag_Id": 163
+  },
+  {
+    "Id": 706,
+    "Antwoord_Tekst": "lezen en schrijven",
+    "Vraag_Id": 163
+  },
+  {
+    "Id": 707,
+    "Antwoord_Tekst": "paardrijden en jagen",
+    "Vraag_Id": 163
+  },
+  {
+    "Id": 708,
+    "Antwoord_Tekst": "schildknaap",
+    "Vraag_Id": 164
+  },
+  {
+    "Id": 709,
+    "Antwoord_Tekst": "schildklier",
+    "Vraag_Id": 164
+  },
+  {
+    "Id": 710,
+    "Antwoord_Tekst": "schildwacht",
+    "Vraag_Id": 164
+  },
+  {
+    "Id": 711,
+    "Antwoord_Tekst": "schildpad",
+    "Vraag_Id": 164
+  },
+  {
+    "Id": 712,
+    "Antwoord_Tekst": "schildman",
+    "Vraag_Id": 164
+  },
+  {
+    "Id": 713,
+    "Antwoord_Tekst": "schilddrager",
+    "Vraag_Id": 164
+  },
+  {
+    "Id": 714,
+    "Antwoord_Tekst": "als je een ridderzwaard werd omgehangen",
+    "Vraag_Id": 165
+  },
+  {
+    "Id": 715,
+    "Antwoord_Tekst": "als je een vijand had gedood",
+    "Vraag_Id": 165
+  },
+  {
+    "Id": 716,
+    "Antwoord_Tekst": "als je vader gestorven was",
+    "Vraag_Id": 165
+  },
+  {
+    "Id": 717,
+    "Antwoord_Tekst": "als je een hert of everzwijn had gedood",
+    "Vraag_Id": 165
+  },
+  {
+    "Id": 718,
+    "Antwoord_Tekst": "als je een groot stuk grond had en een vrouw",
+    "Vraag_Id": 165
+  },
+  {
+    "Id": 719,
+    "Antwoord_Tekst": "een wapenuitrusting die het lichaam en hoofd bedekt",
+    "Vraag_Id": 166
+  },
+  {
+    "Id": 720,
+    "Antwoord_Tekst": "een  Middeleeuwse vrucht",
+    "Vraag_Id": 166
+  },
+  {
+    "Id": 721,
+    "Antwoord_Tekst": "een soort belasting",
+    "Vraag_Id": 166
+  },
+  {
+    "Id": 722,
+    "Antwoord_Tekst": "een gevaarlijk zwaard",
+    "Vraag_Id": 166
+  },
+  {
+    "Id": 723,
+    "Antwoord_Tekst": "een rondtrekkende muzikant",
+    "Vraag_Id": 166
+  },
+  {
+    "Id": 724,
+    "Antwoord_Tekst": "op zijn schild",
+    "Vraag_Id": 167
+  },
+  {
+    "Id": 725,
+    "Antwoord_Tekst": "op zijn vlag",
+    "Vraag_Id": 167
+  },
+  {
+    "Id": 726,
+    "Antwoord_Tekst": "op zijn helm",
+    "Vraag_Id": 167
+  },
+  {
+    "Id": 727,
+    "Antwoord_Tekst": "op zijn harnas",
+    "Vraag_Id": 167
+  },
+  {
+    "Id": 728,
+    "Antwoord_Tekst": "om de ridder te herkennen",
+    "Vraag_Id": 168
+  },
+  {
+    "Id": 729,
+    "Antwoord_Tekst": "het was niet echt nodig, meer voor de sier",
+    "Vraag_Id": 168
+  },
+  {
+    "Id": 730,
+    "Antwoord_Tekst": "om de vrouw van de ridder te beschermen",
+    "Vraag_Id": 168
+  },
+  {
+    "Id": 731,
+    "Antwoord_Tekst": "om onder te schuilen als het regende",
+    "Vraag_Id": 168
+  },
+  {
+    "Id": 732,
+    "Antwoord_Tekst": "de edelman, zijn familie en een boel soldaten",
+    "Vraag_Id": 169
+  },
+  {
+    "Id": 733,
+    "Antwoord_Tekst": "monniken en nonnen",
+    "Vraag_Id": 169
+  },
+  {
+    "Id": 734,
+    "Antwoord_Tekst": "de paus en zijn bisschoppen",
+    "Vraag_Id": 169
+  },
+  {
+    "Id": 735,
+    "Antwoord_Tekst": "de vrije boeren",
+    "Vraag_Id": 169
+  },
+  {
+    "Id": 736,
+    "Antwoord_Tekst": "de burgers",
+    "Vraag_Id": 169
+  },
+  {
+    "Id": 737,
+    "Antwoord_Tekst": "de paus en zijn hofhouding",
+    "Vraag_Id": 169
+  },
+  {
+    "Id": 738,
+    "Antwoord_Tekst": "burcht",
+    "Vraag_Id": 170
+  },
+  {
+    "Id": 739,
+    "Antwoord_Tekst": "harnas",
+    "Vraag_Id": 170
+  },
+  {
+    "Id": 740,
+    "Antwoord_Tekst": "klooster",
+    "Vraag_Id": 170
+  },
+  {
+    "Id": 741,
+    "Antwoord_Tekst": "ridder",
+    "Vraag_Id": 170
+  },
+  {
+    "Id": 742,
+    "Antwoord_Tekst": "kasteel",
+    "Vraag_Id": 171
+  },
+  {
+    "Id": 743,
+    "Antwoord_Tekst": "stad",
+    "Vraag_Id": 171
+  },
+  {
+    "Id": 744,
+    "Antwoord_Tekst": "hoeve",
+    "Vraag_Id": 171
+  },
+  {
+    "Id": 745,
+    "Antwoord_Tekst": "terp",
+    "Vraag_Id": 171
+  },
+  {
+    "Id": 746,
+    "Antwoord_Tekst": "slot",
+    "Vraag_Id": 172
+  },
+  {
+    "Id": 747,
+    "Antwoord_Tekst": "harnas",
+    "Vraag_Id": 172
+  },
+  {
+    "Id": 748,
+    "Antwoord_Tekst": "klooster",
+    "Vraag_Id": 172
+  },
+  {
+    "Id": 749,
+    "Antwoord_Tekst": "ridder",
+    "Vraag_Id": 172
+  },
+  {
+    "Id": 750,
+    "Antwoord_Tekst": "kasteel",
+    "Vraag_Id": 173
+  },
+  {
+    "Id": 751,
+    "Antwoord_Tekst": "ward",
+    "Vraag_Id": 173
+  },
+  {
+    "Id": 752,
+    "Antwoord_Tekst": "boerderij",
+    "Vraag_Id": 173
+  },
+  {
+    "Id": 753,
+    "Antwoord_Tekst": "kluis",
+    "Vraag_Id": 173
+  },
+  {
+    "Id": 754,
+    "Antwoord_Tekst": "het had dikke muren, een stevige poort en een gracht",
+    "Vraag_Id": 174
+  },
+  {
+    "Id": 755,
+    "Antwoord_Tekst": "het had witte stenen, rode daken en een slotgracht",
+    "Vraag_Id": 174
+  },
+  {
+    "Id": 756,
+    "Antwoord_Tekst": "het had dikke muren, geen ramen en een ophaalbrug",
+    "Vraag_Id": 174
+  },
+  {
+    "Id": 757,
+    "Antwoord_Tekst": "het was rond met vier twee hoge torens op de hoeken",
+    "Vraag_Id": 174
+  },
+  {
+    "Id": 758,
+    "Antwoord_Tekst": "rechtbank, handel, feesten en toernooien",
+    "Vraag_Id": 175
+  },
+  {
+    "Id": 759,
+    "Antwoord_Tekst": "rechtbank, markt, circus en toernooien",
+    "Vraag_Id": 175
+  },
+  {
+    "Id": 760,
+    "Antwoord_Tekst": "rechtbank, hoeves, feesten en zwaardgevechten",
+    "Vraag_Id": 175
+  },
+  {
+    "Id": 761,
+    "Antwoord_Tekst": "handel, feesten en circussen en muziek",
+    "Vraag_Id": 175
+  },
+  {
+    "Id": 762,
+    "Antwoord_Tekst": "rondtrekkende muziekanten",
+    "Vraag_Id": 177
+  },
+  {
+    "Id": 763,
+    "Antwoord_Tekst": "dappere strijders op een paard",
+    "Vraag_Id": 177
+  },
+  {
+    "Id": 764,
+    "Antwoord_Tekst": "circusartiesten zonder tent",
+    "Vraag_Id": 177
+  },
+  {
+    "Id": 765,
+    "Antwoord_Tekst": "soort fysiotherapeuten voor de ridder",
+    "Vraag_Id": 177
+  },
+  {
+    "Id": 766,
+    "Antwoord_Tekst": "een wedstrijd tussen ridders",
+    "Vraag_Id": 178
+  },
+  {
+    "Id": 767,
+    "Antwoord_Tekst": "een wapenuitrusting",
+    "Vraag_Id": 178
+  },
+  {
+    "Id": 768,
+    "Antwoord_Tekst": "een wapenschild",
+    "Vraag_Id": 178
+  },
+  {
+    "Id": 769,
+    "Antwoord_Tekst": "een soort belasting",
+    "Vraag_Id": 178
+  },
+  {
+    "Id": 770,
+    "Antwoord_Tekst": "een examenwerkstuk",
+    "Vraag_Id": 178
+  },
+  {
+    "Id": 771,
+    "Antwoord_Tekst": "om de eer, conditie, tijdverdrijf en training",
+    "Vraag_Id": 179
+  },
+  {
+    "Id": 772,
+    "Antwoord_Tekst": "zuiver om de eer",
+    "Vraag_Id": 179
+  },
+  {
+    "Id": 773,
+    "Antwoord_Tekst": "om het geld en de juwelen",
+    "Vraag_Id": 179
+  },
+  {
+    "Id": 774,
+    "Antwoord_Tekst": "ze moesten van de edele",
+    "Vraag_Id": 179
+  },
+  {
+    "Id": 775,
+    "Antwoord_Tekst": "om de gouden medaille",
+    "Vraag_Id": 179
+  },
+  {
+    "Id": 776,
+    "Antwoord_Tekst": "om te mogen trouwen met de dochter van de edelman",
+    "Vraag_Id": 179
+  },
+  {
+    "Id": 777,
+    "Antwoord_Tekst": "groot, blond en met een baard",
+    "Vraag_Id": 180
+  },
+  {
+    "Id": 778,
+    "Antwoord_Tekst": "klein, blond en met een baard",
+    "Vraag_Id": 180
+  },
+  {
+    "Id": 779,
+    "Antwoord_Tekst": "groot, blond en zonder baard",
+    "Vraag_Id": 180
+  },
+  {
+    "Id": 780,
+    "Antwoord_Tekst": "klein, blond en zonder baard",
+    "Vraag_Id": 180
+  },
+  {
+    "Id": 781,
+    "Antwoord_Tekst": "ze moesten zich tot het Christendom bekeren",
+    "Vraag_Id": 181
+  },
+  {
+    "Id": 782,
+    "Antwoord_Tekst": "ze moesten hun huizen van steen bouwen",
+    "Vraag_Id": 181
+  },
+  {
+    "Id": 783,
+    "Antwoord_Tekst": "ze moesten leren rekenen",
+    "Vraag_Id": 181
+  },
+  {
+    "Id": 784,
+    "Antwoord_Tekst": "ze moesten leren vechten",
+    "Vraag_Id": 181
+  },
+  {
+    "Id": 785,
+    "Antwoord_Tekst": "kerken",
+    "Vraag_Id": 182
+  },
+  {
+    "Id": 786,
+    "Antwoord_Tekst": "auquaducten",
+    "Vraag_Id": 182
+  },
+  {
+    "Id": 787,
+    "Antwoord_Tekst": "winkelcentra",
+    "Vraag_Id": 182
+  },
+  {
+    "Id": 788,
+    "Antwoord_Tekst": "standbeelden van zichzelf",
+    "Vraag_Id": 182
+  },
+  {
+    "Id": 789,
+    "Antwoord_Tekst": "schrijven",
+    "Vraag_Id": 183
+  },
+  {
+    "Id": 790,
+    "Antwoord_Tekst": "lezen",
+    "Vraag_Id": 183
+  },
+  {
+    "Id": 791,
+    "Antwoord_Tekst": "rekenen",
+    "Vraag_Id": 183
+  },
+  {
+    "Id": 792,
+    "Antwoord_Tekst": "spreken",
+    "Vraag_Id": 183
+  },
+  {
+    "Id": 793,
+    "Antwoord_Tekst": "een eretitel",
+    "Vraag_Id": 184
+  },
+  {
+    "Id": 794,
+    "Antwoord_Tekst": "een scheldnaam",
+    "Vraag_Id": 184
+  },
+  {
+    "Id": 795,
+    "Antwoord_Tekst": "een achternaam",
+    "Vraag_Id": 184
+  },
+  {
+    "Id": 796,
+    "Antwoord_Tekst": "een voornaam",
+    "Vraag_Id": 184
+  },
+  {
+    "Id": 797,
+    "Antwoord_Tekst": "ja, bijna heel Europa",
+    "Vraag_Id": 185
+  },
+  {
+    "Id": 798,
+    "Antwoord_Tekst": "ja, heel Europa en Azië",
+    "Vraag_Id": 185
+  },
+  {
+    "Id": 799,
+    "Antwoord_Tekst": "ja, bijna half Europa",
+    "Vraag_Id": 185
+  },
+  {
+    "Id": 800,
+    "Antwoord_Tekst": "ja, heel Europa en half Afrika",
+    "Vraag_Id": 185
+  },
+  {
+    "Id": 801,
+    "Antwoord_Tekst": "in dat jaar sterft Karel de Grote",
+    "Vraag_Id": 186
+  },
+  {
+    "Id": 802,
+    "Antwoord_Tekst": "in dat jaar wordt Karel de Grote geboren",
+    "Vraag_Id": 186
+  },
+  {
+    "Id": 803,
+    "Antwoord_Tekst": "in dat jaar verovert hij heel Europa",
+    "Vraag_Id": 186
+  },
+  {
+    "Id": 804,
+    "Antwoord_Tekst": "in dat jaar leert hij lezen",
+    "Vraag_Id": 186
+  },
+  {
+    "Id": 805,
+    "Antwoord_Tekst": "het is te groot om alleen te besturen",
+    "Vraag_Id": 187
+  },
+  {
+    "Id": 806,
+    "Antwoord_Tekst": "hij wil zijn kinderen een stukje geven als hij dood is",
+    "Vraag_Id": 187
+  },
+  {
+    "Id": 807,
+    "Antwoord_Tekst": "hij wil een overal evenveel kerken en scholen bouwen",
+    "Vraag_Id": 187
+  },
+  {
+    "Id": 808,
+    "Antwoord_Tekst": "hij wil een stuk aan Ridder Roeland geven",
+    "Vraag_Id": 187
+  },
+  {
+    "Id": 809,
+    "Antwoord_Tekst": "gebied aan de grens van het rijk van Karel",
+    "Vraag_Id": 188
+  },
+  {
+    "Id": 810,
+    "Antwoord_Tekst": "een grenspaaltje aan de rand van het rijk van Karel",
+    "Vraag_Id": 188
+  },
+  {
+    "Id": 811,
+    "Antwoord_Tekst": "gebied binnen de grensgebieden van het rijk van Karel",
+    "Vraag_Id": 188
+  },
+  {
+    "Id": 812,
+    "Antwoord_Tekst": "een bestuurder van een gebied van het rijk van Karel",
+    "Vraag_Id": 188
+  },
+  {
+    "Id": 813,
+    "Antwoord_Tekst": "een soort politieman in de tijd van Karel",
+    "Vraag_Id": 188
+  },
+  {
+    "Id": 814,
+    "Antwoord_Tekst": "gebied binnen de grensgebieden van het rijk van Karel",
+    "Vraag_Id": 189
+  },
+  {
+    "Id": 815,
+    "Antwoord_Tekst": "gebied aan de grens van het rijk van Karel",
+    "Vraag_Id": 189
+  },
+  {
+    "Id": 816,
+    "Antwoord_Tekst": "een bestuurder van een gebied van het rijk van Karel",
+    "Vraag_Id": 189
+  },
+  {
+    "Id": 817,
+    "Antwoord_Tekst": "een bepaalde hoeveelheid graan",
+    "Vraag_Id": 189
+  },
+  {
+    "Id": 818,
+    "Antwoord_Tekst": "een struikrover met een heel snel paard",
+    "Vraag_Id": 189
+  },
+  {
+    "Id": 819,
+    "Antwoord_Tekst": "vazal",
+    "Vraag_Id": 190
+  },
+  {
+    "Id": 820,
+    "Antwoord_Tekst": "acrobaat",
+    "Vraag_Id": 190
+  },
+  {
+    "Id": 821,
+    "Antwoord_Tekst": "gouw",
+    "Vraag_Id": 190
+  },
+  {
+    "Id": 822,
+    "Antwoord_Tekst": "mark",
+    "Vraag_Id": 190
+  },
+  {
+    "Id": 823,
+    "Antwoord_Tekst": "boer",
+    "Vraag_Id": 190
+  },
+  {
+    "Id": 824,
+    "Antwoord_Tekst": "handelaar",
+    "Vraag_Id": 190
+  },
+  {
+    "Id": 825,
+    "Antwoord_Tekst": "leenman",
+    "Vraag_Id": 191
+  },
+  {
+    "Id": 826,
+    "Antwoord_Tekst": "ridder",
+    "Vraag_Id": 191
+  },
+  {
+    "Id": 827,
+    "Antwoord_Tekst": "minstreel",
+    "Vraag_Id": 191
+  },
+  {
+    "Id": 828,
+    "Antwoord_Tekst": "harnas",
+    "Vraag_Id": 191
+  },
+  {
+    "Id": 829,
+    "Antwoord_Tekst": "gezel",
+    "Vraag_Id": 191
+  },
+  {
+    "Id": 830,
+    "Antwoord_Tekst": "hij bestuurt, int belasting en levert soldaten",
+    "Vraag_Id": 192
+  },
+  {
+    "Id": 831,
+    "Antwoord_Tekst": "hij bestuurt, helpt de boeren en int de belasting",
+    "Vraag_Id": 192
+  },
+  {
+    "Id": 832,
+    "Antwoord_Tekst": "hij trouwt, bestuurt en helpt de boeren oogsten",
+    "Vraag_Id": 192
+  },
+  {
+    "Id": 833,
+    "Antwoord_Tekst": "Hij bestuurt, levert soldaten en leent de boeren geld",
+    "Vraag_Id": 192
+  },
+  {
+    "Id": 834,
+    "Antwoord_Tekst": "het waren goederen, zoals graan en wijn",
+    "Vraag_Id": 193
+  },
+  {
+    "Id": 835,
+    "Antwoord_Tekst": "het was een flinke som geld",
+    "Vraag_Id": 193
+  },
+  {
+    "Id": 836,
+    "Antwoord_Tekst": "het werd niet opgehaald bij arme mensen",
+    "Vraag_Id": 193
+  },
+  {
+    "Id": 837,
+    "Antwoord_Tekst": "het was heel weinig wat de mensen moesten betalen",
+    "Vraag_Id": 193
+  },
+  {
+    "Id": 838,
+    "Antwoord_Tekst": "om van zijn belasting te kunnen genieten",
+    "Vraag_Id": 194
+  },
+  {
+    "Id": 839,
+    "Antwoord_Tekst": "om zijn vijanden te misleiden",
+    "Vraag_Id": 194
+  },
+  {
+    "Id": 840,
+    "Antwoord_Tekst": "om zijn familie te bezoeken",
+    "Vraag_Id": 194
+  },
+  {
+    "Id": 841,
+    "Antwoord_Tekst": "om de leenmannen te controleren",
+    "Vraag_Id": 194
+  },
+  {
+    "Id": 842,
+    "Antwoord_Tekst": "hij was een groot staatsman en slim",
+    "Vraag_Id": 195
+  },
+  {
+    "Id": 843,
+    "Antwoord_Tekst": "hij was erg populair en dom",
+    "Vraag_Id": 195
+  },
+  {
+    "Id": 844,
+    "Antwoord_Tekst": "hij woonde op een vaste plek",
+    "Vraag_Id": 195
+  },
+  {
+    "Id": 845,
+    "Antwoord_Tekst": "hij had een zwarte baard",
+    "Vraag_Id": 195
+  },
+  {
+    "Id": 846,
+    "Antwoord_Tekst": "hij kon lezen en schrijven",
+    "Vraag_Id": 195
+  },
+  {
+    "Id": 847,
+    "Antwoord_Tekst": "de vriend van Karel de Grote",
+    "Vraag_Id": 196
+  },
+  {
+    "Id": 848,
+    "Antwoord_Tekst": "de vriend van Johannes Gutenberg",
+    "Vraag_Id": 196
+  },
+  {
+    "Id": 849,
+    "Antwoord_Tekst": "de vriend van Julius Caesar",
+    "Vraag_Id": 196
+  },
+  {
+    "Id": 850,
+    "Antwoord_Tekst": "de vriend van Willem Beukelszoon",
+    "Vraag_Id": 196
+  },
+  {
+    "Id": 851,
+    "Antwoord_Tekst": "de vriend van Maarten Luther",
+    "Vraag_Id": 196
+  },
+  {
+    "Id": 852,
+    "Antwoord_Tekst": "dat hij bij gevaar op zijn hoorn zou spelen",
+    "Vraag_Id": 197
+  },
+  {
+    "Id": 853,
+    "Antwoord_Tekst": "dat hij de overgelopen ridder zou doden",
+    "Vraag_Id": 197
+  },
+  {
+    "Id": 854,
+    "Antwoord_Tekst": "dat hij bij gevaar op zijn trompet zou blazen",
+    "Vraag_Id": 197
+  },
+  {
+    "Id": 855,
+    "Antwoord_Tekst": "dat hij voor het donker terug zou zijn",
+    "Vraag_Id": 197
+  },
+  {
+    "Id": 856,
+    "Antwoord_Tekst": "dat hij bij gevaar niet op zijn hoorn zou blazen",
+    "Vraag_Id": 197
+  },
+  {
+    "Id": 857,
+    "Antwoord_Tekst": "hij wilde zijn vriend niet in gevaar brengen",
+    "Vraag_Id": 198
+  },
+  {
+    "Id": 858,
+    "Antwoord_Tekst": "hij had dat zo met Karel afgesproken",
+    "Vraag_Id": 198
+  },
+  {
+    "Id": 859,
+    "Antwoord_Tekst": "hij had geen tijd meer om te blazen",
+    "Vraag_Id": 198
+  },
+  {
+    "Id": 860,
+    "Antwoord_Tekst": "hij blies juist wel op zijn hoorn",
+    "Vraag_Id": 198
+  },
+  {
+    "Id": 861,
+    "Antwoord_Tekst": "een jaloerse ridder had hem verraden",
+    "Vraag_Id": 199
+  },
+  {
+    "Id": 862,
+    "Antwoord_Tekst": "hij lette gewoon niet goed op",
+    "Vraag_Id": 199
+  },
+  {
+    "Id": 863,
+    "Antwoord_Tekst": "hij verdwaalde in de mist",
+    "Vraag_Id": 199
+  },
+  {
+    "Id": 864,
+    "Antwoord_Tekst": "zijn paard was op hol geslagen",
+    "Vraag_Id": 199
+  },
+  {
+    "Id": 865,
+    "Antwoord_Tekst": "hij stierf op het slagveld",
+    "Vraag_Id": 200
+  },
+  {
+    "Id": 866,
+    "Antwoord_Tekst": "hij werd gevangen genomen",
+    "Vraag_Id": 200
+  },
+  {
+    "Id": 867,
+    "Antwoord_Tekst": "hij ontsnapte en waarschuwde Karel",
+    "Vraag_Id": 200
+  },
+  {
+    "Id": 868,
+    "Antwoord_Tekst": "hij raakte gewond en stierf een maand later",
+    "Vraag_Id": 200
+  },
+  {
+    "Id": 869,
+    "Antwoord_Tekst": "hij overleefde de oorlog",
+    "Vraag_Id": 201
+  },
+  {
+    "Id": 870,
+    "Antwoord_Tekst": "hij liep in de hinderlaag, maar ontsnapte later",
+    "Vraag_Id": 201
+  },
+  {
+    "Id": 871,
+    "Antwoord_Tekst": "hij werd doodgestoken",
+    "Vraag_Id": 201
+  },
+  {
+    "Id": 872,
+    "Antwoord_Tekst": "hij stierf naast Ridder Roeland",
+    "Vraag_Id": 201
+  },
+  {
+    "Id": 873,
+    "Antwoord_Tekst": "de oorlog is gewonnen Karel de Grote",
+    "Vraag_Id": 202
+  },
+  {
+    "Id": 874,
+    "Antwoord_Tekst": "de oorlog is verloren door Karel de Grote",
+    "Vraag_Id": 202
+  },
+  {
+    "Id": 875,
+    "Antwoord_Tekst": "er kwam een wapenstilstand",
+    "Vraag_Id": 202
+  },
+  {
+    "Id": 876,
+    "Antwoord_Tekst": "de oorlog ging nog tientallen jaren door",
+    "Vraag_Id": 202
+  },
+  {
+    "Id": 877,
+    "Antwoord_Tekst": "een club van mensen met hetzelfde beroep",
+    "Vraag_Id": 203
+  },
+  {
+    "Id": 878,
+    "Antwoord_Tekst": "een club mensen met verschillende beroepen",
+    "Vraag_Id": 203
+  },
+  {
+    "Id": 879,
+    "Antwoord_Tekst": "een club mensen zonder beroep",
+    "Vraag_Id": 203
+  },
+  {
+    "Id": 880,
+    "Antwoord_Tekst": "een club van vrije boeren",
+    "Vraag_Id": 203
+  },
+  {
+    "Id": 881,
+    "Antwoord_Tekst": "er waren vaste afspraken",
+    "Vraag_Id": 204
+  },
+  {
+    "Id": 882,
+    "Antwoord_Tekst": "er waren geen afspraken",
+    "Vraag_Id": 204
+  },
+  {
+    "Id": 883,
+    "Antwoord_Tekst": "ze verdeelden hun verdiende geld",
+    "Vraag_Id": 204
+  },
+  {
+    "Id": 884,
+    "Antwoord_Tekst": "ze droegen allemaal hetzelfde uniform",
+    "Vraag_Id": 204
+  },
+  {
+    "Id": 885,
+    "Antwoord_Tekst": "de deken was een soort scheidsrechter",
+    "Vraag_Id": 204
+  },
+  {
+    "Id": 886,
+    "Antwoord_Tekst": "de afspraken en regels te controleren",
+    "Vraag_Id": 205
+  },
+  {
+    "Id": 887,
+    "Antwoord_Tekst": "de gezelligheid",
+    "Vraag_Id": 205
+  },
+  {
+    "Id": 888,
+    "Antwoord_Tekst": "de ziekteopvang",
+    "Vraag_Id": 205
+  },
+  {
+    "Id": 889,
+    "Antwoord_Tekst": "de vrouwen van de meesters",
+    "Vraag_Id": 205
+  },
+  {
+    "Id": 890,
+    "Antwoord_Tekst": "de kinderen van de meesters",
+    "Vraag_Id": 205
+  },
+  {
+    "Id": 891,
+    "Antwoord_Tekst": "een examenwerkstuk",
+    "Vraag_Id": 206
+  },
+  {
+    "Id": 892,
+    "Antwoord_Tekst": "een slimheidtest",
+    "Vraag_Id": 206
+  },
+  {
+    "Id": 893,
+    "Antwoord_Tekst": "een lees- en schrijftoets",
+    "Vraag_Id": 206
+  },
+  {
+    "Id": 894,
+    "Antwoord_Tekst": "een bijna onuitvoerbare en onhaalbare opdracht",
+    "Vraag_Id": 206
+  },
+  {
+    "Id": 895,
+    "Antwoord_Tekst": "een repetitie voor onderwijzers",
+    "Vraag_Id": 206
+  },
+  {
+    "Id": 896,
+    "Antwoord_Tekst": "de deken en enkele gildemeesters",
+    "Vraag_Id": 207
+  },
+  {
+    "Id": 897,
+    "Antwoord_Tekst": "alleen door de deken",
+    "Vraag_Id": 207
+  },
+  {
+    "Id": 898,
+    "Antwoord_Tekst": "door alle gildemeesters",
+    "Vraag_Id": 207
+  },
+  {
+    "Id": 899,
+    "Antwoord_Tekst": "door de leermeester van de gezel",
+    "Vraag_Id": 207
+  },
+  {
+    "Id": 900,
+    "Antwoord_Tekst": "Johannes Gutenberg",
+    "Vraag_Id": 208
+  },
+  {
+    "Id": 901,
+    "Antwoord_Tekst": "Julius Caesar",
+    "Vraag_Id": 208
+  },
+  {
+    "Id": 902,
+    "Antwoord_Tekst": "Willem Beukelszoon",
+    "Vraag_Id": 208
+  },
+  {
+    "Id": 903,
+    "Antwoord_Tekst": "Karel de Grote",
+    "Vraag_Id": 208
+  },
+  {
+    "Id": 904,
+    "Antwoord_Tekst": "Maarten Luther",
+    "Vraag_Id": 208
+  },
+  {
+    "Id": 905,
+    "Antwoord_Tekst": "de Bijbel",
+    "Vraag_Id": 209
+  },
+  {
+    "Id": 906,
+    "Antwoord_Tekst": "Pax Romana",
+    "Vraag_Id": 209
+  },
+  {
+    "Id": 907,
+    "Antwoord_Tekst": "het Middeleeuwse kookboek",
+    "Vraag_Id": 209
+  },
+  {
+    "Id": 908,
+    "Antwoord_Tekst": "het dagboek van Johannes Gutenberg",
+    "Vraag_Id": 209
+  },
+  {
+    "Id": 909,
+    "Antwoord_Tekst": "de gedichten van Johannes Gutenberg",
+    "Vraag_Id": 209
+  },
+  {
+    "Id": 910,
+    "Antwoord_Tekst": "veel meer mensen konden nu boeken kopen",
+    "Vraag_Id": 210
+  },
+  {
+    "Id": 911,
+    "Antwoord_Tekst": "om de Bijbel",
+    "Vraag_Id": 210
+  },
+  {
+    "Id": 912,
+    "Antwoord_Tekst": "de inktvissen waren op",
+    "Vraag_Id": 210
+  },
+  {
+    "Id": 913,
+    "Antwoord_Tekst": "iedereen kon nu een boek overschrijven",
+    "Vraag_Id": 210
+  },
+  {
+    "Id": 914,
+    "Antwoord_Tekst": "hoofd van de rechtbank",
+    "Vraag_Id": 211
+  },
+  {
+    "Id": 915,
+    "Antwoord_Tekst": "hoofd van een mark",
+    "Vraag_Id": 211
+  },
+  {
+    "Id": 916,
+    "Antwoord_Tekst": "hoofd van een gouw",
+    "Vraag_Id": 211
+  },
+  {
+    "Id": 917,
+    "Antwoord_Tekst": "hoofd van een gilde",
+    "Vraag_Id": 211
+  },
+  {
+    "Id": 918,
+    "Antwoord_Tekst": "de rechters",
+    "Vraag_Id": 212
+  },
+  {
+    "Id": 919,
+    "Antwoord_Tekst": "de vissers",
+    "Vraag_Id": 212
+  },
+  {
+    "Id": 920,
+    "Antwoord_Tekst": "de eigenaren van boten",
+    "Vraag_Id": 212
+  },
+  {
+    "Id": 921,
+    "Antwoord_Tekst": "soldaten op zee",
+    "Vraag_Id": 212
+  },
+  {
+    "Id": 922,
+    "Antwoord_Tekst": "de beul",
+    "Vraag_Id": 213
+  },
+  {
+    "Id": 923,
+    "Antwoord_Tekst": "de schout",
+    "Vraag_Id": 213
+  },
+  {
+    "Id": 924,
+    "Antwoord_Tekst": "een schepene",
+    "Vraag_Id": 213
+  },
+  {
+    "Id": 925,
+    "Antwoord_Tekst": "de misdadiger",
+    "Vraag_Id": 213
+  },
+  {
+    "Id": 926,
+    "Antwoord_Tekst": "om niet herkend te worden",
+    "Vraag_Id": 214
+  },
+  {
+    "Id": 927,
+    "Antwoord_Tekst": "tegen de zon",
+    "Vraag_Id": 214
+  },
+  {
+    "Id": 928,
+    "Antwoord_Tekst": "om de veroordeelde niet te hoeven zien",
+    "Vraag_Id": 214
+  },
+  {
+    "Id": 929,
+    "Antwoord_Tekst": "om de veroordeelde te laten schrikken",
+    "Vraag_Id": 214
+  },
+  {
+    "Id": 930,
+    "Antwoord_Tekst": "tegen de bloedspatten",
+    "Vraag_Id": 214
+  },
+  {
+    "Id": 931,
+    "Antwoord_Tekst": "dat moest van de schout en de schepenen",
+    "Vraag_Id": 214
+  },
+  {
+    "Id": 932,
+    "Antwoord_Tekst": "Willem Beukelszoon",
+    "Vraag_Id": 215
+  },
+  {
+    "Id": 933,
+    "Antwoord_Tekst": "Johannes Gutenberg",
+    "Vraag_Id": 215
+  },
+  {
+    "Id": 934,
+    "Antwoord_Tekst": "Karel de Grote",
+    "Vraag_Id": 215
+  },
+  {
+    "Id": 935,
+    "Antwoord_Tekst": "Julius Caesar",
+    "Vraag_Id": 215
+  },
+  {
+    "Id": 936,
+    "Antwoord_Tekst": "speciale manier om de vis schoon te maken",
+    "Vraag_Id": 216
+  },
+  {
+    "Id": 937,
+    "Antwoord_Tekst": "speciale manier om de vis te bakken en te eten",
+    "Vraag_Id": 216
+  },
+  {
+    "Id": 938,
+    "Antwoord_Tekst": "speciale manier om de vis te vangen",
+    "Vraag_Id": 216
+  },
+  {
+    "Id": 939,
+    "Antwoord_Tekst": "speciale manier om vis te verkopen",
+    "Vraag_Id": 216
+  },
+  {
+    "Id": 940,
+    "Antwoord_Tekst": "naar de Oostzeegebieden",
+    "Vraag_Id": 217
+  },
+  {
+    "Id": 941,
+    "Antwoord_Tekst": "naar Frankrijk, Spanje en Portugal",
+    "Vraag_Id": 217
+  },
+  {
+    "Id": 942,
+    "Antwoord_Tekst": "naar Holland, Zeeland en Noord-Brabant",
+    "Vraag_Id": 217
+  },
+  {
+    "Id": 943,
+    "Antwoord_Tekst": "naar Friesland, Drenthe en Overijssel",
+    "Vraag_Id": 217
+  },
+  {
+    "Id": 944,
+    "Antwoord_Tekst": "naar Italië, Spanje en Portugal",
+    "Vraag_Id": 217
+  },
+  {
+    "Id": 945,
+    "Antwoord_Tekst": "Wedergeboorte",
+    "Vraag_Id": 218
+  },
+  {
+    "Id": 946,
+    "Antwoord_Tekst": "Gouden Eeuw",
+    "Vraag_Id": 218
+  },
+  {
+    "Id": 947,
+    "Antwoord_Tekst": "Riddertijd",
+    "Vraag_Id": 218
+  },
+  {
+    "Id": 948,
+    "Antwoord_Tekst": "Middeleeuwen",
+    "Vraag_Id": 218
+  },
+  {
+    "Id": 949,
+    "Antwoord_Tekst": "Hervorming",
+    "Vraag_Id": 218
+  },
+  {
+    "Id": 950,
+    "Antwoord_Tekst": "dingen uit de Romeinse en Griekse tijd komen terug",
+    "Vraag_Id": 219
+  },
+  {
+    "Id": 951,
+    "Antwoord_Tekst": "de mensen doen alles voor God",
+    "Vraag_Id": 219
+  },
+  {
+    "Id": 952,
+    "Antwoord_Tekst": "de Fransen vallen ons land binnen",
+    "Vraag_Id": 219
+  },
+  {
+    "Id": 953,
+    "Antwoord_Tekst": "de kunst uit de Middeleeuwen leeft weer op",
+    "Vraag_Id": 219
+  },
+  {
+    "Id": 954,
+    "Antwoord_Tekst": "Pluk de dag",
+    "Vraag_Id": 220
+  },
+  {
+    "Id": 955,
+    "Antwoord_Tekst": "Gedenk te sterven",
+    "Vraag_Id": 220
+  },
+  {
+    "Id": 956,
+    "Antwoord_Tekst": "Wie goed doet, goed ontmoet",
+    "Vraag_Id": 220
+  },
+  {
+    "Id": 957,
+    "Antwoord_Tekst": "Morgenstond is goud in de mond",
+    "Vraag_Id": 220
+  },
+  {
+    "Id": 958,
+    "Antwoord_Tekst": "Spreken is zilver, zwijgen is goud",
+    "Vraag_Id": 220
+  },
+  {
+    "Id": 959,
+    "Antwoord_Tekst": "Italië",
+    "Vraag_Id": 221
+  },
+  {
+    "Id": 960,
+    "Antwoord_Tekst": "Duitsland",
+    "Vraag_Id": 221
+  },
+  {
+    "Id": 961,
+    "Antwoord_Tekst": "Frankrijk",
+    "Vraag_Id": 221
+  },
+  {
+    "Id": 962,
+    "Antwoord_Tekst": "Nederland",
+    "Vraag_Id": 221
+  },
+  {
+    "Id": 963,
+    "Antwoord_Tekst": "België",
+    "Vraag_Id": 221
+  },
+  {
+    "Id": 964,
+    "Antwoord_Tekst": "stellingen waarom hij het niet eens was met de kerk",
+    "Vraag_Id": 222
+  },
+  {
+    "Id": 965,
+    "Antwoord_Tekst": "stellingen waarom hij paus moest worden",
+    "Vraag_Id": 222
+  },
+  {
+    "Id": 966,
+    "Antwoord_Tekst": "stellingen wat hij veranderen wilde in de stad",
+    "Vraag_Id": 222
+  },
+  {
+    "Id": 967,
+    "Antwoord_Tekst": "stellingen waarom Karel de Vijfde af moest treden",
+    "Vraag_Id": 222
+  },
+  {
+    "Id": 968,
+    "Antwoord_Tekst": "stellingen waarom hij koning wilde worden",
+    "Vraag_Id": 222
+  },
+  {
+    "Id": 969,
+    "Antwoord_Tekst": "Het was Luthers woonplaats",
+    "Vraag_Id": 223
+  },
+  {
+    "Id": 970,
+    "Antwoord_Tekst": "Het was de woonplaats van de paus",
+    "Vraag_Id": 223
+  },
+  {
+    "Id": 971,
+    "Antwoord_Tekst": "Het was de woonplaats van Karel de Vijfde",
+    "Vraag_Id": 223
+  },
+  {
+    "Id": 972,
+    "Antwoord_Tekst": "Het was de woonplaats van Johannes Calvijn",
+    "Vraag_Id": 223
+  },
+  {
+    "Id": 973,
+    "Antwoord_Tekst": "Protestanten",
+    "Vraag_Id": 224
+  },
+  {
+    "Id": 974,
+    "Antwoord_Tekst": "Demonstranten",
+    "Vraag_Id": 224
+  },
+  {
+    "Id": 975,
+    "Antwoord_Tekst": "Collectanten",
+    "Vraag_Id": 224
+  },
+  {
+    "Id": 976,
+    "Antwoord_Tekst": "Spijtoptanten",
+    "Vraag_Id": 224
+  },
+  {
+    "Id": 977,
+    "Antwoord_Tekst": "Hervormden",
+    "Vraag_Id": 225
+  },
+  {
+    "Id": 978,
+    "Antwoord_Tekst": "Vervormden",
+    "Vraag_Id": 225
+  },
+  {
+    "Id": 979,
+    "Antwoord_Tekst": "Ontnormden",
+    "Vraag_Id": 225
+  },
+  {
+    "Id": 980,
+    "Antwoord_Tekst": "Bestormden",
+    "Vraag_Id": 225
+  },
+  {
+    "Id": 981,
+    "Antwoord_Tekst": "hervormd",
+    "Vraag_Id": 226
+  },
+  {
+    "Id": 982,
+    "Antwoord_Tekst": "katholiek",
+    "Vraag_Id": 226
+  },
+  {
+    "Id": 983,
+    "Antwoord_Tekst": "renaissance",
+    "Vraag_Id": 226
+  },
+  {
+    "Id": 984,
+    "Antwoord_Tekst": "compagnie",
+    "Vraag_Id": 226
+  },
+  {
+    "Id": 985,
+    "Antwoord_Tekst": "protestant",
+    "Vraag_Id": 227
+  },
+  {
+    "Id": 986,
+    "Antwoord_Tekst": "katholiek",
+    "Vraag_Id": 227
+  },
+  {
+    "Id": 987,
+    "Antwoord_Tekst": "orthodox",
+    "Vraag_Id": 227
+  },
+  {
+    "Id": 988,
+    "Antwoord_Tekst": "islamiet",
+    "Vraag_Id": 227
+  },
+  {
+    "Id": 989,
+    "Antwoord_Tekst": "Calvijn",
+    "Vraag_Id": 228
+  },
+  {
+    "Id": 990,
+    "Antwoord_Tekst": "Columbus",
+    "Vraag_Id": 228
+  },
+  {
+    "Id": 991,
+    "Antwoord_Tekst": "Copernicus",
+    "Vraag_Id": 228
+  },
+  {
+    "Id": 992,
+    "Antwoord_Tekst": "Cartago",
+    "Vraag_Id": 228
+  },
+  {
+    "Id": 993,
+    "Antwoord_Tekst": "Caligula",
+    "Vraag_Id": 228
+  },
+  {
+    "Id": 994,
+    "Antwoord_Tekst": "Om zijn stellingen te herroepen",
+    "Vraag_Id": 229
+  },
+  {
+    "Id": 995,
+    "Antwoord_Tekst": "Om te komen dineren",
+    "Vraag_Id": 229
+  },
+  {
+    "Id": 996,
+    "Antwoord_Tekst": "Om daar te gaan wonen",
+    "Vraag_Id": 229
+  },
+  {
+    "Id": 997,
+    "Antwoord_Tekst": "Om met zijn dochter te trouwen",
+    "Vraag_Id": 229
+  },
+  {
+    "Id": 998,
+    "Antwoord_Tekst": "omdat hij zijn stellingen niet herroepen had",
+    "Vraag_Id": 230
+  },
+  {
+    "Id": 999,
+    "Antwoord_Tekst": "omdat hij niet wilde trouwen met Karels dochter",
+    "Vraag_Id": 230
+  },
+  {
+    "Id": 1000,
+    "Antwoord_Tekst": "omdat hij verraden was door Balthasar Gerards",
+    "Vraag_Id": 230
+  },
+  {
+    "Id": 1001,
+    "Antwoord_Tekst": "omdat hij dat zelf zo graag wilde",
+    "Vraag_Id": 230
+  },
+  {
+    "Id": 1002,
+    "Antwoord_Tekst": "dat iedereen je ongestraft mocht vermoorden",
+    "Vraag_Id": 231
+  },
+  {
+    "Id": 1003,
+    "Antwoord_Tekst": "dat jij mensen ongestraft mocht vermoorden",
+    "Vraag_Id": 231
+  },
+  {
+    "Id": 1004,
+    "Antwoord_Tekst": "dat iedereen je goed moest behandelen",
+    "Vraag_Id": 231
+  },
+  {
+    "Id": 1005,
+    "Antwoord_Tekst": "dat je een vriend van Karel de Vijfde was",
+    "Vraag_Id": 231
+  },
+  {
+    "Id": 1006,
+    "Antwoord_Tekst": "omdat hij door iedereen vermoord kon worden",
+    "Vraag_Id": 232
+  },
+  {
+    "Id": 1007,
+    "Antwoord_Tekst": "omdat zijn vrouw boos op hem was",
+    "Vraag_Id": 232
+  },
+  {
+    "Id": 1008,
+    "Antwoord_Tekst": "omdat de Watergeuzen achter hem aanzaten",
+    "Vraag_Id": 232
+  },
+  {
+    "Id": 1009,
+    "Antwoord_Tekst": "omdat hij heel veel schulden had",
+    "Vraag_Id": 232
+  },
+  {
+    "Id": 1010,
+    "Antwoord_Tekst": "hij vertaalde de Bijbel in het Duits",
+    "Vraag_Id": 233
+  },
+  {
+    "Id": 1011,
+    "Antwoord_Tekst": "hij hield een dagboek bij, dat nu wereldberoemd is",
+    "Vraag_Id": 233
+  },
+  {
+    "Id": 1012,
+    "Antwoord_Tekst": "hij ging Bijbelse taferelen schilderen",
+    "Vraag_Id": 233
+  },
+  {
+    "Id": 1013,
+    "Antwoord_Tekst": "hij leerde lezen en schrijven",
+    "Vraag_Id": 233
+  },
+  {
+    "Id": 1014,
+    "Antwoord_Tekst": "hij ontdekte de boekdrukkunst",
+    "Vraag_Id": 233
+  },
+  {
+    "Id": 1015,
+    "Antwoord_Tekst": "verboden preken in de openlucht",
+    "Vraag_Id": 234
+  },
+  {
+    "Id": 1016,
+    "Antwoord_Tekst": "insekten die je veel in struiken vindt",
+    "Vraag_Id": 234
+  },
+  {
+    "Id": 1017,
+    "Antwoord_Tekst": "de preken van Philips II in Den Haag",
+    "Vraag_Id": 234
+  },
+  {
+    "Id": 1018,
+    "Antwoord_Tekst": "rijke versiersels in de katholieke kerk",
+    "Vraag_Id": 234
+  },
+  {
+    "Id": 1019,
+    "Antwoord_Tekst": "versierd met goud, zilver, mooie beelden en ramen",
+    "Vraag_Id": 235
+  },
+  {
+    "Id": 1020,
+    "Antwoord_Tekst": "eenvoudig met een altaar en een houten kruis",
+    "Vraag_Id": 235
+  },
+  {
+    "Id": 1021,
+    "Antwoord_Tekst": "sober vierkant gebouw met 4 torens en soms een gracht",
+    "Vraag_Id": 235
+  },
+  {
+    "Id": 1022,
+    "Antwoord_Tekst": "paarse deuren, kleine ramen en een klokkentoren",
+    "Vraag_Id": 235
+  },
+  {
+    "Id": 1023,
+    "Antwoord_Tekst": "de oproer tegen de katholieke kerk",
+    "Vraag_Id": 236
+  },
+  {
+    "Id": 1024,
+    "Antwoord_Tekst": "de tornado waarbij veel beelden stukgingen",
+    "Vraag_Id": 236
+  },
+  {
+    "Id": 1025,
+    "Antwoord_Tekst": "de reactie van Philips II op de hagenpreken",
+    "Vraag_Id": 236
+  },
+  {
+    "Id": 1026,
+    "Antwoord_Tekst": "de aanval van de Hertog van Alva op de katholieke kerk",
+    "Vraag_Id": 236
+  },
+  {
+    "Id": 1027,
+    "Antwoord_Tekst": "hij stuurde een leger met de Hertog van Alva",
+    "Vraag_Id": 237
+  },
+  {
+    "Id": 1028,
+    "Antwoord_Tekst": "hij organiseerde een beeldenstorm",
+    "Vraag_Id": 237
+  },
+  {
+    "Id": 1029,
+    "Antwoord_Tekst": "hij dook enkele jaren onder",
+    "Vraag_Id": 237
+  },
+  {
+    "Id": 1030,
+    "Antwoord_Tekst": "hij veroordeelde alle katholieken ter dood",
+    "Vraag_Id": 237
+  },
+  {
+    "Id": 1031,
+    "Antwoord_Tekst": "hij liet zijn vrouw vermoorden",
+    "Vraag_Id": 237
+  },
+  {
+    "Id": 1032,
+    "Antwoord_Tekst": "Ze vluchtten naar Duitsland en zee",
+    "Vraag_Id": 238
+  },
+  {
+    "Id": 1033,
+    "Antwoord_Tekst": "Ze gingen onderduiken",
+    "Vraag_Id": 238
+  },
+  {
+    "Id": 1034,
+    "Antwoord_Tekst": "Ze werden snel weer Katholiek",
+    "Vraag_Id": 238
+  },
+  {
+    "Id": 1035,
+    "Antwoord_Tekst": "Ze liepen over naar Alva",
+    "Vraag_Id": 238
+  },
+  {
+    "Id": 1036,
+    "Antwoord_Tekst": "Ze vielen Spanje binnen",
+    "Vraag_Id": 238
+  },
+  {
+    "Id": 1037,
+    "Antwoord_Tekst": "Willem van Oranje",
+    "Vraag_Id": 239
+  },
+  {
+    "Id": 1038,
+    "Antwoord_Tekst": "Philips II",
+    "Vraag_Id": 239
+  },
+  {
+    "Id": 1039,
+    "Antwoord_Tekst": "Maarten Luther",
+    "Vraag_Id": 239
+  },
+  {
+    "Id": 1040,
+    "Antwoord_Tekst": "Johannes Calvijn",
+    "Vraag_Id": 239
+  },
+  {
+    "Id": 1041,
+    "Antwoord_Tekst": "Koningin Wilhelmina",
+    "Vraag_Id": 239
+  },
+  {
+    "Id": 1042,
+    "Antwoord_Tekst": "De Dillenburg",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1043,
+    "Antwoord_Tekst": "Het Muiderslot",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1044,
+    "Antwoord_Tekst": "Het Catshuis",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1045,
+    "Antwoord_Tekst": "Het Paleis op de Dam",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1046,
+    "Antwoord_Tekst": "Paleis het Loo",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1047,
+    "Antwoord_Tekst": "El Paso Grando",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1048,
+    "Antwoord_Tekst": "Het Koetshuis",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1049,
+    "Antwoord_Tekst": "De Balthasarburcht",
+    "Vraag_Id": 240
+  },
+  {
+    "Id": 1050,
+    "Antwoord_Tekst": "Nassau",
+    "Vraag_Id": 241
+  },
+  {
+    "Id": 1051,
+    "Antwoord_Tekst": "Oranje",
+    "Vraag_Id": 241
+  },
+  {
+    "Id": 1052,
+    "Antwoord_Tekst": "Liechtenstein",
+    "Vraag_Id": 241
+  },
+  {
+    "Id": 1053,
+    "Antwoord_Tekst": "Balthasar",
+    "Vraag_Id": 241
+  },
+  {
+    "Id": 1054,
+    "Antwoord_Tekst": "Spanje",
+    "Vraag_Id": 241
+  },
+  {
+    "Id": 1055,
+    "Antwoord_Tekst": "Karel de Vijfde",
+    "Vraag_Id": 242
+  },
+  {
+    "Id": 1056,
+    "Antwoord_Tekst": "Balthasar Gerards",
+    "Vraag_Id": 242
+  },
+  {
+    "Id": 1057,
+    "Antwoord_Tekst": "Luther",
+    "Vraag_Id": 242
+  },
+  {
+    "Id": 1058,
+    "Antwoord_Tekst": "Koning Wilhelm",
+    "Vraag_Id": 242
+  },
+  {
+    "Id": 1059,
+    "Antwoord_Tekst": "Philips II",
+    "Vraag_Id": 242
+  },
+  {
+    "Id": 1060,
+    "Antwoord_Tekst": "Holland, Zeeland en Utrecht",
+    "Vraag_Id": 243
+  },
+  {
+    "Id": 1061,
+    "Antwoord_Tekst": "Spanje en Frankrijk",
+    "Vraag_Id": 243
+  },
+  {
+    "Id": 1062,
+    "Antwoord_Tekst": "Nassau en Oranje",
+    "Vraag_Id": 243
+  },
+  {
+    "Id": 1063,
+    "Antwoord_Tekst": "Brabant, Limburg en Nassau",
+    "Vraag_Id": 243
+  },
+  {
+    "Id": 1064,
+    "Antwoord_Tekst": "Frankrijk",
+    "Vraag_Id": 244
+  },
+  {
+    "Id": 1065,
+    "Antwoord_Tekst": "Zeeland",
+    "Vraag_Id": 244
+  },
+  {
+    "Id": 1066,
+    "Antwoord_Tekst": "Nassau",
+    "Vraag_Id": 244
+  },
+  {
+    "Id": 1067,
+    "Antwoord_Tekst": "Holland",
+    "Vraag_Id": 244
+  },
+  {
+    "Id": 1068,
+    "Antwoord_Tekst": "Spanje",
+    "Vraag_Id": 244
+  },
+  {
+    "Id": 1069,
+    "Antwoord_Tekst": "Dillen",
+    "Vraag_Id": 244
+  },
+  {
+    "Id": 1070,
+    "Antwoord_Tekst": "Willem de Alexander",
+    "Vraag_Id": 245
+  },
+  {
+    "Id": 1071,
+    "Antwoord_Tekst": "Willem de Zwijger",
+    "Vraag_Id": 245
+  },
+  {
+    "Id": 1072,
+    "Antwoord_Tekst": "Willem van Oranje",
+    "Vraag_Id": 245
+  },
+  {
+    "Id": 1073,
+    "Antwoord_Tekst": "Willem van Nassau",
+    "Vraag_Id": 245
+  },
+  {
+    "Id": 1074,
+    "Antwoord_Tekst": "leider van de opstand tegen de Spanjaarden",
+    "Vraag_Id": 246
+  },
+  {
+    "Id": 1075,
+    "Antwoord_Tekst": "stadhouder over al de gewesten",
+    "Vraag_Id": 246
+  },
+  {
+    "Id": 1076,
+    "Antwoord_Tekst": "koning van Spanje",
+    "Vraag_Id": 246
+  },
+  {
+    "Id": 1077,
+    "Antwoord_Tekst": "koning van Nederland",
+    "Vraag_Id": 246
+  },
+  {
+    "Id": 1078,
+    "Antwoord_Tekst": "Maurits",
+    "Vraag_Id": 247
+  },
+  {
+    "Id": 1079,
+    "Antwoord_Tekst": "Balthasar Gerards",
+    "Vraag_Id": 247
+  },
+  {
+    "Id": 1080,
+    "Antwoord_Tekst": "Willem Alexander",
+    "Vraag_Id": 247
+  },
+  {
+    "Id": 1081,
+    "Antwoord_Tekst": "Philips II",
+    "Vraag_Id": 247
+  },
+  {
+    "Id": 1082,
+    "Antwoord_Tekst": "Willem de Zwijger",
+    "Vraag_Id": 247
+  },
+  {
+    "Id": 1083,
+    "Antwoord_Tekst": "Zeerovers en gevluchtte Hervormden",
+    "Vraag_Id": 248
+  },
+  {
+    "Id": 1084,
+    "Antwoord_Tekst": "grote walvissen",
+    "Vraag_Id": 248
+  },
+  {
+    "Id": 1085,
+    "Antwoord_Tekst": "soort oorlogsschepen",
+    "Vraag_Id": 248
+  },
+  {
+    "Id": 1086,
+    "Antwoord_Tekst": "Alva en zijn vloot",
+    "Vraag_Id": 248
+  },
+  {
+    "Id": 1087,
+    "Antwoord_Tekst": "een erenaam voor de Protestanten",
+    "Vraag_Id": 249
+  },
+  {
+    "Id": 1088,
+    "Antwoord_Tekst": "een scheldnaam voor de Hervormden",
+    "Vraag_Id": 249
+  },
+  {
+    "Id": 1089,
+    "Antwoord_Tekst": "soort oorlogsschepen",
+    "Vraag_Id": 249
+  },
+  {
+    "Id": 1090,
+    "Antwoord_Tekst": "de zeerovers van Alva",
+    "Vraag_Id": 249
+  },
+  {
+    "Id": 1091,
+    "Antwoord_Tekst": "ze veroverden Den Briel",
+    "Vraag_Id": 250
+  },
+  {
+    "Id": 1092,
+    "Antwoord_Tekst": "ze hielpen bij het Leidens Ontzet",
+    "Vraag_Id": 250
+  },
+  {
+    "Id": 1093,
+    "Antwoord_Tekst": "ze veroverden met een turfschip Breda",
+    "Vraag_Id": 250
+  },
+  {
+    "Id": 1094,
+    "Antwoord_Tekst": "ze vielen Madrid binnen",
+    "Vraag_Id": 250
+  },
+  {
+    "Id": 1095,
+    "Antwoord_Tekst": "ze versloegen Willem van Oranje in Zuid-Frankrijk",
+    "Vraag_Id": 250
+  },
+  {
+    "Id": 1096,
+    "Antwoord_Tekst": "op 1 april verloor Alva zijn bril",
+    "Vraag_Id": 251
+  },
+  {
+    "Id": 1097,
+    "Antwoord_Tekst": "op 1 april kreeg Alva een kikker in zijn bil",
+    "Vraag_Id": 251
+  },
+  {
+    "Id": 1098,
+    "Antwoord_Tekst": "op 1 april hoorde Alva een gil",
+    "Vraag_Id": 251
+  },
+  {
+    "Id": 1099,
+    "Antwoord_Tekst": "op 1 april hield Alva zich stil",
+    "Vraag_Id": 251
+  },
+  {
+    "Id": 1100,
+    "Antwoord_Tekst": "op 1 april sloeg Alva een kikker op zijn bil",
+    "Vraag_Id": 251
+  },
+  {
+    "Id": 1101,
+    "Antwoord_Tekst": "op 1 april beet Alva een kikker in zijn bil",
+    "Vraag_Id": 251
+  },
+  {
+    "Id": 1102,
+    "Antwoord_Tekst": "Balthasar Gerards",
+    "Vraag_Id": 252
+  },
+  {
+    "Id": 1103,
+    "Antwoord_Tekst": "Hertog van Alva",
+    "Vraag_Id": 252
+  },
+  {
+    "Id": 1104,
+    "Antwoord_Tekst": "Philips II",
+    "Vraag_Id": 252
+  },
+  {
+    "Id": 1105,
+    "Antwoord_Tekst": "Een Watergeus",
+    "Vraag_Id": 252
+  },
+  {
+    "Id": 1106,
+    "Antwoord_Tekst": "Maurits",
+    "Vraag_Id": 252
+  },
+  {
+    "Id": 1107,
+    "Antwoord_Tekst": "Karel de Grote",
+    "Vraag_Id": 252
+  },
+  {
+    "Id": 1108,
+    "Antwoord_Tekst": "hij werd doodgeschoten",
+    "Vraag_Id": 253
+  },
+  {
+    "Id": 1109,
+    "Antwoord_Tekst": "hij werd opgehangen",
+    "Vraag_Id": 253
+  },
+  {
+    "Id": 1110,
+    "Antwoord_Tekst": "hij werd neergestoken",
+    "Vraag_Id": 253
+  },
+  {
+    "Id": 1111,
+    "Antwoord_Tekst": "hij werd van de Delftse toren geduwd",
+    "Vraag_Id": 253
+  },
+  {
+    "Id": 1112,
+    "Antwoord_Tekst": "hij werd verdronken",
+    "Vraag_Id": 253
+  },
+  {
+    "Id": 1113,
+    "Antwoord_Tekst": "hij werd vergiftigd",
+    "Vraag_Id": 253
+  },
+  {
+    "Id": 1114,
+    "Antwoord_Tekst": "in Delft",
+    "Vraag_Id": 254
+  },
+  {
+    "Id": 1115,
+    "Antwoord_Tekst": "in Leiden",
+    "Vraag_Id": 254
+  },
+  {
+    "Id": 1116,
+    "Antwoord_Tekst": "in Den Briel",
+    "Vraag_Id": 254
+  },
+  {
+    "Id": 1117,
+    "Antwoord_Tekst": "in Nassau",
+    "Vraag_Id": 254
+  },
+  {
+    "Id": 1118,
+    "Antwoord_Tekst": "in Den Haag",
+    "Vraag_Id": 254
+  },
+  {
+    "Id": 1119,
+    "Antwoord_Tekst": "in Houten",
+    "Vraag_Id": 254
+  },
+  {
+    "Id": 1120,
+    "Antwoord_Tekst": "Portugezen",
+    "Vraag_Id": 255
+  },
+  {
+    "Id": 1121,
+    "Antwoord_Tekst": "Hollanders",
+    "Vraag_Id": 255
+  },
+  {
+    "Id": 1122,
+    "Antwoord_Tekst": "Spanjaarden",
+    "Vraag_Id": 255
+  },
+  {
+    "Id": 1123,
+    "Antwoord_Tekst": "Amerikanen",
+    "Vraag_Id": 255
+  },
+  {
+    "Id": 1124,
+    "Antwoord_Tekst": "de mensen dachten dat de wereld plat was",
+    "Vraag_Id": 256
+  },
+  {
+    "Id": 1125,
+    "Antwoord_Tekst": "de mensetende walvis leefde toen nog",
+    "Vraag_Id": 256
+  },
+  {
+    "Id": 1126,
+    "Antwoord_Tekst": "de Spanjaarden maakten ruzie met iedereen",
+    "Vraag_Id": 256
+  },
+  {
+    "Id": 1127,
+    "Antwoord_Tekst": "de specerijen waren niet goed houdbaar",
+    "Vraag_Id": 256
+  },
+  {
+    "Id": 1128,
+    "Antwoord_Tekst": "peper, nootmuskaat, kaneel en kruidnagelen",
+    "Vraag_Id": 257
+  },
+  {
+    "Id": 1129,
+    "Antwoord_Tekst": "zout, peper en kerrie",
+    "Vraag_Id": 257
+  },
+  {
+    "Id": 1130,
+    "Antwoord_Tekst": "saffraan, foelie en perenijs",
+    "Vraag_Id": 257
+  },
+  {
+    "Id": 1131,
+    "Antwoord_Tekst": "koffie,  kaneel en laurier",
+    "Vraag_Id": 257
+  },
+  {
+    "Id": 1132,
+    "Antwoord_Tekst": "omdat de specerijen zo verschrikkelijk duur waren",
+    "Vraag_Id": 258
+  },
+  {
+    "Id": 1133,
+    "Antwoord_Tekst": "omdat ze de weg naar het Westen kwijt waren",
+    "Vraag_Id": 258
+  },
+  {
+    "Id": 1134,
+    "Antwoord_Tekst": "omdat ze ruzie hadden gekregen met de Portugezen",
+    "Vraag_Id": 258
+  },
+  {
+    "Id": 1135,
+    "Antwoord_Tekst": "omdat ze zo graag Amerika wilden ontdekken",
+    "Vraag_Id": 258
+  },
+  {
+    "Id": 1136,
+    "Antwoord_Tekst": "de koningin van Spanje",
+    "Vraag_Id": 259
+  },
+  {
+    "Id": 1137,
+    "Antwoord_Tekst": "Willem van Oranje",
+    "Vraag_Id": 259
+  },
+  {
+    "Id": 1138,
+    "Antwoord_Tekst": "Copernicus",
+    "Vraag_Id": 259
+  },
+  {
+    "Id": 1139,
+    "Antwoord_Tekst": "de vader van Columbus",
+    "Vraag_Id": 259
+  },
+  {
+    "Id": 1140,
+    "Antwoord_Tekst": "de koning van Portugal",
+    "Vraag_Id": 259
+  },
+  {
+    "Id": 1141,
+    "Antwoord_Tekst": "de paus",
+    "Vraag_Id": 259
+  },
+  {
+    "Id": 1142,
+    "Antwoord_Tekst": "naar het westen",
+    "Vraag_Id": 260
+  },
+  {
+    "Id": 1143,
+    "Antwoord_Tekst": "naar het zuiden",
+    "Vraag_Id": 260
+  },
+  {
+    "Id": 1144,
+    "Antwoord_Tekst": "naar het oosten",
+    "Vraag_Id": 260
+  },
+  {
+    "Id": 1145,
+    "Antwoord_Tekst": "naar het noorden",
+    "Vraag_Id": 260
+  },
+  {
+    "Id": 1146,
+    "Antwoord_Tekst": "Chistopher Columbus",
+    "Vraag_Id": 261
+  },
+  {
+    "Id": 1147,
+    "Antwoord_Tekst": "Willem van Oranje",
+    "Vraag_Id": 261
+  },
+  {
+    "Id": 1148,
+    "Antwoord_Tekst": "Maarten Luther",
+    "Vraag_Id": 261
+  },
+  {
+    "Id": 1149,
+    "Antwoord_Tekst": "Piet Heyn",
+    "Vraag_Id": 261
+  },
+  {
+    "Id": 1150,
+    "Antwoord_Tekst": "Johannes Calvijn",
+    "Vraag_Id": 261
+  },
+  {
+    "Id": 1151,
+    "Antwoord_Tekst": "Indiana Jones",
+    "Vraag_Id": 261
+  },
+  {
+    "Id": 1152,
+    "Antwoord_Tekst": "goud, zonnebloemen, aardappelen, rubber en tabak",
+    "Vraag_Id": 262
+  },
+  {
+    "Id": 1153,
+    "Antwoord_Tekst": "peper, kaneel, kruidnagel en nootmuskaat",
+    "Vraag_Id": 262
+  },
+  {
+    "Id": 1154,
+    "Antwoord_Tekst": "zilver, zout en laurier",
+    "Vraag_Id": 262
+  },
+  {
+    "Id": 1155,
+    "Antwoord_Tekst": "indianenvoedsel",
+    "Vraag_Id": 262
+  },
+  {
+    "Id": 1156,
+    "Antwoord_Tekst": "indianen, apen en goud",
+    "Vraag_Id": 262
+  },
+  {
+    "Id": 1157,
+    "Antwoord_Tekst": "dat de aarde rond was",
+    "Vraag_Id": 263
+  },
+  {
+    "Id": 1158,
+    "Antwoord_Tekst": "goud",
+    "Vraag_Id": 263
+  },
+  {
+    "Id": 1159,
+    "Antwoord_Tekst": "hoe diep de zee was",
+    "Vraag_Id": 263
+  },
+  {
+    "Id": 1160,
+    "Antwoord_Tekst": "dat in Amerika de zon altijd scheen",
+    "Vraag_Id": 263
+  },
+  {
+    "Id": 1161,
+    "Antwoord_Tekst": "Spanje",
+    "Vraag_Id": 263
+  },
+  {
+    "Id": 1162,
+    "Antwoord_Tekst": "Copernicus",
+    "Vraag_Id": 264
+  },
+  {
+    "Id": 1163,
+    "Antwoord_Tekst": "Columbus",
+    "Vraag_Id": 264
+  },
+  {
+    "Id": 1164,
+    "Antwoord_Tekst": "Calvijn",
+    "Vraag_Id": 264
+  },
+  {
+    "Id": 1165,
+    "Antwoord_Tekst": "Carthago",
+    "Vraag_Id": 264
+  },
+  {
+    "Id": 1166,
+    "Antwoord_Tekst": "naar het noorden",
+    "Vraag_Id": 265
+  },
+  {
+    "Id": 1167,
+    "Antwoord_Tekst": "naar het westen",
+    "Vraag_Id": 265
+  },
+  {
+    "Id": 1168,
+    "Antwoord_Tekst": "naar het zuiden",
+    "Vraag_Id": 265
+  },
+  {
+    "Id": 1169,
+    "Antwoord_Tekst": "naar het oosten",
+    "Vraag_Id": 265
+  },
+  {
+    "Id": 1170,
+    "Antwoord_Tekst": "Nova Zembla",
+    "Vraag_Id": 266
+  },
+  {
+    "Id": 1171,
+    "Antwoord_Tekst": "Spitsbergen",
+    "Vraag_Id": 266
+  },
+  {
+    "Id": 1172,
+    "Antwoord_Tekst": "Groenland",
+    "Vraag_Id": 266
+  },
+  {
+    "Id": 1173,
+    "Antwoord_Tekst": "Ijsland",
+    "Vraag_Id": 266
+  },
+  {
+    "Id": 1174,
+    "Antwoord_Tekst": "Terra Cotta",
+    "Vraag_Id": 266
+  },
+  {
+    "Id": 1175,
+    "Antwoord_Tekst": "Het Behouden Huys",
+    "Vraag_Id": 267
+  },
+  {
+    "Id": 1176,
+    "Antwoord_Tekst": "De Behouden Vaert",
+    "Vraag_Id": 267
+  },
+  {
+    "Id": 1177,
+    "Antwoord_Tekst": "Het Houten Huys",
+    "Vraag_Id": 267
+  },
+  {
+    "Id": 1178,
+    "Antwoord_Tekst": "Huyze Barent en Van Heemskerck",
+    "Vraag_Id": 267
+  },
+  {
+    "Id": 1179,
+    "Antwoord_Tekst": "Nova Huys",
+    "Vraag_Id": 267
+  },
+  {
+    "Id": 1180,
+    "Antwoord_Tekst": "Compagniëen van Verre",
+    "Vraag_Id": 268
+  },
+  {
+    "Id": 1181,
+    "Antwoord_Tekst": "de Verenigde Oost-Indische Compagnie",
+    "Vraag_Id": 268
+  },
+  {
+    "Id": 1182,
+    "Antwoord_Tekst": "de Verenigde West-Indische Compagnie",
+    "Vraag_Id": 268
+  },
+  {
+    "Id": 1183,
+    "Antwoord_Tekst": "Compagniëen van Kooplieden",
+    "Vraag_Id": 268
+  },
+  {
+    "Id": 1184,
+    "Antwoord_Tekst": "de Verenigde Oost-Indische Compagnie",
+    "Vraag_Id": 269
+  },
+  {
+    "Id": 1185,
+    "Antwoord_Tekst": "de Verenigde West-Indische Compagnie",
+    "Vraag_Id": 269
+  },
+  {
+    "Id": 1186,
+    "Antwoord_Tekst": "de Verenigde Naties",
+    "Vraag_Id": 269
+  },
+  {
+    "Id": 1187,
+    "Antwoord_Tekst": "de Verenigde Nederlandse Compagnie",
+    "Vraag_Id": 269
+  },
+  {
+    "Id": 1188,
+    "Antwoord_Tekst": "de Nederlandse Zeevaarders Compagnie",
+    "Vraag_Id": 269
+  },
+  {
+    "Id": 1189,
+    "Antwoord_Tekst": "de Amsterdam",
+    "Vraag_Id": 270
+  },
+  {
+    "Id": 1190,
+    "Antwoord_Tekst": "de Rotterdam",
+    "Vraag_Id": 270
+  },
+  {
+    "Id": 1191,
+    "Antwoord_Tekst": "de Willem van Oranje",
+    "Vraag_Id": 270
+  },
+  {
+    "Id": 1192,
+    "Antwoord_Tekst": "de Gulden Draeck",
+    "Vraag_Id": 270
+  },
+  {
+    "Id": 1193,
+    "Antwoord_Tekst": "de Titanic",
+    "Vraag_Id": 270
+  },
+  {
+    "Id": 1194,
+    "Antwoord_Tekst": "handel",
+    "Vraag_Id": 271
+  },
+  {
+    "Id": 1195,
+    "Antwoord_Tekst": "kaapvaart",
+    "Vraag_Id": 271
+  },
+  {
+    "Id": 1196,
+    "Antwoord_Tekst": "landbouw",
+    "Vraag_Id": 271
+  },
+  {
+    "Id": 1197,
+    "Antwoord_Tekst": "ontdekkingsreizen",
+    "Vraag_Id": 271
+  },
+  {
+    "Id": 1198,
+    "Antwoord_Tekst": "visserij",
+    "Vraag_Id": 271
+  },
+  {
+    "Id": 1199,
+    "Antwoord_Tekst": "Suriname en de Nederlandse Antillen",
+    "Vraag_Id": 272
+  },
+  {
+    "Id": 1200,
+    "Antwoord_Tekst": "New York en Canada",
+    "Vraag_Id": 272
+  },
+  {
+    "Id": 1201,
+    "Antwoord_Tekst": "Spanje en Portugal",
+    "Vraag_Id": 272
+  },
+  {
+    "Id": 1202,
+    "Antwoord_Tekst": "Indië en China",
+    "Vraag_Id": 272
+  },
+  {
+    "Id": 1203,
+    "Antwoord_Tekst": "Afrika en Antartica",
+    "Vraag_Id": 272
+  },
+  {
+    "Id": 1204,
+    "Antwoord_Tekst": "kaapvaart",
+    "Vraag_Id": 273
+  },
+  {
+    "Id": 1205,
+    "Antwoord_Tekst": "handel",
+    "Vraag_Id": 273
+  },
+  {
+    "Id": 1206,
+    "Antwoord_Tekst": "ontdekkingsreizen",
+    "Vraag_Id": 273
+  },
+  {
+    "Id": 1207,
+    "Antwoord_Tekst": "landbouw",
+    "Vraag_Id": 273
+  },
+  {
+    "Id": 1208,
+    "Antwoord_Tekst": "het overvallen en beroven van schepen",
+    "Vraag_Id": 274
+  },
+  {
+    "Id": 1209,
+    "Antwoord_Tekst": "het varen rond de Kaap de Goede Hoop",
+    "Vraag_Id": 274
+  },
+  {
+    "Id": 1210,
+    "Antwoord_Tekst": "het illegaal meevaren op een schip",
+    "Vraag_Id": 274
+  },
+  {
+    "Id": 1211,
+    "Antwoord_Tekst": "de jacht op de Kaapse walvis",
+    "Vraag_Id": 274
+  },
+  {
+    "Id": 1212,
+    "Antwoord_Tekst": "Piet Heyn",
+    "Vraag_Id": 275
+  },
+  {
+    "Id": 1213,
+    "Antwoord_Tekst": "Columbus",
+    "Vraag_Id": 275
+  },
+  {
+    "Id": 1214,
+    "Antwoord_Tekst": "Willem de Ruyter",
+    "Vraag_Id": 275
+  },
+  {
+    "Id": 1215,
+    "Antwoord_Tekst": "Willem Barentsz",
+    "Vraag_Id": 275
+  },
+  {
+    "Id": 1216,
+    "Antwoord_Tekst": "Jacob van Heemskerck",
+    "Vraag_Id": 275
+  },
+  {
+    "Id": 1217,
+    "Antwoord_Tekst": "Piet Heyn",
+    "Vraag_Id": 276
+  },
+  {
+    "Id": 1218,
+    "Antwoord_Tekst": "Columbus",
+    "Vraag_Id": 276
+  },
+  {
+    "Id": 1219,
+    "Antwoord_Tekst": "Willem van Oranje",
+    "Vraag_Id": 276
+  },
+  {
+    "Id": 1220,
+    "Antwoord_Tekst": "Jacob van Heemskerck",
+    "Vraag_Id": 276
+  },
+  {
+    "Id": 1221,
+    "Antwoord_Tekst": "Jan de Hertog",
+    "Vraag_Id": 276
+  },
+  {
+    "Id": 1222,
+    "Antwoord_Tekst": "Admiraal Tuizentfloot",
+    "Vraag_Id": 276
+  },
+  {
+    "Id": 1223,
+    "Antwoord_Tekst": "de Spanjaarden",
+    "Vraag_Id": 277
+  },
+  {
+    "Id": 1224,
+    "Antwoord_Tekst": "de Portugezen",
+    "Vraag_Id": 277
+  },
+  {
+    "Id": 1225,
+    "Antwoord_Tekst": "de Fransen",
+    "Vraag_Id": 277
+  },
+  {
+    "Id": 1226,
+    "Antwoord_Tekst": "de Indianen",
+    "Vraag_Id": 277
+  },
+  {
+    "Id": 1227,
+    "Antwoord_Tekst": "de Engelsen",
+    "Vraag_Id": 277
+  },
+  {
+    "Id": 1228,
+    "Antwoord_Tekst": "de Spaanse zilvervloot",
+    "Vraag_Id": 278
+  },
+  {
+    "Id": 1229,
+    "Antwoord_Tekst": "de Portugese goudvloot",
+    "Vraag_Id": 278
+  },
+  {
+    "Id": 1230,
+    "Antwoord_Tekst": "de Franse diamantvloot",
+    "Vraag_Id": 278
+  },
+  {
+    "Id": 1231,
+    "Antwoord_Tekst": "de Engelse specerijenvloot",
+    "Vraag_Id": 278
+  },
+  {
+    "Id": 1232,
+    "Antwoord_Tekst": "een beroemd schilder uit de Gouden Eeuw",
+    "Vraag_Id": 279
+  },
+  {
+    "Id": 1233,
+    "Antwoord_Tekst": "een beroemd bouwmeester uit de Gouden Eeuw",
+    "Vraag_Id": 279
+  },
+  {
+    "Id": 1234,
+    "Antwoord_Tekst": "een beroemd dichter uit de Gouden Eeuw",
+    "Vraag_Id": 279
+  },
+  {
+    "Id": 1235,
+    "Antwoord_Tekst": "een beroemd zanger uit de Gouden Eeuw",
+    "Vraag_Id": 279
+  },
+  {
+    "Id": 1237,
+    "Antwoord_Tekst": "een beroemd schilder uit de Gouden Eeuw",
+    "Vraag_Id": 280
+  },
+  {
+    "Id": 1238,
+    "Antwoord_Tekst": "een beroemd bouwmeester uit de Gouden Eeuw",
+    "Vraag_Id": 280
+  },
+  {
+    "Id": 1239,
+    "Antwoord_Tekst": "een beroemd dichter uit de Gouden Eeuw",
+    "Vraag_Id": 280
+  },
+  {
+    "Id": 1240,
+    "Antwoord_Tekst": "een beroemd zanger uit de Gouden Eeuw",
+    "Vraag_Id": 280
+  },
+  {
+    "Id": 1241,
+    "Antwoord_Tekst": "een beroemd schilder uit de Gouden Eeuw",
+    "Vraag_Id": 281
+  },
+  {
+    "Id": 1242,
+    "Antwoord_Tekst": "een beroemd bouwmeester uit de Gouden Eeuw",
+    "Vraag_Id": 281
+  },
+  {
+    "Id": 1243,
+    "Antwoord_Tekst": "een beroemd dichter uit de Gouden Eeuw",
+    "Vraag_Id": 281
+  },
+  {
+    "Id": 1244,
+    "Antwoord_Tekst": "een beroemd zanger uit de Gouden Eeuw",
+    "Vraag_Id": 281
+  },
+  {
+    "Id": 1245,
+    "Antwoord_Tekst": "een beroemd bouwmeester uit de Gouden Eeuw",
+    "Vraag_Id": 282
+  },
+  {
+    "Id": 1246,
+    "Antwoord_Tekst": "een beroemd schilder uit de Gouden Eeuw",
+    "Vraag_Id": 282
+  },
+  {
+    "Id": 1247,
+    "Antwoord_Tekst": "een beroemd dichter uit de Gouden Eeuw",
+    "Vraag_Id": 282
+  },
+  {
+    "Id": 1248,
+    "Antwoord_Tekst": "een beroemd zanger uit de Gouden Eeuw",
+    "Vraag_Id": 282
+  },
+  {
+    "Id": 1249,
+    "Antwoord_Tekst": "een beroemd schrijver uit de Gouden Eeuw",
+    "Vraag_Id": 283
+  },
+  {
+    "Id": 1250,
+    "Antwoord_Tekst": "een beroemd bouwmeester uit de Gouden Eeuw",
+    "Vraag_Id": 283
+  },
+  {
+    "Id": 1251,
+    "Antwoord_Tekst": "een beroemd schilder uit de Gouden Eeuw",
+    "Vraag_Id": 283
+  },
+  {
+    "Id": 1252,
+    "Antwoord_Tekst": "een beroemd zanger uit de Gouden Eeuw",
+    "Vraag_Id": 283
+  },
+  {
+    "Id": 1253,
+    "Antwoord_Tekst": "een beroemd dichter uit de Gouden Eeuw",
+    "Vraag_Id": 284
+  },
+  {
+    "Id": 1254,
+    "Antwoord_Tekst": "een beroemd bouwmeester uit de Gouden Eeuw",
+    "Vraag_Id": 284
+  },
+  {
+    "Id": 1255,
+    "Antwoord_Tekst": "een beroemd schilder uit de Gouden Eeuw",
+    "Vraag_Id": 284
+  },
+  {
+    "Id": 1256,
+    "Antwoord_Tekst": "een beroemd zanger uit de Gouden Eeuw",
+    "Vraag_Id": 284
+  },
+  {
+    "Id": 1257,
+    "Antwoord_Tekst": "een beroemd dichter uit de Gouden Eeuw",
+    "Vraag_Id": 285
+  },
+  {
+    "Id": 1258,
+    "Antwoord_Tekst": "een beroemd bouwmeester uit de Gouden Eeuw",
+    "Vraag_Id": 285
+  },
+  {
+    "Id": 1259,
+    "Antwoord_Tekst": "een beroemd schilder uit de Gouden Eeuw",
+    "Vraag_Id": 285
+  },
+  {
+    "Id": 1260,
+    "Antwoord_Tekst": "een beroemd zanger uit de Gouden Eeuw",
+    "Vraag_Id": 285
+  },
+  {
+    "Id": 1261,
+    "Antwoord_Tekst": "in opdracht van rijke mensen",
+    "Vraag_Id": 286
+  },
+  {
+    "Id": 1262,
+    "Antwoord_Tekst": "hij schilderde alles in zwart wit",
+    "Vraag_Id": 286
+  },
+  {
+    "Id": 1263,
+    "Antwoord_Tekst": "hij schilderde de mensen veel mooier dan ze waren",
+    "Vraag_Id": 286
+  },
+  {
+    "Id": 1264,
+    "Antwoord_Tekst": "hij schilderde koeien",
+    "Vraag_Id": 286
+  },
+  {
+    "Id": 1265,
+    "Antwoord_Tekst": "Een portret van Rembrandt stond heel sjiek",
+    "Vraag_Id": 287
+  },
+  {
+    "Id": 1266,
+    "Antwoord_Tekst": "Rembrandt was heel aardig",
+    "Vraag_Id": 287
+  },
+  {
+    "Id": 1267,
+    "Antwoord_Tekst": "Rembrandt schilderde grote doeken",
+    "Vraag_Id": 287
+  },
+  {
+    "Id": 1268,
+    "Antwoord_Tekst": "Rembrandt gaf ze gratis weg",
+    "Vraag_Id": 287
+  },
+  {
+    "Id": 1269,
+    "Antwoord_Tekst": "portretten",
+    "Vraag_Id": 288
+  },
+  {
+    "Id": 1270,
+    "Antwoord_Tekst": "landschappen",
+    "Vraag_Id": 288
+  },
+  {
+    "Id": 1271,
+    "Antwoord_Tekst": "Bijbelse taferelen",
+    "Vraag_Id": 288
+  },
+  {
+    "Id": 1272,
+    "Antwoord_Tekst": "dieren",
+    "Vraag_Id": 288
+  },
+  {
+    "Id": 1273,
+    "Antwoord_Tekst": "van Rijn",
+    "Vraag_Id": 289
+  },
+  {
+    "Id": 1274,
+    "Antwoord_Tekst": "Rembrandt",
+    "Vraag_Id": 289
+  },
+  {
+    "Id": 1275,
+    "Antwoord_Tekst": "de Nachtwacht",
+    "Vraag_Id": 289
+  },
+  {
+    "Id": 1276,
+    "Antwoord_Tekst": "van Nassau",
+    "Vraag_Id": 289
+  },
+  {
+    "Id": 1277,
+    "Antwoord_Tekst": "van Oranje",
+    "Vraag_Id": 289
+  },
+  {
+    "Id": 1278,
+    "Antwoord_Tekst": "De Nachtwacht",
+    "Vraag_Id": 290
+  },
+  {
+    "Id": 1279,
+    "Antwoord_Tekst": "De stier",
+    "Vraag_Id": 290
+  },
+  {
+    "Id": 1280,
+    "Antwoord_Tekst": "Het melkmeisje",
+    "Vraag_Id": 290
+  },
+  {
+    "Id": 1281,
+    "Antwoord_Tekst": "De geboorte van Venus",
+    "Vraag_Id": 290
+  }
+]

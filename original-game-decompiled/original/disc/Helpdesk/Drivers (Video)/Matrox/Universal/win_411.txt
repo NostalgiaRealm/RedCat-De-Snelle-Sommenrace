@@ -1,0 +1,33 @@
+Notes98.TXT                 MATROX GRAPHICS INC.        
+
+
+             	     Matrox unified Windows 95/98 Driver
+                              Revision 4.11
+
+This readme contains information on improvements and fixes included in 
+this release.  All issues mentioned below have been resolved in the 
+release of this Matrox driver.  Please read them carefully to see if your 
+outstanding issue has been resolved.
+
+This driver is for use with the following cards:
+
+-Millennium
+-Millennium II PCI/AGP
+-Mystique
+-Mystique 220
+-Productiva G100
+-Millennium G200
+
+Description of issues fixed in this release:
+
+-Pagemaker 6.5, ATM fonts displayed in wrong color after rotating font. 
+
+-Quark Xpress 4.0, Font color displayed incorrectly after changing text box 
+ background color. 
+
+-Direct X, info did not report a 'chip type' or 'ramdac' with Matrox cards. 
+
+-Turok & Jedi Knight would get a memory parity error on some systems after 
+ running either game on G-100. 
+
+		

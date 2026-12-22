@@ -1,0 +1,164 @@
+address,length,type,value,referenced_from_functions
+004071aa,12,unicode,null),004036a6
+004071b9,6,string,null),004036a6
+004071c0,16,string,runtime error ,
+004071d4,16,string,"TLOSS error
+",
+004071e4,16,string,"SING error
+",
+004071f4,16,string,"DOMAIN error
+",
+00407204,40,string,"R6028
+- unable to initialize heap
+",
+0040722c,56,string,"R6027
+- not enough space for lowio initialization
+",
+00407264,56,string,"R6026
+- not enough space for stdio initialization
+",
+0040729c,40,string,"R6025
+- pure virtual function call
+",
+004072c4,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+004072fc,44,string,"R6019
+- unable to open console device
+",
+00407328,36,string,"R6018
+- unexpected heap error
+",
+0040734c,48,string,"R6017
+- unexpected multithread lock error
+",
+0040737c,44,string,"R6016
+- not enough space for thread data
+",
+004073a8,36,string,"
+abnormal program termination
+",
+004073cc,44,string,"R6009
+- not enough space for environment
+",004046cd;004084d4
+004073f8,44,string,"R6008
+- not enough space for arguments
+",
+00407424,40,string,"R6002
+- floating point not loaded
+",
+0040744c,37,string,Microsoft Visual C++ Runtime Library,004046cd
+00407478,26,string,"Runtime Error!
+
+Program: ",004046cd
+00407498,23,string,<program name unknown>,004046cd
+004074b0,19,string,GetLastActivePopup,00405850
+004074c4,16,string,GetActiveWindow,00405850
+004074d4,12,string,MessageBoxA,00405850
+004074e0,11,string,user32.dll,00405850
+004076e2,9,TerminatedCString,lstrlenA,
+004076ee,14,TerminatedCString,GetDriveTypeA,
+004076fe,24,TerminatedCString,GetLogicalDriveStringsA,
+00407718,25,TerminatedCString,GetPrivateProfileStringA,
+00407734,12,TerminatedCString,CloseHandle,
+00407742,12,TerminatedCString,CreateFileA,
+00407750,21,TerminatedCString,SetCurrentDirectoryA,
+00407768,21,TerminatedCString,GetCurrentDirectoryA,
+0040777e,13,TerminatedCString,KERNEL32.dll,
+0040778e,12,TerminatedCString,MessageBoxA,
+0040779c,17,TerminatedCString,DispatchMessageA,
+004077b0,17,TerminatedCString,TranslateMessage,
+004077c4,22,TerminatedCString,TranslateAcceleratorA,
+004077dc,13,TerminatedCString,PeekMessageA,
+004077ec,13,TerminatedCString,SendMessageA,
+004077fc,11,TerminatedCString,ShowWindow,
+0040780a,16,TerminatedCString,CreateWindowExA,
+0040781c,17,TerminatedCString,GetSystemMetrics,
+00407830,17,TerminatedCString,RegisterClassExA,
+00407844,10,TerminatedCString,LoadIconA,
+00407850,12,TerminatedCString,LoadCursorA,
+0040785e,14,TerminatedCString,DestroyWindow,
+0040786e,10,TerminatedCString,SetCursor,
+0040787a,15,TerminatedCString,DefWindowProcA,
+0040788c,9,TerminatedCString,EndPaint,
+00407898,11,TerminatedCString,BeginPaint,
+004078a6,16,TerminatedCString,PostQuitMessage,
+004078b6,11,TerminatedCString,USER32.dll,
+004078c4,15,TerminatedCString,GetStockObject,
+004078d4,10,TerminatedCString,GDI32.dll,
+004078e0,14,TerminatedCString,ShellExecuteA,
+004078ee,12,TerminatedCString,SHELL32.dll,
+004078fc,13,TerminatedCString,GetLastError,
+0040790c,9,TerminatedCString,HeapFree,
+00407918,10,TerminatedCString,HeapAlloc,
+00407924,12,TerminatedCString,ExitProcess,
+00407932,17,TerminatedCString,TerminateProcess,
+00407946,18,TerminatedCString,GetCurrentProcess,
+0040795a,17,TerminatedCString,GetModuleHandleA,
+0040796e,16,TerminatedCString,GetStartupInfoA,
+00407980,16,TerminatedCString,GetCommandLineA,
+00407992,11,TerminatedCString,GetVersion,
+004079a0,15,TerminatedCString,SetHandleCount,
+004079b2,13,TerminatedCString,GetStdHandle,
+004079c2,12,TerminatedCString,GetFileType,
+004079d0,15,TerminatedCString,SetFilePointer,
+004079e2,9,TerminatedCString,ReadFile,
+004079ee,10,TerminatedCString,WriteFile,
+004079fa,12,TerminatedCString,HeapDestroy,
+00407a08,11,TerminatedCString,HeapCreate,
+00407a16,12,TerminatedCString,VirtualFree,
+00407a24,13,TerminatedCString,VirtualAlloc,
+00407a34,12,TerminatedCString,HeapReAlloc,
+00407a42,25,TerminatedCString,UnhandledExceptionFilter,
+00407a5e,19,TerminatedCString,GetModuleFileNameA,
+00407a74,24,TerminatedCString,FreeEnvironmentStringsA,
+00407a8e,24,TerminatedCString,FreeEnvironmentStringsW,
+00407aa8,20,TerminatedCString,WideCharToMultiByte,
+00407abe,22,TerminatedCString,GetEnvironmentStrings,
+00407ad6,23,TerminatedCString,GetEnvironmentStringsW,
+00407af0,10,TerminatedCString,RtlUnwind,
+00407afc,13,TerminatedCString,SetStdHandle,
+00407b0c,17,TerminatedCString,FlushFileBuffers,
+00407b20,10,TerminatedCString,GetCPInfo,
+00407b2c,7,TerminatedCString,GetACP,
+00407b36,9,TerminatedCString,GetOEMCP,
+00407b42,15,TerminatedCString,GetProcAddress,
+00407b54,13,TerminatedCString,LoadLibraryA,
+00407b64,13,TerminatedCString,SetEndOfFile,
+00407b74,20,TerminatedCString,MultiByteToWideChar,
+00407b8a,13,TerminatedCString,LCMapStringA,
+00407b9a,13,TerminatedCString,LCMapStringW,
+00407baa,15,TerminatedCString,GetStringTypeA,
+00407bbc,15,TerminatedCString,GetStringTypeW,
+00407bce,17,TerminatedCString,GetFullPathNameA,
+00407be2,19,TerminatedCString,GetFileAttributesA,
+00407bf8,19,TerminatedCString,GetExitCodeProcess,
+00407c0e,20,TerminatedCString,WaitForSingleObject,
+00407c24,15,TerminatedCString,CreateProcessA,
+00408058,8,string,RTTMenu,00401160
+00408060,9,string,SHELLTRO,00401160
+00408070,19,string,%s%sDATA\INTRO.MOV,00401210
+00408084,19,string,%s%sDATA\INTRO.AVI,00401210
+00408098,7,string,%sSpel,00401210
+004080a0,7,string,%sPath,00401210
+004080a8,6,string,GAMES,00401210
+004080b0,7,string,SELECT,00401210
+004080b8,11,string,Redcat.ini,00401210
+004080c4,54,string,Not enough memory is available to execute new process,00401390
+004080fc,71,string,Specified file is not executable or has invalid executable-file format,00401390
+00408144,28,string,"Could not find file %s, %s
+",00401390
+00408160,25,string,Mode argument is invalid,00401390
+0040817c,33,string,Argument list exceeds 1024 bytes,00401390
+004081a0,13,string,REDCAT MOTOR,00401390;004017f0
+004081b8,63,string,http://www.davilex.nl/cgi-davilex/frames/werkbalk.cgi?set=kids,00401550
+004081f8,21,string,%sRTTMENU\OUTTRO.MOV,00401570
+00408210,12,string,RTTmenu.dat,00401570
+0040821c,12,string,RCMovie.dat,00401570
+00408228,23,string,%sRTTMENU\SHELLTRO.MOV,00401570
+00408240,23,string,%sRTTMENU\SHELLTRO.AVI,00401570
+00408258,7,string,/FIRST,00401570
+00408260,34,string,WinMain(): RegisterClass() failed,004017f0
+00408284,21,string,Err! -7 MOTOR FAILED,004017f0
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

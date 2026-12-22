@@ -1,0 +1,3295 @@
+address,length,type,value,referenced_from_functions
+0044c500,10,string,UfoButton,00418e80;004191ea
+0044c50c,9,string,BotFrame,00418e80;004191ea
+0044c518,12,string,image16.jpg,00418e80
+0044c524,13,string,image16f.jpg,00418e80
+0044c534,13,string,image16p.jpg,00418e80
+0044c544,16,string,PrintPageButton,00418e80;004191ea
+0044c554,9,string,BotFrame,00418e80;004191ea
+0044c560,12,string,image18.jpg,00418e80
+0044c56c,13,string,image18f.jpg,00418e80
+0044c57c,13,string,image18p.jpg,00418e80
+0044c58c,11,string,BookButton,00418e80;004191ea
+0044c598,9,string,BotFrame,00418e80;004191ea
+0044c5a4,12,string,image20.jpg,00418e80
+0044c5b0,13,string,image20f.jpg,00418e80
+0044c5c0,13,string,image20p.jpg,00418e80
+0044c5d0,15,string,PageForwButton,00418e80;004191ea
+0044c5e0,9,string,BotFrame,00418e80;004191ea
+0044c5ec,12,string,image24.jpg,00418e80
+0044c5f8,13,string,image24f.jpg,00418e80
+0044c608,13,string,image24p.jpg,00418e80
+0044c618,15,string,PageBackButton,00418e80;004191ea
+0044c628,9,string,BotFrame,00418e80;004191ea
+0044c634,12,string,image22.jpg,00418e80
+0044c640,13,string,image22f.jpg,00418e80
+0044c650,13,string,image22p.jpg,00418e80
+0044c660,13,string,ContentFrame,0041a6aa;0041a72d;0041a795
+0044c670,11,string,SubjectPar,0041ac3d
+0044c67c,9,string,TopFrame,0041ac3d
+0044c688,11,string,HelpButton,0041a0ad
+0044c694,9,string,TopFrame,0041a0ad
+0044c6a0,12,string,image30.jpg,0041a0ad
+0044c6ac,13,string,image30f.jpg,0041a0ad
+0044c6bc,13,string,image30p.jpg,0041a0ad
+0044c774,9,string,TopFrame,0041c190
+0044c780,13,string,ContentFrame,0041c2df;0041c598;0041c6cc
+0044c790,9,string,TitlePar,0041c190
+0044c79c,14,string,SubBackButton,0041cc20;0041cfad
+0044c7ac,9,string,TopFrame,0041cc20;0041cfad
+0044c7b8,12,string,image26.jpg,0041cc20
+0044c7c4,13,string,image26f.jpg,0041cc20
+0044c7d4,13,string,image26p.jpg,0041cc20
+0044c7e4,14,string,SubForwButton,0041cc20;0041cfad
+0044c7f4,9,string,TopFrame,0041cc20;0041cfad
+0044c800,12,string,image28.jpg,0041cc20
+0044c80c,13,string,image28f.jpg,0041cc20
+0044c81c,13,string,image28p.jpg,0041cc20
+0044c82c,11,string,HelpButton,0041cc20;0041cfad
+0044c838,9,string,TopFrame,0041cc20;0041cfad
+0044c844,12,string,image30.jpg,0041cc20
+0044c850,13,string,image30f.jpg,0041cc20
+0044c860,13,string,image30p.jpg,0041cc20
+0044c8a8,11,string,Fatal Exit,00463c30
+0044c8b4,61,string,A fatal error has occurred the program has stopped execution,00463c34
+0044c8f4,38,string,Choose one of the options given below,00463c38
+0044c91c,57,string,&Start Davi-ServiceChoose one of the options given below,00463c3c
+0044c958,18,string,&Close Fatal Exit,00463c40
+0044c96c,12,string,&Details >>,00463c44
+0044c97c,29,string,Error executing Davi-Service,00463c4c
+0044c99c,11,string,Fatal Exit,00463c50
+0044c9a8,199,string,Er is een onverwachte fout opgetreden in Davi-Example.  Controleer met Davi-Service of er een oplossing is voor dit probleem.  Het is raadzaam om programma nu af te sluiten en opnieuw op te starten.,00463c54
+0044ca70,38,string,Maak een keeze uitonderstaande opties,00463c58
+0044ca98,54,string,Davi-Service starten (progamma zal worden afgesloten),00463c5c
+0044cad0,20,string,Programma afsluiten,00463c60
+0044cae4,11,string,Details >>,00463c64
+0044caf4,32,string,Fout opgetreden in Davi-Service,00463c6c
+0044cb14,11,string,Fatal Exit,00463c70
+0044cb20,12,string,German text,00463c74
+0044cb2c,15,string,German options,00463c78
+0044cb3c,29,string,German Davi-Service &starten,00463c7c
+0044cb5c,28,string,German Fatal Exit &afsuiten,00463c80
+0044cb78,19,string,German &Details >>,00463c84
+0044cb8c,11,string,German &Ok,00463c88
+0044cb98,36,string,German Error executing Davi-Service,00463c8c
+0044cbbc,11,string,Fatal Exit,00463c90
+0044cbc8,8,string,FR text,00463c94
+0044cbd0,11,string,fr options,00463c98
+0044cbdc,25,string,fr Davi-Service &starten,00463c9c
+0044cbf8,24,string,fr Fatal Exit &afsuiten,00463ca0
+0044cc10,15,string,fr &Details >>,00463ca4
+0044cc20,7,string,fr &Ok,00463ca8
+0044cc28,36,string,French Error executing Davi-Service,00463cac
+0044cf08,8,string,davilex,00438840
+0044d51c,22,string,Illegal byte sequence,0046b458
+0044d534,20,string,Directory not empty,0046b454
+0044d548,25,string,Function not implemented,0046b450
+0044d564,19,string,No locks available,0046b44c
+0044d578,18,string,Filename too long,0046b448
+0044d58c,26,string,Resource deadlock avoided,0046b440
+0044d5a8,17,string,Result too large,0046b438
+0044d5bc,13,string,Domain error,0046b434
+0044d5cc,12,string,Broken pipe,0046b430
+0044d5d8,15,string,Too many links,0046b42c
+0044d5e8,22,string,Read-only file system,0046b428
+0044d600,13,string,Invalid seek,0046b424
+0044d610,24,string,No space left on device,0046b420
+0044d628,15,string,File too large,0046b41c
+0044d638,36,string,Inappropriate I/O control operation,0046b414
+0044d65c,20,string,Too many open files,0046b410
+0044d670,30,string,Too many open files in system,0046b40c
+0044d690,17,string,Invalid argument,0046b408
+0044d6a4,15,string,Is a directory,0046b404
+0044d6b4,16,string,Not a directory,0046b400
+0044d6c4,15,string,No such device,0046b3fc
+0044d6d4,14,string,Improper link,0046b3f8
+0044d6e4,12,string,File exists,0046b3f4
+0044d6f0,16,string,Resource device,0046b3f0
+0044d700,14,string,Unknown error,0046b3ec;0046b418;0046b43c;0046b444;0046b45c
+0044d710,12,string,Bad address,0046b3e8
+0044d71c,18,string,Permission denied,0046b3e4
+0044d730,17,string,Not enough space,0046b3e0
+0044d744,33,string,Resource temporarily unavailable,0046b3dc
+0044d768,19,string,No child processes,0046b3d8
+0044d77c,20,string,Bad file descriptor,0046b3d4
+0044d790,18,string,Exec format error,0046b3d0
+0044d7a4,18,string,Arg list too long,0046b3cc
+0044d7b8,26,string,No such device or address,0046b3c8
+0044d7d4,19,string,Input/output error,0046b3c4
+0044d7e8,26,string,Interrupted function call,0046b3c0
+0044d804,16,string,No such process,0046b3bc
+0044d814,26,string,No such file or directory,0046b3b8
+0044d830,24,string,Operation not permitted,0046b3b4
+0044d848,9,string,No error,0046b3b0
+0044d884,20,string,Unknown exception,00440fd1
+0044d97e,12,unicode,null),004420dd
+0044d98d,6,string,null),004420dd
+0044d9a6,30,string,GAIsProcessorFeaturePresent,
+0044d9c4,9,string,KERNEL32,00442c14
+0044d9d0,6,string,e+000,00442d3b
+0044d9f8,16,string,runtime error ,
+0044da0c,16,string,"TLOSS error
+",
+0044da1c,16,string,"SING error
+",
+0044da2c,16,string,"DOMAIN error
+",
+0044da3c,40,string,"R6028
+- unable to initialize heap
+",
+0044da64,56,string,"R6027
+- not enough space for lowio initialization
+",
+0044da9c,56,string,"R6026
+- not enough space for stdio initialization
+",
+0044dad4,40,string,"R6025
+- pure virtual function call
+",
+0044dafc,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+0044db34,44,string,"R6019
+- unable to open console device
+",
+0044db60,36,string,"R6018
+- unexpected heap error
+",
+0044db84,48,string,"R6017
+- unexpected multithread lock error
+",
+0044dbb4,44,string,"R6016
+- not enough space for thread data
+",
+0044dbe0,36,string,"
+abnormal program termination
+",
+0044dc04,44,string,"R6009
+- not enough space for environment
+",004457d6;0046bc6c
+0044dc30,44,string,"R6008
+- not enough space for arguments
+",
+0044dc5c,40,string,"R6002
+- floating point not loaded
+",
+0044dc84,37,string,Microsoft Visual C++ Runtime Library,004457d6
+0044dcb0,26,string,"Runtime Error!
+
+Program: ",004457d6
+0044dcd0,23,string,<program name unknown>,004457d6
+0044dcf4,24,string,SunMonTueWedThuFriSat,
+0044dd0c,40,string,JanFebMarAprMayJunJulAugSepOctNovDec,
+0044dd38,19,string,GetLastActivePopup,00446eff
+0044dd4c,16,string,GetActiveWindow,00446eff
+0044dd5c,12,string,MessageBoxA,00446eff
+0044dd68,11,string,user32.dll,00446eff
+0044dd90,7,string,1#QNAN,00447c2f
+0044dd98,6,string,1#INF,00447c2f
+0044dda0,6,string,1#IND,00447c2f
+0044dda8,7,string,1#SNAN,00447c2f
+0044ddc0,16,string,string too long,004483c0
+0044ddf0,24,string,invalid string position,004485ec
+004508be,13,TerminatedCString,GetTickCount,
+004508ce,19,TerminatedCString,GetModuleFileNameA,
+004508e4,25,TerminatedCString,GetPrivateProfileStringA,
+00450900,27,TerminatedCString,WritePrivateProfileStringA,
+0045091e,14,TerminatedCString,GetDriveTypeA,
+0045092e,9,TerminatedCString,lstrlenA,
+0045093a,24,TerminatedCString,GetLogicalDriveStringsA,
+00450954,12,TerminatedCString,CloseHandle,
+00450962,12,TerminatedCString,CreateFileA,
+00450970,10,TerminatedCString,lstrcpynA,
+0045097c,9,TerminatedCString,lstrcatA,
+00450988,12,TerminatedCString,DeleteFileA,
+00450996,9,TerminatedCString,lstrlenW,
+004509a2,19,TerminatedCString,OutputDebugStringA,
+004509b8,20,TerminatedCString,WideCharToMultiByte,
+004509ce,20,TerminatedCString,MultiByteToWideChar,
+004509e4,17,TerminatedCString,GetModuleHandleA,
+004509f6,13,TerminatedCString,KERNEL32.dll,
+00450a06,9,TerminatedCString,SetTimer,
+00450a12,10,TerminatedCString,KillTimer,
+00450a1e,12,TerminatedCString,mouse_event,
+00450a2c,9,TerminatedCString,PtInRect,
+00450a38,13,TerminatedCString,GetCursorPos,
+00450a48,12,TerminatedCString,GetSysColor,
+00450a56,12,TerminatedCString,IsRectEmpty,
+00450a64,8,TerminatedCString,SetRect,
+00450a6e,12,TerminatedCString,MessageBoxA,
+00450a7c,11,TerminatedCString,ShowCursor,
+00450a8a,21,TerminatedCString,ChildWindowFromPoint,
+00450aa2,11,TerminatedCString,OffsetRect,
+00450ab0,17,TerminatedCString,DispatchMessageA,
+00450ac4,17,TerminatedCString,TranslateMessage,
+00450ad8,13,TerminatedCString,PeekMessageA,
+00450ae8,13,TerminatedCString,UpdateWindow,
+00450af8,13,TerminatedCString,SetWindowPos,
+00450b08,9,TerminatedCString,SetFocus,
+00450b12,11,TerminatedCString,USER32.dll,
+00450b20,13,TerminatedCString,DeleteObject,
+00450b30,7,TerminatedCString,PatBlt,
+00450b3a,13,TerminatedCString,SelectObject,
+00450b4a,17,TerminatedCString,CreateSolidBrush,
+00450b5e,19,TerminatedCString,CreatePatternBrush,
+00450b74,13,TerminatedCString,CreateBitmap,
+00450b82,10,TerminatedCString,GDI32.dll,
+00450b8e,17,TerminatedCString,RegQueryValueExA,
+00450ba2,12,TerminatedCString,RegCloseKey,
+00450bb0,14,TerminatedCString,RegOpenKeyExA,
+00450bbe,13,TerminatedCString,ADVAPI32.dll,
+00450bce,14,TerminatedCString,CoTaskMemFree,
+00450bde,16,TerminatedCString,StringFromCLSID,
+00450bee,10,TerminatedCString,ole32.dll,
+00450bf8,13,TerminatedCString,OLEAUT32.dll,
+00450c08,51,TerminatedCString,?save_record@c_speler@@QAEHPAUspeler_record_t@@H@Z,
+00450c3e,49,TerminatedCString,?load_record@c_level@@QAEHHPAUlevel_record_t@@@Z,
+00450c72,38,TerminatedCString,?get_record_count@c_basetable@@QAEHXZ,
+00450c9a,55,TerminatedCString,?get_current_record@c_level@@QAEHPAUlevel_record_t@@@Z,
+00450cd4,31,TerminatedCString,?move_last@c_basetable@@QAEHXZ,
+00450cf6,35,TerminatedCString,?set_daodb_debugmsg_state@@YAXHH@Z,
+00450d1c,61,TerminatedCString,?get_current_record@c_antwoord@@QAEHPAUantwoord_record_t@@@Z,
+00450d5c,31,TerminatedCString,?move_next@c_basetable@@QAEHXZ,
+00450d7e,35,TerminatedCString,?move_next_sql@c_basetable@@QAEHXZ,
+00450da4,36,TerminatedCString,?move_first_sql@c_basetable@@QAEHXZ,
+00450dca,42,TerminatedCString,?execute_sql_query@c_basetable@@QAEHPAD@Z,
+00450df6,59,TerminatedCString,?get_current_record_sql@c_vraag@@QAEHPAUvraag_record_t@@@Z,
+00450e34,55,TerminatedCString,?load_record@c_antwoord@@QAEHHPAUantwoord_record_t@@@Z,
+00450e6c,13,TerminatedCString,dBRctijd.dll,
+00450e7c,19,TerminatedCString,InternetSetOptionA,
+00450e92,21,TerminatedCString,InternetQueryOptionA,
+00450ea8,12,TerminatedCString,WININET.dll,
+00450eb6,21,TerminatedCString,CoInternetGetSession,
+00450ecc,11,TerminatedCString,urlmon.dll,
+00450eda,12,TerminatedCString,ExitProcess,
+00450ee8,18,TerminatedCString,GetCurrentProcess,
+00450efc,11,TerminatedCString,LocalAlloc,
+00450f0a,13,TerminatedCString,LocalReAlloc,
+00450f1a,22,TerminatedCString,GetPrivateProfileIntA,
+00450f32,10,TerminatedCString,LocalFree,
+00450f3e,14,TerminatedCString,GetSystemInfo,
+00450f4e,19,TerminatedCString,GlobalMemoryStatus,
+00450f64,17,TerminatedCString,GetComputerNameA,
+00450f78,6,TerminatedCString,Sleep,
+00450f80,21,TerminatedCString,InterlockedDecrement,
+00450f98,26,TerminatedCString,InitializeCriticalSection,
+00450fb4,16,TerminatedCString,GetCommandLineA,
+00450fc6,12,TerminatedCString,HeapDestroy,
+00450fd4,22,TerminatedCString,DeleteCriticalSection,
+00450fec,21,TerminatedCString,LeaveCriticalSection,
+00451004,21,TerminatedCString,EnterCriticalSection,
+0045101c,19,TerminatedCString,GetCurrentThreadId,
+00451032,21,TerminatedCString,InterlockedIncrement,
+0045104a,22,TerminatedCString,FlushInstructionCache,
+00451062,13,TerminatedCString,GetLastError,
+00451072,10,TerminatedCString,lstrcmpiA,
+0045107e,10,TerminatedCString,RtlUnwind,
+0045108a,17,TerminatedCString,TerminateProcess,
+0045109e,19,TerminatedCString,GetFileAttributesA,
+004510b4,23,TerminatedCString,GetTimeZoneInformation,
+004510ce,14,TerminatedCString,GetSystemTime,
+004510de,13,TerminatedCString,GetLocalTime,
+004510ee,10,TerminatedCString,HeapAlloc,
+004510fa,9,TerminatedCString,HeapFree,
+00451106,17,TerminatedCString,CreateDirectoryA,
+0045111a,15,TerminatedCString,RaiseException,
+0045112c,16,TerminatedCString,GetStartupInfoA,
+0045113e,11,TerminatedCString,GetVersion,
+0045114c,12,TerminatedCString,HeapReAlloc,
+0045115a,9,TerminatedCString,HeapSize,
+00451166,15,TerminatedCString,GetProcAddress,
+00451178,10,TerminatedCString,GetCPInfo,
+00451184,7,TerminatedCString,GetACP,
+0045118e,9,TerminatedCString,GetOEMCP,
+0045119a,10,TerminatedCString,WriteFile,
+004511a6,9,TerminatedCString,ReadFile,
+004511b2,11,TerminatedCString,HeapCreate,
+004511c0,12,TerminatedCString,VirtualFree,
+004511ce,13,TerminatedCString,VirtualAlloc,
+004511de,14,TerminatedCString,IsBadWritePtr,
+004511ee,15,TerminatedCString,SetFilePointer,
+00451200,28,TerminatedCString,SetUnhandledExceptionFilter,
+0045121e,13,TerminatedCString,LCMapStringA,
+0045122e,13,TerminatedCString,LCMapStringW,
+0045123e,25,TerminatedCString,UnhandledExceptionFilter,
+0045125a,24,TerminatedCString,FreeEnvironmentStringsA,
+00451274,24,TerminatedCString,FreeEnvironmentStringsW,
+0045128e,22,TerminatedCString,GetEnvironmentStrings,
+004512a6,23,TerminatedCString,GetEnvironmentStringsW,
+004512c0,15,TerminatedCString,SetHandleCount,
+004512d2,13,TerminatedCString,GetStdHandle,
+004512e2,12,TerminatedCString,GetFileType,
+004512f0,17,TerminatedCString,FlushFileBuffers,
+00451304,13,TerminatedCString,IsBadReadPtr,
+00451314,13,TerminatedCString,IsBadCodePtr,
+00451324,15,TerminatedCString,GetStringTypeA,
+00451336,15,TerminatedCString,GetStringTypeW,
+00451348,13,TerminatedCString,SetStdHandle,
+00451358,13,TerminatedCString,LoadLibraryA,
+00451368,15,TerminatedCString,CompareStringA,
+0045137a,15,TerminatedCString,CompareStringW,
+0045138c,24,TerminatedCString,SetEnvironmentVariableA,
+004513a6,13,TerminatedCString,SetEndOfFile,
+004513b6,13,TerminatedCString,PostMessageA,
+004513c6,14,TerminatedCString,MessageBoxExA,
+004513d6,11,TerminatedCString,ShowWindow,
+004513e4,10,TerminatedCString,LoadIconA,
+004513f0,15,TerminatedCString,InvalidateRect,
+00451402,13,TerminatedCString,EnableWindow,
+00451412,14,TerminatedCString,GetWindowRect,
+00451422,16,TerminatedCString,CreateWindowExA,
+00451434,17,TerminatedCString,GetSystemMetrics,
+00451448,15,TerminatedCString,RegisterClassA,
+0045145a,12,TerminatedCString,LoadCursorA,
+00451468,10,TerminatedCString,SetCursor,
+00451474,15,TerminatedCString,DefWindowProcA,
+00451486,16,TerminatedCString,PostQuitMessage,
+00451498,9,TerminatedCString,EndPaint,
+004514a4,11,TerminatedCString,BeginPaint,
+004514b2,14,TerminatedCString,GetUpdateRect,
+004514c2,9,TerminatedCString,GetFocus,
+004514ce,10,TerminatedCString,ReleaseDC,
+004514da,10,TerminatedCString,DrawTextA,
+004514e6,6,TerminatedCString,GetDC,
+004514ee,14,TerminatedCString,GetClientRect,
+004514fe,15,TerminatedCString,GetWindowTextA,
+00451510,13,TerminatedCString,SendMessageA,
+00451520,17,TerminatedCString,GetAsyncKeyState,
+00451534,14,TerminatedCString,DestroyWindow,
+00451544,15,TerminatedCString,SetWindowLongA,
+00451556,15,TerminatedCString,GetWindowLongA,
+00451568,16,TerminatedCString,CallWindowProcA,
+0045157a,12,TerminatedCString,GetKeyState,
+00451588,15,TerminatedCString,SetWindowTextA,
+0045159a,17,TerminatedCString,RegisterClassExA,
+004515ae,10,TerminatedCString,wsprintfA,
+004515ba,16,TerminatedCString,GetClassInfoExA,
+004515cc,11,TerminatedCString,LoadImageA,
+004515da,18,TerminatedCString,SetWindowsHookExA,
+004515ee,16,TerminatedCString,SetSystemCursor,
+00451600,15,TerminatedCString,CallNextHookEx,
+00451612,20,TerminatedCString,UnhookWindowsHookEx,
+00451628,10,TerminatedCString,GetParent,
+00451634,24,TerminatedCString,CreateAcceleratorTableA,
+0045164e,10,TerminatedCString,SetBkMode,
+0045165a,11,TerminatedCString,SetBkColor,
+00451668,13,TerminatedCString,SetTextColor,
+00451678,22,TerminatedCString,GetTextExtentPoint32A,
+00451690,9,TerminatedCString,TextOutA,
+0045169c,12,TerminatedCString,ExtTextOutA,
+004516aa,13,TerminatedCString,GetUserNameA,
+004516b8,12,string,SHELL32.dll,
+004516c6,13,TerminatedCString,CoInitialize,
+004516d6,15,TerminatedCString,CoUninitialize,
+004516e8,17,TerminatedCString,CoCreateInstance,
+004516fc,16,TerminatedCString,CLSIDFromProgID,
+0045170e,49,TerminatedCString,?slot_nummer_to_primary_key@c_speler@@QAEHHPAH@Z,
+00451742,37,TerminatedCString,?exist_slot_nummer@c_speler@@QAEHH@Z,
+0045176a,26,TerminatedCString,?del@c_basetable@@QAEHH@Z,
+00451786,28,TerminatedCString,?exist@c_basetable@@QAEHH@Z,
+004517a4,51,TerminatedCString,?load_record@c_speler@@QAEHHPAUspeler_record_t@@@Z,
+004517da,32,TerminatedCString,?move_first@c_basetable@@QAEHXZ,
+004517fc,55,TerminatedCString,?load_record@c_htmldata@@QAEHHPAUhtmldata_record_t@@@Z,
+00451836,50,TerminatedCString,?filename_to_primary_key@c_htmldata@@QAEHPADPAH@Z,
+0045186a,51,TerminatedCString,?get_memo_resbinary_size@c_htmlbinaries@@QAEHPAJ@Z,
+004518a0,63,TerminatedCString,?load_record@c_htmlbinaries@@QAEHHPAUhtmlbinaries_record_t@@@Z,
+004518e2,50,TerminatedCString,?get_memo_resbinary@c_htmlbinaries@@QAEHPADJPAJ@Z,
+00451916,45,TerminatedCString,?move_next_speler_id@c_datadiskette@@QAEHH@Z,
+00451946,69,TerminatedCString,?get_current_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z,
+0045198e,46,TerminatedCString,?move_first_speler_id@c_datadiskette@@QAEHH@Z,
+004519be,73,TerminatedCString,?get_current_record_sql@c_datadiskette@@QAEHPAUdatadiskette_record_t@@@Z,
+00451a0a,63,TerminatedCString,?save_record@c_datadiskette@@QAEHPAUdatadiskette_record_t@@H@Z,
+00451a4c,57,TerminatedCString,?load_record@c_paragraaf@@QAEHHPAUparagraaf_record_t@@@Z,
+00451a88,67,TerminatedCString,?get_current_record_sql@c_paragraaf@@QAEHPAUparagraaf_record_t@@@Z,
+00451ace,43,TerminatedCString,?get_memo_tekst@c_paragraaf@@QAEHPADJPAJ@Z,
+00451afc,20,TerminatedCString,??1c_redcat@@QAE@XZ,
+00451b12,31,TerminatedCString,?close_redcat@c_redcat@@QAEXXZ,
+00451b34,33,TerminatedCString,?open_redcat@c_redcat@@QAEHPAD@Z,
+00451b58,20,TerminatedCString,??0c_redcat@@QAE@XZ,
+00451b6e,42,TerminatedCString,?level_to_primary_key@c_level@@QAEHHPAH@Z,
+00451b9a,30,TerminatedCString,?exist_level@c_level@@QAEHH@Z,
+00451bba,42,TerminatedCString,?groep_to_primary_key@c_groep@@QAEHHPAH@Z,
+00451be6,30,TerminatedCString,?exist_groep@c_groep@@QAEHH@Z,
+00451c06,42,TerminatedCString,?primary_key_to_groep@c_groep@@QAEHHPAH@Z,
+00451c32,47,TerminatedCString,?nummer_to_primary_key@c_hoofdstuk@@QAEHHPAH@Z,
+00451c64,35,TerminatedCString,?exist_nummer@c_hoofdstuk@@QAEHH@Z,
+00451c8a,57,TerminatedCString,?load_record@c_hoofdstuk@@QAEHHPAUhoofdstuk_record_t@@@Z,
+00451cc6,17,TerminatedCString,DirectDrawCreate,
+00451cda,21,TerminatedCString,DirectDrawEnumerateA,
+00451cf0,10,TerminatedCString,DDRAW.dll,
+00451cfa,11,string,DINPUT.dll,
+00451d08,22,TerminatedCString,DirectSoundEnumerateA,
+00451d20,18,TerminatedCString,DirectSoundCreate,
+00451d32,11,TerminatedCString,DSOUND.dll,
+00451d40,12,TerminatedCString,joyGetPosEx,
+00451d4c,10,TerminatedCString,WINMM.dll,
+00451d58,21,TerminatedCString,GetCurrentDirectoryA,
+00451d70,17,TerminatedCString,GetFullPathNameA,
+00452180,11,string,dctest.fnt,0040102f;0040bcce
+00452214,12,string,tekto14.fnt,00401a43;00401e70;004021e7;00403430;0040359d;00403df7;00403f9f;00404055;00404251;00404276;00409c19;00409caa;0040a02a;0040b980;0040c270;0040c638;0040dd1c;0040de50;0040e470;0040f0d7;0040f3f7;0040f4ea;0040fd6e;0040ffb8;00410280;004103bc;004104ca;004105ca;0041097b;00411070;00413c20;00418a59
+004522a8,12,string,tekto10.fnt,004030da
+0045233c,12,string,tekto17.fnt,004030da;004034cf;00404055;00409caa;0040a02a
+004523e0,65,string,"%s(%d), Illegal ascii index %d given. Legal indeces are (0..%d)
+",00401000
+00452424,43,string,D:\work\RC_SHELL\Program\prog\Asciiset.cpp,0040102f
+00452450,40,string,%s(%d): Cannot open ascii font file! %d,0040102f
+00452478,48,string,D:\work\RC_SHELL\Program\prog\CatAnimPlayer.cpp,0040133d
+004524a8,25,string,"(%s,%d) - !BUFFER_SCREEN",0040133d
+004524c4,9,string,"frame 0
+",0040133d
+004524d0,9,string,"frame 1
+",0040133d
+004524dc,9,string,"frame 2
+",0040133d
+004524e8,9,string,"frame 3
+",0040133d
+004524f4,48,string,D:\work\RC_SHELL\Program\prog\CatAnimPlayer.cpp,0040133d
+00452524,9,string,"frame 4
+",0040133d
+00452530,9,string,"frame 5
+",0040133d
+0045253c,9,string,"frame 6
+",0040133d
+00452548,9,string,"frame 7
+",0040133d
+00452554,48,string,D:\work\RC_SHELL\Program\prog\CatAnimPlayer.cpp,0040152a
+00452584,39,string,"%s(%d) - No animation for anim player
+",0040152a
+004525ac,48,string,D:\work\RC_SHELL\Program\prog\CatAnimPlayer.cpp,00401739
+004525dc,34,string,"%d %s: No anim timers available.
+",00401739
+00452864,27,string,"Error loading redcat data
+",00401930
+00452880,18,string,"Launch game (%d)
+",00401930
+00452894,13,string,"Update text
+",004019e2
+004528a4,17,string,"Out put started
+",004019e2
+004528b8,18,string,"Response printed
+",004019e2
+004528cc,18,string,"Question printed
+",004019e2
+004528e0,18,string,"Update text Done
+",004019e2
+004528f4,6,string,"%s
+%s",00401a7d
+0045291c,42,string,D:\work\RC_SHELL\Program\prog\CatChat.cpp,00401ed8
+00452948,31,string,"%s(%d): Could not load config
+",00401ed8
+00452968,42,string,D:\work\RC_SHELL\Program\prog\CatChat.cpp,00401eff
+00452994,22,string,"Open form DONE: (%d)
+",00401eff
+004529ac,9,string,s001.wav,00402329
+004529b8,9,string,s001.wav,00402329
+004529c4,11,string,src001.wav,00402329
+004529e0,9,string,x%da.wav,00402522
+004529ec,11,string,x1spel.wav,00402522
+00452a00,11,string,x2over.wav,00402522
+00452a0c,9,string,s001.wav,004026c0
+00452a18,9,string,s001.wav,004026c0
+00453b10,9,string,S001.wav,00402889
+00453b1c,9,string,s001.wav,00402889
+00453b28,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004028c4
+00453b58,31,string,"%s(%d) - Opening cat computer
+",004028c4
+00453b78,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004028c4
+00453ba8,31,string,"%s(%d) - Closing cat computer
+",004028c4
+00453bc8,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004028c4
+00453bf8,37,string,"%s(%d) - Couldn't open cat computer
+",004028c4
+00453c20,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00402990
+00453c50,31,string,"%s(%d): Could not load config
+",00402990
+00453c70,11,string,HLP020.WAV,004029cb
+00453c7c,11,string,HLP021.WAV,004029cb
+00453c88,11,string,HLP022.WAV,004029cb
+00453c94,11,string,HLP023.WAV,004029cb
+00453ca0,11,string,HLP024.WAV,004029cb
+00453cac,11,string,HLP017.WAV,004029cb
+00453cb8,11,string,HLP019.WAV,004029cb
+00453cc4,11,string,HLP017.WAV,004029cb
+00453cd0,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004029cb
+00453d00,27,string,"%s(%d) - Opening zoekboek
+",004029cb
+00453d1c,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004029cb
+00453d4c,26,string,"%s(%d) - Zoekboek opened
+",004029cb
+00453d68,11,string,SRC005.wav,004029cb
+00453d74,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00402fc6
+00453da4,32,string,"In %s, line %d - No active form",00402fc6
+00453dc4,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403084
+00453df8,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004031a6
+00453e28,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004031a6
+00453e58,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004031a6
+00453e88,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004032af
+00453eb8,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004032af
+00453ee8,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004032af
+00453f18,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403430
+00453f48,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004034cf
+00453f78,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,0040359d
+00453fac,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403667
+00453fdc,46,string,"%s(%d) - Switching to previous game database
+",00403667
+0045400c,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403667
+0045403c,51,string,"%s(%d) - Done switching to previous game database
+",00403667
+00454070,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403667
+004540a0,51,string,"%s(%d) - Checking for new html tables in database
+",00403667
+004540d4,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403667
+00454104,45,string,"%s(%d) - Setting next state to HtmlZoekboek
+",00403667
+00454134,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403667
+00454164,44,string,"%s(%d) - Setting next game normal zoekboek
+",00403667
+00454190,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403667
+004541c0,40,string,"%s(%d) - Previous game is current game
+",00403667
+004541e8,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004037cd
+00454218,42,string,"%s(%d) - Switching to next game database
+",004037cd
+00454244,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004037cd
+00454274,47,string,"%s(%d) - Done switching to next game database
+",004037cd
+004542a4,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004037cd
+004542d4,51,string,"%s(%d) - Checking for new html tables in database
+",004037cd
+00454308,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004037cd
+00454338,45,string,"%s(%d) - Setting next state to HtmlZoekboek
+",004037cd
+00454368,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004037cd
+00454398,44,string,"%s(%d) - Setting next game normal zoekboek
+",004037cd
+004543c4,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004037cd
+004543f4,36,string,"%s(%d) - Next game is current game
+",004037cd
+00454418,9,string,s020.wav,004038ee
+00454424,9,string,s020.wav,004038ee
+00454430,9,string,s011.wav,004038ee
+0045443c,9,string,S004.wav,004038ee
+00454448,9,string,s019.wav,004038ee
+00454454,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403f9f
+00454484,27,string,"%s(%d) - Getting question
+",00403f9f
+004544a0,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403f9f
+004544d0,27,string,"%s(%d) - Got the question
+",00403f9f
+004544ec,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00403f9f
+0045451c,25,string,"%s(%d) - %s has no quiz
+",00403f9f
+00454538,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00404055
+00454568,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00404131
+00454598,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00404191
+004545c8,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004041f1
+004545f8,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,00404276
+00454644,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004043a0
+00454674,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004043a0
+004546a4,46,string,D:\work\RC_SHELL\Program\prog\CatComputer.cpp,004043a0
+004546d4,9,string,s011.wav,00404507
+004546e0,9,string,S004.wav,00404507
+004546ec,11,string,swk001.wav,00404670
+004546f8,11,string,swk002.wav,004046ea
+00454704,11,string,swk003.wav,004046ea
+00454710,42,string,D:\work\RC_SHELL\Program\prog\scrollbar.h,004047c0;00415db0
+0045473c,47,string,D:\work\RC_SHELL\Program\prog\CatComSlider.cpp,004049f0
+00454774,12,string,redchat.ini,00404c80;0045476c
+00454784,40,string,"AZ - ERR - Main question %d exceeds %d
+",00404d1e
+004547ac,42,string,"AZ - ERR - Duplicate main question %d???
+",00404d1e
+004547d8,46,string,"AZ - ERR - Invalid exit question number (%d)
+",00404d1e
+00454808,38,string,"AZ - ERR - Main branch %d exceeds %d
+",00404f72
+00454830,35,string,"AZ - ERR - Duplicate branch %d???
+",00404f72
+0045485c,44,string,"AZ - ERR - Duplicate branch question %d???
+",004050dd
+00454890,10,string,o%da0.wav,004053c5
+004548a0,11,string,o%da%d.wav,004053c5
+004548ac,6,string,A%d.0,004053c5
+004548b4,12,string,o%da%d0.wav,004053c5
+004548d4,6,string,A%d.1,00405801
+004548dc,6,string,A%d.2,00405801
+004548e8,7,string,A%d.%d,00405a8a
+004548f8,14,string,o%da%d0%s.wav,00405a8a
+00454908,13,string,ChatPlayer%d,00405bd6
+00454918,13,string,ChatPlayer%d,00405c2e
+00454928,13,string,ChatBranch%d,00405c2e
+00454938,13,string,ChatPlayer%d,00405d96
+00454948,13,string,ChatBranch%d,00405d96
+00454958,13,string,ChatPlayer%d,00405f0f
+00454968,13,string,ChatPlayer%d,00405f0f
+00454978,13,string,ChatBranch%d,00405f0f
+0045498c,6,string,DEBUG,004064f0
+00454994,9,string,HELPDESK,004064f0
+004549a0,7,string,SNDFMT,004064f0
+004549a8,9,string,HELPDESK,004064f0
+004549b4,7,string,WINMSG,004064f0
+004549bc,9,string,HELPDESK,004064f0
+004549c8,6,string,MOVIE,004064f0
+004549d0,9,string,HELPDESK,004064f0
+004549dc,9,string,SCRNSHOT,004064f0
+004549e8,9,string,HELPDESK,004064f0
+004549f4,10,string,AUTOFOCUS,004064f0
+00454a00,9,string,HELPDESK,004064f0
+00454a0c,10,string,NO_CD_ROM,004064f0
+00454a18,9,string,HELPDESK,004064f0
+00454ab0,9,string,Einstein,00406631;00406676;00454a28
+00454abc,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406676
+00454aec,24,string,"(%s, %d)No %s allowed.
+",00406676
+00454b04,23,string,"**** Adding player %s
+",00406768
+00454b1c,9,string,"**** OK
+",00406768
+00454b28,32,string,"%s(%d) - Failed to load player
+",0040682d
+00454b48,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,0040682d
+00454b78,33,string,"%s(%d) - Invalid current player
+",0040682d
+00454b9c,22,string,"Loading %s for id %d
+",0040691e
+00454bb4,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,004069e3
+00454be4,48,string,"%s(%d): Could not update record with id == %d.
+",004069e3
+00454c14,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406af8
+00454c44,48,string,"%s(%d): Could not update record with id == %d.
+",00406af8
+00454c74,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406c10
+00454ca4,59,string,"%s(%d) - Game %s has no levels. Returning ""default data"".
+",00406c10
+00454ce0,9,string,level %d,00406c10
+00454cec,12,string,CatPloma!,00406c10
+00454cf8,13,string,"For game %d
+",00406dfc
+00454d08,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406f3b
+00454d38,57,string,"%s(%d) - Game %s has no levels. Assuming no last level.
+",00406f3b
+00454d74,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406f3b
+00454da4,36,string,"%s(%d) - Level data error in dbase
+",00406f3b
+00454dc8,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406f3b
+00454df8,36,string,"%s(%d) - Level data error in dbase
+",00406f3b
+00454e1c,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406fd8
+00454e4c,54,string,"%s(%d) - Game %s has no levels. Assuming no diploma.
+",00406fd8
+00454e84,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406fd8
+00454eb4,36,string,"%s(%d) - Level data error in dbase
+",00406fd8
+00454ed8,46,string,D:\work\RC_SHELL\Program\prog\DBasePlayer.cpp,00406fd8
+00454f08,36,string,"%s(%d) - Level data error in dbase
+",00406fd8
+00454f80,18,string,De Toffe Tijdreis,00454f2c
+00454f94,33,string,Het Machtige Monumenten Mysterie,00454f30
+00454fb8,24,string,De Europese Stedentocht,00454f34
+00454fd0,20,string,De Brutale Bankroof,00454f38
+00454fe4,21,string,De Slimme Sommenrace,00454f3c
+00455010,6,string,dbase,0040737b;004076e2;00454f58
+00455018,8,string,updated,0040720c;0040727c;004072e6;00454f5c
+00455020,9,string,keynames,00407d5a;00454f60
+0045502c,11,string,keysetting,00407ca1;00407dc4;00454f64
+00455038,11,string,keydefault,00407c37;00407ca1;00454f68
+0045504c,8,string,select,
+00455054,8,string,control,00407e0f;00407e94;00454f74
+0045505c,8,string,picture,00407437;00454f78
+00455064,19,string,"%s niet aanwezig!
+",0040786b;004078ca;00454f7c
+00455078,6,string,GAMES,004071bc
+00455088,6,string,dbase,0040720c
+00455098,6,string,dbase,0040727c
+004550a8,6,string,dbase,004072e6
+004550c0,6,string,GAMES,0040737b
+004550c8,31,string,"
+** in key %s, game path = %s
+",0040737b
+004550e8,47,string,D:\work\RC_SHELL\Program\prog\GameSettings.cpp,00407437
+00455118,38,string,"%s(%d) - No picture file for game %s
+",00407437
+00455148,6,string,GAMES,00407437
+00455154,47,string,D:\work\RC_SHELL\Program\prog\GameSettings.cpp,00407437
+00455184,24,string,"%s(%d) - Image path %s
+",00407437
+0045519c,7,string,%sspel,0040756d
+004551a4,6,string,GAMES,0040756d
+004551ac,12,string,%s%sData\%s,0040756d
+004551b8,17,string,"Checking for %s
+",004075fd
+004551cc,45,string,"EnumCDRomDrives : found game CD in drive %s
+",004075fd
+004551fc,12,string,"Game found
+",00407692
+00455208,16,string,"Game not found
+",00407692
+00455220,6,string,GAMES,004076e2
+00455230,6,string,GAMES,004076e2
+0045523c,22,string,"dbase full name = %s
+",004076e2
+00455254,7,string,Select,0040797f
+0045525c,6,string,GAMES,0040797f
+00455264,31,string,"Current game prefix %s, id %d
+",0040797f
+00455284,7,string,Select,004079d6
+0045528c,6,string,GAMES,004079d6
+0045529c,6,string,GAMES,00407c37
+004552b0,6,string,GAMES,00407ca1
+004552c0,6,string,GAMES,00407ca1
+004552d4,6,string,GAMES,00407d5a
+004552e8,6,string,GAMES,00407dc4
+004552f8,6,string,GAMES,00407e0f
+00455300,6,string,GAMES,00407e0f
+00455310,6,string,GAMES,00407e94
+00455318,9,string,INTERNET,00407f01
+00455324,9,string,SETTINGS,00407f01
+00455330,13,string,settings.ini,00407f36
+00455340,47,string,D:\work\RC_SHELL\Program\prog\GameSettings.cpp,00407f36
+00455370,50,string,"%s(%d) - MP3 shell could not load player slot %d
+",00407f36
+004553a4,47,string,D:\work\RC_SHELL\Program\prog\GameSettings.cpp,00407f36
+004553d4,114,string,"%s(%d) - MP3 shell: player error
+db.name %s | game.name %s
+db.slot %d | game.slot %d
+db.groep %d | game.groep %d
+",00407f36
+00455448,19,string,"settings path: %s
+",00407f36
+0045545c,7,string,SLOTNR,00407f36
+00455464,14,string,GAME_SETTINGS,00407f36
+00455474,6,string,GROEP,00407f36
+0045547c,14,string,GAME_SETTINGS,00407f36
+00455494,14,string,GAME_SETTINGS,00407f36
+004554a4,8,string,CONTROL,00407f36
+004554ac,14,string,GAME_SETTINGS,00407f36
+004554bc,6,string,MUSIC,00407f36
+004554c4,14,string,GAME_SETTINGS,00407f36
+004554d4,8,string,EFFECTS,00407f36
+004554dc,14,string,GAME_SETTINGS,00407f36
+004554f0,14,string,GAME_SETTINGS,00407f36
+00455500,12,string,PLAYER_NAME,00407f36
+0045550c,14,string,GAME_SETTINGS,00407f36
+0045551c,9,string,SAVEGAME,00407f36
+00455528,14,string,GAME_SETTINGS,00407f36
+00455538,23,string,"GAME current path: %s
+",00408158
+00455550,13,string,settings.ini,00408158
+00455560,23,string,"GAME current path: %s
+",00408158
+0045557c,9,string,GAMELIST,004081e7
+00455588,47,string,D:\work\RC_SHELL\Program\prog\GameSettings.cpp,004081e7
+004555b8,76,string,"%s(%d): Section [GAMELIST] in [%s] has detected an error!
+Invalid key [%s]
+",004081e7
+00455604,37,string,"	Adding New game [%s], title = [%s]
+",004081e7
+0045562c,37,string,"	Adding def game [%s], title = [%s]
+",004081e7
+00455654,12,string,"Init Mouse
+",00408a60
+00455660,23,string,"	-settting mouse type
+",00408a60
+00455678,33,string,"	-linking anims to mouse cursor
+",00408a60
+0045569c,22,string,"	-calling init_mouse
+",00408a60
+004556b4,17,string,"Done Init Mouse
+",00408a60
+004556c8,43,string,D:\work\RC_SHELL\Program\prog\graphics.cpp,00408ad9
+004556f4,57,string,"%s(%d): use_general_cfg_anims (), Could not load config
+",00408ad9
+00455738,11,string,RedCat.ini,00404a6a;004064f0;004071bc;0040720c;0040727c;004072e6;0040737b;004076e2;0040797f;004079d6;00407c37;00407ca1;00407d5a;00407dc4;00407e0f;00407e94;00407f01;004081e7;00409580;004095c6;00409787;004097d8;00409853;00411524;00455730
+00455748,7,string,muziek,00409580
+00455750,7,string,geluid,00409580
+00455758,9,string,effecten,00409580
+00455764,7,string,geluid,00409580
+0045576c,7,string,muziek,004095c6
+00455774,7,string,geluid,004095c6
+0045577c,9,string,effecten,004095c6
+00455788,7,string,geluid,004095c6
+00455790,7,string,slot%d,00409610
+00455798,9,string,settings,00409610
+004557a4,7,string,slot%d,004096eb
+004557ac,7,string,%s%c%d,004096eb
+004557b4,9,string,settings,004096eb
+004557c0,8,string,curslot,00409787
+004557c8,9,string,settings,00409787
+004557d4,8,string,curslot,004097d8
+004557dc,9,string,settings,004097d8
+00455884,7,string,omhoog,00409b84;004558fc
+00455898,7,string,omlaag,00455900
+004558ac,6,string,links,00455904
+004558c0,7,string,rechts,00455908
+004558d4,9,string,schieten,0045590c
+004558e8,9,string,springen,00455910
+00455998,43,string,D:\work\RC_SHELL\Program\prog\KeySetup.cpp,00409caa
+004559c4,43,string,D:\work\RC_SHELL\Program\prog\KeySetup.cpp,00409d70
+004559f0,43,string,D:\work\RC_SHELL\Program\prog\KeySetup.cpp,00409d70
+00455a1c,43,string,D:\work\RC_SHELL\Program\prog\KeySetup.cpp,00409d70
+00455a48,19,string,Druk op toets voor,00409e53
+00455a5c,9,string,Okidoki!,00409e53
+00455a68,6,string,%s %s,00409e53
+00455a74,43,string,D:\work\RC_SHELL\Program\prog\KeySetup.cpp,0040a02a
+00455aa0,10,string,mn20a.tga,0040a146
+00455aac,43,string,D:\work\RC_SHELL\Program\prog\KeySetup.cpp,0040a146
+00455ad8,31,string,"%s(%d): Could not load config
+",0040a146
+00455af8,9,string,s001.wav,0040a1cb
+00455b04,9,string,s001.wav,0040a1cb
+00455b10,43,string,D:\work\RC_SHELL\Program\prog\KeySetup.cpp,0040a290
+00455d14,12,string,NUMPAD 0,
+00455d20,12,string,NUMPAD 1,
+00455d2c,12,string,NUMPAD 2,
+00455d38,12,string,NUMPAD 3,
+00455d44,12,string,NUMPAD 4,
+00455d50,12,string,NUMPAD 5,
+00455d5c,12,string,NUMPAD 6,
+00455d68,12,string,NUMPAD 7,
+00455d74,12,string,NUMPAD 8,
+00455d80,12,string,NUMPAD 9,
+00455d9c,8,string,Rechts,
+00455dac,8,string,SPACE,
+00455db4,8,string,ENTER,
+00455dc8,52,string,"%s(%d), Illegal id %d given. Legal ids are (0..%d)
+",0040a310
+00455dfc,49,string,D:\work\RC_SHELL\Program\prog\KeySetupMapper.cpp,0040a434
+00455e30,42,string,D:\work\RC_SHELL\Program\prog\listbox.cpp,0040a480
+00455e5c,53,string,"%s, in line %d: listbox_create() but no active form!",0040a480
+00455e94,42,string,D:\work\RC_SHELL\Program\prog\listbox.cpp,0040a480
+00455ec0,32,string,"%s, line %d: Not an areabutton!",0040a480
+00455ee0,37,string,"%s, line %d: 0 visible listbox items",0040a480
+00455f08,44,string,"%s, line %d: Too many visible listbox items",0040a480
+00455f34,42,string,D:\work\RC_SHELL\Program\prog\listbox.cpp,0040a5dc
+00455fb0,34,string,"Loading spelen catcom background
+",0040ad20
+00455fd4,12,string,menu11a.tga,0040ad20
+00455fe0,12,string,"start form
+",0040ad20
+00455fec,13,string,"active form
+",0040ad20
+00456094,12,string,credits.tga,0040ade0
+0045614c,10,string,mn23a.tga,0040af17
+00456158,41,string,D:\work\RC_SHELL\Program\prog\m_done.cpp,0040af17
+00456184,31,string,"%s(%d): Could not load config
+",0040af17
+00456244,32,string,"Loading inet screen background
+",0040af70
+00456264,10,string,mn05a.tga,0040af70
+00456270,41,string,D:\work\RC_SHELL\Program\prog\m_inet.cpp,0040af70
+0045629c,31,string,"%s(%d): Could not load config
+",0040af70
+004562bc,12,string,"start form
+",0040af70
+004562c8,13,string,"active form
+",0040af70
+004562d8,9,string,s003.wav,0040b006
+004562e4,9,string,s001.wav,0040b006
+004575c8,13,string,"open screen
+",0040b119
+004575d8,11,string,mn04ap.tga,0040b119
+004575e4,41,string,D:\work\RC_SHELL\Program\prog\m_main.cpp,0040b119
+00457610,35,string,"%s(%d): Unable to load mn04an.tga
+",0040b119
+00457634,21,string,"loaded config dbase
+",0040b119
+0045764c,41,string,D:\work\RC_SHELL\Program\prog\m_main.cpp,0040b119
+00457678,31,string,"%s(%d): Could not load config
+",0040b119
+00457698,12,string,"start form
+",0040b119
+004576a4,13,string,"active form
+",0040b119
+004576b4,22,string,"mma_close_screen ( )
+",0040b1fb
+004576cc,9,string,Speler 1,0040b223
+004576d8,22,string,Loading player screen,0040b352
+004576f0,20,string,Loading main screen,0040b352
+00457704,13,string,shlmus22.wav,0040b352
+00457714,11,string,HLP036.wav,0040b352
+00457720,9,string,s010.wav,0040b352
+0045772c,10,string,adieu.wav,0040b352
+00457738,9,string,S009.wav,0040b352
+00457744,9,string,S004.wav,0040b352
+00457750,9,string,S007.wav,0040b352
+0045775c,11,string,SRC001.wav,0040b352
+00457768,9,string,S008.wav,0040b352
+00457774,9,string,S007.wav,0040b352
+00457780,9,string,S007.wav,0040b352
+0045778c,13,string,shlmus22.wav,0040b352
+0045787c,34,string,"Loading option_screen background
+",0040b980
+004578a0,10,string,mn17a.tga,0040b980
+004578b0,44,string,D:\work\RC_SHELL\Program\prog\m_newgame.cpp,0040b980
+004578dc,31,string,"%s(%d): Could not load config
+",0040b980
+004578fc,12,string,"start form
+",0040b980
+00457908,13,string,"active form
+",0040b980
+00457918,9,string,S003.wav,0040ba42
+00457924,9,string,s001.wav,0040ba42
+0045806c,46,string,D:\work\RC_SHELL\Program\prog\m_newplayer.cpp,0040bb20
+0045809c,71,string,"%s(%d), RedrawActiveNewPlayerRadioButton () : , illegal radio index %d",0040bb20
+004580e4,46,string,D:\work\RC_SHELL\Program\prog\m_newplayer.cpp,0040bb20
+00458114,46,string,D:\work\RC_SHELL\Program\prog\m_newplayer.cpp,0040bb20
+00458144,34,string,"Loading player_screen background
+",0040bcce
+00458168,10,string,mn03a.tga,0040bcce
+00458174,46,string,D:\work\RC_SHELL\Program\prog\m_newplayer.cpp,0040bcce
+004581a4,31,string,"%s(%d): Could not load config
+",0040bcce
+004581c4,12,string,"start form
+",0040bcce
+004581d0,13,string,"active form
+",0040bcce
+004581e0,23,string,"reading txtbox tekst 
+",0040bd74
+004581f8,14,string,no text found,0040bd74
+00458208,11,string,HLP030.wav,0040bdde
+00458214,9,string,S004.wav,0040bdde
+00458220,9,string,S003.wav,0040bdde
+0045822c,9,string,s001.wav,0040bdde
+00458238,9,string,s020.wav,0040bdde
+00458ee0,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c270
+00458f0c,31,string,"%s(%d): Could not load config
+",0040c270
+00458f2c,12,string,"start form
+",0040c270
+00458f38,13,string,"form active
+",0040c270
+00458f48,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c371
+00458f74,68,string,"%s(%d), RedrawActivePlayerRadioButton () : , illegal radio index %d",0040c371
+00458fb8,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c371
+00458fe4,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c371
+00459010,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c475
+0045904c,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c845
+00459078,70,string,"%s(%d), RedrawActiveControlMethodButton () : , illegal radio index %d",0040c845
+004590c0,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c845
+004590ec,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040c845
+00459118,11,string,HLP007.WAV,0040c927
+00459124,11,string,HLP017.WAV,0040c927
+00459130,9,string,s001.wav,0040c927
+0045913c,11,string,SRC005.wav,0040c927
+00459148,9,string,s001.wav,0040c927
+00459154,11,string,SRC006.wav,0040c927
+00459160,11,string,SRC007.wav,0040c927
+0045916c,11,string,SRC008.wav,0040c927
+00459178,13,string,SRC008_1.wav,0040c927
+00459188,11,string,HLP004.WAV,0040cc27
+00459194,11,string,HLP130.WAV,0040cc27
+004591a0,11,string,HLP131.WAV,0040cc27
+004591ac,11,string,HLP133.WAV,0040cc27
+004591b8,11,string,HLP132.WAV,0040cc27
+004591c4,11,string,HLP017.WAV,0040cc27
+004591d0,9,string,s001.wav,0040cc27
+004591dc,11,string,SRC005.wav,0040cc27
+004591e8,9,string,s001.wav,0040cc27
+004591f4,9,string,s004.wav,0040cc27
+00459200,9,string,s004.wav,0040cc27
+0045920c,9,string,s004.wav,0040cc27
+00459218,9,string,s001.wav,0040cc27
+00459224,9,string,s004.wav,0040cc27
+00459230,9,string,s004.wav,0040cc27
+0045923c,9,string,s001.wav,0040d139
+00459248,9,string,s001.wav,0040d22d
+00459254,10,string,Speler %d,0040d22d
+00459260,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040d3a1
+0045928c,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040d3a1
+004592b8,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040d3a1
+004592e4,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040d3a1
+00459310,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040d3a1
+0045933c,22,string,Unable to load keymap,0040d3a1
+00459354,11,string,SRC002.wav,0040d5b0
+00459360,11,string,SRC003.wav,0040d5b0
+0045936c,9,string,S004.wav,0040d5b0
+00459378,11,string,SRC004.wav,0040d5b0
+00459384,9,string,S004.wav,0040d5b0
+00459390,11,string,HLP134.WAV,0040d972
+0045939c,11,string,HLP008.WAV,0040d972
+004593a8,11,string,HLP010.WAV,0040d972
+004593b4,11,string,HLP011.WAV,0040d972
+004593c0,11,string,HLP017.WAV,0040d972
+004593cc,9,string,s001.wav,0040d972
+004593d8,11,string,SRC005.wav,0040d972
+004593e4,9,string,s001.wav,0040d972
+004593f0,9,string,s020.wav,0040dd1c
+004593fc,9,string,s020.wav,0040dd1c
+00459408,43,string,D:\work\RC_SHELL\Program\prog\m_opties.cpp,0040dd1c
+00459434,16,string,No form active!,0040de50;0040fc40;00410f20
+0045a150,43,string,D:\work\RC_SHELL\Program\prog\m_player.cpp,0040e0c3
+0045a17c,68,string,"%s(%d), RedrawActivePlayerRadioButton () : , illegal radio index %d",0040e0c3
+0045a1c0,43,string,D:\work\RC_SHELL\Program\prog\m_player.cpp,0040e0c3
+0045a1ec,43,string,D:\work\RC_SHELL\Program\prog\m_player.cpp,0040e0c3
+0045a218,9,string,s020.wav,0040e214
+0045a224,43,string,D:\work\RC_SHELL\Program\prog\m_player.cpp,0040e2a4
+0045a250,43,string,D:\work\RC_SHELL\Program\prog\m_player.cpp,0040e2a4
+0045a27c,43,string,D:\work\RC_SHELL\Program\prog\m_player.cpp,0040e2a4
+0045a2b0,10,string,mn02a.tga,0040e470
+0045a2bc,43,string,D:\work\RC_SHELL\Program\prog\m_player.cpp,0040e470
+0045a2e8,31,string,"%s(%d): Could not load config
+",0040e470
+0045a308,9,string,s001.wav,0040e6c8
+0045a314,9,string,s001.wav,0040e7f3
+0045a320,10,string,Speler %d,0040e7f3
+0045a32c,9,string,s004.wav,0040e97b
+0045a338,9,string,s001.wav,0040e97b
+0045a344,9,string,s004.wav,0040e97b
+0045a350,9,string,s004.wav,0040e97b
+0045a690,43,string,D:\work\RC_SHELL\Program\prog\m_scores.cpp,0040ee71
+0045a6cc,9,string,s020.wav,0040f0d7
+0045a6d8,9,string,s020.wav,0040f0d7
+0045a6e4,43,string,D:\work\RC_SHELL\Program\prog\m_scores.cpp,0040f0d7
+0045a710,43,string,D:\work\RC_SHELL\Program\prog\m_scores.cpp,0040f22d
+0045a73c,43,string,D:\work\RC_SHELL\Program\prog\m_scores.cpp,0040f22d
+0045a770,43,string,D:\work\RC_SHELL\Program\prog\m_scores.cpp,0040f22d
+0045a7a8,33,string,"Loading score_screen background
+",0040f3f7
+0045a7cc,43,string,D:\work\RC_SHELL\Program\prog\m_scores.cpp,0040f3f7
+0045a7f8,31,string,"%s(%d): Could not load config
+",0040f3f7
+0045a818,12,string,"start form
+",0040f3f7
+0045a824,13,string,"active form
+",0040f3f7
+0045a834,11,string,HLP015.WAV,0040f5fc
+0045a840,11,string,HLP017.WAV,0040f5fc
+0045a84c,9,string,s001.wav,0040f5fc
+0045a858,9,string,s001.wav,0040f5fc
+0045a864,11,string,HLP012.WAV,0040f835
+0045a870,11,string,HLP018.WAV,0040f835
+0045a87c,11,string,HLP017.WAV,0040f835
+0045a888,9,string,s001.wav,0040f835
+0045a894,9,string,s001.wav,0040f835
+0045abe0,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,0040fd6e
+0045ac28,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,0040ffb8
+0045ac54,31,string,"%s(%d): Could not load config
+",0040ffb8
+0045ac74,12,string,"start form
+",0040ffb8
+0045ac80,13,string,"active form
+",0040ffb8
+0045ac90,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,0041009a
+0045acbc,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,00410104
+0045ace8,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,00410104
+0045ad14,50,string,"%s(%d) - Could not load game picture %s for ""%s""
+",00410104
+0045ad48,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,00410104
+0045ad74,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,00410104
+0045ada0,59,string,"%s(%d) - Can not blit the loaded picture to BUFFER_SCREEN
+",00410104
+0045addc,13,string,"returning 1
+",004103bc
+0045adec,27,string,"CHECKING IF CD IS PRESENT
+",004104ca
+0045ae08,16,string,"CD NOT PRESENT
+",004104ca
+0045ae18,12,string,"CD PRESENT
+",004104ca
+0045ae24,11,string,HLP026.WAV,004105ca
+0045ae30,11,string,HLP025.WAV,004105ca
+0045ae3c,11,string,HLP017.WAV,004105ca
+0045ae48,9,string,s001.wav,004105ca
+0045ae54,9,string,s001.wav,004105ca
+0045ae60,11,string,SRC005.wav,004105ca
+0045ae6c,9,string,s001.wav,004105ca
+0045ae78,23,string,"HANDLE GAME START = 1
+",004105ca
+0045ae90,9,string,s020.wav,0041097b
+0045ae9c,9,string,s020.wav,0041097b
+0045aea8,43,string,D:\work\RC_SHELL\Program\prog\m_spelen.cpp,0041097b
+0045aed4,11,string,HLP028.WAV,00410a9d
+0045aee0,11,string,HLP017.WAV,00410a9d
+0045aeec,9,string,s001.wav,00410a9d
+0045aef8,9,string,s001.wav,00410a9d
+0045af04,11,string,SRC005.wav,00410a9d
+0045af10,9,string,s001.wav,00410a9d
+0045af1c,26,string,== spel menu returning %d,00410d2f
+0045b014,34,string,"Loading option_screen background
+",00411070
+0045b038,10,string,mn16a.tga,00411070
+0045b048,43,string,D:\work\RC_SHELL\Program\prog\m_verwij.cpp,00411070
+0045b074,31,string,"%s(%d): Could not load config
+",00411070
+0045b094,12,string,"start form
+",00411070
+0045b0a0,13,string,"active form
+",00411070
+0045b0b0,9,string,s003.wav,00411155
+0045b0bc,9,string,s001.wav,00411155
+0045b0d4,18,string,"Releasing screen
+",00411240
+0045b0e8,25,string,"Releasing buffer screen
+",00411240
+0045b104,25,string,"Releasing buffer screen
+",00411240
+0045b120,21,string,"Releasing dd object
+",00411240
+0045b138,11,string,"post quit
+",00411240
+0045b144,26,string,"ALT F4: exit_function ()
+",0041135a
+0045b160,27,string,"	disable_all_mem_images()
+",0041135a
+0045b17c,21,string,"	Xvga_exit_fileio()
+",0041135a
+0045b194,20,string,"	Xvga_exit_sound()
+",0041135a
+0045b1a8,18,string,"	exit_xvga_lib()
+",0041135a
+0045b1bc,24,string,"- exit after WM_QUIT -
+",0041135a
+0045b1d4,29,string,"Number of games Present: %d
+",004113c8
+0045b1f4,11,string,redcat.dat,004114af
+0045b200,9,string,\RTTMENU,004114af
+0045b20c,8,string,%s%s\%s,004114af
+0045b214,33,string,De RedCat CD is niet gevonden !!,00411524
+0045b238,7,string,/FIRST,00411524
+0045b240,33,string,De RedCat CD is niet gevonden !!,00411524
+0045b264,30,string,"
+ ------------------------- 
+",00411524
+0045b284,13,string,REDCAT_SHELL,00411524
+0045b294,17,string,Davilex Software,00411524
+0045b2a8,63,string,"error init_xvga_lib: couldn't initialize graphics resolution 
+",00411524
+0045b2e8,31,string,"
+ ------------------------- 
+
+",00411524
+0045b308,11,string,redcat.dat,00411524
+0045b314,9,string,\RTTMENU,00411524
+0045b320,30,string,"
+ ------------------------- 
+",00411524
+0045b340,13,string,rcmfiles.img,00411524
+0045b350,27,string,"		- xvga_init_fileio (%s)
+",00411524
+0045b36c,31,string,"
+ ------------------------- 
+
+",00411524
+0045b38c,10,string,wacht.tga,00411524
+0045b398,21,string,"		- Init_controls()
+",00411524
+0045b3b0,20,string,"		- remove mouse()
+",00411524
+0045b3c4,21,string,"		- Init_mymouse ()
+",00411524
+0045b3dc,24,string,"		- init_ascii_fonts()
+",00411524
+0045b3f4,23,string,"	* END INITIALIZING *
+",00411524
+0045b40c,50,string,"-- No installed games, check that %s is present!!",00411524
+0045b440,43,string,No installed games found on this computer!,00411524
+0045b46c,24,string,"Current game index: %d
+",00411524
+0045b484,28,string,"--> SURFACE WAS LOST!!!<--
+",00411524
+0045b4a0,8,string,curgame,00411524
+0045b4a8,9,string,settings,00411524
+0045b4b4,27,string,"	disable_all_mem_images()
+",00411524
+0045b4d0,21,string,"	Xvga_exit_fileio()
+",00411524
+0045b4e8,18,string,"	exit_xvga_lib()
+",00411524
+0045b4fc,6,string,Other,0041195c
+0045b510,16,char[16],.?AVexception@@,
+0045b528,50,string,"%s(%d), m_af_image ( %d, %d ) : Illegal index %d
+",004119a0
+0045b55c,15,string,MENU%#4.4d.BMP,004119f7
+0045b56c,15,string,"screenshot %s
+",004119f7
+0045b57c,39,string,D:\work\RC_SHELL\Program\prog\Menu.cpp,00411dab
+0045b5a4,39,string,D:\work\RC_SHELL\Program\prog\Menu.cpp,00411e14
+0045b5cc,39,string,D:\work\RC_SHELL\Program\prog\Menu.cpp,00412731
+0045b5f4,45,string,"%s(%d): illegal focus %d ( max = %d ) given
+",00412731
+0045b624,39,string,D:\work\RC_SHELL\Program\prog\Menu.cpp,004127ea
+0045b64c,35,string,"%s(%d):handle_menu() FORM NOT SET
+",004127ea
+0045b674,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412992
+0045b6a8,42,string,"%s(%d) - CD ROM game inserted, thank you
+",00412992
+0045b6d4,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412992
+0045b708,26,string,"%s(%d) - CD-ROM inserted
+",00412992
+0045b724,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412992
+0045b758,36,string,"%s(%d) - CD ROM removed, no thanks
+",00412992
+0045b77c,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412992
+0045b7b0,25,string,"%s(%d) - CD-ROM removed
+",00412992
+0045b7cc,10,string,\rttmenu\,00412a35
+0045b7d8,7,string,redcat,00412a35
+0045b7e8,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412a35
+0045b81c,33,string,"%s(%d) - File %s does not exist
+",00412a35
+0045b840,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412a35
+0045b874,25,string,"%s(%d) - File %s exists
+",00412a35
+0045b890,13,string,rcmfiles.ind,00412afb
+0045b8a0,13,string,rcmfiles.img,00412afb
+0045b8b0,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412afb
+0045b8e4,49,string,"%s(%d) : Unable to initialize resource file %s.
+",00412afb
+0045b918,13,string,shlmus22.wav,00412b80
+0045b928,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412c08
+0045b95c,37,string,"%s(%d) - Creating requester surface
+",00412c08
+0045b984,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412c08
+0045b9b8,43,string,"%s(%d) - Error creating requester surface
+",00412c08
+0045b9e4,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412c08
+0045ba18,28,string,"%s(%d) - Saving background
+",00412c08
+0045ba34,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412c08
+0045ba68,27,string,"%s(%d) - Clearing surface
+",00412c08
+0045ba84,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412c08
+0045bab8,23,string,"%s(%d) - Drawing text
+",00412c08
+0045bad0,76,string,Plaats de cd-rom in de cd-romspeler om het spel verder te kunnen spelen.,00412c08
+0045bb1c,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412c08
+0045bb50,28,string,"%s(%d) - Done drawing text
+",00412c08
+0045bb6c,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412e38
+0045bba0,31,string,"%s(%d) - Restoring background
+",00412e38
+0045bbc0,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412e38
+0045bbf4,28,string,"%s(%d) - Releasing surface
+",00412e38
+0045bc14,9,string,RCMFILES,00412ee0
+0045bc20,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412ee0
+0045bc54,33,string,"%s(%d) - Deleting index file %s
+",00412ee0
+0045bc7c,9,string,RCMFILES,00412ee0
+0045bc88,49,string,D:\work\RC_SHELL\Program\prog\mp3_extensions.cpp,00412ee0
+0045bcbc,36,string,"%s(%d) - Deleting resource file %s
+",00412ee0
+0045bd00,17,string,"mysnd_play (%s)
+",00413079
+0045bd14,25,string,"mysnd_play_looping (%s)
+",004130c3
+0045bd30,17,string,"mysnd_wait (%d)
+",00413118
+0045bd44,37,string,"mysnd_set_sound_state (e%d,m%d,s%d)
+",004132ad
+0045bd6c,42,string,D:\work\RC_SHELL\Program\prog\Mysound.cpp,004132ad
+0045bd98,72,string,"%s(%d), mysnd_set_sound_state () : Illegal effect sound state %d given ",004132ad
+0045bde0,42,string,D:\work\RC_SHELL\Program\prog\Mysound.cpp,004132ad
+0045be0c,71,string,"%s(%d), mysnd_set_sound_state () : Illegal music sound state %d given ",004132ad
+0045be54,13,string,"		SPEECH=%d
+",004132ad
+0045be64,42,string,D:\work\RC_SHELL\Program\prog\Mysound.cpp,004132ad
+0045be90,72,string,"%s(%d), mysnd_set_sound_state () : Illegal speech sound state %d given ",004132ad
+0045bed8,28,string,"mysnd_set_sound_volume ( )
+",004133c2
+0045bef4,42,string,D:\work\RC_SHELL\Program\prog\Mysound.cpp,00413467
+0045bf20,29,string,"%s(%d), illegal volume ratio",00413467
+0045bf50,13,string,rcmscore.dat,00413550;004135c0;0045bf40
+0045bf64,45,string,D:\work\RC_SHELL\Program\prog\PlayerFile.cpp,00413550
+0045bf94,35,string,"%s(%d) - Error writing score file
+",00413550
+0045bfbc,22,string,"* Error reading file
+",004135c0
+0045bfd4,25,string,"Creating new score file
+",004135c0
+0045bff0,44,string,D:\work\RC_SHELL\Program\prog\QuizGames.cpp,004136cc
+0045c01c,58,string,"(%s, %d) - Try %d: question ""%s"" has not enough answers!
+",004136cc
+0045c058,44,string,D:\work\RC_SHELL\Program\prog\QuizGames.cpp,004136cc
+0045c084,31,string,"(%s, %d) - Database corrupted
+",004136cc
+0045c0a4,44,string,D:\work\RC_SHELL\Program\prog\QuizGames.cpp,004136cc
+0045c0d0,31,string,"(%s, %d) - Database corrupted
+",004136cc
+0045c0f0,20,string,"quiz not available
+",004139a7
+0045c104,34,string,WHERE [Vraag].[Paragraaf_Id] IN (,004139a7
+0045c20c,33,string,"Loading CDROM screen background
+",00413c20
+0045c230,10,string,mn18a.tga,00413c20
+0045c23c,42,string,D:\work\RC_SHELL\Program\prog\r_cdrom.cpp,00413c20
+0045c268,31,string,"%s(%d): Could not load config
+",00413c20
+0045c28c,12,string,"start form
+",00413c20
+0045c298,13,string,"active form
+",00413c20
+0045c2a8,42,string,D:\work\RC_SHELL\Program\prog\r_cdrom.cpp,00413ce2
+0045c2d4,35,string,"%s(%d) - CHecking for game cd-rom
+",00413ce2
+0045c2f8,9,string,s001.wav,00413ce2
+0045c304,9,string,s001.wav,00413ce2
+0045dd70,33,string,not enough memory for animations,00413dd0
+0045dd94,12,string,rcmanim.img,00413dd0
+0045dda0,37,string,not enough memory for animation data,00413dd0
+0045ddc8,33,string,not enough memory for animations,00413e38
+0045ddec,12,string,rcmanim.img,00413e38
+0045ddf8,37,string,not enough memory for animation data,00413e38
+0045de20,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00413ea3
+0045de4c,42,string, %s(%d) : please call init_anims () first,00413ea3
+0045de78,12,string,rcmanim.ind,00413ea3
+0045de84,12,string,rcmanim.img,00413ea3
+0045de90,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00413f39
+0045debc,42,string, %s(%d) : please call init_anims () first,00413f39
+0045dee8,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00413f84
+0045df14,42,string, %s(%d) : please call init_anims () first,00413f84
+0045df40,12,string,rcmanim.ind,00413f84
+0045df4c,12,string,rcmanim.img,00413f84
+0045df58,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,0041401a
+0045df84,42,string, %s(%d) : please call init_anims () first,0041401a
+0045dfb0,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414065
+0045dfdc,42,string, %s(%d) : please call init_anims () first,00414065
+0045e008,12,string,rcmanim.ind,00414065
+0045e014,12,string,rcmanim.img,00414065
+0045e020,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004140fb
+0045e04c,42,string, %s(%d) : please call init_anims () first,004140fb
+0045e078,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414146
+0045e0a4,42,string, %s(%d) : please call init_anims () first,00414146
+0045e0d0,12,string,rcmanim.ind,00414146
+0045e0dc,12,string,rcmanim.img,00414146
+0045e0e8,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004141dc
+0045e114,42,string, %s(%d) : please call init_anims () first,004141dc
+0045e140,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414227
+0045e16c,42,string, %s(%d) : please call init_anims () first,00414227
+0045e198,12,string,rcmanim.ind,00414227
+0045e1a4,12,string,rcmanim.img,00414227
+0045e1b0,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004142bd
+0045e1dc,42,string, %s(%d) : please call init_anims () first,004142bd
+0045e208,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414308
+0045e234,42,string, %s(%d) : please call init_anims () first,00414308
+0045e260,12,string,rcmanim.ind,00414308
+0045e26c,12,string,rcmanim.img,00414308
+0045e278,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,0041439e
+0045e2a4,42,string, %s(%d) : please call init_anims () first,0041439e
+0045e2d0,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004143e9
+0045e2fc,42,string, %s(%d) : please call init_anims () first,004143e9
+0045e328,12,string,rcmanim.ind,004143e9
+0045e334,12,string,rcmanim.img,004143e9
+0045e340,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,0041447f
+0045e36c,42,string, %s(%d) : please call init_anims () first,0041447f
+0045e398,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004144ca
+0045e3c4,42,string, %s(%d) : please call init_anims () first,004144ca
+0045e3f0,12,string,rcmanim.ind,004144ca
+0045e3fc,12,string,rcmanim.img,004144ca
+0045e408,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414560
+0045e434,42,string, %s(%d) : please call init_anims () first,00414560
+0045e460,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004145ab
+0045e48c,42,string, %s(%d) : please call init_anims () first,004145ab
+0045e4b8,12,string,rcmanim.ind,004145ab
+0045e4c4,12,string,rcmanim.img,004145ab
+0045e4d0,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414641
+0045e4fc,42,string, %s(%d) : please call init_anims () first,00414641
+0045e528,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,0041468c
+0045e554,42,string, %s(%d) : please call init_anims () first,0041468c
+0045e580,12,string,rcmanim.ind,0041468c
+0045e58c,12,string,rcmanim.img,0041468c
+0045e598,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414722
+0045e5c4,42,string, %s(%d) : please call init_anims () first,00414722
+0045e5f0,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,0041476d
+0045e61c,42,string, %s(%d) : please call init_anims () first,0041476d
+0045e648,12,string,rcmanim.ind,0041476d
+0045e654,12,string,rcmanim.img,0041476d
+0045e660,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414803
+0045e68c,42,string, %s(%d) : please call init_anims () first,00414803
+0045e6b8,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,0041484e
+0045e6e4,42,string, %s(%d) : please call init_anims () first,0041484e
+0045e710,12,string,rcmanim.ind,0041484e
+0045e71c,12,string,rcmanim.img,0041484e
+0045e728,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004148e4
+0045e754,42,string, %s(%d) : please call init_anims () first,004148e4
+0045e780,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,0041492f
+0045e7ac,42,string, %s(%d) : please call init_anims () first,0041492f
+0045e7d8,12,string,rcmanim.ind,0041492f
+0045e7e4,12,string,rcmanim.img,0041492f
+0045e7f0,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,004149c5
+0045e81c,42,string, %s(%d) : please call init_anims () first,004149c5
+0045e848,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414a10
+0045e874,42,string, %s(%d) : please call init_anims () first,00414a10
+0045e8a0,12,string,rcmanim.ind,00414a10
+0045e8ac,12,string,rcmanim.img,00414a10
+0045e8b8,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414aa6
+0045e8e4,42,string, %s(%d) : please call init_anims () first,00414aa6
+0045e910,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414af1
+0045e93c,42,string, %s(%d) : please call init_anims () first,00414af1
+0045e968,12,string,rcmanim.ind,00414af1
+0045e974,12,string,rcmanim.img,00414af1
+0045e980,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414b87
+0045e9ac,42,string, %s(%d) : please call init_anims () first,00414b87
+0045e9d8,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414bd2
+0045ea04,42,string, %s(%d) : please call init_anims () first,00414bd2
+0045ea30,12,string,rcmanim.ind,00414bd2
+0045ea3c,12,string,rcmanim.img,00414bd2
+0045ea48,41,string,D:\work\RC_SHELL\Program\prog\Rcanim.cpp,00414c68
+0045ea74,42,string, %s(%d) : please call init_anims () first,00414c68
+0045eb7c,10,string,mn19a.tga,00414cc0
+0045eb88,46,string,D:\work\RC_SHELL\Program\prog\RequestStop.cpp,00414cc0
+0045ebb8,31,string,"%s(%d): Could not load config
+",00414cc0
+0045ebd8,9,string,s001.wav,00414d38
+0045ebe4,9,string,s003.wav,00414d38
+0045ebf0,12,string,new_pos < 0,00414f6d
+0045ebfc,44,string,D:\work\RC_SHELL\Program\prog\scrollbar.cpp,00414f6d
+0045ec28,15,string,%s line %d: %s,00414f6d
+0045ec38,44,string,D:\work\RC_SHELL\Program\prog\scrollbar.cpp,00415059
+0045ec64,44,string,D:\work\RC_SHELL\Program\prog\scrollbar.cpp,0041509a
+0045ec90,44,string,D:\work\RC_SHELL\Program\prog\scrollbar.cpp,00415b28
+0045ecbc,37,string,"%s, line %d: There's no active form!",00415b28
+0045ece4,25,string,"width - height (%d, %d)
+",00415db0
+0045ed04,38,string,"TabControl : Setting animation to %d
+",00416243
+0045ed2c,42,string,TabControl : Invalid updatemode specified,004163d1
+0045ed58,45,string,D:\work\RC_SHELL\Program\prog\TabControl.cpp,0041640b
+0045ed88,45,string,D:\work\RC_SHELL\Program\prog\TabControl.cpp,004164b5
+0045edb8,36,string,"TabControl : user clicked tab : %d
+",00416554
+0045eddc,9,string,s011.wav,00416554
+0045ede8,9,string,s019.wav,00416554
+0045edf4,15,string,"	TGA open(%s)
+",0041667b
+0045ee04,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041667b
+0045ee2c,47,string,"%s(%d), tga_open ( %s ), unable to open file!
+",0041667b
+0045ee5c,21,string,"	Reading TGA header
+",0041667b
+0045ee74,31,string,"		FOUND: Width =%d, Height=%d
+",0041667b
+0045ee94,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041667b
+0045eebc,59,string,"%s(%d), tga_open(%s), Do not support modes lower than 24!
+",0041667b
+0045eef8,26,string,"		Check compression used
+",0041667b
+0045ef14,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041667b
+0045ef3c,57,string,"%s(%d), tga_open(%s), Do not support compressed format!
+",0041667b
+0045ef78,54,string,"	Result
+	From (%d,%d) to ( %d,%d) with step (%d,%d) 
+",0041667b
+0045efb0,28,string,"	try to allocate %d memory
+",0041667b
+0045efcc,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041667b
+0045eff4,42,string,"%s(%d), tga_open(%s), Not enough memory!
+",0041667b
+0045f020,22,string,"	Read data to memory
+",0041667b
+0045f038,10,string,"		24-bit
+",0041667b
+0045f044,10,string,"		32-bit
+",0041667b
+0045f050,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,00416ad6
+0045f078,38,string,"%s(%d), tga_close: Illegal handle %d
+",00416ad6
+0045f0a0,23,string,"	TGA create ( %d %d )
+",00416b54
+0045f0b8,28,string,"	try to allocate %d memory
+",00416b54
+0045f0d4,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,00416b54
+0045f0fc,38,string,"%s(%d), tga_open, Not enough memory!
+",00416b54
+0045f124,18,string,"	TGA save ( %s )
+",00416df1
+0045f138,19,string,"	Clean TGA header
+",00416df1
+0045f150,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,00416df1
+0045f178,40,string,"%s(%d), tga_open, unable to open file!
+",00416df1
+0045f1a0,10,string,"		24-bit
+",00416df1
+0045f1ac,31,string,"	TGA save from surface ( %s )
+",0041711f
+0045f1cc,19,string,"	Clean TGA header
+",0041711f
+0045f1e4,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041711f
+0045f20c,40,string,"%s(%d), tga_open, unable to open file!
+",0041711f
+0045f234,40,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,
+0045f25c,48,string,"%s(%d): Could not save in this pixel format %d
+",
+0045f28c,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,00417499
+0045f2b4,63,string,"%s(%d): Could not support width larger than %d (cur width %d)
+",00417499
+0045f2f4,23,string,"load_tga_surface (%s)
+",0041783f
+0045f310,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041783f
+0045f338,49,string,%s(%d): load_tga_surface(%s) could not open file,0041783f
+0045f36c,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041783f
+0045f394,52,string,"%s(%d): load_tga_surface(%s) read/write error <%s>
+",0041783f
+0045f3c8,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041783f
+0045f3f0,49,string,"%s(%d): load_tga_surface(%s) Invalid Bit Format
+",0041783f
+0045f424,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,0041783f
+0045f44c,69,string,"%s(%d), load_tga_surface(%s), Do not support compressed format(%d)!
+",0041783f
+0045f494,20,string,"load_tga_file (%s)
+",00417a12
+0045f4a8,38,string,D:\work\RC_SHELL\Program\prog\Tga.cpp,00417a12
+0045f4d0,41,string,"%s(%d) : unidentified focus error (%d).
+",00417a12
+0045f500,18,string,%2d.%#3.3d.%#3.3d,00417f33
+0045f514,12,string,%#3d.%#3.3d,00417f33
+0045f528,18,string,"***Printing [%s]
+",00418150
+0045f53c,30,string,"***Printing word [%s] len=%d
+",00418150
+0045f55c,48,string,D:\work\RC_SHELL\Program\prog\ZoekBoekGames.cpp,00418b91
+0045f58c,59,string,"%s%d: Listbox full; adjust MAX_LISTBOX_ITEMS in LISTBOX.H
+",00418b91
+0045f5c8,27,string,"Games %d, tab %d, item %d
+",00418cef
+0045f5e4,12,string,Some error!,00418db2
+0045f5f0,48,string,D:\work\RC_SHELL\Program\prog\ZoekBoekGames.cpp,00418db2
+0045f620,40,string,"**** %s, %d Set topic body size higher
+",00418db2
+0045f660,20,char[20],.?AVEKeyNotFound@@,
+0045f678,10,string, - failed,004195f0
+0045f684,12,string,(CLSID???) ,004195f0
+0045f690,6,string,CLSID,004195f0
+0045f698,10,string,Interface,004195f0
+0045f6b4,13,string,"Init cursor
+",00419c7d
+0045f6c4,27,string,"Init cursor done, loading
+",00419c7d
+0045f6e0,7,string,REDCAT,00419c7d
+0045f6e8,20,string,"Setting cursor %lx
+",00419c7d
+0045f6fc,12,string,zb_edu.html,00419c7d
+0045f708,25,string,"Creating hidden browser
+",00419c7d
+0045f724,32,string,"Hidden browser on doc complete
+",00419c7d
+0045f744,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f770,26,string,"%s(%d) - Building screen
+",00419c7d
+0045f78c,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f7b8,27,string,"%s(%d) - Loading chapters
+",00419c7d
+0045f7d4,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f800,26,string,"%s(%d) - Showing browser
+",00419c7d
+0045f81c,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f848,31,string,"%s(%d) - Done showing browser
+",00419c7d
+0045f868,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f894,21,string,"%s(%d) - Title ""%s""
+",00419c7d
+0045f8ac,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f8d8,50,string,"%s(%d) - Paragraph collection contains %ld items
+",00419c7d
+0045f90c,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f938,18,string,"%s(%d) - %d ""%s""
+",00419c7d
+0045f94c,11,string,%s://%s/%s,00419c7d
+0045f958,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f984,27,string,"%s(%d) - Navigating to %s
+",00419c7d
+0045f9a0,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,00419c7d
+0045f9cc,31,string,"%s(%d) - Navigation installed
+",00419c7d
+0045f9ec,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a25d
+0045fa18,32,string,"%s(%d) - Getting element at %d
+",0041a25d
+0045fa38,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a25d
+0045fa64,28,string,"%s(%d) - Got element at %d
+",0041a25d
+0045fa88,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a25d
+0045fab4,31,string,"%s(%d) - Getting html caption
+",0041a25d
+0045fad4,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a25d
+0045fb00,27,string,"%s(%d) - Got html caption
+",0041a25d
+0045fb24,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a25d
+0045fb50,29,string,"%s(%d) - Searching for <BR>
+",0041a25d
+0045fb70,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a25d
+0045fb9c,34,string,"%s(%d) - Done searching for <BR>
+",0041a25d
+0045fbc4,11,string,Geen titel,0041a25d
+0045fbd4,18,string,"subject title %s
+",0041a25d
+0045fbe8,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a476
+0045fc14,32,string,"%s(%d) - Getting element at %d
+",0041a476
+0045fc34,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a476
+0045fc60,28,string,"%s(%d) - Got element at %d
+",0041a476
+0045fc88,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a476
+0045fcb4,31,string,"%s(%d) - Getting html caption
+",0041a476
+0045fcd4,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a476
+0045fd00,27,string,"%s(%d) - Got html caption
+",0041a476
+0045fd28,15,string,Not installed!,0041a71a
+0045fd38,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a795
+0045fd64,39,string,"%s(%d) - Setting current paragraph %d
+",0041a795
+0045fd8c,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a795
+0045fdb8,26,string,"%s(%d) - Setting on load
+",0041a795
+0045fdd4,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a795
+0045fe00,21,string,"%s(%d) - Navigating
+",0041a795
+0045fe18,13,string,content.html,0041a795
+0045fe28,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a97c
+0045fe54,42,string,"%s(%d) - ""%s"" does not exist in database
+",0041a97c
+0045fe80,11,string,%s://%s/%s,0041a97c
+0045fe8c,42,string,"Waiting for completion of hidden browser
+",0041a97c
+0045feb8,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041a97c
+0045fee4,29,string,"%s(%d) - Getting paragraphs
+",0041a97c
+0045ff08,17,string,hoofdstuk%d.html,0041abd0
+0045ff1c,41,string,D:\work\RC_SHELL\Program\prog\CEncec.cpp,0041ac3d
+0045ff48,35,string,"%s(%d) - current game prefix ""%s""
+",0041ac3d
+0045ff6c,36,string,"%s(%d) - No IHTMLElement interface
+",0041af30
+0045ff90,32,string,"%s(%d) - No dispatch interface
+",0041af30
+0045ffb0,53,string,\WORK\RC_SHELL\PROGRAM\PROG\XXXMENU\HTMLCollection.h,0041af30;0041b360
+0045ffe8,28,string,"%s(%d) - Done initializing
+",0041b360
+00460004,23,string,"%s(%d) - Initializing
+",0041b360
+00460028,20,char[20],.?AVEInvalidIndex@@,
+0046003c,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c040
+00460068,39,string,"%s(%d) - anchor element has hash ""%s""
+",0041c040
+00460090,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c040
+004600bc,30,string,"%s(%d) - Chapter %d, para %d
+",0041c040
+004600dc,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c190
+00460108,33,string,"%s(%d) - There are now %d links
+",0041c190
+0046012c,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c2df
+00460158,30,string,"%s%d) - Current paragraph %d
+",0041c2df
+00460178,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c2df
+004601a4,34,string,"%s(%d) - Getting paragraph title
+",0041c2df
+004601c8,10,string,<B>%s</B>,0041c2df
+004601d4,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c2df
+00460200,33,string,"%s(%d) - Getting paragraph body
+",0041c2df
+00460224,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c2df
+00460250,26,string,"%s(%d) - Setting caption
+",0041c2df
+0046026c,17,string,ContentParagraph,0041c2df
+00460280,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c2df
+004602ac,26,string,"%s(%d) - Setting subject
+",0041c2df
+004602c8,6,string,Title,0041c2df
+004602d0,44,string,D:\work\RC_SHELL\Program\prog\DocEvents.cpp,0041c561
+004602fc,28,string,"%s(%d) - Caught some error
+",0041c561
+00460318,50,string,Failed to implement Top Navigation button events!,0041c598
+0046034c,32,string,Failed to implement Top events!,0041c598
+0046036c,53,string,Failed to implement Bottom Navigation button events!,0041c598
+004603a4,35,string,Failed to implement Bottom events!,0041c598
+004603c8,15,string,Not installed!,0041c6b9
+004603d8,9,string,Einstein,0041c8c0
+004603e4,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c8c0
+00460414,24,string,"%s(%d) - Group open %d
+",0041c8c0
+0046042c,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c8c0
+0046045c,29,string,"%s(%d) - Done open group %d
+",0041c8c0
+0046047c,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c993
+004604ac,30,string,"%s(%d) - New game title ""%s""
+",0041c993
+004604cc,9,string,s001.wav,0041c9de
+004604d8,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c9f2
+00460508,42,string,"%s(%d) - Switching to next game database
+",0041c9f2
+00460534,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c9f2
+00460564,46,string,"%s(%d) - Switching to previous game database
+",0041c9f2
+00460594,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c9f2
+004605c4,35,string,"%s(%d) - Checking for HTML tables
+",0041c9f2
+004605e8,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c9f2
+00460618,35,string,"%s(%d) - Next html based zoekboek
+",0041c9f2
+0046063c,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c9f2
+0046066c,38,string,"%s(%d) - Previous cat computer based
+",0041c9f2
+00460694,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041c9f2
+004606c4,38,string,"%s(%d) - Done switching to next game
+",0041c9f2
+004606ec,47,string,D:\work\RC_SHELL\Program\prog\HTMLZoekboek.cpp,0041cae6
+0046071c,25,string,"%s(%d) - Pressed escape
+",0041cae6
+00460738,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041cdba
+00460768,37,string,"%s(%d) - Switching to previous game
+",0041cdba
+00460790,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041cdba
+004607c0,35,string,"%s(%d) - Checking for HTML tables
+",0041cdba
+004607e4,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041cdba
+00460814,35,string,"%s(%d) - Next html based zoekboek
+",0041cdba
+00460838,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041cdba
+00460868,38,string,"%s(%d) - Previous cat computer based
+",0041cdba
+00460890,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041cdba
+004608c0,38,string,"%s(%d) - Done switching to next game
+",0041cdba
+004608e8,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041ce88
+00460918,33,string,"%s(%d) - Switching to next game
+",0041ce88
+0046093c,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041ce88
+0046096c,35,string,"%s(%d) - Checking for HTML tables
+",0041ce88
+00460990,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041ce88
+004609c0,35,string,"%s(%d) - Next html based zoekboek
+",0041ce88
+004609e4,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041ce88
+00460a14,34,string,"%s(%d) - Next cat computer based
+",0041ce88
+00460a38,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041ce88
+00460a68,38,string,"%s(%d) - Done switching to next game
+",0041ce88
+00460a90,47,string,D:\work\RC_SHELL\Program\prog\TopNavEvents.cpp,0041d17f
+00460ac0,41,string,"%s(%d) - Error setting an event handler
+",0041d17f
+00460aec,9,string,dbredcat,0041de5f
+00460af8,8,string,davilex,0041dec7
+00460b08,60,string,D:\work\RC_SHELL\Program\prog\xxxmenu\DbRedcatNameSpace.cpp,0041e013
+00460b44,47,string,"%s(%d) - Creating CDbRedcatNameSpace instance
+",0041e013
+00460b74,60,string,D:\work\RC_SHELL\Program\prog\xxxmenu\DbRedcatNameSpace.cpp,0041e013
+00460bb0,52,string,"%s(%d) - Done creating CDbRedcatNameSpace instance
+",0041e013
+00460be4,16,string,#ch%2.2dpa%2.2d,0041e83f
+00460bf4,29,string,index_grp%2.2d_blz%2.2d.html,0041fe89
+00460c14,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041e9a0
+00460c4c,29,string,"%s(%d) - Navigating to ""%s""
+",0041e9a0
+00460c6c,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041e9a0
+00460ca4,33,string,"%s(%d) - Waiting for completion
+",0041e9a0
+00460cc8,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041e9a0
+00460d00,20,string,"%s(%d) - Completed
+",0041e9a0
+00460d14,6,string,.html,0041ea94
+00460d1c,10,string,hoofdstuk,0041ea94
+00460d28,7,string,%s%d%s,0041ea94
+00460d30,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ea94
+00460d68,13,string,"%s(%d) - %s
+",0041ea94
+00460d78,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ea94
+00460db0,54,string,"%s(%d) - Done iterating all chapters, last one is %d
+",0041ea94
+00460de8,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ea94
+00460e20,28,string,"%s(%d) - chapter %s exists
+",0041ea94
+00460e3c,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ea94
+00460e74,32,string,"%s(%d) - There are %d chapters
+",0041ea94
+00460e94,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+00460ecc,60,string,"%s(%d) - Invalid paragraph %d range [%d,%d] for chapter %d
+",0041ebe6
+00460f08,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+00460f40,32,string,"%s(%d) - Getting element at %d
+",0041ebe6
+00460f60,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+00460f98,28,string,"%s(%d) - Got element at %d
+",0041ebe6
+00460fbc,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+00460ff4,31,string,"%s(%d) - Getting html caption
+",0041ebe6
+00461014,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+0046104c,32,string,"%s(%d) - Got html caption ""%s""
+",0041ebe6
+00461074,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+004610ac,29,string,"%s(%d) - Searching for <BR>
+",0041ebe6
+004610cc,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+00461104,34,string,"%s(%d) - Done searching for <BR>
+",0041ebe6
+00461128,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+00461160,31,string,"%s(%d) - Match points at ""%s""
+",0041ebe6
+00461180,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ebe6
+004611b8,16,string,"%s(%d) - Empty
+",0041ebe6
+004611c8,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ee3d
+00461200,60,string,"%s(%d) - Invalid paragraph %d range [%d,%d] for chapter %d
+",0041ee3d
+0046123c,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ee3d
+00461274,32,string,"%s(%d) - Getting element at %d
+",0041ee3d
+00461294,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ee3d
+004612cc,28,string,"%s(%d) - Got element at %d
+",0041ee3d
+004612f4,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ee3d
+0046132c,31,string,"%s(%d) - Getting html caption
+",0041ee3d
+0046134c,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041ee3d
+00461384,27,string,"%s(%d) - Got html caption
+",0041ee3d
+004613a8,20,string,"<img src=""ong.gif"">",0041ee3d
+004613bc,6,string,<ONG>,0041ee3d
+004613c4,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f18c
+004613fc,60,string,"%s(%d) - Invalid paragraph %d range [%d,%d] for chapter %d
+",0041f18c
+00461438,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f18c
+00461470,32,string,"%s(%d) - Getting element at %d
+",0041f18c
+00461490,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f18c
+004614c8,28,string,"%s(%d) - Got element at %d
+",0041f18c
+004614e4,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f2f8
+0046151c,28,string,"%s(%d) - Main frame loaded
+",0041f2f8
+00461538,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f2f8
+00461570,23,string,"%s(%d) - Done loading
+",0041f2f8
+00461588,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f4be
+004615c0,30,string,"%s(%d) - Enter LoadChapter()
+",0041f4be
+004615e0,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f4be
+00461618,45,string,"%s(%d) - Invalid chapter %d (range [%d,%d])
+",0041f4be
+00461648,17,string,hoofdstuk%d.html,0041f4be
+0046165c,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f4be
+00461694,28,string,"%s(%d) - Chapter name ""%s""
+",0041f4be
+004616b0,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f4be
+004616e8,34,string,"%s(%d) - Setting collection info
+",0041f4be
+00461710,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f4be
+00461748,38,string,"%s(%d) - Number of para elements %ld
+",0041f4be
+00461770,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f4be
+004617a8,30,string,"%s(%d) - Leave LoadChapter()
+",0041f4be
+004617c8,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f70c
+00461800,67,string,"%s(%d) - Invalid paragraph %d; valid range [%d,%d] for chapter %d
+",0041f70c
+00461844,8,string,PLAATJE,0041f7a6
+0046184c,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f7a6
+00461884,45,string,"%s(%d) - GetParagraphPicture() returns ""%s""
+",0041f7a6
+004618b4,8,string,GROEPEN,0041f87d
+004618bc,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f8f2
+004618f4,19,string,"%s(%d) - Groep %d
+",0041f8f2
+00461908,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f8f2
+00461940,36,string,"%s(%d) - walk = %d, a_Current = %d
+",0041f8f2
+00461964,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f8f2
+0046199c,22,string,"%s(%d) - Valid group
+",0041f8f2
+004619b4,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f8f2
+004619ec,48,string,"%s(%d) - Paragraph %d, Group %d, groupslist %s
+",0041f8f2
+00461a24,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f8f2
+00461a5c,29,string,"%s(%d) - No group attribute
+",0041f8f2
+00461a7c,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041f8f2
+00461ab4,54,string,"%s(%d) - No next para for group %d (current para %d)
+",0041f8f2
+00461af4,7,string,EXTERN,0041fd34
+00461afc,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041fd34
+00461b34,36,string,"%s(%d) - External ""%s"" file exists
+",0041fd34
+00461b58,53,string,D:\work\RC_SHELL\Program\prog\xxxmenu\EduContent.cpp,0041fd34
+00461b90,32,string,"%s(%d) - Invalid external file
+",0041fd34
+00461bb0,13,string,zoekboek.htm,0042076f
+00461bc0,14,string,frmEducontent,004207ba
+00461bd0,11,string,frmChapter,00420805
+00461bdc,13,string,paraGameName,00420850
+00461bec,15,string,paraIndexLevel,0042089b
+00461bfc,10,string,subjTitle,004208e6
+00461c08,9,string,subjBody,00420931
+00461c14,9,string,paraNext,0042097c
+00461c20,11,string,imgContent,004209c7
+00461c2c,15,string,zbempty_bg.jpg,00420a12
+00461c3c,12,string,zbempty.htm,00420a5d
+00461c48,12,string,zbindex.htm,00420aa8
+00461c54,11,string,zbhelp.htm,00420af3
+00461c60,12,string,btnPrevGame,00420b3e
+00461c6c,12,string,btnNextGame,00420b89
+00461c78,8,string,btnHelp,00420bd4
+00461c80,7,string,btnUFO,00420c1f
+00461c88,8,string,btnNext,00420c6a
+00461c90,8,string,btnPrev,00420cb5
+00461c98,9,string,btnIndex,00420d00
+00461ca4,13,string,paw_li_0.jpg,00420d4b
+00461cb4,13,string,paw_li_1.jpg,00420d4b
+00461cc4,13,string,paw_li_2.jpg,00420d4b
+00461cd4,13,string,paw_re_0.jpg,00420dc7
+00461ce4,13,string,paw_re_1.jpg,00420dc7
+00461cf4,13,string,paw_re_2.jpg,00420dc7
+00461d04,11,string,help_0.jpg,00420e43
+00461d10,11,string,help_1.jpg,00420e43
+00461d1c,11,string,help_2.jpg,00420e43
+00461d28,10,string,ufo_0.jpg,00420ebf
+00461d34,10,string,ufo_1.jpg,00420ebf
+00461d40,10,string,ufo_2.jpg,00420ebf
+00461d4c,13,string,cir_re_0.jpg,00420f3b
+00461d5c,13,string,cir_re_1.jpg,00420f3b
+00461d6c,13,string,cir_re_2.jpg,00420f3b
+00461d7c,13,string,cir_li_0.jpg,00420fb7
+00461d8c,13,string,cir_li_1.jpg,00420fb7
+00461d9c,13,string,cir_li_2.jpg,00420fb7
+00461dac,13,string,inhoud_0.jpg,00421033
+00461dbc,13,string,inhoud_1.jpg,00421033
+00461dcc,13,string,inhoud_2.jpg,00421033
+00461ddc,14,string,INHOUDSOPGAVE,004210af
+00461dec,102,string,<BLINK>Klik op het rechterpijltje hieronder om naar de volgende pagina van de inhoud te gaan!</BLINK>,004210fa
+00461e54,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421136
+00461e8c,33,string,"%s(%d) - Firing OnQueryGameName
+",00421136
+00461eb0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421136
+00461ee8,38,string,"%s(%d) - Done firing OnQueryGameName
+",00421136
+00461f10,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421136
+00461f48,28,string,"%s(%d) - OnPrevGameClick()
+",00421136
+00461f64,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042129a
+00461f9c,33,string,"%s(%d) - Firing OnQueryGameName
+",0042129a
+00461fc0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042129a
+00461ff8,38,string,"%s(%d) - Done firing OnQueryGameName
+",0042129a
+00462020,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042129a
+00462058,28,string,"%s(%d) - OnNextGameClick()
+",0042129a
+00462074,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004213fe
+004620ac,24,string,"%s(%d) - OnHelpClick()
+",004213fe
+004620c4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004214ba
+004620fc,23,string,"%s(%d) - OnUFOClick()
+",004214ba
+00462114,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421589
+0046214c,32,string,"%s(%d) - Getting on play click
+",00421589
+0046216c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421589
+004621a4,23,string,"%s(%d) - Getting name
+",00421589
+004621bc,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421589
+004621f4,24,string,"%s(%d) - Playing click
+",00421589
+0046220c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421589
+00462244,32,string,"%s(%d) - Reverting help system
+",00421589
+00462264,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421589
+0046229c,24,string,"%s(%d) - OnNextClick()
+",00421589
+004622b4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421732
+004622ec,24,string,"%s(%d) - OnPrevClick()
+",00421732
+00462304,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042187f
+0046233c,25,string,"%s(%d) - OnIndexClick()
+",0042187f
+00462358,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042195a
+00462390,54,string,"%s(%d) - Index item goes to chapter %d, paragraph %d
+",0042195a
+004623d0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+00462408,37,string,"%s(%d) - Error creating button ""%s""
+",00421aca
+00462430,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+00462468,35,string,"%s(%d) - Installing %s::OnClick()
+",00421aca
+0046248c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+004624c4,37,string,"%s(%d) - Error creating button ""%s""
+",00421aca
+004624ec,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+00462524,35,string,"%s(%d) - Installing %s::OnClick()
+",00421aca
+00462548,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+00462580,37,string,"%s(%d) - Error creating button ""%s""
+",00421aca
+004625a8,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+004625e0,35,string,"%s(%d) - Installing %s::OnClick()
+",00421aca
+00462604,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+0046263c,37,string,"%s(%d) - Error creating button ""%s""
+",00421aca
+00462664,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+0046269c,35,string,"%s(%d) - Installing %s::OnClick()
+",00421aca
+004626c0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+004626f8,37,string,"%s(%d) - Error creating button ""%s""
+",00421aca
+00462720,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+00462758,35,string,"%s(%d) - Installing %s::OnClick()
+",00421aca
+0046277c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+004627b4,37,string,"%s(%d) - Error creating button ""%s""
+",00421aca
+004627dc,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+00462814,35,string,"%s(%d) - Installing %s::OnClick()
+",00421aca
+00462838,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+00462870,37,string,"%s(%d) - Error creating button ""%s""
+",00421aca
+00462898,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00421aca
+004628d0,35,string,"%s(%d) - Installing %s::OnClick()
+",00421aca
+004628f4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042202a
+0046292c,53,string,"%s(%d) - Enter CEncyclopedia::OnMainFrameComplete()
+",0042202a
+00462964,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042202a
+0046299c,33,string,"%s(%d) - Firing OnQueryGameName
+",0042202a
+004629c0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042202a
+004629f8,38,string,"%s(%d) - Done firing OnQueryGameName
+",0042202a
+00462a20,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042202a
+00462a58,29,string,"%s(%d) - Installing buttons
+",0042202a
+00462a78,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042202a
+00462ab0,53,string,"%s(%d) - Leave CEncyclopedia::OnMainFrameComplete()
+",0042202a
+00462ae8,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422129
+00462b20,44,string,"%s(%d) - main document onload installation
+",00422129
+00462b54,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422129
+00462b8c,49,string,"%s(%d) - done main document onload installation
+",00422129
+00462bc0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422129
+00462bf8,37,string,"%s(%d) - educontent frame completed
+",00422129
+00462c20,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422129
+00462c58,29,string,"%s(%d) - Done loading frame
+",00422129
+00462c78,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042234a
+00462cb0,33,string,"%s(%d) - Error creating browser
+",0042234a
+00462cd4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042234a
+00462d0c,29,string,"%s(%d) - Navigating to ""%s""
+",0042234a
+00462d2c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042234a
+00462d64,47,string,"%s(%d) - Waiting for encyclopedia to complete
+",0042234a
+00462d94,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042234a
+00462dcc,33,string,"%s(%d) - Encyclopedia completed
+",0042234a
+00462df0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004226be
+00462e28,38,string,"%s(%d) - Getting educontent instance
+",004226be
+00462e50,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004226be
+00462e88,25,string,"%s(%d) - Getting title 
+",004226be
+00462ea4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004226be
+00462edc,23,string,"%s(%d) - Getting body
+",004226be
+00462ef4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004226be
+00462f2c,23,string,"%s(%d) - Picture ""%s""
+",004226be
+00462f48,9,string,Einstein,004229b5
+00462f54,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422ac1
+00462f8c,28,string,"%s(%d) - Setting game name
+",00422ac1
+00462fb0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422ac1
+00462fe8,33,string,"%s(%d) - Done setting game name
+",00422ac1
+0046300c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422b78
+00463044,30,string,"%s(%d) - Setting index level
+",00422b78
+0046306c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422b78
+004630a4,35,string,"%s(%d) - Done setting index level
+",00422b78
+004630c8,28,string,Uninitialized CEncyclopedia,00422c2f
+004630e4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422c2f
+0046311c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422cc0
+00463154,68,string,"%s(%d) - Invalid paragraph %d for chapter %d (valid range [%d,%d])
+",00422cc0
+00463198,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422cc0
+004631d0,48,string,"%s(%d) - Waiting for content frame to complete
+",00422cc0
+00463200,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422cc0
+00463238,34,string,"%s(%d) - Content frame completed
+",00422cc0
+0046325c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422dc9
+00463294,27,string,"%s(%d) - Enter ShowHelp()
+",00422dc9
+004632b0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422dc9
+004632e8,48,string,"%s(%d) - Waiting for content frame to complete
+",00422dc9
+00463318,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422dc9
+00463350,27,string,"%s(%d) - Leave ShowHelp()
+",00422dc9
+0046336c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422ece
+004633a4,68,string,"%s(%d) - Invalid paragraph %d for chapter %d (valid range [%d,%d])
+",00422ece
+004633e8,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422f49
+00463420,28,string,"%s(%d) - New index page %s
+",00422f49
+0046343c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422f49
+00463474,48,string,"%s(%d) - Waiting for content frame to complete
+",00422f49
+004634a4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00422f49
+004634dc,34,string,"%s(%d) - Content frame completed
+",00422f49
+00463500,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004230c3
+00463538,37,string,"%s(%d) - Invalidating link pointers
+",004230c3
+00463560,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004230c3
+00463598,37,string,"%s(%d) - Reloading link new pointer
+",004230c3
+004635c0,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004230c3
+004635f8,33,string,"%s(%d) - There are now %d links
+",004230c3
+0046361c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,004230c3
+00463654,38,string,"%s(%d) - Setting OnClick for link %d
+",004230c3
+0046367c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042319a
+004636b4,51,string,"%s(%d) - Invalid chapter %d (valid range [%d,%d])
+",0042319a
+004636e8,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,0042319a
+00463720,64,string,"%s(%d) - Invalid paragraph %d chapter %d (valid range [%d,%d])
+",0042319a
+00463760,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00423265
+00463798,34,string,"%s(%d) - Enter SetNextChapters()
+",00423265
+004637bc,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\Encyclopedia.cpp,00423265
+004637f4,33,string,"%s(%d) - Exit SetNextChapters()
+",00423265
+00463820,24,char[24],.?AVinline_exception@@,
+00463838,13,string,"%s(%d) - %s
+",00423540;004235d0
+00463848,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,0042375d
+00463880,22,string,"%s(%d) - Init cursor
+",0042375d
+00463898,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,0042375d
+004638d0,36,string,"%s(%d) - Init cursor done, loading
+",0042375d
+004638f4,7,string,REDCAT,0042375d
+004638fc,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,0042375d
+00463934,29,string,"%s(%d) - Setting cursor %lx
+",0042375d
+00463954,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,0042375d
+0046398c,31,string,"%s(%d) - Done init cursor %lx
+",0042375d
+004639ac,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,004237eb
+004639e4,33,string,"%s(%d) - Exiting windows cursor
+",004237eb
+00463a08,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,004237eb
+00463a40,26,string,"%s(%d) - Deleting cursor
+",004237eb
+00463a5c,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,004237eb
+00463a94,31,string,"%s(%d) - Done deleting cursor
+",004237eb
+00463ab4,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,004237eb
+00463aec,33,string,"%s(%d) - Deleting CRedcatCursor
+",004237eb
+00463b10,55,string,D:\work\RC_SHELL\Program\prog\xxxmenu\RedcatCursor.cpp,004237eb
+00463b48,38,string,"%s(%d) - Done deleting CRedcatCursor
+",004237eb
+00463b70,56,string,D:\work\RC_SHELL\Program\prog\xxxmenu\SharedBrowser.cpp,0042392c
+00463ba8,33,string,"%s(%d) - Error creating browser
+",0042392c
+00463bcc,56,string,D:\work\RC_SHELL\Program\prog\xxxmenu\SharedBrowser.cpp,00423a46
+00463c04,40,string,"%s(%d) - Error creating browser object
+",00423a46
+00463e3c,10,string,debug.txt,00423b10;0042fb40;0043d8e0
+00463e4c,27,string,D:\work\DxDraw\Initlib.cpp,00423d90;00423e80;00424840;004248f0;00424990;00424b30;00425040
+00463e68,11,string,"post quit
+",00423bf0
+00463e74,21,string,"Releasing dd object
+",00423bf0
+00463e8c,25,string,"Releasing buffer screen
+",00423bf0
+00463ea8,18,string,"Releasing screen
+",00423bf0
+00463ec4,9,string,"[%d] %s
+",00423d00
+00463ed0,31,string, %s(%d) : blitting error (%s).,00423d90;00424840;004248f0;00424990;00426cc0;00426fa0
+00463ef0,35,string," %s(%d) : error flipping surfaces
+",00423d90
+00463f14,65,string, %s(%d) : error predefined screen mode variable is out of bounds,00423e80
+00463f58,42,string, %s(%d) : unknown variable (%d) requested,00423e80
+00463f84,19,string,unidentified error,00423f50
+00463f98,38,string,surface was created in different mode,00423f50
+00463fc0,35,string,previous blit is still in progress,00423f50
+00463fe4,45,string,display is currently in an unsuppported mode,00423f50
+00464014,48,string,access to surface denied because memory is gone,00423f50
+00464044,46,string,application already created a primary surface,00423f50
+00464074,54,string,the surface being used is not a palette based surface,00423f50
+004640ac,59,string,there is no hardware support for 16- or 256 color palettes,00423f50
+004640e8,45,string,there was no palette attached to the surface,00423f50
+00464118,57,string,(hardware) no mipmap texture mapping hardware is present,00423f50
+00464154,58,string,there is no software emulation for the requested function,00423f50
+00464190,75,string,hardware only dd objects not allowed; driver does not support any hardware,00423f50
+004641dc,41,string,surface type incompatible with operation,00423f50
+00464208,27,string,direct draw invalid gui id,00423f50
+00464224,69,string,"this surface was implicitly created, therefore restore is impossible",00423f50
+0046426c,90,string,dd is prevented from restoring state because of subclassing the HWND dd cooperative level,00423f50
+004642c8,110,string,cooperative level for HWND already set. It cannot be reset while the process has surfaces or palettes created,00423f50
+00464338,31,string,exclusive mode was already set,00423f50
+00464358,35,string,direct draw object already created,00423f50
+0046437c,41,string,access to surface denied by other thread,00423f50
+004643a8,32,string,application out of video memory,00423f50
+004643c8,62,string,hardware needed for this operation has already been allocated,00423f50
+00464408,57,string,(hardware) no hardware support for zbuffering is present,00423f50
+00464444,57,string,(hardware) flipping of visible surfaces is not supported,00423f50
+00464480,44,string,exclusive mode necessary for this operation,00423f50
+004644ac,76,string,the setcooperativelevel must be called before attempting to create anything,00423f50
+004644f8,45,string,hardware does not support alpha acceleration,00423f50
+00464528,74,string,"surface does not use an 8 bit palette, while the requested operation does",00423f50
+00464574,49,string,one or more surfaces of the dd object are locked,00423f50
+004645a8,24,string,pixel format is invalid,00423f50
+004645c0,27,string,pointer is not a dd object,00423f50
+004645dc,26,string,screen mode not supported,00423f50
+004645f8,49,string,one or more of the capability bits are incorrect,00423f50
+0046462c,79,string,primary surface creation request is incompatible with existing primary surface,00423f50
+0046467c,31,string,one or more invalid parameters,00423f50
+0046469c,31,string,application out of free memory,00423f50
+004646bc,27,string,operation is not supported,00423f50
+004646d8,26,string,undefined error condition,00423f50
+004646f4,39,string," %s(%d) : could not lock surface (%s)
+",004242f0;00424360;00424440
+0046471c,27,string,D:\work\DxDraw\surface.cpp,004242f0;00424360;00424440;004244d0;00424570;004245d0;00424650;004246e0;00424780
+00464738,42,string," %s(%d) : unidentified focus error (%d).
+",00424360;004244d0;00424780;00426cc0;00426fa0;00427340;0042c620
+00464764,41,string," %s(%d) : could not unlock surface (%s)
+",004244d0;00424570
+00464790,41,string," %s(%d) : could not create surface (%s)
+",004245d0;00424650
+004647bc,46,string," %s(%d) : could not get desc of surface (%s)
+",004246e0
+004647ec,19,string,"init palette done
+",00424b30
+00464800,50,string, %s(%d) : query interface for surface 1 ptr (%s).,00424b30
+00464834,26,string,"back screen locking done
+",00424b30
+00464850,21,string,"back screen locking
+",00424b30
+00464868,50,string, %s(%d) : unable to create attached surface (%s).,00424b30
+0046489c,13,string,"back screen
+",00424b30
+004648ac,39,string," %s(%d) : failed to set color key(%s)
+",00424b30;00425810;004260f0;00429ec0
+004648d4,22,string,"getting pixel format
+",00424b30
+004648ec,14,string,"locking done
+",00424b30
+004648fc,15,string,"locking inter
+",00424b30
+0046490c,9,string,"locking
+",00424b30
+00464918,51,string," %s(%d) : could not create dd2 surface for screen
+",00424b30
+0046494c,49,string, %s(%d) : could not create primary surface (%s).,00424b30
+00464980,10,string,"creating
+",00424b30
+0046498c,13,string,"system info
+",00425040
+0046499c,12,string,"init input
+",00425040
+004649a8,15,string,"screen update
+",00425040
+004649b8,43,string, %s(%d) : could not set display mode (%s).,00425040
+004649e4,27,string,"set display mode %dx%dx%d
+",00425040
+00464a00,21,string,"could not find mode
+",00425040
+00464a18,52,string, %s(%d) : could not query interface dd object (%s).,00425040
+00464a4c,48,string, %s(%d) : could not set cooperative level (%s).,00425040
+00464a7c,23,string,"set cooperative level
+",00425040
+00464a94,43,string, %s(%d) : could not create dd object (%s).,00425040
+00464ac0,27,string,"create direct draw object
+",00425040
+00464adc,17,string,"Finished search
+",00425040
+00464af0,36,string,"starting direct draw driver search
+",00425040
+00464b14,16,string,"window defined
+",00425040
+00464b24,24,string,"failure to make window
+",00425040
+00464b3c,35,string,"*** init xvgalib *** : version %s
+",00425040
+00464b60,12,string,Sep 20 1999,00425040
+00464b6c,60,string," %s(%d) : set a ascii set first, before querying its color
+",00425370;004253a0;004253d0;00425400
+00464ba8,25,string,D:\work\DxDraw\ascii.cpp,00425370;004253a0;004253d0;00425400;00425490;00425550;00425810;00425de0
+00464bc4,53,string," %s(%d) : locking ascii char that is unavailable %d
+",00425490
+00464bfc,51,string," %s(%d) : index out of mem_image array failure %d
+",00425490;00425550;00429ec0;0042a0d0;0042a190;0042a200
+00464c30,41,string," %s(%d) : current ascii set not defined
+",00425490;00425550
+00464c5c,55,string," %s(%d) : unlocking ascii char that is unavailable %d
+",00425550
+00464c94,22,string,"	Importing char data
+",00425810
+00464cac,61,string,"	Largest buffer size of character set found, %d of char %d.
+",00425810
+00464cec,25,string,"Load_new_ascii_set(%s) 
+",00425810
+00464d08,50,string,%s (%d): Only 8 and 16 bit ascii-fonts supported.,00425de0
+00464d64,49,string, %s(%d) : (get_mouse_type) mouse not initialised,00426070
+00464d98,25,string,D:\work\DxDraw\Mouse.cpp,00426070;004260a0;004260f0;004262c0;00426300;00426340;00426480;00426500;00426550;004267d0;00426a20;00426ab0;00426b60
+00464db4,50,string, %s(%d) : (set_mouse_type) Unknow mouse type (%d),004260a0
+00464de8,77,string, %s(%d) : (set_mouse_type) Can't change type if mouse is already initialised,004260a0
+00464e38,61,string, %s(%d) : (init_mouse) Unable to load default windows cursor,004260f0
+00464e78,49,string, %s(%d) : (init_mouse) No mouse_anim initialised,004260f0
+00464eac,46,string, %s(%d) : (mouse_on) Mouse is not initialised,004262c0
+00464edc,47,string, %s(%d) : (mouse_off) Mouse is not initialised,00426300
+00464f0c,78,string,"%s(%d) : (set_mouse_anim) mouse anim is to big max. (width: %d, height: %d).
+",00426340
+00464f5c,85,string,"%s(%d) : (set_mouse_anim) mouse image (%d) is trying to dereference a NULL pointer.
+",00426340
+00464fb4,67,string,"%s(%d) : (set_mouse_anim) image %d used, is out side bounds (%d).
+",00426340
+00464ff8,89,string," %s(%d) : (set_mouse_anim) illegal frame nr for mouse %d (max %d), current animation %d
+",00426340
+00465054,90,string," %s(%d) : (set_mouse_anim) illegal animation for mouse %d (max %d), current animation %d
+",00426340
+004650b0,70,string, %s(%d) : (set_mouse_anim) You can't change the windows default mouse,00426340
+004650f8,51,string, %s(%d) : (get_mouse_pos) Mouse is not initialised,00426480
+0046512c,55,string, %s(%d) : (set_mouse_hotspot) Mouse is not initialised,00426500
+00465164,129,string," %s(%d) : (store_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",00426550
+004651e8,131,string," %s(%d) : (restore_mouse_button) blitting error %s (source -> x: %d, y: %d, bx: %d, by: %d : dest -> x: %d, y: %d, bx: %d, by: %d)",004267d0
+0046526c,49,string, %s(%d) : (draw_mouse) No mouse animation is set,00426a20;00426ab0
+004652a0,66,string, %s(%d) : (draw_mouse) You can't change the windows default mouse,00426a20;00426ab0
+004652e4,48,string, %s(%d) : (draw_mouse) Mouse is not initialised,00426a20;00426ab0
+00465314,50,string, %s(%d) : (handle_mouse) Mouse is not initialised,00426b60
+0046534c,43,string, %s(%d) : illegal clipping limit bottom y.,00426c10
+00465378,43,string, %s(%d) : illegal clipping limit bottom x.,00426c10
+004653a4,40,string, %s(%d) : illegal clipping limit top y.,00426c10
+004653cc,40,string, %s(%d) : illegal clipping limit top x.,00426c10
+004653f4,28,string,D:\work\DxDraw\Clipblit.cpp,00426c10;00426cc0;00426fa0;00427340;00427970;00427d40
+00465410,33,string," %s(%d) : no clipping limit set
+",00427340;00427970
+00465434,96,string," %s(%d) : set mem image (%d) to screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00427340;00427970
+00465494,101,string," %s(%d) : set mem image (%d) to back screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00427340;00427970
+004654fc,103,string," %s(%d) : set mem image (%d) to buffer screen blitting error (%d,%d) , (%d,%d) , (%d,%d) (%d,%d) (%s).",00427340;00427970
+00465564,29,string," %s(%d) : had to restore %d
+",00427340;00427970
+00465584,45,string," %s(%d) : blt with unallocated mem image %d
+",00427340
+004655b4,34,string," %s(%d) : illegal array index %d
+",00427340
+004655d8,74,string," %s(%d) : illegal character index %d (max=%d)
+D:\work\DxDraw\Clipblit.cpp",00427970
+00465624,47,string, %s(%d) : blt_surf_2_surf blitting error (%s).,00427d40
+00465654,69,string, %s(%d) : DDError: blt_surf_2_surf : getting dest surface desc (%s).,00427d40
+0046569c,71,string, %s(%d) : DDError: blt_surf_2_surf : getting source surface desc (%s).,00427d40
+004656e8,24,string," %s(%d) : QUIT MESSAGE
+",00428190
+00465700,27,string," %s(%d) : DESTROY MESSAGE
+",00428190
+0046571c,23,string,D:\work\DxDraw\Msg.cpp,00428190
+00465820,19,string,error unidentified,004287d0
+00465834,55,string,unitialized error ; call the initialize function first,004287d0
+0046586c,64,string,caller doesn't have the priority level needed for this function,004287d0
+004658ac,39,string,no sound driver is installed/available,004287d0
+004658d4,34,string,specified format is not supported,004287d0
+004658f8,63,string,this function is not valid for the current state of the object,004287d0
+00465938,43,string,invalid parameters passed to this function,004287d0
+00465964,78,string,request failed because resources (like priority level) were already allocated,004287d0
+004659b4,54,string,not enough memory free for the direct sound subsystem,004287d0
+004659ec,44,string,this function is not supported at this time,004287d0
+00465a18,35,string,object doesn't support aggregation,004287d0
+00465a3c,53,string," %s(%d) : not enough memory to retrieve driver info
+",004288e0;0042fb80
+00465a74,27,string,"secondary driver found %d
+",00428960;0042fc00
+00465a98,22,string,"sb16 driver found %d
+",00428960
+00465ab0,9,string,SB16.VXD,00428960
+00465abc,8,string,"%s, %s
+",00428960;0042fc00
+00465ac4,52,string," %s(%d) : error starting primary sound buffer (%s)
+",00428aa0
+00465af8,37,string," %s(%d) : error setting format (%s)
+",00428aa0
+00465b20,44,string," %s(%d) : error creating sound buffer (%s)
+",00428aa0;00428be0;00428cb0
+00465b4c,25,string,D:\work\DxDraw\Sound.cpp,00428aa0;00428be0;00428cb0;00428db0;00428df0;00428e90;00429140;004292e0;00429590;00429650;004296e0;004299a0;00429bd0
+00465b68,47,string," %s(%d) : error creating 3d sound buffer (%s)
+",00428cb0
+00465b98,47,string," %s(%d) : error duplicating sound buffer (%s)
+",00428db0
+00465bc8,47,string," %s(%d) : getting sound status failed %d (%s)
+",00428df0;00428e90
+00465bf8,49,string," %s(%d) : illegal sound buffer index %d [0..%d]
+",00428df0;00428e90
+00465c2c,45,string," %s(%d) : error releasing sound buffer (%s)
+",00428e90;00429140
+00465c5c,12,string,"%d used %d
+",004290e0
+00465c68,13,string,"deleting %d
+",00429140
+00465c78,27,string,"Discard xvga_sound buffer
+",00429260
+00465c94,23,string,"release sound buffers
+",00429260
+00465cac,28,string,"Deleting all sound buffers
+",00429260
+00465cc8,19,string,"Exiting Sound Lib
+",00429260
+00465cdc,37,string,"setting sound format %dHz %dbits %s
+",004292e0
+00465d0c,7,string,STEREO,004292e0
+00465d14,45,string," %s(%d) : error illegal sound mode selected
+",004292e0
+00465d44,53,string," %s(%d) : not enough memory to create sound buffers
+",004292e0
+00465d7c,45,string," %s(%d) : error setting the coop level (%s)
+",004292e0
+00465dac,40,string,"Default driver init failure : No sound
+",004292e0
+00465dd4,44,string," %s(%d) : error creating sound object (%s)
+",004292e0
+00465e00,22,string,"Using default driver
+",004292e0
+00465e18,56,string,"Attempting to use secondary (unknown) driver succesful
+",004292e0
+00465e50,36,string,"Attempting to use secondary driver
+",004292e0
+00465e74,41,string,"Attempting to use sb16 driver succesful
+",004292e0
+00465ea0,31,string,"Attempting to use sb16 driver
+",004292e0
+00465ec0,46,string," %s(%d) : sound buffer index illegal %d (%s)
+",00429590;00429650
+00465ef0,41,string," %s(%d) : sound buffer index illegal %d
+",00429590;00429650
+00465f1c,63,string," %s(%d) : attempt at setting buffer %d to illegal volume %dDb
+",00429590
+00465f5c,50,string," %s(%d) : error unlocking sound buffer (%d) (%s)
+",004296e0
+00465f90,48,string," %s(%d) : error locking sound buffer (%d) (%s)
+",004296e0
+00465fc0,27,string,"align       :%d stereo %d
+",00429810
+00465fdc,17,string,"bpps        :%d
+",00429810
+00465ff0,17,string,"samplerate  :%d
+",00429810
+00466004,17,string,"bufferlength:%d
+",00429810
+00466018,18,string,"file        : %s
+",00429810
+0046602c,6,string,"[%s]
+",00429810
+00466034,39,string," %s(%d) : error playing sound %d (%s)
+",004299a0;00429bd0
+0046605c,22,string,"playing %s buffer %d
+",004299a0;00429bd0
+00466074,19,string,"duplicate used %d
+",004299a0;00429bd0
+00466088,29,string," %s(%d) : duplicate buffers
+",004299a0;00429bd0
+004660a8,20,string,"new buffer used %d
+",004299a0;00429bd0
+004660c0,26,string,D:\work\DxDraw\Sprite.cpp,00429e10;00429ec0;0042a0d0;0042a190;0042a200;0042a250
+004660dc,51,string," %s(%d) : alloc_mem_images : unkown alloc type %d
+",00429e10
+00466110,51,string," %s(%d) : error illegal mem image size %d (%d,%d)
+",00429ec0
+00466144,51,string," %s(%d) : illegal alloc type %d for mem image #%d
+",00429ec0;0042a0d0
+00466178,41,string," %s(%d) : illegal mem_ysize ( %d ) = %d
+",00429ec0
+004661a4,41,string," %s(%d) : illegal mem_xsize ( %d ) = %d
+",00429ec0
+004661d0,9,string,"pf none
+",0042a250
+004661dc,23,string,"converting to 24 bits
+",0042a250
+004661f4,23,string,"converting to 16 bits
+",0042a250
+0046620c,31,string,"converting from 24 to 16 bits
+",0042a250;0042a720
+0046622c,57,string,%s(%d) : index file seek error (probably wrong index %d),0042a250
+0046626c,27,string,"%s allocating images done
+",0042a720
+00466288,24,string,"%s allocating image %d
+",0042a720
+004662a0,22,string,"%s allocating images
+",0042a720
+004662b8,22,string,"%s maxmemimages = %d
+",0042a720
+004662e4,66,string, %s(%d) : (dispatch_form_message) Unused control type found (%d) ,0042aba0
+00466328,25,string,D:\work\DxDraw\Forms.cpp,0042aba0;0042acb0;0042adf0;0042ae70;0042af90;0042b1a0;0042b230;0042b2a0;0042b2f0;0042b3b0;0042b410;0042b490;0042b4f0;0042b550;0042b5b0;0042b610;0042b670;0042b6d0;0042b720;0042b780;0042b7c0;0042b860;0042b990;0042bb80
+00466344,73,string, %s(%d) : (set_control_state) areabutton control's can't have focus (%d),0042acb0
+00466390,46,string, %s(%d) : (set_control_state) No active from ,0042acb0
+004663c0,79,string, %s(%d) : (set_control_state) control doesn't existed (%d) nmbofcontrols (%d) ,0042acb0
+00466410,42,string, %s(%d) : (focus_control) No active from ,0042adf0
+0046643c,75,string, %s(%d) : (focus_control) control doesn't existed (%d) nmbofcontrols (%d) ,0042adf0
+00466488,79,string, %s(%d) : (draw_control_text) control doesn't existed (%d) nmbofcontrols (%d) ,0042ae70;0042af90
+004664d8,99,string, %s(%d) : (draw_control_text) trying to print text with illegal img font (not loaded) control (%d),0042af90
+0046653c,70,string, %s(%d) : (draw_control_text) invalid text type (%d) for control (%d),0042b1a0;0042b230
+00466584,38,string,%s(%d) : control illegal frame image.,0042b2a0
+004665ac,113,string, %s(%d) : (check_control_position) lower rigth corner is off screen control (%d) w (%d) h (%d) w+x (%d) h+y (%d),0042b2f0
+00466620,99,string," %s(%d) : (check_control_position) width or height is negative or zero, control (%d) w (%d) h (%d)",0042b2f0
+00466684,94,string, %s(%d) : (check_control_position) upper left corner is off screen control (%d) x (%d) y (%d),0042b2f0
+004666e4,88,string, %s(%d) : (get_previous_control_index) control doesn't existed (%d) nmbofcontrols (%d) ,0042b3b0
+0046673c,84,string, %s(%d) : (get_next_control_index) control doesn't existed (%d) nmbofcontrols (%d) ,0042b410
+00466790,64,string, %s(%d) : (get_old_control_state) control doesn't existed (%d) ,0042b490
+004667d0,58,string, %s(%d) : (get_control_type) control doesn't existe (%d) ,0042b4f0
+0046680c,60,string, %s(%d) : (get_control_state) control doesn't existed (%d) ,0042b550
+00466848,56,string, %s(%d) : (get_control_x) control doesn't existed (%d) ,0042b5b0;0042b610
+00466880,56,string, %s(%d) : (get_control_y) control doesn't existed (%d) ,0042b670
+004668b8,59,string, %s(%d) : (get_control_index) window isn't a control (%d) ,0042b6d0
+004668f4,61,string, %s(%d) : (get_control_pointer) window isn't a control (%d) ,0042b720
+00466934,68,string, %s(%d) : (get_control_pointer) control doesn't exist (%d) max.(%d),0042b780
+00466978,57,string, %s(%d) : (destroy_form) Unused control type found (%d) ,0042b7c0;0042b860
+004669b4,67,string, %s(%d) : (check_form_key_pressed) Unused control type found (%d) ,0042b990
+004669f8,50,string, %s(%d) : (handle_form) No active from to handle ,0042bb80
+00466a30,59,string,(set_ini_filename) %s(%d) : filename has incorrect lenght.,0042bd50;0042be20
+00466a6c,27,string,D:\work\DxDraw\Inifile.cpp,0042bd50;0042be20;0042be80;0042bec0;0042bf20;0042bf60;0042bfb0;0042c110;0042c160
+00466a88,76,string,"(write_ini_string_setting) %s(%d) : No ini file set, use set_ini_filename .",0042be80
+00466ad4,75,string,"(write_ini_value_setting) %s(%d) : No ini file set, use set_ini_filename .",0042bec0
+00466b20,74,string,"(read_ini_value_setting) %s(%d) : No ini file set, use set_ini_filename .",0042bf20
+00466b6c,75,string,"(read_ini_string_setting) %s(%d) : No ini file set, use set_ini_filename .",0042bf60
+00466bb8,83,string,(get_ini_arguments_online) %s(%d) : the lenght of an argument is to big (max. %d).,0042bfb0
+00466c0c,75,string,(get_ini_arguments_online) %s(%d) : to many arguments on a line (max. %d).,0042bfb0
+00466c60,66,string,(get_ini_argument_value) %s(%d) : index is invalid (%d) (max.%d).,0042c110;0042c160
+00466caf,29,string,"?Joystick invalid params
+",
+00466cd4,25,string," %s(%d) : error reading
+",0042c4b0
+00466cf0,25,string,D:\work\DxDraw\Rcpcx.cpp,0042c4b0;0042c620
+00466d0c,18,string,"bpl %d, width %d
+",0042c620
+00466d24,63,string, %s(%d) : (set_ownedit_keys_allowed) string to long max. (%d).,0042ca40
+00466d64,27,string,D:\work\DxDraw\Ownedit.cpp,0042ca40;0042cab0;0042cd00;0042ce90;0042d320;0042d350
+00466d80,84,string,"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890.<,/?![]\%$&*+-=>:;' ",0042caa0;00430070
+00466dd8,80,string, %s(%d) : (show_cursor) trying to print text with illegal img font (not loaded),0042cab0
+00466e2c,6,string,%-99s,0042cc50
+00466e34,85,string, %s(%d) : (show_edit_string) trying to print text with illegal img font (not loaded),0042cd00
+00466e8c,66,string, %s(%d) : (get_ownedit_box_text) control isn't a owneditbox (%d) ,0042ce90
+00466ed0,56,string, %s(%d) : (destroy_ownedit_box) no valid window handle.,0042d320
+00466f08,84,string, %s(%d) : (create_ownedit_box) default string is longer than max (%d) string length,0042d350
+00466f5c,47,string,Unable to create a window for ownedit box (%d),0042d350
+00466f8c,7,string,BUTTON,0042d350;00430650;00430bd0;00431740;00431d70
+00466f94,87,string, %s(%d) : (create_ownedit_box) trying to print text with illegal img font (not loaded),0042d350
+00466fec,94,string, %s(%d) : (create_ownedit_box) number of chars may not be zero or negative or higher than %d ,0042d350
+0046704c,100,string, %s(%d) : (create_ownedit_box) number of lines may not be zero or negative and max. (%d) value (%d),0042d350
+0046712c,14,string," %-*.*s %-*d
+",0042d850
+0046713c,8,string,"%-*.*s
+",0042d850
+00467144,49,string,------------------------------------------------,0042d850
+00467178,16,string," %-*.*s %-*.*s
+",0042d850
+00467188,8,string,Bestand,0042d850
+00467190,8,string,Grootte,0042d850
+004671a0,41,string," %s(%d) : error while reading file list
+",0042d850
+004671cc,59,string," %s(%d) : error not enough memory to allocate a file list
+",0042d850
+00467208,29,string,%s(%d) : could not open <%s>,0042d850
+00467228,65,string," %s(%d) : warning : double call to init_fileio potential error.
+",0042d850
+0046726c,26,string,D:\work\DxDraw\Fileio.cpp,0042d850;0042db20;0042dc80;0042ddf0;0042de90
+00467288,45,string,%s(%d) : fseeking past end or begin of file!,0042db20
+004672b8,44,string,"%s(%d) : fseeking past end file! (%d,%d,%d)",0042db20
+004672e4,29,string,"%s(%d) : illegal fseek cmd.
+",0042db20
+00467304,31,string,%s(%d) : null ptr assignment !,0042db20;0042ddf0
+00467324,37,string," %s(%d)  : file open succeeded [%s]
+",0042dc80
+0046734c,56,string," %s(%d)  : file open succeeded [%s] %d/%d pos %d %d %d
+",0042dc80
+00467384,34,string," %s(%d)  : file open failed [%s]
+",0042dc80
+004673a8,41,string, %s(%d) : unopened resource file access!,0042ddf0
+004673d4,23,string," %s(%d)  : file close
+",0042ddf0
+004673ec,37,string," %s(%d) : failure to free file list
+",0042de90
+00467414,64,string, %s(%d) : (add_control_to_list) control is already in use (%d).,0042e030
+00467454,28,string,D:\work\DxDraw\Controls.cpp,0042e030
+00467470,35,string,program installation check failed ,0042e0b0;0042e0f0
+00467570,49,string,"%s[%d]: Null string as error string not allowed
+",0042e0b0
+004675a4,28,string,D:\work\DxDraw\Filepath.cpp,0042e0b0
+004675c8,6,string,x:\%s,0042e0f0
+004675d0,8,string,x:%s\%s,0042e0f0
+004675d8,21,string,"failed goto path=%s
+",0042e1e0
+004675f4,9,string,"path=%s
+",0042e1e0
+00467600,27,string,D:\work\DxDraw\Pformat.cpp,0042e2b0;0042e3f0;0042e580;0042e750;0042e910
+0046761c,70,string,"%s (%d): Translation from 24 bits to 8 bit palettized not supported.
+",0042e2b0;0042e3f0
+00467664,56,string," %s(%d) : error please use get_xvga_pixel_format first
+",0042e2b0;0042e3f0;0042e580;0042e750
+0046769c,19,string,"not yet supported
+",0042e580;0042e750
+004676b0,60,string,"%s (%d): Translation from 24 bits to % bits not supported.
+",0042e750
+004676ec,42,string, %s(%d) : unable to get pixelformat (%s).,0042e910
+00467718,43,string, %s(%d) : (save_bmp) can't create file %s.,0042ea60
+00467744,23,string,D:\work\DxDraw\Bmp.cpp,0042ea60
+0046775c,41,string,"%s(%d) - Game CD-ROM was %s in drive %c
+",0042ec80
+00467788,8,string,removed,0042ec80
+00467790,9,string,inserted,0042ec80
+0046779c,68,string,"%s(%d) - cd-rom handlers require call of xvga_locate_cdrom() first
+",0042ec80
+004677e0,25,string,D:\work\DxDraw\cdrom.cpp,0042ec80
+00467928,37,string," %s(%d) : unidentified focus error.
+",0042ee70
+00467950,24,string,D:\work\DxDraw\Font.cpp,0042ee70
+00467968,43,string," %s(%d) : could not create a palette (%s)
+",0042f4c0
+00467994,48,string," %s(%d) : 16 bit screen mode -> ignore palette
+",0042f4c0
+004679c4,57,string," %s(%d) : error not enough memory to allocate a palette
+",0042f4c0
+00467a00,23,string,D:\work\DxDraw\Pal.cpp,0042f4c0;0042f580;0042f6a0
+00467a18,42,string," %s(%d) : could not set the palette (%s)
+",0042f580
+00467a44,33,string," %s(%d) : unknown focus defined
+",0042f580
+00467a68,39,string," %s(%d) : palette was not initialized
+",0042f580;0042f6a0
+00467a90,34,string," %s(%d) : could set entries (%s)
+",0042f6a0
+00467ab4,61,string," %s(%d) : trying to reference an illegal palette entry (%d)
+",0042f6a0
+00467af4,43,string," %s(%d) : illegal palette base entry (%d)
+",0042f6a0
+00467b2c,68,string," s(%d) : error attempting to find cdrom before drive list was made
+",0042f760
+00467b70,26,string,D:\work\DxDraw\Hwinfo.cpp,0042f760;0042f7e0;0042ff50;0042ffb0
+00467b8c,13,string,"%s = FLOPPY
+",0042f7e0
+00467b9c,10,string,"%s = RAM
+",0042f7e0
+00467ba8,10,string,"%s = HDD
+",0042f7e0
+00467bb4,12,string,"%s = CDROM
+",0042f7e0
+00467bc0,14,string,"%s = NETWORK
+",0042f7e0
+00467bd0,18,string,"%s = UNAVAILABLE
+",0042f7e0
+00467bec,60,string," %s(%d) : error not enough memory to allocate a drive list
+",0042f7e0
+00467c28,42,string,"Windows 95 thinks this is a slow machine
+",0042f970
+00467c54,20,string,"Network is present
+",0042f970
+00467c68,18,string,"Mouse is present
+",0042f970
+00467c7c,23,string,"Startup = Normal Boot
+",0042f970
+00467c94,26,string,"Startup = Safe Mode Boot
+",0042f970
+00467cb0,39,string,"Startup = Safe Mode Boot With Network
+",0042f970
+00467cd8,25,string,"386 processor installed
+",0042f970
+00467cf4,25,string,"486 processor installed
+",0042f970
+00467d10,29,string,"Pentium processor installed
+",0042f970
+00467d30,29,string,"Unknown processor installed
+",0042f970
+00467d50,32,string,"Memory Load (of total)    : %d
+",0042f970
+00467d70,35,string,"Available Physical Memory : %d Kb
+",0042f970
+00467d94,35,string,"Total Physical Memory     : %d Kb
+",0042f970
+00467db8,15,string,"Username = %s
+",0042f970
+00467dc8,19,string,"Computername = %s
+",0042f970
+00467ddc,28,string,"Getting system information
+",0042f970
+00467df8,8,string,display,0042fc00
+00467e00,27,string,"Monster 2 driver found %d
+",0042fc00
+00467e1c,7,string,mnstr2,0042fc00
+00467e24,35,string,"Righteous dd3ddfx driver found %d
+",0042fc00
+00467e4c,25,string,"dd3ddfx driver found %d
+",0042fc00
+00467e68,7,string,DD3Dfx,0042fc00
+00467e70,22,string,"3dfx driver found %d
+",0042fc00
+00467e90,30,string,"using user defined driver %d
+",0042fdf0
+00467eb0,35,string,"using unknown secondary driver %d
+",0042fdf0
+00467ed4,22,string,"using 3dfx driver %d
+",0042fdf0
+00467eec,15,string,"mode %d,%d,%d
+",0042ff00
+00467efc,31,string,"done getting screen mode info
+",0042ff50
+00467f1c,47,string," %s(%d) : could not get mode information (%s)
+",0042ff50
+00467f4c,26,string,"getting screen mode info
+",0042ff50
+00467f68,55,string," %s(%d) : illegal mode index, undefined internal mode
+",0042ffb0
+00467fa0,60,string, %s(%d) : (set_edit_keys_allowed) string to long max. (%d).,00430010
+00467fdc,27,string,D:\work\DxDraw\Editbox.cpp,00430010;00430080;004300d0
+00467ff8,53,string, %s(%d) : (destroy_edit_box) no valid window handle.,00430080
+00468030,77,string, %s(%d) : (destroy_edit_box) edit box not initialised. (call init_edit_box) ,00430080
+00468080,44,string,Unable to create a window for edit box (%d),004300d0
+004680b4,84,string, %s(%d) : (edit_windows_box) height of edit box (%d) to small for font height (%d) ,004300d0
+00468108,74,string, %s(%d) : (edit_windows_box) number of chars may not be zero or negative ,004300d0
+00468154,82,string, %s(%d) : (edit_windows_box) number of lines may not be zero or negative (min. 1),004300d0
+004681a8,77,string, %s(%d) : (edit_windows_box) edit box not initialised. (call init_edit_box) ,004300d0
+004681f8,56,string, %s(%d) : (destroy_radiobutton) no valid window handle.,00430620
+00468230,28,string,D:\work\DxDraw\Radiobut.cpp,00430620;00430650;00430880
+0046824c,47,string,Unable to create a window for radiobutton (%d),00430650
+0046827c,81,string, %s(%d) : (create_radiobutton) not enough button states/frames in anim (5) (%d) ,00430650
+004682d0,66,string," %s(%d) : (draw_radiobutton) no valid window handle, not in form.",00430880
+00468314,55,string, %s(%d) : (destroy_animbutton) no valid window handle.,00430ba0
+0046834c,28,string,D:\work\DxDraw\Animbuts.cpp,00430ba0;00430f40
+00468368,46,string,Unable to create a window for animbutton (%d),00430bd0
+00468398,65,string," %s(%d) : (draw_animbutton) no valid window handle, not in form.",00430f40
+004683e0,55,string, %s(%d) : (destroy_areabutton) no valid window handle.,00431360
+00468418,28,string,D:\work\DxDraw\areabuts.CPP,00431360;00431390
+00468434,46,string,Unable to create a window for areabutton (%d),00431390
+00468464,7,string,STATIC,00431390;00468cb8
+0046846c,79,string, %s(%d) : (create_areabutton) no width or height given width (%d) height (%d).,00431390
+004684bc,76,string, %s(%d) : (get_togglebutton_togglestate) control isn't a togglebutton (%d) ,00431680
+00468508,28,string,D:\work\DxDraw\Tgglbuts.cpp,00431680;00431710;004318d0
+00468524,74,string, %s(%d) : (set_togglebutton_togglestate) state doesn't exist (max.) (%d) ,00431680
+00468570,69,string, %s(%d) : (set_togglebutton_togglestate) control doesn't exist (%d) ,00431680
+004685b8,57,string, %s(%d) : (destroy_togglebutton) no valid window handle.,00431710
+004685f4,48,string,Unable to create a window for togglebutton (%d),00431740
+00468624,67,string," %s(%d) : (draw_togglebutton) no valid window handle, not in form.",004318d0
+00468668,51,string, %s(%d) : (destroy_button) no valid window handle.,00431d40
+0046869c,27,string,D:\work\DxDraw\Buttons.cpp,00431d40;00431d70;00431fb0
+004686b8,68,string, %s(%d) : (create_button) Anim focus needs more frames then 1 (%d) ,00431d70
+004686fc,49,string,Unable to create a window for controlbutton (%d),00431d70
+00468730,76,string, %s(%d) : (create_button) not enough button states/frames in anim (4) (%d) ,00431d70
+0046877c,61,string," %s(%d) : (draw_button) no valid window handle, not in form.",00431fb0
+004687bc,64,string,"%s(%d) - Error creating button from element ""%s"" in frame ""%s""
+",004329b1
+004687fc,46,string,"%s(%d) - Did you turn on exception handling?
+",00432920
+0046882c,30,string,D:\work\test2d\CImgButton.cpp,00432920;004329b1
+0046884c,15,string,InputButton%ld,00432e20
+0046885c,30,string,"%s(%d) - Not an input button
+",00432e20
+0046887c,37,string,"%s(%d) - Button collection is empty
+",00432e20
+004688a4,36,string,D:\work\test2d\CBrowserDocument.cpp,00432e20;004331b0;00433540;00433940;00433bc0;00434020
+004688c8,6,string,INPUT,00432e20
+004688d0,25,string,"Events connected for %s
+",004331b0
+004688ec,18,string,"Adding button %s
+",004331b0
+00468900,9,string,Image%ld,004331b0
+0046890c,36,string,"%s(%d) - Image collection is empty
+",004331b0
+00468934,31,string,"FX %s(%d) - Paragraph is null
+",00433540
+00468954,35,string,"FX %s(%d) - Adding paragraph ""%s""
+",00433540
+00468978,38,string,"FX %s(%d) - No name for paragraph %d
+",00433540
+004689a0,43,string,"FX %s(%d) - Paragraph collection size %ld
+",00433540
+004689cc,43,string,"FX %s(%d) - Paragraph collection is empty
+",00433540
+004689fc,42,string,"FX %s(%d) - Getting paragraph collection
+",00433540
+00468a28,33,string,"FX %s(%d) - Removing paragraphs
+",00433540
+00468a4c,18,string,"deleting link %d
+",00433850
+00468a60,20,string,"%s(%d) - Adding %s
+",00433940
+00468a74,36,string,"%s(%d) - Links collection is empty
+",00433940
+00468a9c,53,string,"FX %s(%d) - Leave CBrowserDocument::ReloadObjects()
+",00433bc0
+00468ad4,27,string,"FX %s(%d) - ReloadLinks()
+",00433bc0
+00468af0,32,string,"FX %s(%d) - ReloadParagraphs()
+",00433bc0
+00468b10,28,string,"FX %s(%d) - ReloadImages()
+",00433bc0
+00468b2c,29,string,"FX %s(%d) - ReloadButtons()
+",00433bc0
+00468b4c,53,string,"FX %s(%d) - Enter CBrowserDocument::ReloadObjects()
+",00433bc0
+00468b84,46,string,"%s(%d) - Error navigating frame ""%s"" to ""%s""
+",00434020
+00468bb4,33,string,"* DESTRUCTOR CControlWindowImpl
+",004341f0;00437280;00437530
+00468bd8,23,string,"* AFTER delete m_Site
+",004341f0;004360b0;00437280;00437530
+00468bf0,24,string,"* BEFORE delete m_Site
+",004341f0;004360b0;00437280;00437530
+00468c67,17,string,FCControlSite,
+00468c78,12,string,AHXSTATIC,
+00468cd8,32,string,D:\work\test2d\CBrowserImpl.cpp,00435ae0;00435c50;004363c0;004364d0;00436620;00436780;00436980;00436a80;00437280;004374c0
+00468cf8,30,string,"%s(%d) - Calling Navigate2()
+",00435ae0
+00468d18,33,string,"%s(%d) - Done setting the focus
+",00435c50
+00468d3c,28,string,"%s(%d) - Setting the focus
+",00435c50
+00468d58,52,string,"%s(%d) - Browser has no connection point container
+",00435c50
+00468d8c,59,string,"%s(%d) - Browser does not supports DIID_DWebBrowserEvents
+",00435c50
+00468dc8,36,string,"%s(%d) - Connecting browser events
+",00435c50
+00468dec,23,string,"%s(%d) - QI(IUnknown)
+",00435c50
+00468e04,35,string,"%s(%d) - Finding connection point
+",00435c50
+00468e28,40,string,"%s(%d) - QI(IConnectionPointContainer)
+",00435c50
+00468e50,25,string,"%s(%d) - QI(OleControl)
+",00435c50
+00468e6c,27,string,"%s(%d) - Set offline mode
+",00435c50
+00468e88,30,string,"%s(%d) - Setting the browser
+",00435c50
+00468ea8,33,string,"%s(%d) - Initializing the proxy
+",00435c50
+00468ecc,30,string,"%s(%d) - Getting the unknown
+",00435c50
+00468eec,33,string,"%s(%d) - Hosting browser not ok
+",00435c50
+00468f10,26,string,"%s(%d) - Adding ref done
+",00435c50
+00468f2c,29,string,"%s(%d) - Hosting browser ok
+",00435c50
+00468f4c,30,string,D:\work\test2d\CBrowserImpl.h,00435c50
+00468f6c,36,string,"%s(%d) - Adding browser to control
+",00435c50
+00468f90,41,string,"%s(%d) - Failed creating browser holder
+",00435c50
+00468fbc,15,string,"unsubclassing
+",004360b0
+00468fcc,15,string,"deleting site
+",004360b0
+00468fdc,40,string,"releasing the browser active x control
+",004360b0
+00469004,25,string,"deleting browser holder
+",004360b0
+00469020,26,string,"destroying holder window
+",004360b0
+0046903c,35,string,"Disconnecting from browser events
+",004360b0
+00469060,13,string,"Deleting %d
+",004360b0
+00469070,31,string,"Disconnecting objects from %d
+",004360b0
+00469090,24,string,"Disconnecting frame %d
+",004360b0
+004690a8,24,string,"We're having %d frames
+",004360b0
+004690c0,18,string,"Removing objects
+",004360b0
+004690d4,39,string,"%s(%d) - Error getting IHTMLDocument2
+",004363c0
+004690fc,53,string,"%s(%d) - Error QI(IHTMLWindow2) from IHTMLDocument2
+",004363c0
+00469134,50,string,"%s(%d) - Error QI(IHTMLDocument2) from IDispatch
+",004364d0
+00469168,39,string,"%s(%d) - Error getting IHTMLDocument*
+",004364d0
+00469190,24,string,"%s(%d) - Has no frames
+",00436620
+004691a8,31,string,"%s(%d) - No frames collection
+",00436620
+004691c8,48,string,"%s(%d) - No document pointer for this document
+",00436620
+004691f8,32,string,"FX %s(%d) - Exit ReloadObjects
+",00436780
+00469218,34,string,"FX %s(%d) - Connecting to events
+",00436780
+0046923c,40,string,"FX %s(%d) - ReloadObjects for document
+",00436780;00436a80
+0046926c,41,string,"FX %s(%d) - Adding main to frames array
+",00436780;00436a80
+00469298,31,string,"FX %s(%d) - Creating new main
+",00436780
+004692b8,33,string,"FX %s(%d) - Enter ReloadObjects
+",00436780
+004692dc,35,string,"FX %s(%d) - Clearing frames array
+",00436980
+00469300,44,string,"FX %s(%d) - Adding frame ""%s"" to hierarchy
+",00436a80
+0046932c,31,string,"FX %s(%d) - Already found one
+",00436a80
+0046934c,40,string,"FX %s(%d) - Frame ""%s"" loading in main
+",00436a80
+00469374,33,string,"FX %s(%d) - Mother is reloading
+",00436a80
+00469398,25,string,"FX %s(%d) - Adding main
+",00436a80
+004693b4,36,string,"FX %s(%d) - Mother contains frames
+",00436a80
+00469438,92,string,nstalleerd te zijn. Installeer MS Internet Explorer 5 opnieuw om het spel te kunnen spelen.,
+00469494,23,string,"-> Installed IE %s <-
+",004370f0
+004694ac,8,string,Version,004370f0
+004694b4,15,string,"RegOpenFailed
+",004370f0
+004694c4,37,string,Software\Microsoft\Internet Explorer,004370f0
+004694ec,41,string,"%s(%d) - Returning from BrowserCreate()
+",00437280
+00469518,52,string,"%s(%d) - BrowserCreate() failing creation CBrowser
+",00437280
+0046954c,48,string,"%s(%d) - BrowsingCreate() failing new CBrowser
+",00437280
+0046957c,34,string,"%s(%d) - Deleting browser %8.8lx
+",004374c0
+004695a0,36,string,"%s(%d) - Destroying browser %8.8lx
+",004374c0
+004695c4,40,string,"%s(%d) - BrowserDestroy(%8.8lx) enters
+",004374c0
+004695ec,10,string,ATL:%8.8X,00438370
+004695f8,40,string,"* SUCCESFULLY LOADED %s FROM RESOURCES
+",004385a0
+00469620,54,string,"%s(%d) - Could not load cursor (%s), error %lu (%lx)
+",004385a0
+00469658,33,string,D:\work\test2d\WindowsCursor.cpp,004385a0;00438640
+0046967c,43,string,"%s(%d) - Could not set WH_GETMESSAGE hook
+",00438640
+004696a8,8,string,NOTHING,00438640
+004696b0,49,string,"%s(%d) - First call CNameSpaceFactory::Create()
+",00438810
+004696e4,37,string,D:\work\test2d\CNameSpaceFactory.cpp,00438810;00438970
+0046970c,20,string,"CREATING NAMESPACE
+",004388d0
+00469720,41,string,"%s(%d) - Could not get internet session
+",00438970
+0046974c,47,string,"%s(%d) - Could not install name space session
+",00438970
+0046977c,10,string,dbdavilex,00438970
+00469788,27,string,"* Unregistering namespace
+",00438ab0
+004697a4,43,string,"%s(%d) - Not succeeded advising for event
+",00438df0
+004697d0,32,string,D:\work\test2d\CHTMLElement.cpp,00438df0
+004697f0,7,string,"Click
+",00439140
+00469800,8,string,button,004394b0
+00469810,29,string,"*** IMAGE ready loading ***
+",0043a2a0
+00469830,34,string,"Not succeeded advising for event
+",0043a650
+00469854,32,string,D:\work\test2d\DomUtilities.cpp,0043af00
+00469874,19,string,"Error getting all
+",0043ace0
+00469888,40,string,"%s(%d) - Could not QI for IHTMLElement
+",0043af00
+004698b0,43,string,"%s(%d) - Could not get the element at %ld
+",0043af00
+004698dc,29,string,"* DESTRUCTOR CControlSite()
+",0043b430
+004698fc,30,string,"%s(%d) - Leave HostBrowser()
+",0043b5f0
+0046991c,32,string,"%s(%d) - OLE in place activate
+",0043b5f0
+0046993c,30,string,"%s(%d) - Setting client site
+",0043b5f0
+0046995c,20,string,"%s(%d) - InitNew()
+",0043b5f0
+00469970,33,string,"%s(%d) - Persistent stream init
+",0043b5f0
+00469994,34,string,"%s(%d) - Failed CoCreateInstance
+",0043b5f0
+004699b8,32,string,"%s(%d) - Creating ole instance
+",0043b5f0
+004699d8,16,string,"%s(%d) - CLSID
+",0043b5f0
+004699e8,15,string,shell.explorer,0043b5f0
+004699f8,22,string,"%s(%d) - Subclassing
+",0043b5f0
+00469a10,36,string,"%s(%d) - Already hosting a browser
+",0043b5f0
+00469a34,33,string,"%s(%d) - Enter HostBrowser(%lx)
+",0043b5f0
+00469a58,32,string,D:\work\test2d\CControlSite.cpp,0043b5f0
+00469a78,53,string,"'%s(%d) - Not succeeded advising DWebBrowserEvents2
+",0043bbf0
+00469ab0,54,string,"%s(%d) - QI(IUnknown) from DWebBrowserEvents2 failed
+",0043bbf0
+00469ae8,34,string,D:\work\test2d\CBrowserEvents.cpp,0043bbf0;0043be00;0043c5d0;0043c740;0043c770
+00469b0c,76,string,"%s(%d) - Invalid nr. of args for DISPID_DOCUMENTCOMPLETE %d (should be %d)
+",0043be00
+00469b58,28,string,"%s(%d) - OpenNewWindow(%s)
+",0043be00
+00469b74,6,string,FALSE,0043be00;0043c5d0;0043c740
+00469b84,48,string,"%s(%d) - Event sink param#0 is no VARIANT_BOOL
+",0043be00
+00469bb4,47,string,"%s(%d) - Event sink param#1 is no IDispatch**
+",0043be00
+00469be4,70,string,"%s(%d) - Invalid nr. of args for DISPID_NEWWINDOW2 %d (should be %d)
+",0043be00
+00469c2c,74,string,"%s(%d) - Invalid nr. of args for DISPID_FRAMENEWWINDOW %d (should be %d)
+",0043be00
+00469c78,69,string,"%s(%d) - Invalid nr. of args for DISPID_NEWWINDOW %d (should be %d)
+",0043be00
+00469cc0,81,string,"%s(%d) - Invalid nr. of args for DISPID_FRAMENAVIGATECOMPLETE %d (should be %d)
+",0043be00
+00469d14,79,string,"%s(%d) - Invalid nr. of args for DISPID_FRAMEBEFORENAVIGATE %d (should be %d)
+",0043be00
+00469d64,73,string,"%s(%d) - Invalid nr. of args for DISPID_DOWNLOADBEGIN %d (should be %d)
+",0043be00
+00469db0,78,string,"%s(%d) - Invalid nr. of args for DISPID_COMMANDSTATECHANGE %d (should be %d)
+",0043be00
+00469e00,76,string,"%s(%d) - Invalid nr. of args for DISPID_DOWNLOADCOMPLETE %d (should be %d)
+",0043be00
+00469e4c,74,string,"%s(%d) - Invalid nr. of args for DISPID_PROGRESSCHANGE %d (should be %d)
+",0043be00
+00469e98,76,string,"%s(%d) - Invalid nr. of args for DISPID_STATUSTEXTCHANGE %d (should be %d)
+",0043be00
+00469ee4,77,string,"%s(%d) - Invalid nr. of args for DISPID_NAVIGATECOMPLETE2 %d (should be %d)
+",0043be00
+00469f34,75,string,"%s(%d) - Invalid nr. of args for DISPID_BEFORENAVIGATE2 %d (should be %d)
+",0043be00
+00469f80,24,string,"%s(%d) - NewWindow(%s)
+",0043c5d0
+00469f98,29,string,"%s(%d) - FrameNewWindow(%s)
+",0043c740
+00469fb8,32,string,"FX %s(%d) - Loading frame ""%s""
+",0043c770
+00469fd8,36,string,"FX %s(%d) - Got the window pointer
+",0043c770
+00469ffc,38,string,"FX %s(%d) - Got the document pointer
+",0043c770
+0046a024,38,string,"FX %s(%d) - Got the dispatch pointer
+",0043c770
+0046a04c,36,string,"FX %s(%d) - Reloading mother frame
+",0043c770
+0046a070,46,string,"%s(%d) - No QI(IWebBrowser2) from IDispatch)
+",0043c770
+0046a0e8,22,unicode,text/plain,0043cc00;0046a0e4
+0046a102,22,unicode,tvideo/avi,
+0046a11a,22,unicode,iaudio/wav,
+0046a132,22,unicode,vimage/bmp,
+0046a154,22,unicode,image/jpeg,0046a0bc;0046a0c4
+0046a172,22,unicode,mtext/html,
+0046a190,20,unicode,image/gif,0043cc00;0046a0a4
+0046a1a8,43,string,"%s(%d) - Couldn't find a mime type for %s
+",0043cc00
+0046a1d4,36,string,D:\work\test2d\CRedcatNameSpace.cpp,0043cc00;0043cdd0;0043ce90;0043ced0;0043cf70;0043cfc0;0043d030;0043d070;0043d1f0;0043d230;0043d280;0043d2c0;0043d420;0043d460;0043d4a0;0043d4c0;0043d4e0;0043d500;0043d520;0043d7d0
+0046a1f8,24,string,"%s(%d) - No interface 
+",0043cdd0
+0046a210,28,string,"%s(%d) - IInternetProtocol
+",0043cdd0
+0046a22c,32,string,"%s(%d) - IInternetProtocolRoot
+",0043cdd0
+0046a24c,19,string,"%s(%d) - IUnknown
+",0043cdd0
+0046a260,30,string,"%s(%d) - Adding %8.8lx (%ld)
+",0043ce90
+0046a280,18,string,"*RELEASING* ""%s""
+",0043ced0
+0046a294,10,string,<Unknown>,0043ced0;0043cf70;0043cfc0;0043d030;0043d1f0;0043d230;0043d280;0043d2c0;0043d420;0043d460
+0046a2a0,17,string,"*DELETING* ""%s""
+",0043ced0
+0046a2b4,10,string,%s(%d) - ,0043ced0
+0046a2c0,27,string,"%s(%d) - ""%s""::Abort(%lx)
+",0043cf70
+0046a2dc,30,string,"%s(%d) - ""%s""::Continue(%lx)
+",0043cfc0
+0046a2fc,25,string,"%s(%d) - ""%s""::Resume()
+",0043d030
+0046a318,37,string,"%s(%d) - Asynchronous not supported
+",0043d070
+0046a340,45,string,"DB (%8.8lx) - Loading (%s) from main thread
+",0043d070
+0046a370,22,string,"%s(%d) - Synchronous
+",0043d070
+0046a388,24,string,"%s(%d) - ""%s""::Start()
+",0043d070
+0046a3a0,26,string,"%s(%d) - ""%s""::Suspend()
+",0043d1f0
+0046a3bc,28,string,"%s(%d) - ""%s""::Terminate()
+",0043d230
+0046a3d8,30,string,"%s(%d) - ""%s""::LockRequest()
+",0043d280
+0046a3f8,29,string,"%s(%d) - ""%s"" has completed
+",0043d2c0
+0046a418,42,unicode,Failure loading file,0043d2c0
+0046a444,31,string,"%s(%d) - Failing to read ""%s""
+",0043d2c0
+0046a464,23,string,"%s(%d) - ""%s""::Seek()
+",0043d420
+0046a47c,32,string,"%s(%d) - ""%s""::UnlockRequest()
+",0043d460
+0046a49c,41,string,"%s(%d) - CRedcatNameSpace::CombineUrl()
+",0043d4a0
+0046a4c8,41,string,"%s(%d) - CRedcatNameSpace::CompareUrl()
+",0043d4c0
+0046a4f4,39,string,"%s(%d) - CRedcatNameSpace::ParseUrl()
+",0043d4e0
+0046a51c,40,string,"%s(%d) - CRedcatNameSpace::QueryInfo()
+",0043d500
+0046a544,26,string,"DB %s(%d) - URL out ""%s""
+",0043d520
+0046a564,25,string,"DB %s(%d) - URL in ""%s""
+",0043d520
+0046a580,16,string,invalid.html,0043d520
+0046a590,27,string,"%s(%d) - Error opening %s
+",0043d7d0
+0046a5b0,13,string,T(%8.8lx) - ,0043d8e0
+0046a5c0,31,string,"%s(%d) - Loaded ""%s"" size %ld
+",0043dac0
+0046a5e0,29,string,"%s(%d) - Error loading ""%s""
+",0043dac0
+0046a600,33,string,"DB %s(%d) - Loading binary data
+",0043dac0
+0046a624,51,string,"%s(%d) - Error allocating data for ""%s"" (size %d)
+",0043dac0;0043dc86
+0046a658,32,string,"%s(%d) - ""%s"" contains no html
+",0043dac0
+0046a678,29,string,"%s(%d) - ""%s"" contains html
+",0043dac0
+0046a698,44,string,"%s(%d) - Error setting current binary ""%s""
+",0043dac0
+0046a6c4,38,string,"DB %s(%d) - Request for opening ""%s""
+",0043dac0
+0046a6ec,32,string,D:\work\test2d\CHTMLRequest.cpp,0043dac0;0043dc86;0043dcb0;0043dd00
+0046a70c,32,string,"%s(%d) - Read buffer too small
+",0043dcb0
+0046a72c,54,string,"%s(%d) - Nothing to read from ""%s"" (pos %d, size %d)
+",0043dd00
+0046a764,47,string,"%s(%d): Could not delete record speler id %d.
+",0043de00
+0046a794,45,string,D:\work\RC_tijd\Dbase\TestdBase\dbspeler.cpp,0043de00;0043de90;0043df80;0043dfc0;0043e030;0043e0c0
+0046a7c4,18,string,"slotnr %d, id %d
+",0043de50
+0046a7d8,46,string,"%s(%d): Could not save record for slotnr %d.
+",0043de90
+0046a808,50,string,"%s(%d): Could not load record with slotnr == %d.
+",0043df80;0043dfc0
+0046a83c,47,string,"%s(%d): Could not find record with slotnr %d.
+",0043dfc0
+0046a86c,48,string,"%s(%d): Could not update record with id == %d.
+",0043e030
+0046a89c,63,string,"%s(%d): This record was not previously loaded, unknown id %d.
+",0043e030
+0046a8dc,67,string,"%s(%d): This record was not previously loaded, unknown slotnr %d.
+",0043e030
+0046a920,39,string,"%s(%d) - Found unused save game id %d
+",0043e0c0
+0046a948,60,string,"%s(%d) - All save game ids are in use, database is corrupt
+",0043e0c0
+0046a984,53,string,"%s(%d) - This speler has an invalid save game id %d
+",0043e0c0
+0046a9bc,42,string,"%s(%d) - This speler has save game id %d
+",0043e0c0
+0046a9e8,37,string,"%s(%d) - Loaded speler ""%s"" slot %d
+",0043e0c0
+0046aa10,29,string,"%s(%d) - Loading slot nr %d
+",0043e0c0
+0046aa30,28,string,"%s(%d) - Database not open
+",0043e200
+0046aa4c,36,string,"%s(%d) - html data table available
+",0043e200
+0046aa70,60,string,"%s(%d) - No html data table, this is a RCMP2 game database
+",0043e200
+0046aaac,36,string,"%s(%d) - Found a htmldata database
+",0043e200
+0046aad0,60,string,"%s(%d) - Redcat Megapack 2 database has no HTML data table
+",0043e200
+0046ab0c,47,string,D:\work\RC_tijd\Dbase\TestdBase\dbhtmldata.cpp,0043e200;0043e2c0;0043e390;0043e480
+0046ab3c,40,string,"%s(%d) - HTML file ""%s"" does not exist
+",0043e2c0
+0046ab64,41,string,"%s(%d) - Could not load record for ""%s""
+",0043e2c0
+0046ab90,41,string,"%s(%d) - Error getting field size of %s
+",0043e390
+0046abbc,53,string,"%s(%d) - Error loading setting current binary to %s
+",0043e390
+0046abf4,40,string,"%s(%d) - Error loading by file name %s
+",0043e390
+0046ac1c,62,string,"%s(%d) - html data size %ld, caller-supplied buffer size %ld
+",0043e480
+0046ac5c,66,string,"%s(%d) - Error loading binary data (size: %ld, size needed: %ld)
+",0043e480
+0046aca0,45,string,"%s(%d): Error while getting current record.
+",0043e4f0;0043e5a0
+0046acd0,43,string,D:\work\RC_tijd\Dbase\TestdBase\dbdisk.cpp,0043e4f0;0043e5a0;0043e650;0043e730;0043e7c0;0043e8e0
+0046acfc,41,string,"%s(%d): Error while deleting record %d.
+",0043e5a0
+0046ad28,35,string,"%s(%d): Could not set query [%s].
+",0043e650;0043ea50
+0046ad4c,77,string,WHERE [DataDiskette].[Paragraaf_Id] = %d AND [DataDiskette].[Speler_Id] = %d,0043e650
+0046ad9c,47,string,"%s(%d): Unknown paragraaf h[%d], p[%d] given.
+",0043e650
+0046adcc,45,string,"%s(%d): Could not save datadiskette record.
+",0043e730;0043e7c0
+0046adfc,38,string,"%s(%d): Error Could not read record.
+",0043e730
+0046ae24,25,string,"DISK READ: h[%d], p[%d]
+",0043e730
+0046ae40,46,string,"%s(%d): Error speler_id does not exist [%d].
+",0043e7c0
+0046ae70,49,string,"%s(%d): Error paragraaf id does not exist [%d].
+",0043e7c0
+0046aea4,67,string,"data disk (hfdstuk: %d, paragrf: %d, speler_id: %d) already there
+",0043e7c0
+0046aee8,26,string,"DISK FOUND: h[%d], p[%d]
+",0043e7c0
+0046af04,30,string,"isdatadiskette not available
+",0043e8e0
+0046af24,40,string,"Paragraaf%d [%s] loaded, [N%d,H%d,D%d]
+",0043e8e0
+0046af4c,63,string,"%s(%d): Could not load record hoofdstuk [%d], paragraaf [%d].
+",0043e8e0
+0046af8c,37,string,"%s(%d): Could not load record [%d].
+",0043e9e0
+0046afb4,32,string,"%s(%d): Unknown id [%d] given.
+",0043e9e0
+0046afd4,48,string,D:\work\RC_tijd\Dbase\TestdBase\dbparagraaf.cpp,0043e9e0;0043ea50;0043eb50
+0046b004,68,string,WHERE [Paragraaf].[Hoofdstuk_Id] = %d AND [Paragraaf].[Nummer] = %d,0043ea50
+0046b048,45,string,"%s(%d): Unknown hoofdstuk nummmer %d given.
+",0043ea50
+0046b078,34,string,"%s(%d): Could not get memo data.
+",0043eb50
+0046b09c,16,string,"try closing ()
+",0043eba0
+0046b0ac,19,string,"db_close_dbase ()
+",0043eba0
+0046b0c0,49,string,"%s(%d):db_open_dbase(), Could not open database
+",0043ec10
+0046b0f4,46,string,"%s(%d): Could not create new database object
+",0043ec10
+0046b124,45,string,D:\work\RC_tijd\Dbase\TestdBase\dbredcat.cpp,0043ec10
+0046b154,17,string,"db_open_dbase()
+",0043ec10
+0046b168,47,string,"%s(%d): Error while getting id from level %d.
+",0043ecd0
+0046b198,41,string,"%s(%d): Illegeal level number %d given.
+",0043ecd0
+0046b1c4,44,string,D:\work\RC_tijd\Dbase\TestdBase\dblevel.cpp,0043ecd0
+0046b1f0,47,string,"%s(%d): Error while getting id from groep %d.
+",0043ed40
+0046b220,33,string,"%s(%d): Illegal groep %d given.
+",0043ed40
+0046b244,44,string,D:\work\RC_tijd\Dbase\TestdBase\dbgroep.cpp,0043ed40;0043edb0
+0046b270,47,string,"%s(%d): Error while getting groep from id %d.
+",0043edb0
+0046b2a0,35,string,"%s(%d): Illegal groepid %d given.
+",0043edb0
+0046b2c4,58,string,"%s(%d): Error while getting id from hoofdstuk nummer %d.
+",0043ee20
+0046b300,44,string,"%s(%d): Illegal hoofdstuk nummer %d given.
+",0043ee20
+0046b32c,48,string,D:\work\RC_tijd\Dbase\TestdBase\dbhoofdstuk.cpp,0043ee20
+0046b3a0,16,char[16],.?AVtype_info@@,
+0046c108,24,char[24],.?AVlogic_error@std@@,
+0046c128,24,char[24],.?AVlength_error@std@@,
+0046c148,24,char[24],.?AVout_of_range@std@@,
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

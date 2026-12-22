@@ -1,0 +1,53 @@
+car_id,style,mesh,fwheels,bwheels,wheelpos,colour_id,colour,pcx,pcx_ids,tga,tga_ids
+0,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",0,rood,stdred.pcx,54,stdred.tga,450
+0,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",1,geel,stdyel.pcx,48,stdyel.tga,444
+0,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",2,blauw,stdblue.pcx,52,stdblue.tga,448
+0,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",3,paars,stdpurp.pcx,53,stdpurp.tga,449
+1,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",0,rood,stdred.pcx,54,stdred.tga,450
+1,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",1,geel,stdyel.pcx,48,stdyel.tga,444
+1,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",2,blauw,stdblue.pcx,52,stdblue.tga,448
+1,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",3,paars,stdpurp.pcx,53,stdpurp.tga,449
+2,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",0,rood,stdred.pcx,54,stdred.tga,450
+2,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",1,geel,stdyel.pcx,48,stdyel.tga,444
+2,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",2,blauw,stdblue.pcx,52,stdblue.tga,448
+2,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",3,paars,stdpurp.pcx,53,stdpurp.tga,449
+3,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",0,rood,bugred.pcx,50,bugred.tga,446
+3,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",1,geel,bugyel.pcx,51,bugyel.tga,447
+3,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",2,blauw,bugblue.pcx,55,bugblue.tga,451
+3,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",3,paars,bugpurp.pcx,49,bugpurp.tga,445
+4,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",0,rood,bugred.pcx,50,bugred.tga,446
+4,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",1,geel,bugyel.pcx,51,bugyel.tga,447
+4,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",2,blauw,bugblue.pcx,55,bugblue.tga,451
+4,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",3,paars,bugpurp.pcx,49,bugpurp.tga,445
+5,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",0,rood,bugred.pcx,50,bugred.tga,446
+5,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",1,geel,bugyel.pcx,51,bugyel.tga,447
+5,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",2,blauw,bugblue.pcx,55,bugblue.tga,451
+5,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",3,paars,bugpurp.pcx,49,bugpurp.tga,445
+6,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",0,rood,indyred.pcx,58,indyred.tga,441
+6,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",1,geel,indyyel.pcx,59,indyyel.tga,452
+6,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",2,blauw,indyblue.pcx,56,indyblue.tga,442
+6,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",3,paars,indypurp.pcx,57,indypurp.tga,443
+7,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",0,rood,indyred.pcx,58,indyred.tga,441
+7,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",1,geel,indyyel.pcx,59,indyyel.tga,452
+7,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",2,blauw,indyblue.pcx,56,indyblue.tga,442
+7,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",3,paars,indypurp.pcx,57,indypurp.tga,443
+8,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",0,rood,indyred.pcx,58,indyred.tga,441
+8,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",1,geel,indyyel.pcx,59,indyyel.tga,452
+8,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",2,blauw,indyblue.pcx,56,indyblue.tga,442
+8,indy,indy.d3d,wielv.d3d,iwiela.d3d,"11.0 , 3.7 , 18.0 ,12,-10,-7",3,paars,indypurp.pcx,57,indypurp.tga,443
+9,ufo,ufotje.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",0,rood,ufored.pcx,60,ufored.tga,438
+9,ufo,ufotje.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",1,geel,ufoyel.pcx,63,ufoyel.tga,437
+9,ufo,ufotje.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",2,blauw,ufoblue.pcx,61,ufoblue.tga,440
+9,ufo,ufotje.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",3,paars,ufopurp.pcx,62,ufopurp.tga,439
+10,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",0,rood,stdred.pcx,54,stdred.tga,450
+10,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",1,geel,stdyel.pcx,48,stdyel.tga,444
+10,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",2,blauw,stdblue.pcx,52,stdblue.tga,448
+10,standard,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",3,paars,stdpurp.pcx,53,stdpurp.tga,449
+11,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",0,rood,bugred.pcx,50,bugred.tga,446
+11,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",1,geel,bugyel.pcx,51,bugyel.tga,447
+11,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",2,blauw,bugblue.pcx,55,bugblue.tga,451
+11,buggy,buggy.d3d,wiela.d3d,wielv.d3d,"14.5,3.7,14.0,12,-10,-17",3,paars,bugpurp.pcx,49,bugpurp.tga,445
+12,racer,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",0,rood,stdred.pcx,54,stdred.tga,450
+12,racer,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",1,geel,stdyel.pcx,48,stdyel.tga,444
+12,racer,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",2,blauw,stdblue.pcx,52,stdblue.tga,448
+12,racer,redcar.d3d,wielv.d3d,wiela.d3d,"11.5,3.7,12.0,14,-10,-9",3,paars,stdpurp.pcx,53,stdpurp.tga,449

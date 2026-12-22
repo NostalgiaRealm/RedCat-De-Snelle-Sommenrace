@@ -1,0 +1,18 @@
+
+/* ==== FUN_0040c6e0 @ 0040c6e0 ==== 
+ * signature: undefined __register FUN_0040c6e0(int * param_1, undefined4 param_2, undefined4 param_3)
+ * body: 0040c6e0-0040c70e
+ */
+
+void FUN_0040c6e0(int *param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = (**(code **)(*param_1 + 0x18))(param_1,param_2);
+  (**(code **)(*param_1 + 0x44))(param_1,param_2);
+  FUN_0040c500(param_1,param_2,param_3,uVar1);
+  return;
+}
+
+

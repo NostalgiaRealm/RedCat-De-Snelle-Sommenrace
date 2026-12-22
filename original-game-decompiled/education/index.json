@@ -1,0 +1,1383 @@
+{
+  "profile": "NL 1.0.2.2",
+  "encoding": "Windows-1252",
+  "sourceRoot": "RRRData",
+  "groups": {
+    "3": {
+      "menuRules": {
+        "add1min": "1",
+        "add1max": "10",
+        "add1div": "1",
+        "add2min": "1",
+        "add2max": "10",
+        "add2div": "1",
+        "addmax": "20",
+        "adddiv": "1",
+        "sub1min": "1",
+        "sub1max": "20",
+        "sub1div": "1",
+        "sub2min": "1",
+        "sub2max": "20",
+        "sub2div": "1",
+        "submax": "20",
+        "subdiv": "1"
+      },
+      "menuQuiz": {
+        "maxques": "5",
+        "reward": "15"
+      },
+      "raceRules": {
+        "add1min": "1",
+        "add1max": "10",
+        "add1div": "1",
+        "add2min": "1",
+        "add2max": "5",
+        "add2div": "1",
+        "sub1min": "1",
+        "sub1max": "10",
+        "sub1div": "1",
+        "sub2min": "1",
+        "sub2max": "10",
+        "sub2div": "1",
+        "minus": "FALSE"
+      },
+      "bankFilenames": {
+        "0": "educ31.ini",
+        "1": "educ32.ini",
+        "2": "educ33.ini",
+        "3": "educ34.ini"
+      }
+    },
+    "4": {
+      "menuRules": {
+        "add1min": "1",
+        "add1max": "50",
+        "add1div": "1",
+        "add2min": "1",
+        "add2max": "50",
+        "add2div": "1",
+        "addmax": "100",
+        "adddiv": "1",
+        "sub1min": "1",
+        "sub1max": "100",
+        "sub1div": "1",
+        "sub2min": "1",
+        "sub2max": "100",
+        "sub2div": "1",
+        "submax": "20",
+        "subdiv": "1",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "6",
+        "mul2div": "1",
+        "mulmax": "60",
+        "muldiv": "1"
+      },
+      "menuQuiz": {
+        "maxques": "5",
+        "reward": "15"
+      },
+      "raceRules": {
+        "add1min": "1",
+        "add1max": "100",
+        "add1div": "1",
+        "add2min": "1",
+        "add2max": "100",
+        "add2div": "1",
+        "addmax": "100",
+        "adddiv": "1",
+        "sub1min": "1",
+        "sub1max": "100",
+        "sub1div": "10",
+        "sub2min": "1",
+        "sub2max": "100",
+        "sub2div": "10",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "5",
+        "mul2div": "1"
+      },
+      "bankFilenames": {
+        "0": "educ41.ini",
+        "1": "educ42.ini",
+        "2": "educ43.ini",
+        "3": "educ44.ini"
+      }
+    },
+    "5": {
+      "menuRules": {
+        "add1min": "1",
+        "add1max": "500",
+        "add1div": "10",
+        "add2min": "1",
+        "add2max": "500",
+        "add2div": "10",
+        "addmax": "1000",
+        "adddiv": "10",
+        "sub1min": "1",
+        "sub1max": "1000",
+        "sub1div": "10",
+        "sub2min": "1",
+        "sub2max": "1000",
+        "sub2div": "10",
+        "submax": "20",
+        "subdiv": "10",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "9",
+        "mul2div": "1",
+        "mulmax": "30",
+        "muldiv": "1",
+        "div1min": "1",
+        "div1max": "10",
+        "div1div": "2",
+        "div2min": "1",
+        "div2max": "9",
+        "div2div": "1",
+        "divmax": "30",
+        "divdiv": "2"
+      },
+      "menuQuiz": {
+        "maxques": "5",
+        "reward": "15"
+      },
+      "raceRules": {
+        "add1min": "1",
+        "add1max": "100",
+        "add1div": "1",
+        "add2min": "1",
+        "add2max": "100",
+        "add2div": "1",
+        "addmax": "100",
+        "adddiv": "1",
+        "sub1min": "1",
+        "sub1max": "100",
+        "sub1div": "10",
+        "sub2min": "1",
+        "sub2max": "100",
+        "sub2div": "10",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "6",
+        "mul2div": "1"
+      },
+      "bankFilenames": {
+        "0": "educ51.ini",
+        "1": "educ52.ini",
+        "2": "educ53.ini",
+        "3": "educ54.ini"
+      }
+    },
+    "6": {
+      "menuRules": {
+        "add1min": "1",
+        "add1max": "5000",
+        "add1div": "100",
+        "add2min": "1",
+        "add2max": "5000",
+        "add2div": "100",
+        "addmax": "10000",
+        "adddiv": "100",
+        "sub1min": "1",
+        "sub1max": "10000",
+        "sub1div": "100",
+        "sub2min": "1",
+        "sub2max": "10000",
+        "sub2div": "100",
+        "submax": "20",
+        "subdiv": "1",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "12",
+        "mul2div": "1",
+        "div1min": "1",
+        "div1max": "10",
+        "div1div": "1",
+        "div2min": "1",
+        "div2max": "10",
+        "div2div": "1",
+        "divmax": "30",
+        "divdiv": "2"
+      },
+      "menuQuiz": {
+        "maxques": "5",
+        "reward": "15"
+      },
+      "raceRules": {
+        "add1min": "1",
+        "add1max": "100",
+        "add1div": "1",
+        "add2min": "1",
+        "add2max": "100",
+        "add2div": "1",
+        "sub1min": "1",
+        "sub1max": "100",
+        "sub1div": "10",
+        "sub2min": "1",
+        "sub2max": "100",
+        "sub2div": "10",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "10",
+        "mul2div": "1"
+      },
+      "bankFilenames": {
+        "0": "educ61.ini",
+        "1": "educ62.ini",
+        "2": "educ63.ini",
+        "3": "educ64.ini"
+      }
+    },
+    "7": {
+      "menuRules": {
+        "add1min": "1",
+        "add1max": "50000",
+        "add1div": "100",
+        "add2min": "1",
+        "add2max": "50000",
+        "add2div": "100",
+        "addmax": "100000",
+        "adddiv": "100",
+        "sub1min": "1",
+        "sub1max": "100000",
+        "sub1div": "100",
+        "sub2min": "1",
+        "sub2max": "100000",
+        "sub2div": "100",
+        "submax": "20",
+        "subdiv": "1",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "15",
+        "mul2div": "1",
+        "mulmax": "30",
+        "muldiv": "1",
+        "div1min": "1",
+        "div1max": "10",
+        "div1div": "1",
+        "div2min": "1",
+        "div2max": "15",
+        "div2div": "1",
+        "divmax": "30",
+        "divdiv": "2"
+      },
+      "menuQuiz": {
+        "maxques": "5",
+        "reward": "15"
+      },
+      "raceRules": {
+        "add1min": "1",
+        "add1max": "499",
+        "add1div": "10",
+        "add2min": "1",
+        "add2max": "499",
+        "add2div": "10",
+        "sub1min": "1",
+        "sub1max": "499",
+        "sub1div": "10",
+        "sub2min": "1",
+        "sub2max": "500",
+        "sub2div": "10",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "9",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "100",
+        "mul2div": "25",
+        "div1min": "1",
+        "div1max": "10",
+        "div1div": "1",
+        "div2min": "1",
+        "div2max": "10",
+        "div2div": "1"
+      },
+      "bankFilenames": {
+        "0": "educ71.ini",
+        "1": "educ72.ini",
+        "2": "educ73.ini",
+        "3": "educ74.ini"
+      }
+    },
+    "8": {
+      "menuRules": {
+        "add1min": "1",
+        "add1max": "500000",
+        "add1div": "1000",
+        "add2min": "1",
+        "add2max": "500000",
+        "add2div": "1000",
+        "addmax": "1000000",
+        "adddiv": "1",
+        "sub1min": "1",
+        "sub1max": "1000000",
+        "sub1div": "1000",
+        "sub2min": "1",
+        "sub2max": "1000000",
+        "sub2div": "1000",
+        "submax": "20",
+        "subdiv": "1",
+        "mul1min": "1",
+        "mul1max": "10",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "1000",
+        "mul2div": "100",
+        "mulmax": "1000",
+        "muldiv": "1",
+        "div1min": "1",
+        "div1max": "10",
+        "div1div": "1",
+        "div2min": "1",
+        "div2max": "1000",
+        "div2div": "100",
+        "divmax": "30",
+        "divdiv": "2"
+      },
+      "menuQuiz": {
+        "maxques": "5",
+        "reward": "15"
+      },
+      "raceRules": {
+        "add1min": "1",
+        "add1max": "500",
+        "add1div": "1",
+        "add2min": "1",
+        "add2max": "499",
+        "add2div": "1",
+        "sub1min": "1",
+        "sub1max": "500",
+        "sub1div": "1",
+        "sub2min": "1",
+        "sub2max": "499",
+        "sub2div": "1",
+        "minus": "FALSE",
+        "mul1min": "1",
+        "mul1max": "9",
+        "mul1div": "1",
+        "mul2min": "1",
+        "mul2max": "100",
+        "mul2div": "10",
+        "div1min": "1",
+        "div1max": "10",
+        "div1div": "1",
+        "div2min": "1",
+        "div2max": "10",
+        "div2div": "1"
+      },
+      "bankFilenames": {
+        "0": "educ81.ini",
+        "1": "educ82.ini",
+        "2": "educ83.ini",
+        "3": "educ84.ini"
+      }
+    }
+  },
+  "random": {
+    "random": "1"
+  },
+  "templates": {
+    "process0": "%s heeft nu %d %s,<BR>als hij er nog %d %s bij krijgt,<BR>hoeveel %s heeft hij dan?",
+    "process1": "%s heeft nu %d %s,<BR>als hij %d %s weg doet,<BR>hoeveel %s houdt hij dan over?",
+    "process2": "%s heeft nu %d %s,<BR>met elk %d %s,<BR> hoeveel %s heeft %s in totaal?",
+    "process3": "%s heeft in totaal %d %s,<BR>als hij deze in %d %s stopt,<BR>hoeveel %s heeft hij dan in een %s?"
+  },
+  "racers": [
+    {
+      "name": "RedCat",
+      "image": "Object0.jpg",
+      "object1": "knikkers",
+      "object2": "knikkerzakken"
+    },
+    {
+      "name": "Max",
+      "image": "Object1.jpg",
+      "object1": "kazen",
+      "object2": "pakhuizen",
+      "object3": "pakhuis"
+    },
+    {
+      "name": "Brutus",
+      "image": "Object2.jpg",
+      "object1": "kluiven",
+      "object2": "kuilen",
+      "object3": "kuil"
+    },
+    {
+      "name": "Jack",
+      "image": "Object3.jpg",
+      "object1": "appels",
+      "object2": "kisten",
+      "object3": "kist"
+    },
+    {
+      "name": "Gigi",
+      "image": "Object4.jpg",
+      "object1": "boeken",
+      "object2": "kasten",
+      "object3": "kast"
+    },
+    {
+      "name": "Pako",
+      "image": "Object5.jpg",
+      "object1": "ijsjes",
+      "object2": "vrieskisten",
+      "object3": "vrieskist"
+    },
+    {
+      "name": "Didier",
+      "image": "Object6.jpg",
+      "object1": "moertjes",
+      "object2": "kisten",
+      "object3": "kist"
+    },
+    {
+      "name": "Gunter",
+      "image": "Object7.jpg",
+      "object1": "Euro's",
+      "object2": "geldzakken",
+      "object3": "geldzak"
+    },
+    {
+      "name": "Jari",
+      "image": "Object8.jpg",
+      "object1": "jojo's",
+      "object2": "dozen",
+      "object3": "doos"
+    },
+    {
+      "name": "Jean",
+      "image": "Object9.jpg",
+      "object1": "klavertjes",
+      "object2": "tuinen",
+      "object3": "tuin"
+    },
+    {
+      "name": "Paulo",
+      "image": "Object10.jpg",
+      "object1": "tennisballen",
+      "object2": "manden",
+      "object3": "mand"
+    }
+  ],
+  "bankTotals": [
+    {
+      "group": 3,
+      "currentEdu": 0,
+      "source": "educ31.ini",
+      "count": 105,
+      "imageReferences": 0,
+      "equations": 105,
+      "issues": 2
+    },
+    {
+      "group": 3,
+      "currentEdu": 1,
+      "source": "educ32.ini",
+      "count": 31,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 0
+    },
+    {
+      "group": 3,
+      "currentEdu": 2,
+      "source": "educ33.ini",
+      "count": 30,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 0
+    },
+    {
+      "group": 3,
+      "currentEdu": 3,
+      "source": "educ34.ini",
+      "count": 30,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 0
+    },
+    {
+      "group": 4,
+      "currentEdu": 0,
+      "source": "educ41.ini",
+      "count": 75,
+      "imageReferences": 0,
+      "equations": 74,
+      "issues": 1
+    },
+    {
+      "group": 4,
+      "currentEdu": 1,
+      "source": "educ42.ini",
+      "count": 62,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 0
+    },
+    {
+      "group": 4,
+      "currentEdu": 2,
+      "source": "Educ43.ini",
+      "count": 30,
+      "imageReferences": 10,
+      "equations": 0,
+      "issues": 9
+    },
+    {
+      "group": 4,
+      "currentEdu": 3,
+      "source": "educ44.ini",
+      "count": 55,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 0
+    },
+    {
+      "group": 5,
+      "currentEdu": 0,
+      "source": "educ51.ini",
+      "count": 105,
+      "imageReferences": 0,
+      "equations": 105,
+      "issues": 0
+    },
+    {
+      "group": 5,
+      "currentEdu": 1,
+      "source": "educ52.ini",
+      "count": 20,
+      "imageReferences": 0,
+      "equations": 10,
+      "issues": 0
+    },
+    {
+      "group": 5,
+      "currentEdu": 2,
+      "source": "educ53.ini",
+      "count": 39,
+      "imageReferences": 10,
+      "equations": 0,
+      "issues": 0
+    },
+    {
+      "group": 5,
+      "currentEdu": 3,
+      "source": "educ54.ini",
+      "count": 75,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 1
+    },
+    {
+      "group": 6,
+      "currentEdu": 0,
+      "source": "educ61.ini",
+      "count": 120,
+      "imageReferences": 0,
+      "equations": 120,
+      "issues": 0
+    },
+    {
+      "group": 6,
+      "currentEdu": 1,
+      "source": "Educ62.ini",
+      "count": 20,
+      "imageReferences": 0,
+      "equations": 10,
+      "issues": 0
+    },
+    {
+      "group": 6,
+      "currentEdu": 2,
+      "source": "educ63.ini",
+      "count": 34,
+      "imageReferences": 6,
+      "equations": 0,
+      "issues": 1
+    },
+    {
+      "group": 6,
+      "currentEdu": 3,
+      "source": "educ64.ini",
+      "count": 77,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 4
+    },
+    {
+      "group": 7,
+      "currentEdu": 0,
+      "source": "educ71.ini",
+      "count": 150,
+      "imageReferences": 0,
+      "equations": 150,
+      "issues": 0
+    },
+    {
+      "group": 7,
+      "currentEdu": 1,
+      "source": "Educ72.ini",
+      "count": 53,
+      "imageReferences": 0,
+      "equations": 23,
+      "issues": 0
+    },
+    {
+      "group": 7,
+      "currentEdu": 2,
+      "source": "educ73.ini",
+      "count": 33,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 4
+    },
+    {
+      "group": 7,
+      "currentEdu": 3,
+      "source": "educ74.ini",
+      "count": 57,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 1
+    },
+    {
+      "group": 8,
+      "currentEdu": 0,
+      "source": "educ81.ini",
+      "count": 135,
+      "imageReferences": 0,
+      "equations": 135,
+      "issues": 2
+    },
+    {
+      "group": 8,
+      "currentEdu": 1,
+      "source": "Educ82.ini",
+      "count": 20,
+      "imageReferences": 0,
+      "equations": 10,
+      "issues": 0
+    },
+    {
+      "group": 8,
+      "currentEdu": 2,
+      "source": "educ83.ini",
+      "count": 50,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 0
+    },
+    {
+      "group": 8,
+      "currentEdu": 3,
+      "source": "educ84.ini",
+      "count": 47,
+      "imageReferences": 0,
+      "equations": 0,
+      "issues": 0
+    }
+  ],
+  "saveFileVariants": {
+    "3e03683cc54dab0bf24ad3c85613fe2939aaa40d957163c7ed6fa152e2a26dc7": {
+      "paths": [
+        "game.ini",
+        "slot0.sav"
+      ],
+      "data": {
+        "player": {
+          "finished": "0",
+          "car": "6",
+          "group": "8",
+          "euro": "7395",
+          "copland": "0",
+          "totalraces": "97",
+          "league": "1",
+          "damage": "0",
+          "money": "35000",
+          "tracktime": "0",
+          "position": "1",
+          "motor": "1",
+          "banden": "1",
+          "abs": "1",
+          "turbo": "1",
+          "versnellingsbak": "1",
+          "to_shell": "0",
+          "damage_mesh": "-1,-1,-1,-1,-1,0,-1,-1",
+          "damage_value": "-1.000000,-1.000000,-1.000000,-1.000000,-1.000000,0.000000,-1.000000,-1.000000",
+          "etappe": "1"
+        },
+        "general": {
+          "leagueshown": "1",
+          "color": "0",
+          "upgrade": "0",
+          "upgradereceived": "0",
+          "currentedu": "1"
+        },
+        "etappe": {
+          "etappe": "3",
+          "british": "0"
+        },
+        "options": {
+          "resizetexture": "0",
+          "visiblechunks": "40",
+          "3dsound": "1",
+          "benzineprijs": "1",
+          "texturecopy": "1",
+          "collisionoff": "0",
+          "difficulty": "0",
+          "filter": "2",
+          "nrlaps": "3",
+          "stuur_model": "0",
+          "fog": "0",
+          "ai_model": "0",
+          "traffic_ai_model": "1",
+          "dif_mod": "4",
+          "demo": "0",
+          "waitvbl": "0"
+        },
+        "racer0": {
+          "cartype": "6",
+          "points": "316",
+          "position": "3"
+        },
+        "chardata": {
+          "count": "4",
+          "0": "Brutus,BRUTUS,1,1",
+          "1": "Max,MAX,0,2",
+          "2": "Jack,LUXEMBURG,2,3",
+          "3": "Red Cat,REDCAT,-1,0",
+          "-1": "Didier,FRANKRIJK,5,0"
+        },
+        "racers": {
+          "0": "0,2,1",
+          "1": "1,2,1",
+          "2": "2,0,0",
+          "count": "3",
+          "dam0": "0,0,0,0,0,0,0,0",
+          "val0": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "dam1": "0,0,0,0,0,0,0,0",
+          "val1": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "dam2": "0,0,0,0,0,0,0,0",
+          "val2": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "-1": "6,0,0"
+        }
+      }
+    },
+    "17e8f5766bbcaecebbd1d2362ed6391704efbf112535084b51bb359f008757d5": {
+      "paths": [
+        "gamenew.sav"
+      ],
+      "data": {
+        "player": {
+          "finished": "0",
+          "car": "0",
+          "group": "8",
+          "euro": "0",
+          "copland": "0",
+          "totalraces": "0",
+          "league": "3",
+          "damage": "0",
+          "money": "35000",
+          "tracktime": "280728",
+          "position": "1",
+          "motor": "1",
+          "banden": "1",
+          "abs": "1",
+          "turbo": "1",
+          "versnellingsbak": "1",
+          "to_shell": "0",
+          "damage_mesh": "-1,-1,-1,-1,-1,0,-1,-1",
+          "damage_value": "-1.000000,-1.000000,-1.000000,-1.000000,-1.000000,0.000000,-1.000000,-1.000000",
+          "etappe": "1"
+        },
+        "general": {
+          "leagueshown": "3",
+          "color": "0",
+          "upgrade": "0",
+          "upgradereceived": "0",
+          "currentedu": "0",
+          "currenttrack": "0"
+        },
+        "etappe": {
+          "etappe": "1",
+          "british": "0"
+        },
+        "options": {
+          "resizetexture": "0",
+          "visiblechunks": "40",
+          "3dsound": "1",
+          "benzineprijs": "1",
+          "texturecopy": "1",
+          "collisionoff": "0",
+          "difficulty": "0",
+          "filter": "2",
+          "nrlaps": "3",
+          "stuur_model": "0",
+          "fog": "0",
+          "ai_model": "0",
+          "traffic_ai_model": "1",
+          "dif_mod": "4",
+          "demo": "0",
+          "waitvbl": "0"
+        },
+        "racer0": {
+          "cartype": "0",
+          "points": "0",
+          "position": "10"
+        },
+        "chardata": {
+          "count": "4",
+          "0": "Jean,IERLAND,8,1",
+          "1": "Jari,FINLAND,7,2",
+          "2": "Gigi,ITALY,3,3",
+          "3": "Red Cat,REDCAT,-1,0",
+          "-1": "Didier,FRANKRIJK,5,0"
+        },
+        "racers": {
+          "0": "0,2,291728",
+          "1": "1,0,278058",
+          "2": "2,3,301433",
+          "count": "3",
+          "dam0": "0,0,0,0,0,0,0,0",
+          "val0": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "dam1": "0,0,0,0,0,0,0,0",
+          "val1": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "dam2": "0,0,0,0,0,0,0,0",
+          "val2": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "-1": "6,0,0"
+        }
+      }
+    },
+    "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1": {
+      "paths": [
+        "slot1.sav",
+        "slot2.sav",
+        "slot3.sav",
+        "slot4.sav",
+        "slot5.sav",
+        "slot6.sav",
+        "slot7.sav",
+        "slot8.sav",
+        "slot9.sav"
+      ],
+      "data": {
+        "player": {
+          "finished": "0",
+          "car": "0",
+          "group": "8",
+          "euro": "0",
+          "copland": "0",
+          "totalraces": "0",
+          "league": "3",
+          "damage": "0",
+          "money": "35000",
+          "tracktime": "280728",
+          "position": "1",
+          "motor": "1",
+          "banden": "1",
+          "abs": "1",
+          "turbo": "1",
+          "versnellingsbak": "1",
+          "to_shell": "0",
+          "damage_mesh": "-1,-1,-1,-1,-1,0,-1,-1",
+          "damage_value": "-1.000000,-1.000000,-1.000000,-1.000000,-1.000000,0.000000,-1.000000,-1.000000",
+          "etappe": "1"
+        },
+        "general": {
+          "leagueshown": "3",
+          "color": "0",
+          "upgrade": "0",
+          "currentedu": "0"
+        },
+        "etappe": {
+          "etappe": "0",
+          "british": "0"
+        },
+        "options": {
+          "resizetexture": "0",
+          "visiblechunks": "40",
+          "3dsound": "1",
+          "benzineprijs": "1",
+          "texturecopy": "1",
+          "collisionoff": "0",
+          "difficulty": "0",
+          "filter": "2",
+          "nrlaps": "3",
+          "stuur_model": "0",
+          "fog": "0",
+          "ai_model": "0",
+          "traffic_ai_model": "1",
+          "dif_mod": "4",
+          "demo": "0",
+          "waitvbl": "0"
+        },
+        "racer0": {
+          "cartype": "0",
+          "points": "0",
+          "position": "10"
+        },
+        "chardata": {
+          "count": "4",
+          "0": "Jean,IERLAND,8,1",
+          "1": "Jari,FINLAND,7,2",
+          "2": "Gigi,ITALY,3,3",
+          "3": "Red Cat,REDCAT,-1,0",
+          "-1": "Didier,FRANKRIJK,5,0"
+        },
+        "racers": {
+          "0": "0,2,291728",
+          "1": "1,0,278058",
+          "2": "2,3,301433",
+          "count": "3",
+          "dam0": "0,0,0,0,0,0,0,0",
+          "val0": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "dam1": "0,0,0,0,0,0,0,0",
+          "val1": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "dam2": "0,0,0,0,0,0,0,0",
+          "val2": "0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000",
+          "-1": "6,0,0"
+        }
+      }
+    }
+  },
+  "leagueData": {
+    "source": "rrm.exe",
+    "sha256": "86a32dfcab739e8b0d36a6cd3c1f7d999f7130b355e83668982a943dac360cd3",
+    "trackRows": [
+      {
+        "league": 3,
+        "etappes": [
+          1,
+          0
+        ],
+        "rowOffset": 375604,
+        "laps": 3,
+        "lapsOffset": 375632,
+        "upgrades": [
+          300,
+          600
+        ],
+        "paint": 20
+      },
+      {
+        "league": 2,
+        "etappes": [
+          1,
+          2,
+          0
+        ],
+        "rowOffset": 375584,
+        "laps": 4,
+        "lapsOffset": 375628,
+        "upgrades": [
+          450,
+          750
+        ],
+        "paint": 40
+      },
+      {
+        "league": 1,
+        "etappes": [
+          1,
+          2,
+          0,
+          3
+        ],
+        "rowOffset": 375564,
+        "laps": 5,
+        "lapsOffset": 375624,
+        "upgrades": [
+          600,
+          900
+        ],
+        "paint": 80
+      }
+    ],
+    "nextPhaseDispatch": {
+      "2": "0x00404b55",
+      "3": "0x00404bd2",
+      "4": "0x00404c0f",
+      "5": "0x00404c4c",
+      "6": "0x00404d44",
+      "7": "0x00404d44",
+      "8": "0x00404d44",
+      "9": "0x00404d1e",
+      "10": "0x00404c86"
+    },
+    "raceSource": "spel.dat",
+    "raceSha256": "3d3648f9f7c374d6a127b7f6d15bbb22c893a6779a712187cb7659824d3c8298",
+    "triggers": {
+      "49": "0x00439b50",
+      "50": "0x004385f0",
+      "51": "0x00438660",
+      "52": "0x00438670"
+    }
+  },
+  "answerTriggers": {
+    "0": {
+      "49": "Sum",
+      "50": "Answer",
+      "51": "Answer_A",
+      "52": "Answer_B"
+    },
+    "1": {
+      "49": "Sum",
+      "50": "Answer",
+      "51": "Answer_A",
+      "52": "Answer_B"
+    },
+    "2": {
+      "49": "Sum",
+      "50": "Answer",
+      "51": "Answer_A",
+      "52": "Answer_B"
+    },
+    "3": {
+      "49": "Sum",
+      "50": "Answer",
+      "51": "Answer_A",
+      "52": "Answer_B"
+    }
+  },
+  "sources": [
+    {
+      "name": "rrm_edu.ini",
+      "sha256": "a3eb9509f4e2802fd0917bd1d35c0cfbe147cbb1ad64ad13fb9831575184dfe2",
+      "bytes": 1962
+    },
+    {
+      "name": "rrm.ini",
+      "sha256": "1973c4f8cbceefb70de464fde9a254152d3a34d9add2493094cda89b48d89fa4",
+      "bytes": 1649
+    },
+    {
+      "name": "settings.ini",
+      "sha256": "ac7605d7bdffe983a2ccfcdb4bd99950a1005fab55d1f07d4953e6d9979ae020",
+      "bytes": 338
+    },
+    {
+      "name": "garage.ini",
+      "sha256": "ab4d908cd18ea68095a60e9e1bac4e3f3442180294a72ab45ad7ee8ac2ab8fd4",
+      "bytes": 3529
+    },
+    {
+      "name": "menu.ini",
+      "sha256": "101ee8a3d3e3cbcd9f0aca347d4a5b0c29cf95be30cc70ef55d059bf0f199688",
+      "bytes": 43
+    },
+    {
+      "name": "game.ini",
+      "sha256": "3e03683cc54dab0bf24ad3c85613fe2939aaa40d957163c7ed6fa152e2a26dc7",
+      "bytes": 12588
+    },
+    {
+      "name": "gamenew.sav",
+      "sha256": "17e8f5766bbcaecebbd1d2362ed6391704efbf112535084b51bb359f008757d5",
+      "bytes": 12605
+    },
+    {
+      "name": "language.ini",
+      "sha256": "5472c1188170267849beceb1f7610e0655408945ca22fed82782eaef1c9bbe6c",
+      "bytes": 3432
+    },
+    {
+      "name": "dialogs.dat",
+      "sha256": "c32f7e3442388029d049ec5d443eeb8c9223155c71438218fad65bc736db01b9",
+      "bytes": 4798
+    },
+    {
+      "name": "Raser.ini",
+      "sha256": "4a8b2f55363cdab76d0096901f96cb098c55278abde709e15f07c25421086b77",
+      "bytes": 13566
+    },
+    {
+      "name": "slot0.sav",
+      "sha256": "3e03683cc54dab0bf24ad3c85613fe2939aaa40d957163c7ed6fa152e2a26dc7",
+      "bytes": 12588
+    },
+    {
+      "name": "slot1.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot2.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot3.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot4.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot5.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot6.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot7.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot8.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "slot9.sav",
+      "sha256": "8e7ad977c4de1c66af94b27e9e90e8d231c5cf58ea6bc151d30a3d3a193076a1",
+      "bytes": 12570
+    },
+    {
+      "name": "etappe0.ini",
+      "sha256": "7be60799e5a712f2e6b147d5b2b151e4677bd83ca6dd8f4b630c9cea0533fd65",
+      "bytes": 15846
+    },
+    {
+      "name": "etappe1.ini",
+      "sha256": "4c3b8a1264cc77584c0e5422a423b761646ef910a9b7e7789129cb99caab2f7a",
+      "bytes": 18599
+    },
+    {
+      "name": "etappe2.ini",
+      "sha256": "a41f3e8e9f2b54e9bc5069402271ebf5b2d8e07fd191248a5510c392cc3b82da",
+      "bytes": 19710
+    },
+    {
+      "name": "etappe3.ini",
+      "sha256": "f095636b71ed07a54099e66ec2b2fac2acefcd8fe7f814a9b98fd62c22defcf3",
+      "bytes": 18940
+    },
+    {
+      "name": "rrm_edu3.ini",
+      "sha256": "61a138a9b1413107f78e995ee07cf6356339a7edff4510d175bab337f4f4a6d3",
+      "bytes": 821
+    },
+    {
+      "name": "edu3.ini",
+      "sha256": "58d5e2043ca50280071c810c5d9de15efd5180ab1c4725b0f0ce31ea817a59dc",
+      "bytes": 748
+    },
+    {
+      "name": "rrm_edu4.ini",
+      "sha256": "c593d4dc266c6a74c796aa1b713a08d7beb5cca5e18c2ba700a693aaba9f944f",
+      "bytes": 818
+    },
+    {
+      "name": "edu4.ini",
+      "sha256": "db94e131d0a02058e528598561e045c63e92abf246be256115f7c33694732d8c",
+      "bytes": 732
+    },
+    {
+      "name": "rrm_edu5.ini",
+      "sha256": "3561b1225efc7907d7f62b6954c3241c254fd910c2392367b5da4b9151e358e0",
+      "bytes": 953
+    },
+    {
+      "name": "edu5.ini",
+      "sha256": "2e49cfe6d9545c1d8341855f30d0d8ddfddfdf1384ed3629af79837426f4348b",
+      "bytes": 732
+    },
+    {
+      "name": "rrm_edu6.ini",
+      "sha256": "ad0402c7a873b446fe26878590af04d3f13a8c3de3851432a910877a9ccbaa0e",
+      "bytes": 937
+    },
+    {
+      "name": "edu6.ini",
+      "sha256": "f0f61d4050bb11583b9ca0a4050d8f4790dd75883d150f234b1bada55af892cb",
+      "bytes": 701
+    },
+    {
+      "name": "rrm_edu7.ini",
+      "sha256": "c25318aaf5479ef7ab1d0d1646b347f30258315da5bbd70653b6f2377b946056",
+      "bytes": 974
+    },
+    {
+      "name": "edu7.ini",
+      "sha256": "4b3a6258ba878b406e6d71005c5ae65a82f3dc23a0837f193a3c14b764b23177",
+      "bytes": 768
+    },
+    {
+      "name": "rrm_edu8.ini",
+      "sha256": "096f93ca85f9f39a92a5a51b2cf1eec0666bc6d94874c9dc0f96b617462bc2b5",
+      "bytes": 971
+    },
+    {
+      "name": "edu8.ini",
+      "sha256": "3af600da79b6b11df2d626cdf13f084fdf13bbca3a9cb01dce8c1d1bdba0ecba",
+      "bytes": 764
+    },
+    {
+      "name": "educ31.ini",
+      "sha256": "3c631954d958729f307c8455fe9f0f287e3e8d5adf98686b6e73a8addb41f041",
+      "bytes": 2466
+    },
+    {
+      "name": "educ32.ini",
+      "sha256": "ab1dcd043f2a223d4a2adf931974ed6893c02d0975bf7cba893942ecc0640e24",
+      "bytes": 3290
+    },
+    {
+      "name": "educ33.ini",
+      "sha256": "292b0c7d8eb9f79d997e26645e54243a0f711aa99d1830333f4d67dbfaa1ecc2",
+      "bytes": 1801
+    },
+    {
+      "name": "educ34.ini",
+      "sha256": "dc7c3d68ca617ba7036ee3655a2bf64bb17a8417aa71bd7acf2e6e79438c09ca",
+      "bytes": 2647
+    },
+    {
+      "name": "educ41.ini",
+      "sha256": "c9e52365f2e9e1d75a3d4cdd39d89f87222c0b51918b9c13055fc41971dc428d",
+      "bytes": 1871
+    },
+    {
+      "name": "educ42.ini",
+      "sha256": "aeaf5274df6946a6b298d2fde3d53bc6cb2c7abb8c0cbea3290c05517ac35ebe",
+      "bytes": 5637
+    },
+    {
+      "name": "Educ43.ini",
+      "sha256": "3ae651681fa93f091f975fee13ededfe9cb439ad8316880b2d85ba1df0fcc71c",
+      "bytes": 2309
+    },
+    {
+      "name": "educ44.ini",
+      "sha256": "dae6253668121073e9e8f478a41df5c5b69b4c84815b7f3e663e30e13c98abd6",
+      "bytes": 4485
+    },
+    {
+      "name": "educ51.ini",
+      "sha256": "15dbf538834a0a2dbc854a2ac31fd76fcf8d434709a8138b6f78742c1b3c5506",
+      "bytes": 2837
+    },
+    {
+      "name": "educ52.ini",
+      "sha256": "17946186104f40bbd5cc52822519072495ed5a6ed8d0322d0f1855c7f5c4543d",
+      "bytes": 863
+    },
+    {
+      "name": "educ53.ini",
+      "sha256": "0eedb571aaca694589f8fdfc8b9c3736ce40c38618a6394f0ebfc4087088cf79",
+      "bytes": 2667
+    },
+    {
+      "name": "educ54.ini",
+      "sha256": "647af5e159444570a78a85c6cfdaff5280c42e900b006e4576f16d8f3d58ca35",
+      "bytes": 6128
+    },
+    {
+      "name": "educ61.ini",
+      "sha256": "cc9c6bf384fded00aa9e0fde63c97e7dfa2af254b9f848817e33a4cea6f0bc31",
+      "bytes": 3223
+    },
+    {
+      "name": "Educ62.ini",
+      "sha256": "40197bc7218819b8543b042809ff3ebb815f6984f36ede2e273ef8e260721ec1",
+      "bytes": 909
+    },
+    {
+      "name": "educ63.ini",
+      "sha256": "37446847d08b98ca1b3dc014df95c7f7f4628c5be6de3e2594a3e0a4ed434fe1",
+      "bytes": 2474
+    },
+    {
+      "name": "educ64.ini",
+      "sha256": "b66a8127cb5c66bcf210fb73519dd64f2346e9a21b8ced3a20705478838401fb",
+      "bytes": 5518
+    },
+    {
+      "name": "educ71.ini",
+      "sha256": "2d65266f385bd4f3f1aec70f9c2fb703c0186a954ffef573627da16d0fbc70a4",
+      "bytes": 4982
+    },
+    {
+      "name": "Educ72.ini",
+      "sha256": "6e028cdaa381f73d8daa0a843c7f7902c5ca7b0e25498fd5dfc89ab9e4ba76d2",
+      "bytes": 3176
+    },
+    {
+      "name": "educ73.ini",
+      "sha256": "b76597966e13e99347d2022aa5a0c2c05d1595ac8dc00cf777a9db756be98b1b",
+      "bytes": 2519
+    },
+    {
+      "name": "educ74.ini",
+      "sha256": "90a112cf89bcd8a52460ba5b9e9214408858efac69936a04524825404f3565df",
+      "bytes": 3987
+    },
+    {
+      "name": "educ81.ini",
+      "sha256": "a6654abf7979d75c2ddcae6f840d3e101ebdc9bab3859f5479aa4575cd28e6ef",
+      "bytes": 5317
+    },
+    {
+      "name": "Educ82.ini",
+      "sha256": "041417da254c9c76324265d4d1a92b40e10045bea7845106aad5f8282860a191",
+      "bytes": 993
+    },
+    {
+      "name": "educ83.ini",
+      "sha256": "4d059fef807f786b881bbb6dcc0cc2fd00fd43e6dd8534097d88239bf265cb41",
+      "bytes": 3762
+    },
+    {
+      "name": "educ84.ini",
+      "sha256": "3c2f850c6edab4f5d2e967ab432f5b95bda9e31ef42bab86d03862e8bd43056e",
+      "bytes": 4459
+    }
+  ],
+  "counts": {
+    "files": 60,
+    "banks": 24,
+    "questions": 1453,
+    "images": 26,
+    "equations": 742,
+    "flagged": 25,
+    "issues": {
+      "empty-image-field": 5,
+      "invalid-count": 8,
+      "arithmetic-mismatch": 3,
+      "extra-equals": 1,
+      "padded-image-field": 9,
+      "duplicate-option": 2,
+      "multiple-wrong-options": 1
+    }
+  }
+}

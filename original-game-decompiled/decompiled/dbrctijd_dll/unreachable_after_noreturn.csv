@@ -1,0 +1,4 @@
+region_start,region_end,bytes,parent_function,call_site,noreturn_target
+1000e4fc,1000e4fe,3,1000e4cc,1000e4f6,"__exit"
+10016d5f,10016da4,70,10016d4f,10016d5a,"__CxxThrowException@8"
+1001a380,1001a380,1,1001a32f,1001a37b,"__CxxThrowException@8"

@@ -1,0 +1,5 @@
+Deze map bevat de informatie die nodig is om Internet Explorer 5 te installeren.
+Als Internet Explorer 5 eenmaal op uw systeem is geïnstalleerd en op de juiste 
+wijze werkt, kunt u deze map verwijderen om schijfruimte vrij te maken.
+Als u deze map verwijdert, maar het programma later opnieuw wilt installeren, moet 
+u het opnieuw downloaden vanaf de weblocatie.

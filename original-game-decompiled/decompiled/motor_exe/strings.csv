@@ -1,0 +1,163 @@
+address,length,type,value,referenced_from_functions
+004061aa,12,unicode,null),0040321e
+004061b9,6,string,null),0040321e
+004061c0,16,string,runtime error ,
+004061d4,16,string,"TLOSS error
+",
+004061e4,16,string,"SING error
+",
+004061f4,16,string,"DOMAIN error
+",
+00406204,40,string,"R6028
+- unable to initialize heap
+",
+0040622c,56,string,"R6027
+- not enough space for lowio initialization
+",
+00406264,56,string,"R6026
+- not enough space for stdio initialization
+",
+0040629c,40,string,"R6025
+- pure virtual function call
+",
+004062c4,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+004062fc,44,string,"R6019
+- unable to open console device
+",
+00406328,36,string,"R6018
+- unexpected heap error
+",
+0040634c,48,string,"R6017
+- unexpected multithread lock error
+",
+0040637c,44,string,"R6016
+- not enough space for thread data
+",
+004063a8,36,string,"
+abnormal program termination
+",
+004063cc,44,string,"R6009
+- not enough space for environment
+",0040428d;004074c4
+004063f8,44,string,"R6008
+- not enough space for arguments
+",
+00406424,40,string,"R6002
+- floating point not loaded
+",
+0040644c,37,string,Microsoft Visual C++ Runtime Library,0040428d
+00406478,26,string,"Runtime Error!
+
+Program: ",0040428d
+00406498,23,string,<program name unknown>,0040428d
+004064b0,19,string,GetLastActivePopup,00405050
+004064c4,16,string,GetActiveWindow,00405050
+004064d4,12,string,MessageBoxA,00405050
+004064e0,11,string,user32.dll,00405050
+004066e2,9,TerminatedCString,lstrlenA,
+004066ee,14,TerminatedCString,GetDriveTypeA,
+004066fe,24,TerminatedCString,GetLogicalDriveStringsA,
+00406718,27,TerminatedCString,WritePrivateProfileStringA,
+00406736,25,TerminatedCString,GetPrivateProfileStringA,
+00406752,12,TerminatedCString,CloseHandle,
+00406760,12,TerminatedCString,CreateFileA,
+0040676e,21,TerminatedCString,SetCurrentDirectoryA,
+00406786,21,TerminatedCString,GetCurrentDirectoryA,
+0040679e,20,TerminatedCString,WaitForSingleObject,
+004067b4,13,TerminatedCString,CreateEventA,
+004067c2,13,TerminatedCString,KERNEL32.dll,
+004067d2,12,TerminatedCString,MessageBoxA,
+004067e0,17,TerminatedCString,DispatchMessageA,
+004067f4,17,TerminatedCString,TranslateMessage,
+00406808,22,TerminatedCString,TranslateAcceleratorA,
+00406820,13,TerminatedCString,PeekMessageA,
+00406830,13,TerminatedCString,SendMessageA,
+00406840,11,TerminatedCString,ShowWindow,
+0040684e,16,TerminatedCString,CreateWindowExA,
+00406860,17,TerminatedCString,GetSystemMetrics,
+00406874,17,TerminatedCString,RegisterClassExA,
+00406888,10,TerminatedCString,LoadIconA,
+00406894,12,TerminatedCString,LoadCursorA,
+004068a2,14,TerminatedCString,DestroyWindow,
+004068b2,10,TerminatedCString,SetCursor,
+004068be,15,TerminatedCString,DefWindowProcA,
+004068d0,9,TerminatedCString,EndPaint,
+004068dc,11,TerminatedCString,BeginPaint,
+004068ea,16,TerminatedCString,PostQuitMessage,
+004068fa,11,TerminatedCString,USER32.dll,
+00406908,15,TerminatedCString,GetStockObject,
+00406918,10,TerminatedCString,GDI32.dll,
+00406924,14,TerminatedCString,ShellExecuteA,
+00406932,12,TerminatedCString,SHELL32.dll,
+00406940,13,TerminatedCString,GetLastError,
+00406950,9,TerminatedCString,HeapFree,
+0040695c,10,TerminatedCString,HeapAlloc,
+00406968,12,TerminatedCString,ExitProcess,
+00406976,17,TerminatedCString,TerminateProcess,
+0040698a,18,TerminatedCString,GetCurrentProcess,
+0040699e,17,TerminatedCString,GetModuleHandleA,
+004069b2,16,TerminatedCString,GetStartupInfoA,
+004069c4,16,TerminatedCString,GetCommandLineA,
+004069d6,11,TerminatedCString,GetVersion,
+004069e4,15,TerminatedCString,SetHandleCount,
+004069f6,13,TerminatedCString,GetStdHandle,
+00406a06,12,TerminatedCString,GetFileType,
+00406a14,15,TerminatedCString,SetFilePointer,
+00406a26,10,TerminatedCString,WriteFile,
+00406a32,12,TerminatedCString,HeapDestroy,
+00406a40,11,TerminatedCString,HeapCreate,
+00406a4e,12,TerminatedCString,VirtualFree,
+00406a5c,13,TerminatedCString,VirtualAlloc,
+00406a6c,12,TerminatedCString,HeapReAlloc,
+00406a7a,25,TerminatedCString,UnhandledExceptionFilter,
+00406a96,19,TerminatedCString,GetModuleFileNameA,
+00406aac,24,TerminatedCString,FreeEnvironmentStringsA,
+00406ac6,24,TerminatedCString,FreeEnvironmentStringsW,
+00406ae0,20,TerminatedCString,WideCharToMultiByte,
+00406af6,22,TerminatedCString,GetEnvironmentStrings,
+00406b0e,23,TerminatedCString,GetEnvironmentStringsW,
+00406b28,10,TerminatedCString,RtlUnwind,
+00406b34,13,TerminatedCString,SetStdHandle,
+00406b44,17,TerminatedCString,FlushFileBuffers,
+00406b58,10,TerminatedCString,GetCPInfo,
+00406b64,7,TerminatedCString,GetACP,
+00406b6e,9,TerminatedCString,GetOEMCP,
+00406b7a,15,TerminatedCString,GetProcAddress,
+00406b8c,13,TerminatedCString,LoadLibraryA,
+00406b9c,20,TerminatedCString,MultiByteToWideChar,
+00406bb2,13,TerminatedCString,LCMapStringA,
+00406bc2,13,TerminatedCString,LCMapStringW,
+00406bd2,15,TerminatedCString,GetStringTypeA,
+00406be4,15,TerminatedCString,GetStringTypeW,
+00406bf6,17,TerminatedCString,GetFullPathNameA,
+00406c0a,19,TerminatedCString,GetFileAttributesA,
+00406c20,19,TerminatedCString,GetExitCodeProcess,
+00406c36,15,TerminatedCString,CreateProcessA,
+00407058,8,string,RTTMenu,004011a0
+00407060,9,string,SHELLTRO,004011a0
+00407070,19,string,%s%sDATA\INTRO.MOV,00401250
+00407084,7,string,%sSpel,00401250
+0040708c,7,string,%sPath,00401250
+00407094,6,string,GAMES,00401250
+0040709c,7,string,SELECT,00401250
+004070a4,11,string,Redcat.ini,00401250
+004070b0,54,string,Not enough memory is available to execute new process,00401370
+004070e8,71,string,Specified file is not executable or has invalid executable-file format,00401370
+00407130,28,string,"Could not find file %s, %s
+",00401370
+0040714c,25,string,Mode argument is invalid,00401370
+00407168,33,string,Argument list exceeds 1024 bytes,00401370
+0040718c,23,string,REDCAT REKENRACE MOTOR,00401370;00401730
+004071ac,68,string,http://www.davilex.nl/cgi-davilex/frames/produkt_inlog.cgi?set=kids,00401530
+004071f0,21,string,%sRTTMENU\OUTTRO.MOV,00401550
+00407208,8,string,RRM.EXE,00401550
+00407214,34,string,WinMain(): RegisterClass() failed,00401730
+00407238,21,string,Err! -7 MOTOR FAILED,00401730
+00407250,7,string,Player,00401730
+00407258,9,string,TO_SHELL,00401730
+00407264,9,string,game.ini,00401730
+00407270,18,string,RC_RACE_FINISCHED,00401730
+ffdff1ac,36,uchar[36],,
+ffdffc00,522,wchar16[261],,

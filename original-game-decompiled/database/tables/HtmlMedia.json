@@ -1,0 +1,14 @@
+[
+  {
+    "Id": 1,
+    "ResStorage": "Database"
+  },
+  {
+    "Id": 2,
+    "ResStorage": "CD"
+  },
+  {
+    "Id": 3,
+    "ResStorage": "Internet"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "Id": 1,
+    "Naam": "Oostenrijk",
+    "Level": 0
+  },
+  {
+    "Id": 2,
+    "Naam": "Spanje",
+    "Level": 1
+  },
+  {
+    "Id": 3,
+    "Naam": "Nacht",
+    "Level": 2
+  },
+  {
+    "Id": 5,
+    "Naam": "Winter",
+    "Level": 3
+  },
+  {
+    "Id": 6,
+    "Naam": null,
+    "Level": 4
+  },
+  {
+    "Id": 7,
+    "Naam": null,
+    "Level": 5
+  },
+  {
+    "Id": 8,
+    "Naam": null,
+    "Level": 6
+  },
+  {
+    "Id": 9,
+    "Naam": null,
+    "Level": 7
+  },
+  {
+    "Id": 10,
+    "Naam": null,
+    "Level": 8
+  },
+  {
+    "Id": 11,
+    "Naam": null,
+    "Level": 9
+  },
+  {
+    "Id": 12,
+    "Naam": null,
+    "Level": 10
+  },
+  {
+    "Id": 13,
+    "Naam": null,
+    "Level": 11
+  }
+]

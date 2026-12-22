@@ -1,0 +1,281 @@
+[
+  {
+    "source": "educ31.ini",
+    "id": 30,
+    "line": 35,
+    "offset": 629,
+    "issues": [
+      "empty-image-field"
+    ],
+    "before": "6-2=;3;4;3;5;",
+    "proposed": "6-2=;3;4;3;5;-"
+  },
+  {
+    "source": "educ31.ini",
+    "id": 54,
+    "line": 63,
+    "offset": 1207,
+    "issues": [
+      "invalid-count",
+      "arithmetic-mismatch"
+    ],
+    "before": "15-5=;10;8;9;7;-",
+    "proposed": "15-5=;3;10;8;9;-"
+  },
+  {
+    "source": "educ41.ini",
+    "id": 75,
+    "line": 87,
+    "offset": 1835,
+    "issues": [
+      "extra-equals"
+    ],
+    "before": "4x.=16=;3;4;2;3;-",
+    "proposed": "4x.=16;3;4;2;3;-"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 12,
+    "line": 17,
+    "offset": 1100,
+    "issues": [
+      "padded-image-field"
+    ],
+    "before": "Waar ligt het antwoord van de som 94 min 55 op de getallenlijn?;3;B;C;A; GR4GL2",
+    "proposed": "Waar ligt het antwoord van de som 94 min 55 op de getallenlijn?;3;B;C;A;GR4GL2"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 13,
+    "line": 18,
+    "offset": 1184,
+    "issues": [
+      "padded-image-field"
+    ],
+    "before": "Welk getal ligt bij de pijl?;3;80;60;25; GR4GL3",
+    "proposed": "Welk getal ligt bij de pijl?;3;80;60;25;GR4GL3"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 14,
+    "line": 19,
+    "offset": 1236,
+    "issues": [
+      "padded-image-field"
+    ],
+    "before": "Waar ligt het antwoord van de som 35 plus 19 op de getallenlijn?;3;B;C;A; GR4GL4",
+    "proposed": "Waar ligt het antwoord van de som 35 plus 19 op de getallenlijn?;3;B;C;A;GR4GL4"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 15,
+    "line": 20,
+    "offset": 1321,
+    "issues": [
+      "invalid-count",
+      "padded-image-field"
+    ],
+    "before": "Waar ligt 33 ongeveer?3;A;B;C; GR4GL5",
+    "proposed": "Waar ligt 33 ongeveer?;3;A;B;C;GR4GL5"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 16,
+    "line": 21,
+    "offset": 1363,
+    "issues": [
+      "invalid-count",
+      "padded-image-field"
+    ],
+    "before": "Welk getal ligt bij de pijl?3;15;46;33; GR4GL6",
+    "proposed": "Welk getal ligt bij de pijl?;3;15;46;33;GR4GL6"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 17,
+    "line": 22,
+    "offset": 1414,
+    "issues": [
+      "padded-image-field"
+    ],
+    "before": "Waar ligt het antwoord op de som 45 min 16?;3;A;B;C; GR4GL7",
+    "proposed": "Waar ligt het antwoord op de som 45 min 16?;3;A;B;C;GR4GL7"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 18,
+    "line": 23,
+    "offset": 1478,
+    "issues": [
+      "padded-image-field"
+    ],
+    "before": "Waar ligt 10 ongeveer?;3;B;C;A; GR4GL8",
+    "proposed": "Waar ligt 10 ongeveer?;3;B;C;A;GR4GL8"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 19,
+    "line": 24,
+    "offset": 1521,
+    "issues": [
+      "padded-image-field"
+    ],
+    "before": "Waar ligt 90 ongeveer?;3;B;A;C; GR4GL9",
+    "proposed": "Waar ligt 90 ongeveer?;3;B;A;C;GR4GL9"
+  },
+  {
+    "source": "Educ43.ini",
+    "id": 20,
+    "line": 25,
+    "offset": 1564,
+    "issues": [
+      "padded-image-field"
+    ],
+    "before": "Welk getal ligt bij de pijl?;3;40;56;15; GR4GL10",
+    "proposed": "Welk getal ligt bij de pijl?;3;40;56;15;GR4GL10"
+  },
+  {
+    "source": "educ54.ini",
+    "id": 17,
+    "line": 23,
+    "offset": 1185,
+    "issues": [
+      "invalid-count"
+    ],
+    "before": "Welke dag komt voor 1 januari?;3;31 december;30 december,30 november;-",
+    "proposed": "Welke dag komt voor 1 januari?;3;31 december;30 december;30 november;-"
+  },
+  {
+    "source": "educ63.ini",
+    "id": 11,
+    "line": 12,
+    "offset": 769,
+    "issues": [
+      "invalid-count"
+    ],
+    "before": "Hoeveel mensen wonen er in Nederland?3;Vijftien miljoen;Tien miljoen;Een miljoen;-",
+    "proposed": "Hoeveel mensen wonen er in Nederland?;3;Vijftien miljoen;Tien miljoen;Een miljoen;-"
+  },
+  {
+    "source": "educ64.ini",
+    "id": 20,
+    "line": 26,
+    "offset": 1331,
+    "issues": [
+      "duplicate-option"
+    ],
+    "before": "277 seconden is gelijk aan?;3;4 min en 37 sec;4 min en 47 sec;4 min en 37 sec;-",
+    "proposed": "277 seconden is gelijk aan?;3;4 min en 37 sec;4 min en 47 sec;4 min en 27 sec;-"
+  },
+  {
+    "source": "educ64.ini",
+    "id": 39,
+    "line": 48,
+    "offset": 3215,
+    "issues": [
+      "empty-image-field"
+    ],
+    "before": "Een reddingsvliegtuig kost 39 Euro 59. Ik betaal met 50 Euro. Hoeveel krijg ik terug?;3;10 Euro 41;10 Euro 39;11 Euro 41;",
+    "proposed": "Een reddingsvliegtuig kost 39 Euro 59. Ik betaal met 50 Euro. Hoeveel krijg ik terug?;3;10 Euro 41;10 Euro 39;11 Euro 41;-"
+  },
+  {
+    "source": "educ64.ini",
+    "id": 41,
+    "line": 50,
+    "offset": 3443,
+    "issues": [
+      "invalid-count"
+    ],
+    "before": "Een zak knikkers kost 3 Euro 95. Ik betaal met 10 Euro. Hoeveel krijg ik terug?;3;6,05;6,505,05;-",
+    "proposed": "Een zak knikkers kost 3 Euro 95. Ik betaal met 10 Euro. Hoeveel krijg ik terug?;3;6,05;6,50;5,05;-"
+  },
+  {
+    "source": "educ64.ini",
+    "id": 42,
+    "line": 51,
+    "offset": 3546,
+    "issues": [
+      "empty-image-field"
+    ],
+    "before": "Een reddingsvliegtuig kost 39 Euro 59. Ik betaal met 50 Euro. Hoeveel krijg ik terug?;3;10 Euro 41;10 Euro 43;9 Euro 41;",
+    "proposed": "Een reddingsvliegtuig kost 39 Euro 59. Ik betaal met 50 Euro. Hoeveel krijg ik terug?;3;10 Euro 41;10 Euro 43;9 Euro 41;-"
+  },
+  {
+    "source": "educ73.ini",
+    "id": 5,
+    "line": 8,
+    "offset": 253,
+    "issues": [
+      "multiple-wrong-options"
+    ],
+    "before": "Hoe breed is een koelkast? Welk antwoord is fout?;3;5 dm;5 meter;5 cm;-",
+    "proposed": "Hoe breed is een koelkast? Welk antwoord is goed?;3;5 dm;5 meter;5 cm;-"
+  },
+  {
+    "source": "educ73.ini",
+    "id": 8,
+    "line": 11,
+    "offset": 485,
+    "issues": [
+      "empty-image-field"
+    ],
+    "before": "Hoeveel mensen wonen er in Amsterdam?;3;500.000;1.000.000;10.000.000;",
+    "proposed": "Hoeveel mensen wonen er in Amsterdam?;3;500.000;1.000.000;10.000.000;-"
+  },
+  {
+    "source": "educ73.ini",
+    "id": 12,
+    "line": 15,
+    "offset": 823,
+    "issues": [
+      "invalid-count"
+    ],
+    "before": "Welke schatting komt het nauwkeurigst bij 6145:57?;3;6100:50;6000:60:6050:55;-",
+    "proposed": "Welke schatting komt het nauwkeurigst bij 6145:57?;3;6050:55;6000:60;6100:50;-"
+  },
+  {
+    "source": "educ73.ini",
+    "id": 33,
+    "line": 37,
+    "offset": 2426,
+    "issues": [
+      "invalid-count"
+    ],
+    "before": "Welke schatting komt het nauwkeurigst bij 9999:19?;3;10.000:20;9000:20:9500:25;-",
+    "proposed": "Welke schatting komt het nauwkeurigst bij 9999:19?;3;10.000:20;9000:20;9500:25;-"
+  },
+  {
+    "source": "educ74.ini",
+    "id": 10,
+    "line": 16,
+    "offset": 612,
+    "issues": [
+      "empty-image-field"
+    ],
+    "before": "Het jaar 2005 valt in welke eeuw?;2;eenentwintigste;tweede;",
+    "proposed": "Het jaar 2005 valt in welke eeuw?;2;eenentwintigste;tweede;-"
+  },
+  {
+    "source": "educ81.ini",
+    "id": 118,
+    "line": 142,
+    "offset": 4713,
+    "issues": [
+      "arithmetic-mismatch"
+    ],
+    "before": "7x.=10.500;3;1050;1550;1500;-",
+    "proposed": "7x.=10.500;3;1500;1550;1050;-"
+  },
+  {
+    "source": "educ81.ini",
+    "id": 124,
+    "line": 151,
+    "offset": 4948,
+    "issues": [
+      "duplicate-option",
+      "arithmetic-mismatch"
+    ],
+    "before": "12.000:150=;3;80;8000;80;-",
+    "proposed": "12.000:150=;3;80;8000;800;-"
+  }
+]

@@ -1,0 +1,1798 @@
+{
+  "rrm_exe": [
+    {
+      "role": "Startup, entry argument, restart override",
+      "address": "00401455",
+      "listingLine": 351,
+      "assembly": "00401455  e8b69c0100           CALL 0x0041b110",
+      "function": "004011e0",
+      "status": "decompiled",
+      "path": "functions/004011e0_FUN_004011e0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        163,
+        351
+      ]
+    },
+    {
+      "role": "Startup, entry argument, restart override",
+      "address": "00401950",
+      "listingLine": 728,
+      "assembly": "00401950  51                   PUSH ECX",
+      "function": "00401950",
+      "status": "decompiled",
+      "path": "functions/00401950_FUN_00401950.c",
+      "combined": "decompiled.c",
+      "lines": [
+        593,
+        658
+      ]
+    },
+    {
+      "role": "Startup, entry argument, restart override",
+      "address": "004019a3",
+      "listingLine": 762,
+      "assembly": "004019a3  6818324600           PUSH 0x463218",
+      "function": "00401950",
+      "status": "decompiled",
+      "path": "functions/00401950_FUN_00401950.c",
+      "combined": "decompiled.c",
+      "lines": [
+        593,
+        658
+      ]
+    },
+    {
+      "role": "Load player record and slot",
+      "address": "0041b260",
+      "listingLine": 32296,
+      "assembly": "0041b260  83ec48               SUB ESP,0x48",
+      "function": "0041b260",
+      "status": "decompiled",
+      "path": "functions/0041b260_FUN_0041b260.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25434,
+        25485
+      ]
+    },
+    {
+      "role": "Load player record and slot",
+      "address": "0041b2ad",
+      "listingLine": 32319,
+      "assembly": "0041b2ad  6848694600           PUSH 0x466948",
+      "function": "0041b260",
+      "status": "decompiled",
+      "path": "functions/0041b260_FUN_0041b260.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25434,
+        25485
+      ]
+    },
+    {
+      "role": "Load player record and slot",
+      "address": "00425790",
+      "listingLine": 46261,
+      "assembly": "00425790  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+      "function": "00425790",
+      "status": "decompiled",
+      "path": "functions/00425790_FUN_00425790.c",
+      "combined": "decompiled.c",
+      "lines": [
+        37367,
+        37383
+      ]
+    },
+    {
+      "role": "Load player record and slot",
+      "address": "00425750",
+      "listingLine": 46236,
+      "assembly": "00425750  a114784700           MOV EAX,[0x00477814]",
+      "function": "00425750",
+      "status": "decompiled",
+      "path": "functions/00425750_FUN_00425750.c",
+      "combined": "decompiled.c",
+      "lines": [
+        37344,
+        37366
+      ]
+    },
+    {
+      "role": "Load player record and slot",
+      "address": "00425840",
+      "listingLine": 46329,
+      "assembly": "00425840  81ec80000000         SUB ESP,0x80",
+      "function": "00425840",
+      "status": "decompiled",
+      "path": "functions/00425840_FUN_00425840.c",
+      "combined": "decompiled.c",
+      "lines": [
+        37429,
+        37477
+      ]
+    },
+    {
+      "role": "Load player record and slot",
+      "address": "00425920",
+      "listingLine": 46400,
+      "assembly": "00425920  8b442408             MOV EAX,dword ptr [ESP + 0x8]",
+      "function": "00425920",
+      "status": "decompiled",
+      "path": "functions/00425920_FUN_00425920.c",
+      "combined": "decompiled.c",
+      "lines": [
+        37478,
+        37496
+      ]
+    },
+    {
+      "role": "Latch finished and new flags",
+      "address": "0041c230",
+      "listingLine": 33581,
+      "assembly": "0041c230  56                   PUSH ESI",
+      "function": "0041c230",
+      "status": "decompiled",
+      "path": "functions/0041c230_FUN_0041c230.c",
+      "combined": "decompiled.c",
+      "lines": [
+        26382,
+        26407
+      ]
+    },
+    {
+      "role": "Latch finished and new flags",
+      "address": "0041c180",
+      "listingLine": 33525,
+      "assembly": "0041c180  56                   PUSH ESI",
+      "function": "0041c180",
+      "status": "decompiled",
+      "path": "functions/0041c180_FUN_0041c180.c",
+      "combined": "decompiled.c",
+      "lines": [
+        26339,
+        26381
+      ]
+    },
+    {
+      "role": "Restore or create race settings",
+      "address": "0041b9b0",
+      "listingLine": 32920,
+      "assembly": "0041b9b0  6aff                 PUSH -0x1",
+      "function": "0041b9b0",
+      "status": "decompiled",
+      "path": "functions/0041b9b0_FUN_0041b9b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25857,
+        26083
+      ]
+    },
+    {
+      "role": "Restore or create race settings",
+      "address": "0041b5b0",
+      "listingLine": 32574,
+      "assembly": "0041b5b0  6aff                 PUSH -0x1",
+      "function": "0041b5b0",
+      "status": "decompiled",
+      "path": "functions/0041b5b0_FUN_0041b5b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25601,
+        25741
+      ]
+    },
+    {
+      "role": "Restore or create race settings",
+      "address": "0041b140",
+      "listingLine": 32203,
+      "assembly": "0041b140  6aff                 PUSH -0x1",
+      "function": "0041b140",
+      "status": "decompiled",
+      "path": "functions/0041b140_FUN_0041b140.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25353,
+        25433
+      ]
+    },
+    {
+      "role": "Restore or create race settings",
+      "address": "0041b4dc",
+      "listingLine": 32491,
+      "assembly": "0041b4dc  ffd7                 CALL EDI",
+      "function": "0041b4a0",
+      "status": "decompiled",
+      "path": "functions/0041b4a0_FUN_0041b4a0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25534,
+        25600
+      ]
+    },
+    {
+      "role": "Restore or create race settings",
+      "address": "0041b511",
+      "listingLine": 32510,
+      "assembly": "0041b511  ffd7                 CALL EDI",
+      "function": "0041b4a0",
+      "status": "decompiled",
+      "path": "functions/0041b4a0_FUN_0041b4a0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25534,
+        25600
+      ]
+    },
+    {
+      "role": "Save stats, slot and player record",
+      "address": "00401600",
+      "listingLine": 475,
+      "assembly": "00401600  e85ba80100           CALL 0x0041be60",
+      "function": "004015b0",
+      "status": "decompiled",
+      "path": "functions/004015b0_FUN_004015b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        396,
+        592
+      ]
+    },
+    {
+      "role": "Save stats, slot and player record",
+      "address": "0041be60",
+      "listingLine": 33267,
+      "assembly": "0041be60  81ec00010000         SUB ESP,0x100",
+      "function": "0041be60",
+      "status": "decompiled",
+      "path": "functions/0041be60_FUN_0041be60.c",
+      "combined": "decompiled.c",
+      "lines": [
+        26084,
+        26144
+      ]
+    },
+    {
+      "role": "Save stats, slot and player record",
+      "address": "0041b7f0",
+      "listingLine": 32766,
+      "assembly": "0041b7f0  6aff                 PUSH -0x1",
+      "function": "0041b7f0",
+      "status": "decompiled",
+      "path": "functions/0041b7f0_FUN_0041b7f0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25742,
+        25856
+      ]
+    },
+    {
+      "role": "Save stats, slot and player record",
+      "address": "0041b3b0",
+      "listingLine": 32412,
+      "assembly": "0041b3b0  56                   PUSH ESI",
+      "function": "0041b3b0",
+      "status": "decompiled",
+      "path": "functions/0041b3b0_FUN_0041b3b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        25486,
+        25533
+      ]
+    },
+    {
+      "role": "Save stats, slot and player record",
+      "address": "00425960",
+      "listingLine": 46422,
+      "assembly": "00425960  8b442459             MOV EAX,dword ptr [ESP + 0x59]",
+      "function": "00425960",
+      "status": "decompiled",
+      "path": "functions/00425960_FUN_00425960.c",
+      "combined": "decompiled.c",
+      "lines": [
+        37497,
+        37524
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "004020a0",
+      "listingLine": 1443,
+      "assembly": "004020a0  56                   PUSH ESI",
+      "function": "004020a0",
+      "status": "decompiled",
+      "path": "functions/004020a0_FUN_004020a0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        1246,
+        1279
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404a40",
+      "listingLine": 4713,
+      "assembly": "00404a40  56                   PUSH ESI",
+      "function": "00404a40",
+      "status": "decompiled",
+      "path": "functions/00404a40_FUN_00404a40.c",
+      "combined": "decompiled.c",
+      "lines": [
+        3899,
+        3917
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404b55",
+      "listingLine": 4811,
+      "assembly": "00404b55  57                   PUSH EDI",
+      "function": "00404b00",
+      "status": "decompiled",
+      "path": "functions/00404b00_FUN_00404b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4007,
+        4130
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404bd2",
+      "listingLine": 4848,
+      "assembly": "00404bd2  68a0394600           PUSH 0x4639a0",
+      "function": "00404b00",
+      "status": "decompiled",
+      "path": "functions/00404b00_FUN_00404b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4007,
+        4130
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404c0f",
+      "listingLine": 4864,
+      "assembly": "00404c0f  6888394600           PUSH 0x463988",
+      "function": "00404b00",
+      "status": "decompiled",
+      "path": "functions/00404b00_FUN_00404b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4007,
+        4130
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404c4c",
+      "listingLine": 4880,
+      "assembly": "00404c4c  6854b44500           PUSH 0x45b454",
+      "function": "00404b00",
+      "status": "decompiled",
+      "path": "functions/00404b00_FUN_00404b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4007,
+        4130
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404c86",
+      "listingLine": 4897,
+      "assembly": "00404c86  6a04                 PUSH 0x4",
+      "function": "00404b00",
+      "status": "decompiled",
+      "path": "functions/00404b00_FUN_00404b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4007,
+        4130
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404d1e",
+      "listingLine": 4939,
+      "assembly": "00404d1e  6848394600           PUSH 0x463948",
+      "function": "00404b00",
+      "status": "decompiled",
+      "path": "functions/00404b00_FUN_00404b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4007,
+        4130
+      ]
+    },
+    {
+      "role": "Phase loop and transition table",
+      "address": "00404d44",
+      "listingLine": 4949,
+      "assembly": "00404d44  6834394600           PUSH 0x463934",
+      "function": "00404b00",
+      "status": "decompiled",
+      "path": "functions/00404b00_FUN_00404b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4007,
+        4130
+      ]
+    },
+    {
+      "role": "Skip new player garage",
+      "address": "004052dd",
+      "listingLine": 5374,
+      "assembly": "004052dd  0f85f9010000         JNZ 0x004054dc",
+      "function": "00405290",
+      "status": "decompiled",
+      "path": "functions/00405290_FUN_00405290.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4513,
+        4663
+      ]
+    },
+    {
+      "role": "Skip new player garage",
+      "address": "00405523",
+      "listingLine": 5545,
+      "assembly": "00405523  68c03b4600           PUSH 0x463bc0",
+      "function": "00405510",
+      "status": "decompiled",
+      "path": "functions/00405510_FUN_00405510.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4664,
+        4691
+      ]
+    },
+    {
+      "role": "Spawn race or signal parent shell",
+      "address": "00405939",
+      "listingLine": 5880,
+      "assembly": "00405939  e8e22f0100           CALL 0x00418920",
+      "function": "00405930",
+      "status": "decompiled",
+      "path": "functions/00405930_FUN_00405930.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4940,
+        4958
+      ]
+    },
+    {
+      "role": "Spawn race or signal parent shell",
+      "address": "00418920",
+      "listingLine": 29227,
+      "assembly": "00418920  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+      "function": "00418920",
+      "status": "decompiled",
+      "path": "functions/00418920_FUN_00418920.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22833,
+        22846
+      ]
+    },
+    {
+      "role": "Spawn race or signal parent shell",
+      "address": "00418930",
+      "listingLine": 29233,
+      "assembly": "00418930  8b81a3030000         MOV EAX,dword ptr [ECX + 0x3a3]",
+      "function": "00418930",
+      "status": "decompiled",
+      "path": "functions/00418930_FUN_00418930.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22847,
+        22859
+      ]
+    },
+    {
+      "role": "Spawn race or signal parent shell",
+      "address": "0040185d",
+      "listingLine": 650,
+      "assembly": "0040185d  ff1588b04500         CALL dword ptr [0x0045b088]",
+      "function": "004015b0",
+      "status": "decompiled",
+      "path": "functions/004015b0_FUN_004015b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        396,
+        592
+      ]
+    },
+    {
+      "role": "Spawn race or signal parent shell",
+      "address": "00401886",
+      "listingLine": 662,
+      "assembly": "00401886  68cc324600           PUSH 0x4632cc",
+      "function": "004015b0",
+      "status": "decompiled",
+      "path": "functions/004015b0_FUN_004015b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        396,
+        592
+      ]
+    },
+    {
+      "role": "Check race result and advance",
+      "address": "0040291c",
+      "listingLine": 2176,
+      "assembly": "0040291c  e8ef870100           CALL 0x0041b110",
+      "function": "00402830",
+      "status": "decompiled",
+      "path": "functions/00402830_FUN_00402830.c",
+      "combined": "decompiled.c",
+      "lines": [
+        1784,
+        1964
+      ]
+    },
+    {
+      "role": "Check race result and advance",
+      "address": "00402a4c",
+      "listingLine": 2266,
+      "assembly": "00402a4c  e8bf860100           CALL 0x0041b110",
+      "function": "00402830",
+      "status": "decompiled",
+      "path": "functions/00402830_FUN_00402830.c",
+      "combined": "decompiled.c",
+      "lines": [
+        1784,
+        1964
+      ]
+    },
+    {
+      "role": "Check race result and advance",
+      "address": "00402fb0",
+      "listingLine": 2700,
+      "assembly": "00402fb0  81ecc8000000         SUB ESP,0xc8",
+      "function": "00402fb0",
+      "status": "decompiled",
+      "path": "functions/00402fb0_FUN_00402fb0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        2219,
+        2259
+      ]
+    },
+    {
+      "role": "Check race result and advance",
+      "address": "0041c2a0",
+      "listingLine": 33613,
+      "assembly": "0041c2a0  8b4120               MOV EAX,dword ptr [ECX + 0x20]",
+      "function": "0041c2a0",
+      "status": "decompiled",
+      "path": "functions/0041c2a0_FUN_0041c2a0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        26421,
+        26445
+      ]
+    },
+    {
+      "role": "Check race result and advance",
+      "address": "0041c2e0",
+      "listingLine": 33635,
+      "assembly": "0041c2e0  8b4108               MOV EAX,dword ptr [ECX + 0x8]",
+      "function": "0041c2e0",
+      "status": "decompiled",
+      "path": "functions/0041c2e0_FUN_0041c2e0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        26446,
+        26461
+      ]
+    },
+    {
+      "role": "Score, seed league and rank",
+      "address": "00415aa0",
+      "listingLine": 25566,
+      "assembly": "00415aa0  83ec10               SUB ESP,0x10",
+      "function": "00415aa0",
+      "status": "decompiled",
+      "path": "functions/00415aa0_FUN_00415aa0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        20143,
+        20163
+      ]
+    },
+    {
+      "role": "Score, seed league and rank",
+      "address": "00415bf0",
+      "listingLine": 25661,
+      "assembly": "00415bf0  53                   PUSH EBX",
+      "function": "00415bf0",
+      "status": "decompiled",
+      "path": "functions/00415bf0_FUN_00415bf0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        20234,
+        20372
+      ]
+    },
+    {
+      "role": "Score, seed league and rank",
+      "address": "00418940",
+      "listingLine": 29238,
+      "assembly": "00418940  83ec0c               SUB ESP,0xc",
+      "function": "00418940",
+      "status": "decompiled",
+      "path": "functions/00418940_FUN_00418940.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22860,
+        22902
+      ]
+    },
+    {
+      "role": "Score, seed league and rank",
+      "address": "004189d0",
+      "listingLine": 29293,
+      "assembly": "004189d0  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+      "function": "004189d0",
+      "status": "decompiled",
+      "path": "functions/004189d0_FUN_004189d0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22903,
+        22915
+      ]
+    },
+    {
+      "role": "Score, seed league and rank",
+      "address": "004189f0",
+      "listingLine": 29301,
+      "assembly": "004189f0  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+      "function": "004189f0",
+      "status": "decompiled",
+      "path": "functions/004189f0_FUN_004189f0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22916,
+        22928
+      ]
+    },
+    {
+      "role": "Check rank, briefing and debrief",
+      "address": "004021ef",
+      "listingLine": 1537,
+      "assembly": "004021ef  83f807               CMP EAX,0x7",
+      "function": "00402130",
+      "status": "decompiled",
+      "path": "functions/00402130_FUN_00402130.c",
+      "combined": "decompiled.c",
+      "lines": [
+        1295,
+        1482
+      ]
+    },
+    {
+      "role": "Check rank, briefing and debrief",
+      "address": "00402237",
+      "listingLine": 1558,
+      "assembly": "00402237  83f804               CMP EAX,0x4",
+      "function": "00402130",
+      "status": "decompiled",
+      "path": "functions/00402130_FUN_00402130.c",
+      "combined": "decompiled.c",
+      "lines": [
+        1295,
+        1482
+      ]
+    },
+    {
+      "role": "Check rank, briefing and debrief",
+      "address": "00402bd4",
+      "listingLine": 2386,
+      "assembly": "00402bd4  83f808               CMP EAX,0x8",
+      "function": "00402b60",
+      "status": "decompiled",
+      "path": "functions/00402b60_FUN_00402b60.c",
+      "combined": "decompiled.c",
+      "lines": [
+        1965,
+        2047
+      ]
+    },
+    {
+      "role": "Check rank, briefing and debrief",
+      "address": "00402c10",
+      "listingLine": 2405,
+      "assembly": "00402c10  83f804               CMP EAX,0x4",
+      "function": "00402b60",
+      "status": "decompiled",
+      "path": "functions/00402b60_FUN_00402b60.c",
+      "combined": "decompiled.c",
+      "lines": [
+        1965,
+        2047
+      ]
+    },
+    {
+      "role": "Check rank, briefing and debrief",
+      "address": "00402d3c",
+      "listingLine": 2499,
+      "assembly": "00402d3c  3bc6                 CMP EAX,ESI",
+      "function": "00402ce0",
+      "status": "decompiled",
+      "path": "functions/00402ce0_FUN_00402ce0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        2048,
+        2195
+      ]
+    },
+    {
+      "role": "Upgrade eligibility and car type",
+      "address": "0040a460",
+      "listingLine": 11437,
+      "assembly": "0040a460  e8ab0c0100           CALL 0x0041b110",
+      "function": "0040a310",
+      "status": "decompiled",
+      "path": "functions/0040a310_FUN_0040a310.c",
+      "combined": "decompiled.c",
+      "lines": [
+        9378,
+        9969
+      ]
+    },
+    {
+      "role": "Upgrade eligibility and car type",
+      "address": "0040a601",
+      "listingLine": 11563,
+      "assembly": "0040a601  b803000000           MOV EAX,0x3",
+      "function": "0040a310",
+      "status": "decompiled",
+      "path": "functions/0040a310_FUN_0040a310.c",
+      "combined": "decompiled.c",
+      "lines": [
+        9378,
+        9969
+      ]
+    },
+    {
+      "role": "Upgrade eligibility and car type",
+      "address": "0040e716",
+      "listingLine": 16722,
+      "assembly": "0040e716  e8f5c90000           CALL 0x0041b110",
+      "function": "0040d1b0",
+      "status": "decompiled",
+      "path": "functions/0040d1b0_FUN_0040d1b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        12478,
+        13912
+      ]
+    },
+    {
+      "role": "Upgrade eligibility and car type",
+      "address": "004052f6",
+      "listingLine": 5381,
+      "assembly": "004052f6  e8155e0100           CALL 0x0041b110",
+      "function": "00405290",
+      "status": "decompiled",
+      "path": "functions/00405290_FUN_00405290.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4513,
+        4663
+      ]
+    },
+    {
+      "role": "Paint selection and delayed charge",
+      "address": "0040af18",
+      "listingLine": 12246,
+      "assembly": "0040af18  68fcb74500           PUSH 0x45b7fc",
+      "function": "0040ae50",
+      "status": "decompiled",
+      "path": "functions/0040ae50_FUN_0040ae50.c",
+      "combined": "decompiled.c",
+      "lines": [
+        10069,
+        10235
+      ]
+    },
+    {
+      "role": "Paint selection and delayed charge",
+      "address": "0040535b",
+      "listingLine": 5408,
+      "assembly": "0040535b  e890520100           CALL 0x0041a5f0",
+      "function": "00405290",
+      "status": "decompiled",
+      "path": "functions/00405290_FUN_00405290.c",
+      "combined": "decompiled.c",
+      "lines": [
+        4513,
+        4663
+      ]
+    },
+    {
+      "role": "Purchase debit",
+      "address": "00418a10",
+      "listingLine": 29310,
+      "assembly": "00418a10  6aff                 PUSH -0x1",
+      "function": "00418a10",
+      "status": "decompiled",
+      "path": "functions/00418a10_FUN_00418a10.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22929,
+        23181
+      ]
+    },
+    {
+      "role": "Purchase debit",
+      "address": "00418c3e",
+      "listingLine": 29471,
+      "assembly": "00418c3e  e8cd240000           CALL 0x0041b110",
+      "function": "00418a10",
+      "status": "decompiled",
+      "path": "functions/00418a10_FUN_00418a10.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22929,
+        23181
+      ]
+    },
+    {
+      "role": "Construct quiz and rotate bank",
+      "address": "00410e40",
+      "listingLine": 19588,
+      "assembly": "00410e40  6aff                 PUSH -0x1",
+      "function": "00410e40",
+      "status": "decompiled",
+      "path": "functions/00410e40_FUN_00410e40.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15659,
+        15691
+      ]
+    },
+    {
+      "role": "Construct quiz and rotate bank",
+      "address": "0040f090",
+      "listingLine": 17394,
+      "assembly": "0040f090  6aff                 PUSH -0x1",
+      "function": "0040f090",
+      "status": "decompiled",
+      "path": "functions/0040f090_FUN_0040f090.c",
+      "combined": "decompiled.c",
+      "lines": [
+        14047,
+        14182
+      ]
+    },
+    {
+      "role": "Construct quiz and rotate bank",
+      "address": "0040f22c",
+      "listingLine": 17497,
+      "assembly": "0040f22c  e816a40100           CALL 0x00429647",
+      "function": "0040f090",
+      "status": "decompiled",
+      "path": "functions/0040f090_FUN_0040f090.c",
+      "combined": "decompiled.c",
+      "lines": [
+        14047,
+        14182
+      ]
+    },
+    {
+      "role": "INI selection, integer, string and delimiter handling",
+      "address": "00429520",
+      "listingLine": 51284,
+      "assembly": "00429520  55                   PUSH EBP",
+      "function": "00429520",
+      "status": "decompiled",
+      "path": "functions/00429520_FUN_00429520.c",
+      "combined": "decompiled.c",
+      "lines": [
+        40249,
+        40277
+      ]
+    },
+    {
+      "role": "INI selection, integer, string and delimiter handling",
+      "address": "0042969a",
+      "listingLine": 51408,
+      "assembly": "0042969a  55                   PUSH EBP",
+      "function": "0042969a",
+      "status": "decompiled",
+      "path": "functions/0042969a_FUN_0042969a.c",
+      "combined": "decompiled.c",
+      "lines": [
+        40339,
+        40355
+      ]
+    },
+    {
+      "role": "INI selection, integer, string and delimiter handling",
+      "address": "004296d4",
+      "listingLine": 51428,
+      "assembly": "004296d4  55                   PUSH EBP",
+      "function": "004296d4",
+      "status": "decompiled",
+      "path": "functions/004296d4_FUN_004296d4.c",
+      "combined": "decompiled.c",
+      "lines": [
+        40356,
+        40372
+      ]
+    },
+    {
+      "role": "INI selection, integer, string and delimiter handling",
+      "address": "00429719",
+      "listingLine": 51452,
+      "assembly": "00429719  55                   PUSH EBP",
+      "function": "00429719",
+      "status": "decompiled",
+      "path": "functions/00429719_FUN_00429719.c",
+      "combined": "decompiled.c",
+      "lines": [
+        40373,
+        40422
+      ]
+    },
+    {
+      "role": "INI selection, integer, string and delimiter handling",
+      "address": "004298db",
+      "listingLine": 51573,
+      "assembly": "004298db  55                   PUSH EBP",
+      "function": "004298db",
+      "status": "decompiled",
+      "path": "functions/004298db_FUN_004298db.c",
+      "combined": "decompiled.c",
+      "lines": [
+        40443,
+        40459
+      ]
+    },
+    {
+      "role": "Choose quiz mode and bank row",
+      "address": "00411470",
+      "listingLine": 20081,
+      "assembly": "00411470  6aff                 PUSH -0x1",
+      "function": "00411470",
+      "status": "decompiled",
+      "path": "functions/00411470_FUN_00411470.c",
+      "combined": "decompiled.c",
+      "lines": [
+        16072,
+        17083
+      ]
+    },
+    {
+      "role": "Choose quiz mode and bank row",
+      "address": "00411582",
+      "listingLine": 20147,
+      "assembly": "00411582  e84dc70300           CALL 0x0044dcd4",
+      "function": "00411470",
+      "status": "decompiled",
+      "path": "functions/00411470_FUN_00411470.c",
+      "combined": "decompiled.c",
+      "lines": [
+        16072,
+        17083
+      ]
+    },
+    {
+      "role": "Choose quiz mode and bank row",
+      "address": "00411b11",
+      "listingLine": 20534,
+      "assembly": "00411b11  e8bec10300           CALL 0x0044dcd4",
+      "function": "00411470",
+      "status": "decompiled",
+      "path": "functions/00411470_FUN_00411470.c",
+      "combined": "decompiled.c",
+      "lines": [
+        16072,
+        17083
+      ]
+    },
+    {
+      "role": "Choose quiz mode and bank row",
+      "address": "0044dcd4",
+      "listingLine": 100424,
+      "assembly": "0044dcd4  a1e8524700           MOV EAX,[0x004752e8]",
+      "function": "0044dcd4",
+      "status": "decompiled",
+      "path": "functions/0044dcd4_FUN_0044dcd4.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68300,
+        68313
+      ]
+    },
+    {
+      "role": "Generate operands and format story",
+      "address": "004118af",
+      "listingLine": 20369,
+      "assembly": "004118af  e81cecffff           CALL 0x004104d0",
+      "function": "00411470",
+      "status": "decompiled",
+      "path": "functions/00411470_FUN_00411470.c",
+      "combined": "decompiled.c",
+      "lines": [
+        16072,
+        17083
+      ]
+    },
+    {
+      "role": "Generate operands and format story",
+      "address": "004104d0",
+      "listingLine": 18817,
+      "assembly": "004104d0  56                   PUSH ESI",
+      "function": "004104d0",
+      "status": "decompiled",
+      "path": "functions/004104d0_FUN_004104d0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        14971,
+        15086
+      ]
+    },
+    {
+      "role": "Generate operands and format story",
+      "address": "004132a0",
+      "listingLine": 22304,
+      "assembly": "004132a0  64a100000000         MOV EAX,FS:[0x0]",
+      "function": "004132a0",
+      "status": "decompiled",
+      "path": "functions/004132a0_FUN_004132a0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        17516,
+        17609
+      ]
+    },
+    {
+      "role": "Enter digits, erase and submit",
+      "address": "00410880",
+      "listingLine": 19079,
+      "assembly": "00410880  56                   PUSH ESI",
+      "function": "00410880",
+      "status": "decompiled",
+      "path": "functions/00410880_FUN_00410880.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15167,
+        15198
+      ]
+    },
+    {
+      "role": "Enter digits, erase and submit",
+      "address": "00410900",
+      "listingLine": 19119,
+      "assembly": "00410900  56                   PUSH ESI",
+      "function": "00410900",
+      "status": "decompiled",
+      "path": "functions/00410900_FUN_00410900.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15199,
+        15220
+      ]
+    },
+    {
+      "role": "Enter digits, erase and submit",
+      "address": "004067ae",
+      "listingLine": 6963,
+      "assembly": "004067ae  e85da70000           CALL 0x00410f10",
+      "function": "00406790",
+      "status": "decompiled",
+      "path": "functions/00406790_FUN_00406790.c",
+      "combined": "decompiled.c",
+      "lines": [
+        5934,
+        5953
+      ]
+    },
+    {
+      "role": "Enter digits, erase and submit",
+      "address": "00410f10",
+      "listingLine": 19653,
+      "assembly": "00410f10  6aff                 PUSH -0x1",
+      "function": "00410f10",
+      "status": "decompiled",
+      "path": "functions/00410f10_FUN_00410f10.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15740,
+        15794
+      ]
+    },
+    {
+      "role": "Parse choices and image",
+      "address": "00413590",
+      "listingLine": 22518,
+      "assembly": "00413590  6aff                 PUSH -0x1",
+      "function": "00413590",
+      "status": "decompiled",
+      "path": "functions/00413590_FUN_00413590.c",
+      "combined": "decompiled.c",
+      "lines": [
+        17610,
+        17917
+      ]
+    },
+    {
+      "role": "Parse choices and image",
+      "address": "0041381f",
+      "listingLine": 22726,
+      "assembly": "0041381f  8b442414             MOV EAX,dword ptr [ESP + 0x14]",
+      "function": "00413590",
+      "status": "decompiled",
+      "path": "functions/00413590_FUN_00413590.c",
+      "combined": "decompiled.c",
+      "lines": [
+        17610,
+        17917
+      ]
+    },
+    {
+      "role": "Parse choices and image",
+      "address": "00414530",
+      "listingLine": 23671,
+      "assembly": "00414530  81ec00040000         SUB ESP,0x400",
+      "function": "00414530",
+      "status": "decompiled",
+      "path": "functions/00414530_FUN_00414530.c",
+      "combined": "decompiled.c",
+      "lines": [
+        18417,
+        18514
+      ]
+    },
+    {
+      "role": "Replace approximation marker",
+      "address": "00413777",
+      "listingLine": 22669,
+      "assembly": "00413777  8d442440             LEA EAX,[ESP + 0x40]",
+      "function": "00413590",
+      "status": "decompiled",
+      "path": "functions/00413590_FUN_00413590.c",
+      "combined": "decompiled.c",
+      "lines": [
+        17610,
+        17917
+      ]
+    },
+    {
+      "role": "Replace approximation marker",
+      "address": "00446500",
+      "listingLine": 89414,
+      "assembly": "00446500  83ec08               SUB ESP,0x8",
+      "function": "00446500",
+      "status": "decompiled",
+      "path": "functions/00446500_FUN_00446500.c",
+      "combined": "decompiled.c",
+      "lines": [
+        59972,
+        60155
+      ]
+    },
+    {
+      "role": "Replace approximation marker",
+      "address": "0041d890",
+      "listingLine": 35472,
+      "assembly": "0041d890  0fbe442404           MOVSX EAX,byte ptr [ESP + 0x4]",
+      "function": "0041d890",
+      "status": "decompiled",
+      "path": "functions/0041d890_FUN_0041d890.c",
+      "combined": "decompiled.c",
+      "lines": [
+        27938,
+        27955
+      ]
+    },
+    {
+      "role": "Replace approximation marker",
+      "address": "0044ec58",
+      "listingLine": 102081,
+      "assembly": "0044ec58  55                   PUSH EBP",
+      "function": "0044ec58",
+      "status": "decompiled",
+      "path": "functions/0044ec58_FUN_0044ec58.c",
+      "combined": "decompiled.c",
+      "lines": [
+        70617,
+        70673
+      ]
+    },
+    {
+      "role": "Shuffle choices and show or hide C",
+      "address": "004139a4",
+      "listingLine": 22859,
+      "assembly": "004139a4  89abb3010000         MOV dword ptr [EBX + 0x1b3],EBP",
+      "function": "00413590",
+      "status": "decompiled",
+      "path": "functions/00413590_FUN_00413590.c",
+      "combined": "decompiled.c",
+      "lines": [
+        17610,
+        17917
+      ]
+    },
+    {
+      "role": "Shuffle choices and show or hide C",
+      "address": "00414990",
+      "listingLine": 24048,
+      "assembly": "00414990  6aff                 PUSH -0x1",
+      "function": "00414990",
+      "status": "decompiled",
+      "path": "functions/00414990_FUN_00414990.c",
+      "combined": "decompiled.c",
+      "lines": [
+        18722,
+        18998
+      ]
+    },
+    {
+      "role": "Shuffle choices and show or hide C",
+      "address": "004146b0",
+      "listingLine": 23807,
+      "assembly": "004146b0  6aff                 PUSH -0x1",
+      "function": "004146b0",
+      "status": "decompiled",
+      "path": "functions/004146b0_FUN_004146b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        18529,
+        18721
+      ]
+    },
+    {
+      "role": "Select A, B or C",
+      "address": "00409870",
+      "listingLine": 10534,
+      "assembly": "00409870  687a020000           PUSH 0x27a",
+      "function": "00409870",
+      "status": "decompiled",
+      "path": "functions/00409870_FUN_00409870.c",
+      "combined": "decompiled.c",
+      "lines": [
+        8537,
+        8558
+      ]
+    },
+    {
+      "role": "Select A, B or C",
+      "address": "004098c0",
+      "listingLine": 10553,
+      "assembly": "004098c0  6882020000           PUSH 0x282",
+      "function": "004098c0",
+      "status": "decompiled",
+      "path": "functions/004098c0_FUN_004098c0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        8559,
+        8580
+      ]
+    },
+    {
+      "role": "Select A, B or C",
+      "address": "00409910",
+      "listingLine": 10572,
+      "assembly": "00409910  688a020000           PUSH 0x28a",
+      "function": "00409910",
+      "status": "decompiled",
+      "path": "functions/00409910_FUN_00409910.c",
+      "combined": "decompiled.c",
+      "lines": [
+        8581,
+        8602
+      ]
+    },
+    {
+      "role": "Select A, B or C",
+      "address": "00413b00",
+      "listingLine": 22970,
+      "assembly": "00413b00  6aff                 PUSH -0x1",
+      "function": "00413b00",
+      "status": "decompiled",
+      "path": "functions/00413b00_FUN_00413b00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        17918,
+        17975
+      ]
+    },
+    {
+      "role": "Check response and request next question",
+      "address": "00410950",
+      "listingLine": 19145,
+      "assembly": "00410950  64a100000000         MOV EAX,FS:[0x0]",
+      "function": "00410950",
+      "status": "decompiled",
+      "path": "functions/00410950_FUN_00410950.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15221,
+        15312
+      ]
+    },
+    {
+      "role": "Check response and request next question",
+      "address": "00410a38",
+      "listingLine": 19215,
+      "assembly": "00410a38  7447                 JZ 0x00410a81",
+      "function": "00410950",
+      "status": "decompiled",
+      "path": "functions/00410950_FUN_00410950.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15221,
+        15312
+      ]
+    },
+    {
+      "role": "Check response and request next question",
+      "address": "00410a81",
+      "listingLine": 19240,
+      "assembly": "00410a81  83ec10               SUB ESP,0x10",
+      "function": "00410a81",
+      "status": "decompiled",
+      "path": "functions/00410a81_FUN_00410a81.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15313,
+        15344
+      ]
+    },
+    {
+      "role": "Check response and request next question",
+      "address": "00414ef0",
+      "listingLine": 24462,
+      "assembly": "00414ef0  8a442404             MOV AL,byte ptr [ESP + 0x4]",
+      "function": "00414ef0",
+      "status": "decompiled",
+      "path": "functions/00414ef0_FUN_00414ef0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        19039,
+        19052
+      ]
+    },
+    {
+      "role": "Increment tally and credit balance",
+      "address": "00410870",
+      "listingLine": 19074,
+      "assembly": "00410870  ff8123010000         INC dword ptr [ECX + 0x123]",
+      "function": "00410870",
+      "status": "decompiled",
+      "path": "functions/00410870_FUN_00410870.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15153,
+        15166
+      ]
+    },
+    {
+      "role": "Increment tally and credit balance",
+      "address": "00410f00",
+      "listingLine": 19648,
+      "assembly": "00410f00  8b01                 MOV EAX,dword ptr [ECX]",
+      "function": "00410f00",
+      "status": "decompiled",
+      "path": "functions/00410f00_FUN_00410f00.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15727,
+        15739
+      ]
+    },
+    {
+      "role": "Increment tally and credit balance",
+      "address": "00410800",
+      "listingLine": 19041,
+      "assembly": "00410800  8b813b010000         MOV EAX,dword ptr [ECX + 0x13b]",
+      "function": "00410800",
+      "status": "decompiled",
+      "path": "functions/00410800_FUN_00410800.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15106,
+        15118
+      ]
+    },
+    {
+      "role": "Increment tally and credit balance",
+      "address": "0041c030",
+      "listingLine": 33403,
+      "assembly": "0041c030  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+      "function": "0041c030",
+      "status": "decompiled",
+      "path": "functions/0041c030_FUN_0041c030.c",
+      "combined": "decompiled.c",
+      "lines": [
+        26145,
+        26158
+      ]
+    },
+    {
+      "role": "Advance step or complete quiz",
+      "address": "00410810",
+      "listingLine": 19046,
+      "assembly": "00410810  8a8113010000         MOV AL,byte ptr [ECX + 0x113]",
+      "function": "00410810",
+      "status": "decompiled",
+      "path": "functions/00410810_FUN_00410810.c",
+      "combined": "decompiled.c",
+      "lines": [
+        15119,
+        15152
+      ]
+    },
+    {
+      "role": "Advance step or complete quiz",
+      "address": "004188f0",
+      "listingLine": 29211,
+      "assembly": "004188f0  c6819d03000001       MOV byte ptr [ECX + 0x39d],0x1",
+      "function": "004188f0",
+      "status": "decompiled",
+      "path": "functions/004188f0_FUN_004188f0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        22792,
+        22805
+      ]
+    }
+  ],
+  "spel_dat": [
+    {
+      "role": "Read settings and balance",
+      "address": "00429040",
+      "listingLine": 50361,
+      "assembly": "00429040  81ecec000000         SUB ESP,0xec",
+      "function": "00429040",
+      "status": "decompiled",
+      "path": "functions/00429040_FUN_00429040.c",
+      "combined": "decompiled.c",
+      "lines": [
+        36387,
+        36486
+      ]
+    },
+    {
+      "role": "Select group and read operand rules",
+      "address": "0042ab64",
+      "listingLine": 52249,
+      "assembly": "0042ab64  68002c4b00           PUSH 0x4b2c00",
+      "function": "0042a6b0",
+      "status": "decompiled",
+      "path": "functions/0042a6b0_FUN_0042a6b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        37513,
+        37727
+      ]
+    },
+    {
+      "role": "Select group and read operand rules",
+      "address": "0042abb2",
+      "listingLine": 52269,
+      "assembly": "0042abb2  3bf0                 CMP ESI,EAX",
+      "function": "0042a6b0",
+      "status": "decompiled",
+      "path": "functions/0042a6b0_FUN_0042a6b0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        37513,
+        37727
+      ]
+    },
+    {
+      "role": "Select group and read operand rules",
+      "address": "00447e10",
+      "listingLine": 91313,
+      "assembly": "00447e10  a1d88f5000           MOV EAX,[0x00508fd8]",
+      "function": "00447e10",
+      "status": "decompiled",
+      "path": "functions/00447e10_FUN_00447e10.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68385,
+        68407
+      ]
+    },
+    {
+      "role": "Select group and read operand rules",
+      "address": "00448540",
+      "listingLine": 91933,
+      "assembly": "00448540  83ec24               SUB ESP,0x24",
+      "function": "00448540",
+      "status": "decompiled",
+      "path": "functions/00448540_FUN_00448540.c",
+      "combined": "decompiled.c",
+      "lines": [
+        69081,
+        69159
+      ]
+    },
+    {
+      "role": "Register triggers and enter sum",
+      "address": "00439770",
+      "listingLine": 71617,
+      "assembly": "00439770  56                   PUSH ESI",
+      "function": "00439770",
+      "status": "decompiled",
+      "path": "functions/00439770_FUN_00439770.c",
+      "combined": "decompiled.c",
+      "lines": [
+        53210,
+        53234
+      ]
+    },
+    {
+      "role": "Register triggers and enter sum",
+      "address": "00439b50",
+      "listingLine": 71962,
+      "assembly": "00439b50  e8bbe20000           CALL 0x00447e10",
+      "function": "00439b50",
+      "status": "decompiled",
+      "path": "functions/00439b50_FUN_00439b50.c",
+      "combined": "decompiled.c",
+      "lines": [
+        53570,
+        53586
+      ]
+    },
+    {
+      "role": "Draw operands, distractor and answer order",
+      "address": "00447e40",
+      "listingLine": 91331,
+      "assembly": "00447e40  51                   PUSH ECX",
+      "function": "00447e40",
+      "status": "decompiled",
+      "path": "functions/00447e40_FUN_00447e40.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68408,
+        68547
+      ]
+    },
+    {
+      "role": "Draw operands, distractor and answer order",
+      "address": "0048fc95",
+      "listingLine": 186358,
+      "assembly": "0048fc95  a11c8a4c00           MOV EAX,[0x004c8a1c]",
+      "function": "0048fc95",
+      "status": "decompiled",
+      "path": "functions/0048fc95_FUN_0048fc95.c",
+      "combined": "decompiled.c",
+      "lines": [
+        134800,
+        134813
+      ]
+    },
+    {
+      "role": "Draw operands, distractor and answer order",
+      "address": "00448029",
+      "listingLine": 91519,
+      "assembly": "00448029  e8677c0400           CALL 0x0048fc95",
+      "function": "00447e40",
+      "status": "decompiled",
+      "path": "functions/00447e40_FUN_00447e40.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68408,
+        68547
+      ]
+    },
+    {
+      "role": "Draw operands, distractor and answer order",
+      "address": "00448520",
+      "listingLine": 91917,
+      "assembly": "00448520  8b4111               MOV EAX,dword ptr [ECX + 0x11]",
+      "function": "00448520",
+      "status": "decompiled",
+      "path": "functions/00448520_FUN_00448520.c",
+      "combined": "decompiled.c",
+      "lines": [
+        69045,
+        69062
+      ]
+    },
+    {
+      "role": "Voice and HUD",
+      "address": "00448c90",
+      "listingLine": 92494,
+      "assembly": "00448c90  6aff                 PUSH -0x1",
+      "function": "00448c90",
+      "status": "decompiled",
+      "path": "functions/00448c90_FUN_00448c90.c",
+      "combined": "decompiled.c",
+      "lines": [
+        69460,
+        69697
+      ]
+    },
+    {
+      "role": "Voice and HUD",
+      "address": "00451a08",
+      "listingLine": 103648,
+      "assembly": "00451a08  50                   PUSH EAX",
+      "function": "004517e0",
+      "status": "decompiled",
+      "path": "functions/004517e0_FUN_004517e0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        76764,
+        76908
+      ]
+    },
+    {
+      "role": "Answer trigger and capture",
+      "address": "004385f0",
+      "listingLine": 70219,
+      "assembly": "004385f0  e81bf80000           CALL 0x00447e10",
+      "function": "004385f0",
+      "status": "decompiled",
+      "path": "functions/004385f0_FUN_004385f0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        52228,
+        52261
+      ]
+    },
+    {
+      "role": "Answer trigger and capture",
+      "address": "004484c0",
+      "listingLine": 91889,
+      "assembly": "004484c0  56                   PUSH ESI",
+      "function": "004484c0",
+      "status": "decompiled",
+      "path": "functions/004484c0_FUN_004484c0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        69016,
+        69044
+      ]
+    },
+    {
+      "role": "Verify gate, credit and clear state",
+      "address": "0042c41d",
+      "listingLine": 54298,
+      "assembly": "0042c41d  e8febc0100           CALL 0x00448120",
+      "function": "0042c2e0",
+      "status": "decompiled",
+      "path": "functions/0042c2e0_FUN_0042c2e0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        38954,
+        39017
+      ]
+    },
+    {
+      "role": "Verify gate, credit and clear state",
+      "address": "00448120",
+      "listingLine": 91613,
+      "assembly": "00448120  6aff                 PUSH -0x1",
+      "function": "00448120",
+      "status": "decompiled",
+      "path": "functions/00448120_FUN_00448120.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68790,
+        69015
+      ]
+    },
+    {
+      "role": "Verify gate, credit and clear state",
+      "address": "004481bd",
+      "listingLine": 91654,
+      "assembly": "004481bd  8b4119               MOV EAX,dword ptr [ECX + 0x19]",
+      "function": "00448120",
+      "status": "decompiled",
+      "path": "functions/00448120_FUN_00448120.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68790,
+        69015
+      ]
+    },
+    {
+      "role": "Verify gate, credit and clear state",
+      "address": "00448312",
+      "listingLine": 91758,
+      "assembly": "00448312  83055006500032       ADD dword ptr [0x00500650],0x32",
+      "function": "00448120",
+      "status": "decompiled",
+      "path": "functions/00448120_FUN_00448120.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68790,
+        69015
+      ]
+    },
+    {
+      "role": "Verify gate, credit and clear state",
+      "address": "004484a5",
+      "listingLine": 91879,
+      "assembly": "004484a5  899881000000         MOV dword ptr [EAX + 0x81],EBX",
+      "function": "00448120",
+      "status": "decompiled",
+      "path": "functions/00448120_FUN_00448120.c",
+      "combined": "decompiled.c",
+      "lines": [
+        68790,
+        69015
+      ]
+    },
+    {
+      "role": "Separate coin award",
+      "address": "0044a98a",
+      "listingLine": 95023,
+      "assembly": "0044a98a  010550065000         ADD dword ptr [0x00500650],EAX",
+      "function": "0044a680",
+      "status": "decompiled",
+      "path": "functions/0044a680_FUN_0044a680.c",
+      "combined": "decompiled.c",
+      "lines": [
+        71293,
+        71506
+      ]
+    },
+    {
+      "role": "Store finish flag and balance",
+      "address": "004296a0",
+      "listingLine": 50853,
+      "assembly": "004296a0  55                   PUSH EBP",
+      "function": "004296a0",
+      "status": "decompiled",
+      "path": "functions/004296a0_FUN_004296a0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        36652,
+        36695
+      ]
+    },
+    {
+      "role": "Store finish flag and balance",
+      "address": "004296fa",
+      "listingLine": 50875,
+      "assembly": "004296fa  8b0d50065000         MOV ECX,dword ptr [0x00500650]",
+      "function": "004296a0",
+      "status": "decompiled",
+      "path": "functions/004296a0_FUN_004296a0.c",
+      "combined": "decompiled.c",
+      "lines": [
+        36652,
+        36695
+      ]
+    },
+    {
+      "role": "Launch return command",
+      "address": "0043a853",
+      "listingLine": 73046,
+      "assembly": "0043a853  68bc5d4b00           PUSH 0x4b5dbc",
+      "function": "0043a840",
+      "status": "decompiled",
+      "path": "functions/0043a840_FUN_0043a840.c",
+      "combined": "decompiled.c",
+      "lines": [
+        54682,
+        54718
+      ]
+    },
+    {
+      "role": "Launch return command",
+      "address": "0043a8d2",
+      "listingLine": 73081,
+      "assembly": "0043a8d2  ff1554014a00         CALL dword ptr [0x004a0154]",
+      "function": "0043a840",
+      "status": "decompiled",
+      "path": "functions/0043a840_FUN_0043a840.c",
+      "combined": "decompiled.c",
+      "lines": [
+        54682,
+        54718
+      ]
+    }
+  ]
+}

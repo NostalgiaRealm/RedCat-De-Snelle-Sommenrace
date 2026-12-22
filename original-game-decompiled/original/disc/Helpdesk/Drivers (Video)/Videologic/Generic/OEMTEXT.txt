@@ -1,0 +1,9 @@
+Title_main = PowerVR Installer
+Title_Captionbar = PowerVR PCX 4.1.2 driver installation
+Product_version = PowerVR Installer
+Welcome_message = Welcome to the PowerVR Installer. This program will install the required driver files for your hardware.
+Description = These drivers are for PCX1 and PCX2 based 3D accelerators and are supplied as is. If you experience any problem you should use the drivers supplied by your board vendor.
+Font = Arial
+Confirmation_devices = The drivers for the following device(s) will be installed:                                              
+Not_vl_device =	Unable to install non-PowerVR device:  %s Manufacturer: %s
+Company_name = PowerVR

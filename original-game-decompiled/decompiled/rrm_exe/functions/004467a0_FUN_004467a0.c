@@ -1,0 +1,127 @@
+
+/* ==== FUN_004467a0 @ 004467a0 ==== 
+ * signature: void * __thiscall FUN_004467a0(void * this, uint param_1, uint param_2, undefined1 * param_3, int param_4)
+ * body: 004467a0-00446999
+ */
+
+void * __thiscall FUN_004467a0(void *this,uint param_1,uint param_2,undefined1 *param_3,int param_4)
+
+{
+  char cVar1;
+  undefined1 uVar2;
+  char *pcVar3;
+  int iVar4;
+  undefined1 *puVar5;
+  undefined4 uVar6;
+  uint uVar7;
+  uint uVar8;
+  uint uVar9;
+  char *pcVar10;
+  undefined4 *puVar11;
+  
+  uVar7 = param_1;
+  if (((*(int *)((int)this + 4) != 0) &&
+      (cVar1 = *(char *)(*(int *)((int)this + 4) + -1), cVar1 != '\0')) && (cVar1 != -1)) {
+    FUN_00401de0(this,*(uint *)((int)this + 8),'\0');
+  }
+  if (*(int *)((int)this + 4) != 0) {
+    *(undefined1 *)(*(int *)((int)this + 4) + -1) = 0xff;
+  }
+  if (param_1 == 0) {
+    param_1 = 0;
+  }
+  else {
+    param_1 = param_1 - *(int *)((int)this + 4);
+  }
+  uVar9 = param_4 - (int)param_3;
+  if (param_2 != 0) {
+    param_2 = param_2 - uVar7;
+  }
+  if (*(uint *)((int)this + 8) < param_1) {
+    FUN_0044d7cd();
+  }
+  uVar7 = *(int *)((int)this + 8) - param_1;
+  if (uVar7 < param_2) {
+    param_2 = uVar7;
+  }
+  if (-uVar9 - 1 <= *(int *)((int)this + 8) - param_2) {
+    FUN_0044d5a1();
+  }
+  pcVar3 = *(char **)((int)this + 4);
+  if (((pcVar3 != (char *)0x0) && (pcVar3[-1] != '\0')) && (pcVar3[-1] != -1)) {
+    FUN_00401cf0(this,'\x01');
+    uVar7 = 0xffffffff;
+    pcVar10 = pcVar3;
+    do {
+      if (uVar7 == 0) break;
+      uVar7 = uVar7 - 1;
+      cVar1 = *pcVar10;
+      pcVar10 = pcVar10 + 1;
+    } while (cVar1 != '\0');
+    FUN_00401d40(this,(undefined4 *)pcVar3,~uVar7 - 1);
+  }
+  uVar7 = (*(int *)((int)this + 8) - param_2) - param_1;
+  if (uVar9 < param_2) {
+    FUN_0044df60((undefined4 *)(*(int *)((int)this + 4) + uVar9 + param_1),
+                 (undefined4 *)(*(int *)((int)this + 4) + param_2 + param_1),uVar7);
+  }
+  if ((uVar9 != 0) || (param_2 != 0)) {
+    uVar8 = (*(int *)((int)this + 8) - param_2) + uVar9;
+    uVar6 = FUN_00401de0(this,uVar8,'\0');
+    if ((char)uVar6 != '\0') {
+      if (param_2 < uVar9) {
+        FUN_0044df60((undefined4 *)(*(int *)((int)this + 4) + uVar9 + param_1),
+                     (undefined4 *)(*(int *)((int)this + 4) + param_2 + param_1),uVar7);
+      }
+      puVar11 = (undefined4 *)(param_1 + *(int *)((int)this + 4));
+      for (uVar7 = uVar9 >> 2; uVar7 != 0; uVar7 = uVar7 - 1) {
+        *puVar11 = 0;
+        puVar11 = puVar11 + 1;
+      }
+      for (uVar7 = uVar9 & 3; uVar7 != 0; uVar7 = uVar7 - 1) {
+        *(undefined1 *)puVar11 = 0;
+        puVar11 = (undefined4 *)((int)puVar11 + 1);
+      }
+      *(uint *)((int)this + 8) = uVar8;
+      *(undefined1 *)(uVar8 + *(int *)((int)this + 4)) = 0;
+    }
+  }
+  if (((*(int *)((int)this + 4) == 0) ||
+      (cVar1 = *(char *)(*(int *)((int)this + 4) + -1), cVar1 == '\0')) || (cVar1 == -1))
+  goto LAB_00446966;
+  uVar7 = *(uint *)((int)this + 8);
+  uVar8 = FUN_00402720();
+  if (uVar8 < uVar7) {
+    FUN_0044d5a1();
+  }
+  iVar4 = *(int *)((int)this + 4);
+  if (((iVar4 == 0) || (cVar1 = *(char *)(iVar4 + -1), cVar1 == '\0')) || (cVar1 == -1)) {
+    if (uVar7 == 0) {
+      if (iVar4 != 0) {
+        FUN_00402700(this,0);
+      }
+      goto LAB_00446966;
+    }
+    if (uVar7 <= *(uint *)((int)this + 0xc)) goto LAB_00446966;
+  }
+  else if (uVar7 == 0) {
+    *(char *)(iVar4 + -1) = cVar1 + -1;
+    FUN_00401cf0(this,'\0');
+    goto LAB_00446966;
+  }
+  FUN_00401f00(uVar7);
+LAB_00446966:
+  if (*(int *)((int)this + 4) != 0) {
+    *(undefined1 *)(*(int *)((int)this + 4) + -1) = 0xff;
+  }
+  puVar5 = (undefined1 *)(param_1 + *(int *)((int)this + 4));
+  for (; uVar9 != 0; uVar9 = uVar9 - 1) {
+    uVar2 = *param_3;
+    param_3 = param_3 + 1;
+    *puVar5 = uVar2;
+    puVar5 = puVar5 + 1;
+  }
+  return this;
+}
+
+

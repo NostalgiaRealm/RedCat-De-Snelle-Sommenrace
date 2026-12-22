@@ -1,0 +1,14 @@
+address	name	method
+00404f6b		manual: independent arithmetic helper with caller arguments and return
+00404f8e		manual: independent arithmetic helper with caller arguments and return
+00405006		manual: independent arithmetic helper with caller arguments and return
+00405081		manual: independent arithmetic helper with caller arguments and return
+004050fb		manual: independent arithmetic helper with caller arguments and return
+0040a6d7		manual: frame setup and matching return in undefined region
+0040a7a3		manual: direct call in formatting routine, shares caller locals
+0040a7de		manual: direct call in formatting routine, shares caller locals
+0040a889		manual: direct call in formatting routine, shares caller locals
+0040a944		manual: direct call in formatting routine, shares caller locals
+0040a965		manual: direct call in formatting routine, shares caller locals
+0040bd84		manual: frame setup and matching return in undefined region
+0040f780		manual: frame setup and matching return in undefined region

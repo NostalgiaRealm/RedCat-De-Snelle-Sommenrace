@@ -1,0 +1,16 @@
+
+/* ==== FUN_0041e8e0 @ 0041e8e0 ==== 
+ * signature: bool __fastcall FUN_0041e8e0(int param_1)
+ * body: 0041e8e0-0041e8f6
+ */
+
+bool __fastcall FUN_0041e8e0(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = (**(code **)(**(int **)(param_1 + 0x19) + 0x18))(*(int **)(param_1 + 0x19),0,0,0,0);
+  return iVar1 == 0;
+}
+
+

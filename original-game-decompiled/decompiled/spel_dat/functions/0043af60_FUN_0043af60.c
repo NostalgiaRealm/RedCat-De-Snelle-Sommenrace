@@ -1,0 +1,19 @@
+
+/* ==== FUN_0043af60 @ 0043af60 ==== 
+ * signature: undefined4 __stdcall FUN_0043af60(void)
+ * body: 0043af60-0043afa3
+ */
+
+undefined4 FUN_0043af60(void)
+
+{
+  if (DAT_00500c4c == 0) {
+    FUN_00483730((byte *)s__s__d____please_call_init_anims___004b6c58);
+  }
+  FUN_0048d180();
+  FUN_0048d200(0x4b6688,(int *)&DAT_004b6654);
+  FUN_00489f90(&DAT_005363b8);
+  return 0;
+}
+
+

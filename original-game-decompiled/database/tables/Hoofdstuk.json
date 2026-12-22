@@ -1,0 +1,22 @@
+[
+  {
+    "Id": 1,
+    "Naam": "Tangens",
+    "Nummer": 0
+  },
+  {
+    "Id": 2,
+    "Naam": "Determinant",
+    "Nummer": 1
+  },
+  {
+    "Id": 3,
+    "Naam": "Matrix",
+    "Nummer": 2
+  },
+  {
+    "Id": 4,
+    "Naam": "Tensor",
+    "Nummer": 3
+  }
+]

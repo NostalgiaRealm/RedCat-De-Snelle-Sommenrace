@@ -1,0 +1,4 @@
+Versie 4.02.268
+Datum 5/7/96
+Exe is zelf extracting, daarna installatie procedure volgen, zie hiervoor
+GTW95268.txt

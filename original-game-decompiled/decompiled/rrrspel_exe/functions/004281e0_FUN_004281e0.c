@@ -1,0 +1,20 @@
+
+/* ==== FUN_004281e0 @ 004281e0 ==== 
+ * signature: undefined __stdcall FUN_004281e0(void)
+ * body: 004281e0-00428277
+ */
+
+void FUN_004281e0(void)
+
+{
+  FUN_00468cc0(s_GAME_INI_0049323c);
+  DAT_004dd3b8 = FUN_00468e30(s_PLAYER_00493250,s_motor_00493248);
+  DAT_004dd3bc = FUN_00468e30(s_PLAYER_00493260,s_banden_00493258);
+  DAT_004dd3c0 = FUN_00468e30(s_PLAYER_00493270,s_turbo_00493268);
+  DAT_004dd3c4 = FUN_00468e30(s_PLAYER_0049327c,&DAT_00493278);
+  DAT_004dd3c8 = FUN_00468e30(s_PLAYER_00493294,s_versnellingsbak_00493284);
+  DAT_004dd3cc = FUN_00468e30(s_PLAYER_004932a8,s_injectie_0049329c);
+  return;
+}
+
+

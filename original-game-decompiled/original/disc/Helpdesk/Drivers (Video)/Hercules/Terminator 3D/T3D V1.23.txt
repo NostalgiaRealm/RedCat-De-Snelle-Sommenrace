@@ -1,0 +1,6 @@
+U dient eerst Via Start, Programma's, Hercules Powertools, het programma te de-installeren.
+Daarna U start de computer opnieuw op.
+
+Tweede mogelijkheid is om via Start, Instellingen, Configuratiescherm, Beeldscherm.
+Tabblad Instellingen ow Videokaart in te stellen op VGA. (U dient dan wel de originele Windows CD ROM bij de hand te houden).
+ 

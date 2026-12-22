@@ -1,0 +1,449 @@
+;********************INPUT***********************
+[INPUT]
+
+;================================================					
+; Selects input device:
+; 1=Keyboard
+; 2=Joypad
+; 3=Wheel/Joystick
+; 4=Sidewinder ForceFeedback Joystick
+;================================================
+;================================================					
+; Wheel/Joystick sensitivity (0=min, 100=max)
+;================================================					
+SENSITIVITY=50
+
+
+;********************OPTIONS*********************
+[OPTIONS]
+;================================================					
+; Enable resizing of textures because some
+; video cards can't handle non-square textures
+;================================================
+resizetexture=0
+
+;================================================
+; Sets the number of visible chunks (Def.=30)
+;================================================
+visiblechunks=40
+
+;================================================
+; Enables/disables positional sound.
+;================================================
+3dsound=1
+
+;================================================
+; Read in game_info_benzine_prijs
+; Not used!
+;================================================
+benzineprijs=1
+
+;================================================
+; Enable texture copying (brake lights,
+; sirenes, traffic signs, radar).
+;================================================					
+texturecopy=1
+
+;================================================					
+; CollisionOFF: Enables user to disable
+; collision detection for testing. (Default=0).
+;================================================					
+collisionoff=0
+
+;================================================
+; Difficulty setting: (0=EASY, 1=HARD)
+;================================================
+Difficulty=0
+
+;================================================
+; Enable bilineair filtering (0=OFF / 2=ON)
+;================================================
+FILTER=2
+
+;================================================
+; Number of laps to drive in city tracks.
+; Range: 1-999 (default=2)
+;================================================
+Nrlaps=3
+
+;================================================
+; Selects steeringmodel:
+; Old (Autobahn Raser I)=1
+; New (A2 Racer II)=0
+;================================================
+stuur_model=0
+
+;================================================
+; Enables/disables fog (conflicts with alpha
+; blending, therefore default=0)
+;================================================					
+fog=0
+
+;================================================					
+; Selects AI model:
+; Old (Autobahn Raser I)=1
+; New (A2 Racer II)=0
+;================================================
+ai_model=0
+
+;================================================
+; Selects traffic AI model:
+; Old (A2 Racer II)=0
+; New (M25)=1
+;===============================================
+traffic_ai_model=1
+
+;================================================
+; Diffculty tweak var.
+; 0 - 3 easier, 4=normal, 5-9 harder
+; Should be set to 4.
+;================================================
+dif_mod=4			
+
+;================================================
+; Enables/disables demo mode.
+;================================================
+demo=0
+
+;================================================
+; Enables/disables Wait for Vertical Blank.
+;================================================
+WAITVBL=0
+
+;================================================
+; Sets a chunks to start the track with.
+; Should only be used for testing, otherwise
+; it should be disabled.
+;================================================
+;startchunk=200
+
+
+;********************GFX OPTIONS*****************
+[GFX OPTIONS]
+
+;================================================
+; Enables/disables alpha blended clouds.
+;================================================
+clouds=1
+
+;================================================
+; If disabled, no finish flag is shown when
+; finished.
+;================================================
+finish_flag=1
+
+;================================================
+; Enables/disables alpha blended skidmarks.
+;================================================
+skidmarks=1
+
+;================================================
+; If enables, the skidmarks will fade away,
+; if disabled, the skidmarks will disappear
+; when the timer expires.
+;================================================
+fade_skmarks=1
+
+;================================================
+; Enables/Disables entire particle module.
+; Currently the module isn't used, therefore
+; default=0.
+;================================================
+particles=0
+
+;================================================
+; Enables/Disables Rain particle module.
+;================================================
+part_rain=1
+
+;================================================
+; Enables/disables entire 2D-overlay. When
+; disabled, the user can't enable it by
+; pressing the 'detail' key.
+;================================================
+disable_overlay=0
+
+;================================================
+; Overlay detail level. This can be adjusted by
+; the player when pressing the 'detail' key.
+; Default=3 (full detail: radar, all overlay
+; graphics.	(min=0, max=3).
+;================================================
+overlay_detail=0
+
+;================================================
+; Enables/disables alpha blended object lights.
+; This module is currently only used for brakes.
+;================================================
+
+object_lights=1
+
+;================================================
+; Gamma correction: 0=light, 1 = dark.
+;================================================
+gamma=0
+
+;================================================
+; Enables/disables all alpha blended modules.
+; -Disables alpha blending on car shadows.
+; -Disables clouds
+; -Disables lights
+;================================================
+alpha_blending=1
+
+;********************ETAPPE**********************
+[ETAPPE]
+
+;================================================
+; Zero based track to be played (saved by menu).
+;================================================
+etappe=0
+
+;================================================
+; Brittish track (cars on left side of road)
+;================================================
+british=0
+
+;********************PLAYER**********************
+[PLAYER]
+
+;================================================
+; Saved by game to tell the menu whether the
+; player was finished.
+;================================================
+finished=0
+
+;================================================
+; Current car the player has (saved by menu).
+;================================================
+car=0
+
+;================================================
+; group of player
+;================================================
+group=8
+
+;================================================
+; Euro's
+;================================================
+Euro=0
+
+;================================================
+; ??
+;================================================
+copland=0
+
+;================================================
+; Total numbers of races played
+;================================================
+TotalRaces=0
+
+;================================================
+; Which league is the player
+;================================================
+League=3
+
+;================================================
+; Amount of damage (min=0, max=100) the player
+; has (saved by game).
+;================================================
+damage=0
+
+;================================================
+; Amount of money the player has (saved by both
+; the menu and the game).
+;================================================
+money=35000
+
+;================================================
+; Finish time of player in msecs saved by the
+; game.
+;================================================
+tracktime=280728
+
+;================================================
+; Start position of player (same as last finish
+; position). Saved by game.
+;================================================
+position=1
+
+;================================================
+; Motor upgrade bought Yes/No (Menu)
+;================================================
+MOTOR=1
+
+;================================================
+; Tires upgrade bought Yes/No (Menu)
+;================================================
+BANDEN=1
+
+;================================================
+; ABS(brakes) upgrade bought Yes/No (Menu)
+;================================================
+ABS=1
+
+;================================================
+; Turbo upgrade bought Yes/No (Menu)
+;================================================
+TURBO=1
+
+;================================================
+; Versnellingsbak (6-shift-gear) upgrade bought
+; Yes/No (Menu)
+;================================================
+VERSNELLINGSBAK=1
+
+;================================================
+; Controll with shell
+;================================================
+TO_SHELL=0
+
+;================================================
+; Damage stuff
+;================================================
+DAMAGE_MESH=-1,-1,-1,-1,-1,0,-1,-1
+DAMAGE_VALUE=-1.000000,-1.000000,-1.000000,-1.000000,-1.000000,0.000000,-1.000000,-1.000000
+Etappe=1
+
+[CHARDATA]
+; Naam,         mesh, ai
+; $$ALF DESCRIPTION
+; PARAM DESCRIPTION
+; 1     Name of person
+; 2     Mesh name of person
+; 3     AI id (see intel.ini, person_X section. Redcat is -1)
+; 4     Color of car (see car_ssr.ini, colors section.)
+count=4
+0=Jean,IERLAND,8,1
+1=Jari,FINLAND,7,2
+2=Gigi,ITALY,3,3
+3=Red Cat,REDCAT,-1,0
+
+;********************RACERS**********************
+-1=Didier,FRANKRIJK,5,0
+[RACERS]
+;================================================
+; Sets the racer finish info.
+; Arg 0: Zero based index of car the CPU racer
+;		 had.
+; Arg 1: Zero based position the CPU racer had
+;		 when finished.
+; Arg 2: Finish time of the CPU racer in msecs.
+;================================================
+0=0,2,291728
+1=1,0,278058
+2=2,3,301433
+count=3
+
+;================================================
+; Damage stuff
+;================================================
+DAM0=0,0,0,0,0,0,0,0
+VAL0=0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+DAM1=0,0,0,0,0,0,0,0
+VAL1=0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+DAM2=0,0,0,0,0,0,0,0
+VAL2=0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000,0.000000
+
+;********************BEST TIMES******************
+-1=6,0,0
+[BEST TIMES]
+
+;================================================
+; LAP_RECORD_Ex (x=zero based track index)
+; lap record in msecs, saved by game.
+;================================================
+; RACE_RECORD_Ex (x=zero based track index)
+; race record in msecs, saved by game.
+;================================================
+; TIME_CHECK_COUNT_Ex (x=zero based track index)
+; Number of checkpoints found in track.
+; This is only saved in city tracks.
+;================================================
+; TIME_CHECK_Ex_Cy (x=zero base track index,
+; y=zero based checkpoint index)
+; Time the player had when the checkpoint is
+; passed. This is only saved when the player
+; had a lap record (saved in city tracks).
+;================================================
+LAP_RECORD_E5=31540
+RACE_RECORD_E5=31540
+TIME_CHECK_COUNT_E5=0
+LAP_RECORD_E1=58547
+RACE_RECORD_E1=58547
+TIME_CHECK_COUNT_E1=0
+LAP_RECORD_E3=68144
+RACE_RECORD_E3=68144
+TIME_CHECK_COUNT_E3=0
+LAP_RECORD_E0=45458
+RACE_RECORD_E0=45458
+TIME_CHECK_COUNT_E0=0
+LAP_RECORD_E2=65427
+RACE_RECORD_E2=70871
+TIME_CHECK_COUNT_E2=0
+
+; Data displayed from here will be stored in savegames.
+[General]
+; 3 - Show league transfer 2 (Standard)
+; 2 - Show league transfer 1
+; 1 - Don't show any league transfer.
+; 0 - Disable league transfer screen.
+LeagueShown=3
+Color=0
+Upgrade=0
+CurrentEdu=0
+
+[RACER0]
+CarType=0
+Points=0
+Position=10
+
+[RACER1]
+CarType=0
+Points=0
+Position=0
+
+[RACER2]
+CarType=0
+Points=0
+Position=0
+
+[RACER3]
+CarType=0
+Points=0
+Position=0
+
+[RACER4]
+CarType=0
+Points=0
+Position=0
+
+[RACER5]
+CarType=0
+Points=0
+Position=0
+
+[RACER6]
+CarType=0
+Points=0
+Position=0
+
+[RACER7]
+CarType=0
+Points=0
+Position=0
+
+[RACER8]
+CarType=0
+Points=0
+Position=0
+
+[RACER9]
+CarType=0
+Points=0
+Position=0
+
+[RACER10]
+CarType=0
+Points=0
+Position=0

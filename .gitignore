@@ -1,0 +1,9 @@
+/work/
+/parity-job
+/docs/request.txt
+__pycache__/
+*.pyc
+node_modules/
+/public/game/
+/dist/
+.venv/

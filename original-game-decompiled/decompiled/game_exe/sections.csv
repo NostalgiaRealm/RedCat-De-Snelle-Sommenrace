@@ -1,0 +1,6 @@
+name,start,end,size,read,write,execute,initialized
+Headers,00400000,004003ff,1024,true,false,false,true
+.text,00401000,0047cbff,506880,true,false,true,true
+.rdata,0047d000,0047ffff,12288,true,false,false,true
+.data,00480000,005172d7,619224,true,true,false,true
+tdb,ffdff000,ffdfffff,4096,true,true,false,true

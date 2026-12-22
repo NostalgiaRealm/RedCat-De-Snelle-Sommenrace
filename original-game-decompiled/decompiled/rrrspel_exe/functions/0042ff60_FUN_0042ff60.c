@@ -1,0 +1,28 @@
+
+/* ==== FUN_0042ff60 @ 0042ff60 ==== 
+ * signature: undefined4 __cdecl FUN_0042ff60(int param_1)
+ * body: 0042ff60-0042ffbd
+ */
+
+undefined4 __cdecl FUN_0042ff60(int param_1)
+
+{
+  int iVar1;
+  undefined4 unaff_ESI;
+  float unaff_retaddr;
+  
+  iVar1 = *(int *)(param_1 * 0xb0 + 0x10 + DAT_004e6030);
+  if (iVar1 == 0) {
+    iVar1 = FUN_0042f290(param_1,8.0,unaff_ESI,unaff_retaddr);
+    if (iVar1 != 0) {
+      FUN_0042ef90(param_1);
+    }
+  }
+  else if (iVar1 == 1) {
+    FUN_0042f420(param_1,0x400,2.0);
+    return 1;
+  }
+  return 1;
+}
+
+

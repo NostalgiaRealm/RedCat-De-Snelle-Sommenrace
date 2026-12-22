@@ -1,0 +1,33 @@
+
+/* ==== FUN_00439870 @ 00439870 ==== 
+ * signature: bool __thiscall FUN_00439870(void * this, LPCSTR param_1)
+ * body: 00439870-00439901
+ */
+
+bool __thiscall FUN_00439870(void *this,LPCSTR param_1)
+
+{
+  int iVar1;
+  BSTR lpWideCharStr;
+  void *unaff_EBX;
+  void *pvStack_c;
+  code *pcStack_8;
+  undefined4 local_4;
+  
+  local_4 = 0xffffffff;
+  pcStack_8 = FUN_0044ada8;
+  pvStack_c = ExceptionList;
+  ExceptionList = &pvStack_c;
+  iVar1 = MultiByteToWideChar(0,0,param_1,-1,(LPWSTR)0x0,0);
+  lpWideCharStr = SysAllocStringLen((OLECHAR *)0x0,iVar1 - 1U);
+  if (lpWideCharStr != (BSTR)0x0) {
+    MultiByteToWideChar(0,0,param_1,-1,lpWideCharStr,iVar1 - 1U);
+  }
+  local_4 = 0;
+  iVar1 = (**(code **)(**(int **)((int)this + 4) + 0xf4))(*(int **)((int)this + 4),lpWideCharStr);
+  SysFreeString(lpWideCharStr);
+  ExceptionList = unaff_EBX;
+  return iVar1 == 0;
+}
+
+

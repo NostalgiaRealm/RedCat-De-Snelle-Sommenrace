@@ -1,0 +1,29 @@
+archive,lower_name,indices,different_payloads
+rcs,s_letter.pcx,116 164,2
+rcs,s_sfx.pcx,117 165,2
+rcs,s_shadow.pcx,118 166,2
+rcs,speedo.pcx,124 337,2
+rcs,eurtek.pcx,127 335,1
+rcs,forest00.tga,458 575,1
+rcs,forest01.tga,459 574,1
+rcs,forest02.tga,460 576,1
+rcs,forest03.tga,461 577,1
+rcs,beach3.tga,467 581,1
+rcs,beach0.tga,468 579,1
+rcs,beach1.tga,469 578,1
+rcs,beach2.tga,470 580,1
+rcs,nbeach1.tga,474 584,1
+rcs,nbeach2.tga,475 583,1
+rcs,nbeach3.tga,476 582,1
+rcs,nbeach0.tga,477 585,1
+rcs,snow02.tga,489 586,1
+rcs,snow01.tga,490 587,1
+rcs,snow00.tga,491 588,1
+rcs,snow03.tga,492 589,1
+rcs,texture1.tga,591 595,1
+rcs,texture2.tga,592 596,1
+rcs,texture3.tga,593 597,1
+rcs,texture4.tga,594 598,1
+rcs,handle.d3d,600 601 2395,1
+rcs,zee1.wav,2416 2487,1
+rcs,vliegt.wav,2483 2589,2
