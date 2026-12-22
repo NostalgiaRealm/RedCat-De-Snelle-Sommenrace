@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-22T18:04:24.911Z",
+  "page": "https://www.nostalgiarealm.com/ready-to-play/",
+  "title": "RedCat Rekenen 2 – De Snelle Sommenrace (2000)",
+  "play": "https://games.nostalgiarealm.com/redcatsommenrace/",
+  "ok": true,
+  "cache": {
+    "cache": "MISS"
+  },
+  "image": {
+    "original": "https://www.nostalgiarealm.com/wp-content/uploads/2026/12/redcat-sommenrace-spanje-7109e66f9bc5.png",
+    "displayed": "https://www.nostalgiarealm.com/wp-content/uploads/2026/12/redcat-sommenrace-spanje-7109e66f9bc5-768x432.png",
+    "alt": "RedCat nadert in Spanje een splitsing. Op het dashboard staat 8 + 9. Links staat 18, rechts 17.",
+    "fit": "contain",
+    "width": 396,
+    "height": 222.75,
+    "naturalWidth": 198,
+    "naturalHeight": 111,
+    "sha256": "7109e66f9bc59df29e9b38f74e6adad01427f3e03dd0601e4417c903b2dad06e"
+  },
+  "primaryLinks": [
+    "https://games.nostalgiarealm.com/redcatspookkasteel/",
+    "https://games.nostalgiarealm.com/redcatsuperkarts/",
+    "https://games.nostalgiarealm.com/a2racer4/",
+    "https://games.nostalgiarealm.com/kao/",
+    "https://games.nostalgiarealm.com/bookwormdutch/",
+    "https://games.nostalgiarealm.com/maisysplayhouse/",
+    "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+    "https://games.nostalgiarealm.com/autobahnraser3/",
+    "https://games.nostalgiarealm.com/zoekennaarrobotspot/",
+    "https://games.nostalgiarealm.com/playmobil_alex/",
+    "https://games.nostalgiarealm.com/redcatsupermarkt/",
+    "https://games.nostalgiarealm.com/a2racer3/",
+    "https://games.nostalgiarealm.com/bearssenseofadventure/",
+    "https://games.nostalgiarealm.com/bearsimaginethat/",
+    "https://games.nostalgiarealm.com/leertlekkerzelf/",
+    "https://games.nostalgiarealm.com/playmobil_laura/",
+    "https://games.nostalgiarealm.com/my-make-believe/",
+    "https://games.nostalgiarealm.com/beachkingstuntracer/",
+    "https://games.nostalgiarealm.com/redcatsommenrace/"
+  ],
+  "links": [
+    "https://games.nostalgiarealm.com/redcatsommenrace/",
+    "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases/permalink/latest",
+    "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases/latest",
+    "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace",
+    "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace"
+  ],
+  "runtime": "https://games.nostalgiarealm.com/redcatsommenrace/r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+  "playerEntry": true,
+  "latest": [
+    "200 https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases/v1.0.1",
+    "200 https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases/tag/v1.0.1"
+  ]
+}

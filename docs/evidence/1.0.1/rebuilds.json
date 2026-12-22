@@ -1,0 +1,118 @@
+{
+  "commit": "30b3ffd4ce48f20f1c5c1fe13d8246aba0fa12a1",
+  "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+  "webReceiptSHA256": "442eaf83c42637cc271d8f5ae48cabe6cfef7c344ae592a4d86052aa6877fa1e",
+  "packages": {
+    "RedCat-De-Snelle-Sommenrace-1.0.1-linux-x64.tar.gz": {
+      "bytes": 248354890,
+      "sha256": "eb9eee6e40d9dc74d97fc7a41605362ea860f46a078734258c3ef9221ec61caa"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.1-win-x64.zip": {
+      "bytes": 283429925,
+      "sha256": "a8fa6ffed6cfd23e4b07ad74f91dbef671a456e1e9a779d3520edb1bc3effbe5"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.1-mac-arm64.zip": {
+      "bytes": 243866794,
+      "sha256": "e08a1cee931a5310f7a0f9d2833c4bafc13ceda5cb7c74734f87e772b0d878fc"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.1-mac-x64.zip": {
+      "bytes": 248950608,
+      "sha256": "54f5b713f8ddb31cfa611b668d27f4e23eaef8fe61847890b9ddede4b9ce1aa6"
+    }
+  },
+  "builds": [
+    {
+      "source": "git archive",
+      "webReceiptMatched": true,
+      "compilerReports": {
+        "spel": "94f16107a8fbf77257477436f1ef26ddaaebf41dcaae0447e21816aa8191e5c2",
+        "rrm": "8d9a444d0cf786a914988843d4fd0ba04c8806229479a5d9e14b2ae6ddc4a045",
+        "shell": "870976a227eb174cba54132ce2f209105f783d3ff5822e9b889ccf265a52be58",
+        "motor": "e1bfed7817331c09abab68f2f3c34b1d8fba73941e6e76f4e9b54a55d4c82d03",
+        "redcat": "03222985e887bd27943151e4dcc14ed056bbc66fc46c3aa2b0e32df63ed12c3c",
+        "movie": "590108659215d6766b455fd22daa0b1e40d4236d287bca16caef09d9f3016b42",
+        "inet": "a91e58eac55fccaa7949ba15312940375e9224330c7c046e89f0f0722d16153e"
+      },
+      "allDesktopDigestsMatched": true,
+      "http": [
+        149,
+        66
+      ],
+      "chrome": "159.0.8154.112",
+      "steering": {
+        "start": 7,
+        "frame": 70,
+        "steer": 88.84693145751953,
+        "gas": 100,
+        "chunk": 0
+      },
+      "garage": {
+        "requests": 70,
+        "bytes": 146715497,
+        "refused": 0
+      }
+    },
+    {
+      "source": "github-source.tar.gz",
+      "webReceiptMatched": true,
+      "compilerReports": {
+        "spel": "94f16107a8fbf77257477436f1ef26ddaaebf41dcaae0447e21816aa8191e5c2",
+        "rrm": "8d9a444d0cf786a914988843d4fd0ba04c8806229479a5d9e14b2ae6ddc4a045",
+        "shell": "870976a227eb174cba54132ce2f209105f783d3ff5822e9b889ccf265a52be58",
+        "motor": "e1bfed7817331c09abab68f2f3c34b1d8fba73941e6e76f4e9b54a55d4c82d03",
+        "redcat": "03222985e887bd27943151e4dcc14ed056bbc66fc46c3aa2b0e32df63ed12c3c",
+        "movie": "590108659215d6766b455fd22daa0b1e40d4236d287bca16caef09d9f3016b42",
+        "inet": "a91e58eac55fccaa7949ba15312940375e9224330c7c046e89f0f0722d16153e"
+      },
+      "allDesktopDigestsMatched": true,
+      "http": [
+        149,
+        66
+      ],
+      "chrome": "159.0.8154.112",
+      "steering": {
+        "start": 8,
+        "frame": 72,
+        "steer": 88.84693908691406,
+        "gas": 100,
+        "chunk": 0
+      },
+      "garage": {
+        "requests": 70,
+        "bytes": 146715497,
+        "refused": 0
+      }
+    },
+    {
+      "source": "gitlab-source.tar.gz",
+      "webReceiptMatched": true,
+      "compilerReports": {
+        "spel": "94f16107a8fbf77257477436f1ef26ddaaebf41dcaae0447e21816aa8191e5c2",
+        "rrm": "8d9a444d0cf786a914988843d4fd0ba04c8806229479a5d9e14b2ae6ddc4a045",
+        "shell": "870976a227eb174cba54132ce2f209105f783d3ff5822e9b889ccf265a52be58",
+        "motor": "e1bfed7817331c09abab68f2f3c34b1d8fba73941e6e76f4e9b54a55d4c82d03",
+        "redcat": "03222985e887bd27943151e4dcc14ed056bbc66fc46c3aa2b0e32df63ed12c3c",
+        "movie": "590108659215d6766b455fd22daa0b1e40d4236d287bca16caef09d9f3016b42",
+        "inet": "a91e58eac55fccaa7949ba15312940375e9224330c7c046e89f0f0722d16153e"
+      },
+      "allDesktopDigestsMatched": true,
+      "http": [
+        149,
+        66
+      ],
+      "chrome": "159.0.8154.112",
+      "steering": {
+        "start": 7,
+        "frame": 71,
+        "steer": 90.33401489257812,
+        "gas": 100,
+        "chunk": 0
+      },
+      "garage": {
+        "requests": 70,
+        "bytes": 146715497,
+        "refused": 0
+      }
+    }
+  ]
+}

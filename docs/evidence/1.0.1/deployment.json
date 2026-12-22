@@ -1,0 +1,565 @@
+{
+  "ok": true,
+  "version": "1.0.1",
+  "base": "https://games.nostalgiarealm.com/redcatsommenrace/",
+  "start": "2026-12-22T17:55:43.398Z",
+  "end": "2026-12-22T17:56:12.970Z",
+  "channel": "chrome",
+  "build": {
+    "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+    "html": [
+      68211,
+      "ee6387b8813b6e420120b32ec702ddb152ef526adfd3fd254e9600fae0afa15b"
+    ],
+    "main": [
+      157035,
+      "d988535a37ec6f3ac77313dabbe8c37d774dbb1c57f55c805fe39feb03c5a869"
+    ],
+    "index": [
+      156998,
+      "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7"
+    ]
+  },
+  "prior": {
+    "version": "1.0.0",
+    "build": {
+      "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+      "html": [
+        68211,
+        "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f"
+      ],
+      "main": [
+        153056,
+        "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8"
+      ],
+      "index": [
+        156998,
+        "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7"
+      ]
+    },
+    "manifestSHA256": "ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f"
+  },
+  "network": {
+    "requests": 359,
+    "withHeaders": 271553655,
+    "explicitProbeBytes": 163840,
+    "playbackWithHeaders": 18674252,
+    "reusedFromDisk": 118,
+    "validatorsCompared": 125,
+    "notes": "CDP transferIncludingHeaders is Chromium encodedDataLength. The origin access log is separate. Gate verifies decoded asset digests."
+  },
+  "errors": [],
+  "switch": {
+    "operation": "switch",
+    "before": [
+      "v1.0.0-384f894b91323fc6-b",
+      "v1.0.0-384f894b91323fc6-a"
+    ],
+    "old": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "new": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+    "oldReceipt": "ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+    "newReceipt": "442eaf83c42637cc271d8f5ae48cabe6cfef7c344ae592a4d86052aa6877fa1e",
+    "verified": [
+      {
+        "name": "v1.0.1-500af3ef1980d2c1-web",
+        "entries": 356,
+        "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+        "retained": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6"
+      },
+      {
+        "name": "v1.0.0-384f894b91323fc6-keep-500af3ef1980d2c1",
+        "entries": 356,
+        "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+        "retained": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+      }
+    ],
+    "after": [
+      "v1.0.1-500af3ef1980d2c1-web",
+      "v1.0.0-384f894b91323fc6-keep-500af3ef1980d2c1"
+    ]
+  },
+  "sessions": [
+    {
+      "browser": "159.0.8154.112",
+      "name": "return-before",
+      "phase": "before",
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/",
+      "diskHits": 0
+    },
+    {
+      "browser": "159.0.8154.112",
+      "name": "open-tab",
+      "phase": "before",
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/",
+      "diskHits": 26
+    },
+    {
+      "browser": "159.0.8154.112",
+      "name": "tab-restart",
+      "phase": "after",
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+      "diskHits": 0
+    },
+    {
+      "browser": "159.0.8154.112",
+      "name": "return-after",
+      "phase": "after",
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+      "diskHits": 26
+    },
+    {
+      "browser": "159.0.8154.112",
+      "name": "returning-restart",
+      "phase": "after",
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+      "diskHits": 21
+    },
+    {
+      "browser": "159.0.8154.112",
+      "name": "clean",
+      "phase": "after",
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+      "diskHits": 26
+    },
+    {
+      "browser": "159.0.8154.112",
+      "name": "clean-restart",
+      "phase": "after",
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+      "diskHits": 19
+    }
+  ],
+  "actions": [
+    {
+      "session": "return-before",
+      "event": "played-shelltro",
+      "phase": "before"
+    },
+    {
+      "session": "return-before",
+      "event": "started",
+      "phase": "before"
+    },
+    {
+      "session": "return-before",
+      "event": "guest-created",
+      "phase": "before"
+    },
+    {
+      "session": "return-before",
+      "event": "partial-reads-before",
+      "phase": "before"
+    },
+    {
+      "session": "return-before",
+      "event": "closed",
+      "phase": "before"
+    },
+    {
+      "session": "open-tab",
+      "event": "played-shelltro",
+      "phase": "before"
+    },
+    {
+      "session": "open-tab",
+      "event": "started",
+      "phase": "before"
+    },
+    {
+      "session": "open-tab",
+      "event": "guest-created",
+      "phase": "before"
+    },
+    {
+      "session": "open-tab",
+      "event": "partial-reads-before",
+      "phase": "before"
+    },
+    {
+      "session": "open-tab",
+      "event": "switch-acknowledged-with-tab-open",
+      "phase": "after"
+    },
+    {
+      "session": "open-tab",
+      "event": "restored",
+      "phase": "after"
+    },
+    {
+      "session": "open-tab",
+      "event": "partial-reads-after",
+      "phase": "after"
+    },
+    {
+      "session": "open-tab",
+      "event": "first-book-visit",
+      "phase": "after"
+    },
+    {
+      "session": "open-tab",
+      "event": "played-intro",
+      "phase": "after"
+    },
+    {
+      "session": "open-tab",
+      "event": "driving",
+      "phase": "after"
+    },
+    {
+      "session": "open-tab",
+      "event": "saved-after-garage",
+      "phase": "after"
+    },
+    {
+      "session": "open-tab",
+      "event": "closed",
+      "phase": "after"
+    },
+    {
+      "session": "tab-restart",
+      "event": "played-shelltro",
+      "phase": "after"
+    },
+    {
+      "session": "tab-restart",
+      "event": "started",
+      "phase": "after"
+    },
+    {
+      "session": "tab-restart",
+      "event": "picked-saved-player",
+      "phase": "after"
+    },
+    {
+      "session": "tab-restart",
+      "event": "restored",
+      "phase": "after"
+    },
+    {
+      "session": "tab-restart",
+      "event": "closed",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "played-shelltro",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "started",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "picked-saved-player",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "restored",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "partial-reads-after",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "first-book-visit",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "played-intro",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "driving",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "saved-after-garage",
+      "phase": "after"
+    },
+    {
+      "session": "return-after",
+      "event": "closed",
+      "phase": "after"
+    },
+    {
+      "session": "returning-restart",
+      "event": "played-shelltro",
+      "phase": "after"
+    },
+    {
+      "session": "returning-restart",
+      "event": "started",
+      "phase": "after"
+    },
+    {
+      "session": "returning-restart",
+      "event": "picked-saved-player",
+      "phase": "after"
+    },
+    {
+      "session": "returning-restart",
+      "event": "restored",
+      "phase": "after"
+    },
+    {
+      "session": "returning-restart",
+      "event": "closed",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "played-shelltro",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "started",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "guest-created",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "partial-reads-after",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "first-book-visit",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "played-intro",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "driving",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "saved-after-garage",
+      "phase": "after"
+    },
+    {
+      "session": "clean",
+      "event": "closed",
+      "phase": "after"
+    },
+    {
+      "session": "clean-restart",
+      "event": "played-shelltro",
+      "phase": "after"
+    },
+    {
+      "session": "clean-restart",
+      "event": "started",
+      "phase": "after"
+    },
+    {
+      "session": "clean-restart",
+      "event": "picked-saved-player",
+      "phase": "after"
+    },
+    {
+      "session": "clean-restart",
+      "event": "restored",
+      "phase": "after"
+    },
+    {
+      "session": "clean-restart",
+      "event": "closed",
+      "phase": "after"
+    }
+  ],
+  "driving": [
+    {
+      "session": "open-tab",
+      "before": {
+        "frame": 26,
+        "steer": 0,
+        "gas": 51.768760681152344
+      },
+      "after": {
+        "frame": 43,
+        "steer": 92.739013671875,
+        "gas": 91.43389892578125
+      }
+    },
+    {
+      "session": "return-after",
+      "before": {
+        "frame": 28,
+        "steer": 0,
+        "gas": 51.33333206176758
+      },
+      "after": {
+        "frame": 45,
+        "steer": 92.73977661132812,
+        "gas": 91.00003814697266
+      }
+    },
+    {
+      "session": "clean",
+      "before": {
+        "frame": 28,
+        "steer": 0,
+        "gas": 51.33333206176758
+      },
+      "after": {
+        "frame": 45,
+        "steer": 92.73977661132812,
+        "gas": 91.00003814697266
+      }
+    }
+  ],
+  "ranges": [
+    {
+      "phase": "before",
+      "session": "return-before",
+      "file": "intro.webm",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/"
+    },
+    {
+      "phase": "before",
+      "session": "return-before",
+      "file": "etappe2.bin",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/"
+    },
+    {
+      "phase": "before",
+      "session": "open-tab",
+      "file": "intro.webm",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/"
+    },
+    {
+      "phase": "before",
+      "session": "open-tab",
+      "file": "etappe2.bin",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/"
+    },
+    {
+      "phase": "after",
+      "session": "open-tab",
+      "file": "intro.webm",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/"
+    },
+    {
+      "phase": "after",
+      "session": "open-tab",
+      "file": "etappe2.bin",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/"
+    },
+    {
+      "phase": "after",
+      "session": "return-after",
+      "file": "intro.webm",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/"
+    },
+    {
+      "phase": "after",
+      "session": "return-after",
+      "file": "etappe2.bin",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/"
+    },
+    {
+      "phase": "after",
+      "session": "clean",
+      "file": "intro.webm",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/"
+    },
+    {
+      "phase": "after",
+      "session": "clean",
+      "file": "etappe2.bin",
+      "status": 206,
+      "bytes": 16384,
+      "byteMatch": true,
+      "wireVerified": true,
+      "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/"
+    }
+  ],
+  "http": {
+    "verified": {
+      "ok": true,
+      "checks": 149,
+      "statuses": {
+        "200": 100,
+        "206": 17,
+        "404": 16,
+        "416": 16
+      }
+    },
+    "retained": {
+      "ok": true,
+      "checks": 34,
+      "statuses": {
+        "200": 9,
+        "206": 9,
+        "404": 8,
+        "416": 8
+      }
+    },
+    "http2": {
+      "ok": true,
+      "checks": 20,
+      "statuses": {
+        "200": 4,
+        "304": 4,
+        "206": 4,
+        "404": 4,
+        "416": 4
+      }
+    }
+  }
+}

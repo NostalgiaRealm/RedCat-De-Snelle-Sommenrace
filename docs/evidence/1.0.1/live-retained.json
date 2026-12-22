@@ -1,0 +1,1526 @@
+{
+  "utc": "2026-12-22T17:56:51.028436+00:00",
+  "base": "https://games.nostalgiarealm.com/redcatsommenrace/",
+  "ok": true,
+  "samples": [
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 153056,
+      "export_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel.wasm",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 3106893,
+      "export_sha256": "07d91f4ffb69d4229bca1c8981b7e04db342b1b1e0e2a6aa8366293f013bbd51"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "sidecar": false,
+      "whole_file_only": false,
+      "export_bytes": 6233341,
+      "export_sha256": "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2.bin",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 907796,
+      "export_sha256": "a16f01132d6c10fbbd7394da0e19a6a96876ef3d090cdfde62b9195bd33c6503"
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "153056"
+        ],
+        "Content-Type": [
+          "application/javascript"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-255e0\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 153056,
+      "wire_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8",
+      "decoded_bytes": 153056,
+      "decoded_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/153056"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/javascript"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-255e0\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "29b2ea5388dd1a4f8e04ccbf5e2246931c15ca06f0cf5dbc3d4a6b768806c100",
+      "decoded_bytes": 496,
+      "decoded_sha256": "29b2ea5388dd1a4f8e04ccbf5e2246931c15ca06f0cf5dbc3d4a6b768806c100",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main-missing.js",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 153,
+      "wire_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "identity",
+      "range": "bytes=153056-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */153056"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "58347"
+        ],
+        "Content-Type": [
+          "application/javascript"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-e3eb\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 58347,
+      "wire_sha256": "4f52fe8a2b908160ea78c93f39985734449a9643f678c52ed373ee5bd3a380d7",
+      "decoded_bytes": 153056,
+      "decoded_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/58347"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/javascript"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-e3eb\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "cc8cbe0957482d1fddd6f4b1a4470a1c4f3895ff9c743a171819279ec0a6bcf6",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main-missing.js",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 114,
+      "wire_sha256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "gzip",
+      "range": "bytes=58347-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */58347"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel.wasm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "3106893"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-2f684d\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 3106893,
+      "wire_sha256": "07d91f4ffb69d4229bca1c8981b7e04db342b1b1e0e2a6aa8366293f013bbd51",
+      "decoded_bytes": 3106893,
+      "decoded_sha256": "07d91f4ffb69d4229bca1c8981b7e04db342b1b1e0e2a6aa8366293f013bbd51",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel.wasm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/3106893"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-2f684d\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "52c75e6bc07fbf88ad5c78e5190d7076c0c27b231947e5c08afae31b839ebc87",
+      "decoded_bytes": 496,
+      "decoded_sha256": "52c75e6bc07fbf88ad5c78e5190d7076c0c27b231947e5c08afae31b839ebc87",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel-missing.wasm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 153,
+      "wire_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel.wasm",
+      "accept_encoding": "identity",
+      "range": "bytes=3106893-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */3106893"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel.wasm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "558461"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-8857d\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 558461,
+      "wire_sha256": "a066d60825ba4f1c97785a6dc3a12c60510405bd068e3955eefd8bcba3b459c5",
+      "decoded_bytes": 3106893,
+      "decoded_sha256": "07d91f4ffb69d4229bca1c8981b7e04db342b1b1e0e2a6aa8366293f013bbd51",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel.wasm",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/558461"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94bb-8857d\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:19 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "6e20ee1d5fc3230fdb5144d120f0a4afe21b4202919be74aae77e8ae50e764ad",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel-missing.wasm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 114,
+      "wire_sha256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/spel.wasm",
+      "accept_encoding": "gzip",
+      "range": "bytes=558461-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */558461"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "6233341"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "ETag": [
+          "\"6b2a94b6-5f1cfd\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 6233341,
+      "wire_sha256": "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe",
+      "decoded_bytes": 6233341,
+      "decoded_sha256": "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/6233341"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "ETag": [
+          "\"6b2a94b6-5f1cfd\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "44214c320d31e094f5d1b1e26e83e474899087df81c0c82baff21051e0b24002",
+      "decoded_bytes": 496,
+      "decoded_sha256": "44214c320d31e094f5d1b1e26e83e474899087df81c0c82baff21051e0b24002",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro-missing.webm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 153,
+      "wire_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=6233341-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */6233341"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": "\"6b2a94b6-5f1cfd\"",
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/6233341"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "ETag": [
+          "\"6b2a94b6-5f1cfd\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "44214c320d31e094f5d1b1e26e83e474899087df81c0c82baff21051e0b24002",
+      "decoded_bytes": 496,
+      "decoded_sha256": "44214c320d31e094f5d1b1e26e83e474899087df81c0c82baff21051e0b24002",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": "\"redcat-previous-version\"",
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "6233341"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "ETag": [
+          "\"6b2a94b6-5f1cfd\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 6233341,
+      "wire_sha256": "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe",
+      "decoded_bytes": 6233341,
+      "decoded_sha256": "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "6233341"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "ETag": [
+          "\"6b2a94b6-5f1cfd\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 6233341,
+      "wire_sha256": "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe",
+      "decoded_bytes": 6233341,
+      "decoded_sha256": "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/6233341"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "ETag": [
+          "\"6b2a94b6-5f1cfd\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "44214c320d31e094f5d1b1e26e83e474899087df81c0c82baff21051e0b24002",
+      "decoded_bytes": 496,
+      "decoded_sha256": "44214c320d31e094f5d1b1e26e83e474899087df81c0c82baff21051e0b24002",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro-missing.webm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 114,
+      "wire_sha256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/intro.webm",
+      "accept_encoding": "gzip",
+      "range": "bytes=6233341-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */6233341"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2.bin",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "907796"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94b6-dda14\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 907796,
+      "wire_sha256": "a16f01132d6c10fbbd7394da0e19a6a96876ef3d090cdfde62b9195bd33c6503",
+      "decoded_bytes": 907796,
+      "decoded_sha256": "a16f01132d6c10fbbd7394da0e19a6a96876ef3d090cdfde62b9195bd33c6503",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2.bin",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/907796"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94b6-dda14\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "cfeea2e36533fa1294abea3e263439576d38675b29fbc3e357c6aa59a11270ba",
+      "decoded_bytes": 496,
+      "decoded_sha256": "cfeea2e36533fa1294abea3e263439576d38675b29fbc3e357c6aa59a11270ba",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2-missing.bin",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 153,
+      "wire_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2.bin",
+      "accept_encoding": "identity",
+      "range": "bytes=907796-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */907796"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2.bin",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "200843"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94b6-3108b\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 200843,
+      "wire_sha256": "0fe7694329f1ec19ca4c85e0810d141e3dfe3770dd3bf0015acc8bc871b44130",
+      "decoded_bytes": 907796,
+      "decoded_sha256": "a16f01132d6c10fbbd7394da0e19a6a96876ef3d090cdfde62b9195bd33c6503",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2.bin",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/200843"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"6b2a94b6-3108b\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:18:14 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "3784cdd33e88ab533a79ff97591264bd4dafcce7d7f348834475b12c33242530",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2-missing.bin",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 114,
+      "wire_sha256": "8c04508079894e5eeea1cbf031d53f31154380d1ff7827ce2075221e7a01089d",
+      "decoded_bytes": 153,
+      "decoded_sha256": "8bf1b0813f4fb6b039752427dc2c097d0723304d4e1f92a77270a362fca4e8ee"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/redcatsommenrace/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/etappe2.bin",
+      "accept_encoding": "gzip",
+      "range": "bytes=200843-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */200843"
+        ],
+        "Content-Type": [
+          "text/html"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "frame-ancestors 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 197,
+      "wire_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e",
+      "decoded_bytes": 197,
+      "decoded_sha256": "8d77ea18b833c0572bd25af9c68521379edd9c9afc2b0c7c52bbd4dbbee6cc7e"
+    }
+  ],
+  "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6"
+}

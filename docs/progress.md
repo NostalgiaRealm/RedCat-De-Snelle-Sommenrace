@@ -8,6 +8,10 @@ See [version 1.0.1](releases/1.0.1.md) for the current release status and [funct
 - [x] Repeat the [browser and mobile route](functional-parity.md#101-browser-checks) and complete the groep 3 race, questions, garage and save test.
 - [x] Check the [four packages](releases/1.0.1.md#desktop-verification), Wine and Linux offline play and both Mac signatures.
 - [x] Rehearse the upgrade from 1.0.0, local transfer failures, Debian placement, the switch and rollback.
+- [x] Rebuild from clean source and both public archives, compare every published package and repeat the independent HTTP and driving checks.
+- [x] Upgrade the live entry, verify open tabs and saved settings, check both revisions, play the live race and follow the Ready to Play card.
+- [x] Verify both rendered release pages, source links, tags and all ten download hashes signed out.
+- [x] Check the native opening movie on Windows and Intel macOS.
 
 ## Original release
 
