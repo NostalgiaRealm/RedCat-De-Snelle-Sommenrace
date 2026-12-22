@@ -1,0 +1,21 @@
+{
+  "site": "gitlab",
+  "url": "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases/v1.0.0",
+  "when": "2026-12-22T15:44:12.763Z",
+  "version": "159.0.8154.112",
+  "ok": true,
+  "status": 200,
+  "game": true,
+  "sources": [
+    "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/archive/refs/tags/v1.0.0.tar.gz",
+    "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/archive/v1.0.0/RedCat-De-Snelle-Sommenrace-v1.0.0.tar.gz"
+  ],
+  "assets": [
+    "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+    "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz",
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-x64.zip",
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip",
+    "SHA256SUMS.txt"
+  ],
+  "release": true
+}

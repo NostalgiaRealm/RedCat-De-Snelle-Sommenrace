@@ -1,0 +1,201 @@
+{
+  "host": "gitlab",
+  "status": "passed",
+  "started": "2026-12-22T15:44:08+00:00",
+  "expected": {
+    "tag": "v1.0.0",
+    "tag_object": "2094ab4fbe323491d97c63aad5fe26be8f24cbd3",
+    "commit": "d977cd6e257160d4eb96734ceeb0c043751d3a40",
+    "title": "RedCat Rekenen 2 – De Snelle Sommenrace 1.0.0",
+    "notes_sha256": "df9aeae60ab2347a09bd5debfdde4d9dadb40d460e41e26a70a49f32420e489f",
+    "files": {
+      "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip": {
+        "bytes": 283428522,
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06"
+      },
+      "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz": {
+        "bytes": 248353870,
+        "sha256": "cbbfebe6b05e6ce371765b84db283a19d93c44d7304c71f4fc9eb165ec379622"
+      },
+      "RedCat-De-Snelle-Sommenrace-1.0.0-mac-x64.zip": {
+        "bytes": 248949195,
+        "sha256": "eea41683c96f493b169a5e4eb30d7ddb4402d05d688d82f892f5884069255aca"
+      },
+      "RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip": {
+        "bytes": 243865382,
+        "sha256": "068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8"
+      },
+      "SHA256SUMS.txt": {
+        "bytes": 455,
+        "sha256": "15fce56ea3e430753000648047fd2ddf4edd8a1070f73f8e930c6998cec6cdb3"
+      }
+    },
+    "sources": [
+      "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/archive/refs/tags/v1.0.0.tar.gz",
+      "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/archive/v1.0.0/RedCat-De-Snelle-Sommenrace-v1.0.0.tar.gz"
+    ]
+  },
+  "anonymous": true,
+  "requests": {
+    "release_page": {
+      "url": "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases/v1.0.0",
+      "status": 200,
+      "redirects": 0,
+      "bytes": 40688,
+      "sha256": "e40a9f4d8f4814517f9ffac46180c90aeb84c6b0fcb7bfa8c6ca07cb82cf379e",
+      "at": "2026-12-22T15:44:08+00:00",
+      "tag_in_html": true
+    },
+    "release_api": {
+      "url": "https://gitlab.com/api/v4/projects/90624466/releases/v1.0.0",
+      "status": 200,
+      "redirects": 0,
+      "bytes": 8381,
+      "sha256": "94958cc07636a9890f304dfb553ff005eca957bb250f12682f4ef92236e374a9",
+      "at": "2026-12-22T15:44:08+00:00"
+    },
+    "tag_object": {
+      "url": "https://gitlab.com/api/v4/projects/90624466/repository/tags/v1.0.0",
+      "status": 200,
+      "redirects": 0,
+      "bytes": 4305,
+      "sha256": "1f830b088062db16ec97a8d9fbc29237344a7daa107bfe1c82d8d1825ab41547",
+      "at": "2026-12-22T15:44:08+00:00"
+    }
+  },
+  "assets": {
+    "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip": {
+      "status": "passed",
+      "source": {
+        "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "id": 15347374
+      },
+      "responses": [
+        {
+          "at": "2026-12-22T15:37:39+00:00",
+          "status": 200,
+          "offset": 0,
+          "redirects": 0,
+          "bytes": 283428522
+        }
+      ],
+      "bytes": 283428522,
+      "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+      "finished": "2026-12-22T15:37:56+00:00"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz": {
+      "status": "passed",
+      "source": {
+        "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz",
+        "id": 15347375
+      },
+      "responses": [
+        {
+          "at": "2026-12-22T15:37:57+00:00",
+          "status": 200,
+          "offset": 0,
+          "redirects": 0,
+          "bytes": 248353870
+        }
+      ],
+      "bytes": 248353870,
+      "sha256": "cbbfebe6b05e6ce371765b84db283a19d93c44d7304c71f4fc9eb165ec379622",
+      "finished": "2026-12-22T15:38:10+00:00"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-x64.zip": {
+      "status": "passed",
+      "source": {
+        "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-mac-x64.zip",
+        "id": 15347376
+      },
+      "responses": [
+        {
+          "at": "2026-12-22T15:38:10+00:00",
+          "status": 200,
+          "offset": 0,
+          "redirects": 0,
+          "bytes": 248949195
+        }
+      ],
+      "bytes": 248949195,
+      "sha256": "eea41683c96f493b169a5e4eb30d7ddb4402d05d688d82f892f5884069255aca",
+      "finished": "2026-12-22T15:38:19+00:00"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip": {
+      "status": "passed",
+      "source": {
+        "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip",
+        "id": 15347377
+      },
+      "responses": [
+        {
+          "at": "2026-12-22T15:38:20+00:00",
+          "status": 200,
+          "offset": 0,
+          "redirects": 0,
+          "bytes": 243865382
+        }
+      ],
+      "bytes": 243865382,
+      "sha256": "068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8",
+      "finished": "2026-12-22T15:38:27+00:00"
+    },
+    "SHA256SUMS.txt": {
+      "status": "passed",
+      "source": {
+        "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/SHA256SUMS.txt",
+        "id": 15347378
+      },
+      "responses": [
+        {
+          "at": "2026-12-22T15:38:28+00:00",
+          "status": 200,
+          "offset": 0,
+          "redirects": 0,
+          "bytes": 455
+        }
+      ],
+      "bytes": 455,
+      "sha256": "15fce56ea3e430753000648047fd2ddf4edd8a1070f73f8e930c6998cec6cdb3",
+      "finished": "2026-12-22T15:38:28+00:00"
+    }
+  },
+  "step": "complete",
+  "notes": {
+    "match": true,
+    "links": 7,
+    "play": "https://games.nostalgiarealm.com/redcatsommenrace/",
+    "tagged_source": [
+      "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/archive/refs/tags/v1.0.0.tar.gz",
+      "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/archive/v1.0.0/RedCat-De-Snelle-Sommenrace-v1.0.0.tar.gz"
+    ]
+  },
+  "tag": {
+    "commit": "d977cd6e257160d4eb96734ceeb0c043751d3a40",
+    "target": "2094ab4fbe323491d97c63aad5fe26be8f24cbd3",
+    "annotated": true
+  },
+  "links": {
+    "SHA256SUMS.txt": {
+      "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/SHA256SUMS.txt",
+      "id": 15347378
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip": {
+      "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip",
+      "id": 15347377
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-x64.zip": {
+      "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-mac-x64.zip",
+      "id": 15347376
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz": {
+      "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz",
+      "id": 15347375
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip": {
+      "url": "https://gitlab.com/api/v4/projects/90624466/packages/generic/RedCat-De-Snelle-Sommenrace/1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+      "id": 15347374
+    }
+  },
+  "finished": "2026-12-22T15:44:09+00:00"
+}

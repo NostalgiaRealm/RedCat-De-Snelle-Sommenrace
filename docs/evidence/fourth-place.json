@@ -1,0 +1,510 @@
+{
+  "node": "v24.13.1",
+  "wasmBytes": {
+    "spel": [
+      3106893,
+      "07d91f4ffb69d4229bca1c8981b7e04db342b1b1e0e2a6aa8366293f013bbd51"
+    ],
+    "rrm": [
+      2745534,
+      "8d9729fe9ecc80064dd3ff7f892260bb814ee11735750413adb9e893148271a6"
+    ]
+  },
+  "start": {
+    "name": "Pip",
+    "group": 3,
+    "slot": 0,
+    "savegame": 0,
+    "points": 0,
+    "stage": 1,
+    "track": 1,
+    "laps": 3,
+    "races": 0,
+    "league": 3,
+    "cash": 0
+  },
+  "result": {
+    "log": [
+      {
+        "frame": 0,
+        "state": 1,
+        "lap": 0,
+        "chunk": 0,
+        "place": 4,
+        "cash": 0,
+        "keys": [
+          38
+        ],
+        "progress": 0,
+        "rivals": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 551,
+        "state": 0,
+        "lap": 0,
+        "chunk": 0,
+        "place": 2,
+        "cash": 0,
+        "keys": [
+          38
+        ],
+        "progress": 0,
+        "rivals": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "frame": 1000,
+        "state": 0,
+        "lap": 0,
+        "chunk": 23,
+        "place": 1,
+        "cash": 0,
+        "keys": [
+          38
+        ],
+        "progress": 23,
+        "rivals": [
+          18,
+          16,
+          19
+        ]
+      },
+      {
+        "frame": 2000,
+        "state": 0,
+        "lap": 0,
+        "chunk": 97,
+        "place": 1,
+        "cash": 15,
+        "keys": [
+          38
+        ],
+        "progress": 97,
+        "rivals": [
+          88,
+          91,
+          90
+        ]
+      },
+      {
+        "frame": 3000,
+        "state": 0,
+        "lap": 0,
+        "chunk": 183,
+        "place": 1,
+        "cash": 15,
+        "keys": [
+          39,
+          38
+        ],
+        "progress": 183,
+        "rivals": [
+          164,
+          173,
+          170
+        ]
+      },
+      {
+        "frame": 4000,
+        "state": 0,
+        "lap": 0,
+        "chunk": 270,
+        "place": 1,
+        "cash": 30,
+        "keys": [
+          38
+        ],
+        "progress": 269,
+        "rivals": [
+          235,
+          251,
+          224
+        ]
+      },
+      {
+        "frame": 4149,
+        "state": 0,
+        "lap": 1,
+        "chunk": 1,
+        "place": 1,
+        "cash": 30,
+        "keys": [
+          38
+        ],
+        "progress": 282,
+        "rivals": [
+          249,
+          264,
+          236
+        ]
+      },
+      {
+        "frame": 5000,
+        "state": 0,
+        "lap": 1,
+        "chunk": 65,
+        "place": 2,
+        "cash": 40,
+        "keys": [
+          38
+        ],
+        "progress": 346,
+        "rivals": [
+          318,
+          351,
+          314
+        ]
+      },
+      {
+        "frame": 6000,
+        "state": 0,
+        "lap": 1,
+        "chunk": 152,
+        "place": 1,
+        "cash": 90,
+        "keys": [
+          37,
+          38
+        ],
+        "progress": 433,
+        "rivals": [
+          345,
+          425,
+          393
+        ]
+      },
+      {
+        "frame": 7000,
+        "state": 0,
+        "lap": 1,
+        "chunk": 227,
+        "place": 1,
+        "cash": 90,
+        "keys": [
+          38
+        ],
+        "progress": 508,
+        "rivals": [
+          428,
+          489,
+          474
+        ]
+      },
+      {
+        "frame": 7637,
+        "state": 0,
+        "lap": 2,
+        "chunk": 1,
+        "place": 1,
+        "cash": 105,
+        "keys": [
+          38
+        ],
+        "progress": 563,
+        "rivals": [
+          478,
+          502,
+          524
+        ]
+      },
+      {
+        "frame": 8000,
+        "state": 0,
+        "lap": 2,
+        "chunk": 35,
+        "place": 1,
+        "cash": 105,
+        "keys": [
+          39,
+          38
+        ],
+        "progress": 597,
+        "rivals": [
+          508,
+          533,
+          553
+        ]
+      },
+      {
+        "frame": 9000,
+        "state": 0,
+        "lap": 2,
+        "chunk": 109,
+        "place": 1,
+        "cash": 120,
+        "keys": [
+          38
+        ],
+        "progress": 671,
+        "rivals": [
+          608,
+          612,
+          660
+        ]
+      },
+      {
+        "frame": 10000,
+        "state": 0,
+        "lap": 2,
+        "chunk": 196,
+        "place": 1,
+        "cash": 170,
+        "keys": [
+          38
+        ],
+        "progress": 758,
+        "rivals": [
+          656,
+          666,
+          752
+        ]
+      },
+      {
+        "frame": 10802,
+        "state": 0,
+        "lap": 2,
+        "chunk": 265,
+        "place": 1,
+        "cash": 185,
+        "keys": [
+          18
+        ],
+        "progress": 827,
+        "rivals": [
+          721,
+          732,
+          814
+        ]
+      },
+      {
+        "frame": 11000,
+        "state": 0,
+        "lap": 2,
+        "chunk": 266,
+        "place": 2,
+        "cash": 185,
+        "keys": [
+          18
+        ],
+        "progress": 828,
+        "rivals": [
+          738,
+          749,
+          830
+        ]
+      },
+      {
+        "frame": 12000,
+        "state": 0,
+        "lap": 2,
+        "chunk": 266,
+        "place": 3,
+        "cash": 185,
+        "keys": [
+          18
+        ],
+        "progress": 828,
+        "rivals": [
+          809,
+          829,
+          845
+        ]
+      },
+      {
+        "frame": 12402,
+        "state": 0,
+        "lap": 2,
+        "chunk": 266,
+        "place": 4,
+        "cash": 185,
+        "keys": [
+          37,
+          38
+        ],
+        "progress": 828,
+        "rivals": [
+          841,
+          852,
+          845
+        ]
+      },
+      {
+        "frame": 12722,
+        "state": 3,
+        "lap": 3,
+        "chunk": 1,
+        "place": 4,
+        "cash": 185,
+        "keys": [
+          13
+        ],
+        "progress": 844,
+        "rivals": [
+          852,
+          853,
+          845
+        ]
+      }
+    ],
+    "gates": [
+      {
+        "lap": 0,
+        "chunk": 141,
+        "correct": 15,
+        "given": 16,
+        "gain": 0
+      },
+      {
+        "lap": 1,
+        "chunk": 141,
+        "correct": 10,
+        "given": 10,
+        "gain": 50
+      },
+      {
+        "lap": 2,
+        "chunk": 141,
+        "correct": 9,
+        "given": 9,
+        "gain": 50
+      }
+    ],
+    "finished": 1,
+    "position": 3,
+    "laps": 3,
+    "cash": 185,
+    "tracktime": 301649,
+    "racers": [
+      [
+        1,
+        2,
+        294024
+      ],
+      [
+        1,
+        1,
+        288349
+      ],
+      [
+        2,
+        0,
+        276750
+      ]
+    ]
+  },
+  "debrief": {
+    "races": 1,
+    "league": 3,
+    "points": 1,
+    "track": 0,
+    "winner": "vic_bel.jpg",
+    "rank": 10,
+    "cash": 185
+  },
+  "quiz": [
+    {
+      "question": "5+8=",
+      "choice": 1,
+      "answer": 2,
+      "before": 185,
+      "after": 200
+    },
+    {
+      "question": "Brutus heeft nu 2 kluiven, als hij er nog 2 kluiven bij krijgt, hoeveel kluiven heeft hij dan?",
+      "choice": 0,
+      "answer": 4,
+      "before": 200,
+      "after": 215
+    },
+    {
+      "question": "7+9=",
+      "choice": 1,
+      "answer": 2,
+      "before": 215,
+      "after": 230
+    },
+    {
+      "question": "Didier heeft nu 16 moertjes, als hij 12 moertjes weg doet, hoeveel moertjes houdt hij dan over?",
+      "choice": 0,
+      "answer": 4,
+      "before": 230,
+      "after": 245
+    },
+    {
+      "question": "Jack heeft nu 6 appels, als hij 6 appels weg doet, hoeveel appels houdt hij dan over?",
+      "choice": 0,
+      "answer": 0,
+      "before": 245,
+      "after": 260
+    }
+  ],
+  "advance": {
+    "name": "Pip",
+    "group": 3,
+    "slot": 0,
+    "savegame": 0,
+    "points": 1,
+    "stage": 0,
+    "track": 0,
+    "laps": 3,
+    "races": 1,
+    "league": 3,
+    "cash": 260
+  },
+  "interrupted": {
+    "track": 0,
+    "frame": 1565,
+    "chunk": 64,
+    "gas": 100,
+    "distance": 7677.217016073292,
+    "finished": 0,
+    "initial": 260,
+    "partial": 261,
+    "savedCash": 260
+  },
+  "retry": {
+    "name": "Pip",
+    "group": 3,
+    "slot": 0,
+    "savegame": 0,
+    "points": 1,
+    "stage": 0,
+    "track": 0,
+    "laps": 3,
+    "races": 1,
+    "league": 3,
+    "cash": 260
+  },
+  "retried": {
+    "track": 0,
+    "frame": 1565,
+    "chunk": 64,
+    "gas": 100,
+    "distance": 7677.217016073292,
+    "finished": 0,
+    "initial": 260,
+    "partial": 261,
+    "savedCash": 260
+  },
+  "reopened": {
+    "name": "Pip",
+    "group": 3,
+    "slot": 0,
+    "savegame": 0,
+    "points": 1,
+    "stage": 0,
+    "track": 0,
+    "laps": 3,
+    "races": 1,
+    "league": 3,
+    "cash": 260
+  },
+  "ms": 6496
+}

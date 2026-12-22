@@ -1,0 +1,2995 @@
+{
+  "utc": "2026-12-22T15:35:37.822616+00:00",
+  "base": "http://127.0.0.1:17886/dutch/quick/",
+  "ok": true,
+  "samples": [
+    {
+      "path": "index.html",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 68211,
+      "export_sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 153056,
+      "export_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index.json",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 156998,
+      "export_sha256": "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon.png",
+      "sidecar": false,
+      "whole_file_only": false,
+      "export_bytes": 681,
+      "export_sha256": "a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap.bin",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 17360,
+      "export_sha256": "3ae815166a7471c62afc21d0e0850c07088aeaa16d79715f0f3653db8a88b14c"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.wasm",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 220801,
+      "export_sha256": "a13c45b7741291b9cf2e53e69521ac70efb991b1b2ec73a383923cd36ba8483e"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "sidecar": false,
+      "whole_file_only": false,
+      "export_bytes": 5271398,
+      "export_sha256": "2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c"
+    },
+    {
+      "path": "r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review.json",
+      "sidecar": true,
+      "whole_file_only": false,
+      "export_bytes": 7410,
+      "export_sha256": "dc6925182589d86dd2cc10d877ba004611ca76d64825ebc993694c042e3e3376"
+    }
+  ],
+  "requests": [
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Length": [
+          "68211"
+        ],
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:51 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob: 'sha256-KaPS+xlWChBi6RnRLIJq3XGPreZH40hSq0FAlmEhagA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: data:; font-src 'self' data:"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 68211,
+      "wire_sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f",
+      "decoded_bytes": 68211,
+      "decoded_sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Range": [
+          "bytes 19-514/68211"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:51 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob: 'sha256-KaPS+xlWChBi6RnRLIJq3XGPreZH40hSq0FAlmEhagA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: data:; font-src 'self' data:"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "4954af24d7e041e7423c22f3232099c83853f1d8e432b136623a0c6227cf9c54",
+      "decoded_bytes": 496,
+      "decoded_sha256": "4954af24d7e041e7423c22f3232099c83853f1d8e432b136623a0c6227cf9c54",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/index-missing.html",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/",
+      "accept_encoding": "identity",
+      "range": "bytes=68211-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */68211"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "23478"
+        ],
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"cb7042d28decfdf3d4b8b05c7e007c5ec9cdfc059b55bca1bc90dbe5b1f71aa7\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:51 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob: 'sha256-KaPS+xlWChBi6RnRLIJq3XGPreZH40hSq0FAlmEhagA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: data:; font-src 'self' data:"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 23478,
+      "wire_sha256": "cb7042d28decfdf3d4b8b05c7e007c5ec9cdfc059b55bca1bc90dbe5b1f71aa7",
+      "decoded_bytes": 68211,
+      "decoded_sha256": "2226d4dedeafa0d6b3cb156465d4f3d2f2cf9c2d32b259a95a3498c7b43baf9f",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "no-cache"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/23478"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "text/html; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"cb7042d28decfdf3d4b8b05c7e007c5ec9cdfc059b55bca1bc90dbe5b1f71aa7\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:51 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval' blob: 'sha256-KaPS+xlWChBi6RnRLIJq3XGPreZH40hSq0FAlmEhagA='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' blob: data:; font-src 'self' data:"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "d9e8f861acc39b4168af0480309c57bd5eeae1628472bbab924170580482e662",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/index-missing.html",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/",
+      "accept_encoding": "gzip",
+      "range": "bytes=23478-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */23478"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "153056"
+        ],
+        "Content-Type": [
+          "text/javascript; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 153056,
+      "wire_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8",
+      "decoded_bytes": 153056,
+      "decoded_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/153056"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "text/javascript; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "29b2ea5388dd1a4f8e04ccbf5e2246931c15ca06f0cf5dbc3d4a6b768806c100",
+      "decoded_bytes": 496,
+      "decoded_sha256": "29b2ea5388dd1a4f8e04ccbf5e2246931c15ca06f0cf5dbc3d4a6b768806c100",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main-missing.js",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "identity",
+      "range": "bytes=153056-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */153056"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "58347"
+        ],
+        "Content-Type": [
+          "text/javascript; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"4f52fe8a2b908160ea78c93f39985734449a9643f678c52ed373ee5bd3a380d7\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:51 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 58347,
+      "wire_sha256": "4f52fe8a2b908160ea78c93f39985734449a9643f678c52ed373ee5bd3a380d7",
+      "decoded_bytes": 153056,
+      "decoded_sha256": "2413d5cfa886064dd8e2cffb6375746dc001b2e2b84242b0d293cfaddb1261e8",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/58347"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "text/javascript; charset=utf-8"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"4f52fe8a2b908160ea78c93f39985734449a9643f678c52ed373ee5bd3a380d7\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:51 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "cc8cbe0957482d1fddd6f4b1a4470a1c4f3895ff9c743a171819279ec0a6bcf6",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main-missing.js",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/main.js",
+      "accept_encoding": "gzip",
+      "range": "bytes=58347-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */58347"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index.json",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "156998"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 156998,
+      "wire_sha256": "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7",
+      "decoded_bytes": 156998,
+      "decoded_sha256": "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index.json",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/156998"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "e28dd20de24f13e89ca676c172a4cb4acec845bb5ea875f55c648051026c01d8",
+      "decoded_bytes": 496,
+      "decoded_sha256": "e28dd20de24f13e89ca676c172a4cb4acec845bb5ea875f55c648051026c01d8",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index-missing.json",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index.json",
+      "accept_encoding": "identity",
+      "range": "bytes=156998-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */156998"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index.json",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "46781"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"b1867a99de006243a806b0f1beaca572bea3611abf7441a6a768d9e7c1220bbe\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 46781,
+      "wire_sha256": "b1867a99de006243a806b0f1beaca572bea3611abf7441a6a768d9e7c1220bbe",
+      "decoded_bytes": 156998,
+      "decoded_sha256": "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index.json",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/46781"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"b1867a99de006243a806b0f1beaca572bea3611abf7441a6a768d9e7c1220bbe\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "b51accde5c0f634b59d3cc2d224c8e0c4ce344213346f720442f4deb1b10568e",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index-missing.json",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/index.json",
+      "accept_encoding": "gzip",
+      "range": "bytes=46781-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */46781"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon.png",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "681"
+        ],
+        "Content-Type": [
+          "image/png"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 681,
+      "wire_sha256": "a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b",
+      "decoded_bytes": 681,
+      "decoded_sha256": "a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon.png",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/681"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "image/png"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "d9b7edead17b338c4fc4555a712df7b8256eec80ed198cceb9366ef8badcb3ca",
+      "decoded_bytes": 496,
+      "decoded_sha256": "d9b7edead17b338c4fc4555a712df7b8256eec80ed198cceb9366ef8badcb3ca",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon-missing.png",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon.png",
+      "accept_encoding": "identity",
+      "range": "bytes=681-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */681"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon.png",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "681"
+        ],
+        "Content-Type": [
+          "image/png"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 681,
+      "wire_sha256": "a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b",
+      "decoded_bytes": 681,
+      "decoded_sha256": "a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon.png",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/681"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "image/png"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a5645786cabf4a91772ae00580968ef68ded8ec64aaf3bd8a683a4bfc4544a4b\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "d9b7edead17b338c4fc4555a712df7b8256eec80ed198cceb9366ef8badcb3ca",
+      "decoded_bytes": 496,
+      "decoded_sha256": "d9b7edead17b338c4fc4555a712df7b8256eec80ed198cceb9366ef8badcb3ca",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon-missing.png",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/icon.png",
+      "accept_encoding": "gzip",
+      "range": "bytes=681-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */681"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap.bin",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "17360"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"3ae815166a7471c62afc21d0e0850c07088aeaa16d79715f0f3653db8a88b14c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 17360,
+      "wire_sha256": "3ae815166a7471c62afc21d0e0850c07088aeaa16d79715f0f3653db8a88b14c",
+      "decoded_bytes": 17360,
+      "decoded_sha256": "3ae815166a7471c62afc21d0e0850c07088aeaa16d79715f0f3653db8a88b14c",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap.bin",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/17360"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"3ae815166a7471c62afc21d0e0850c07088aeaa16d79715f0f3653db8a88b14c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "f0c4393bf9ce049d9e11effe816b71bdc68886a528aeb756f30b04c92e92b727",
+      "decoded_bytes": 496,
+      "decoded_sha256": "f0c4393bf9ce049d9e11effe816b71bdc68886a528aeb756f30b04c92e92b727",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap-missing.bin",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap.bin",
+      "accept_encoding": "identity",
+      "range": "bytes=17360-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */17360"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap.bin",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "11193"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"3be4f66eb88515761203544f77508198f31ff7ccc9798e258cd187ea4fcc35b5\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 11193,
+      "wire_sha256": "3be4f66eb88515761203544f77508198f31ff7ccc9798e258cd187ea4fcc35b5",
+      "decoded_bytes": 17360,
+      "decoded_sha256": "3ae815166a7471c62afc21d0e0850c07088aeaa16d79715f0f3653db8a88b14c",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap.bin",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/11193"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/octet-stream"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"3be4f66eb88515761203544f77508198f31ff7ccc9798e258cd187ea4fcc35b5\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "87a010f1493b3bf66e3e409eacbf63f8ece1018b355fe4479202cfa92e1b4d3d",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap-missing.bin",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.codemap.bin",
+      "accept_encoding": "gzip",
+      "range": "bytes=11193-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */11193"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.wasm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "220801"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a13c45b7741291b9cf2e53e69521ac70efb991b1b2ec73a383923cd36ba8483e\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 220801,
+      "wire_sha256": "a13c45b7741291b9cf2e53e69521ac70efb991b1b2ec73a383923cd36ba8483e",
+      "decoded_bytes": 220801,
+      "decoded_sha256": "a13c45b7741291b9cf2e53e69521ac70efb991b1b2ec73a383923cd36ba8483e",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.wasm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/220801"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a13c45b7741291b9cf2e53e69521ac70efb991b1b2ec73a383923cd36ba8483e\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "c5698e101a4a00dcbb324403e36ca6b7a3c1e4e01c9b7b39845684f383ff2f62",
+      "decoded_bytes": 496,
+      "decoded_sha256": "c5698e101a4a00dcbb324403e36ca6b7a3c1e4e01c9b7b39845684f383ff2f62",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor-missing.wasm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.wasm",
+      "accept_encoding": "identity",
+      "range": "bytes=220801-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */220801"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.wasm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "48880"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a6b1cfe6e72b55afb0e6b2441aefdf5ab39c150bbc3f6b341de49464d1287177\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 48880,
+      "wire_sha256": "a6b1cfe6e72b55afb0e6b2441aefdf5ab39c150bbc3f6b341de49464d1287177",
+      "decoded_bytes": 220801,
+      "decoded_sha256": "a13c45b7741291b9cf2e53e69521ac70efb991b1b2ec73a383923cd36ba8483e",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.wasm",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/48880"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/wasm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"a6b1cfe6e72b55afb0e6b2441aefdf5ab39c150bbc3f6b341de49464d1287177\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "ab5f8181b679292b25d3e40c94fac03e7590b47f6e58889a540f5257af416f5c",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor-missing.wasm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/motor.wasm",
+      "accept_encoding": "gzip",
+      "range": "bytes=48880-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */48880"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "5271398"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 5271398,
+      "wire_sha256": "2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c",
+      "decoded_bytes": 5271398,
+      "decoded_sha256": "2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/5271398"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "8a7bd085d38ba041b8101dd36023cdb4fdb29887f53d05a174f333ad49b6a6e5",
+      "decoded_bytes": 496,
+      "decoded_sha256": "8a7bd085d38ba041b8101dd36023cdb4fdb29887f53d05a174f333ad49b6a6e5",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro-missing.webm",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=5271398-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */5271398"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": "\"2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c\"",
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/5271398"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "8a7bd085d38ba041b8101dd36023cdb4fdb29887f53d05a174f333ad49b6a6e5",
+      "decoded_bytes": 496,
+      "decoded_sha256": "8a7bd085d38ba041b8101dd36023cdb4fdb29887f53d05a174f333ad49b6a6e5",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": "\"redcat-previous-version\"",
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "5271398"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 5271398,
+      "wire_sha256": "2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c",
+      "decoded_bytes": 5271398,
+      "decoded_sha256": "2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "5271398"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 5271398,
+      "wire_sha256": "2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c",
+      "decoded_bytes": 5271398,
+      "decoded_sha256": "2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/5271398"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "video/webm"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"2eab631203bc8487afe7d6853eb9d85a793df0b347cc6b410719e7182ca03b6c\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:50 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "8a7bd085d38ba041b8101dd36023cdb4fdb29887f53d05a174f333ad49b6a6e5",
+      "decoded_bytes": 496,
+      "decoded_sha256": "8a7bd085d38ba041b8101dd36023cdb4fdb29887f53d05a174f333ad49b6a6e5",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro-missing.webm",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/shelltro.webm",
+      "accept_encoding": "gzip",
+      "range": "bytes=5271398-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */5271398"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review.json",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Length": [
+          "7410"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"dc6925182589d86dd2cc10d877ba004611ca76d64825ebc993694c042e3e3376\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 7410,
+      "wire_sha256": "dc6925182589d86dd2cc10d877ba004611ca76d64825ebc993694c042e3e3376",
+      "decoded_bytes": 7410,
+      "decoded_sha256": "dc6925182589d86dd2cc10d877ba004611ca76d64825ebc993694c042e3e3376",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review.json",
+      "accept_encoding": "identity",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Range": [
+          "bytes 19-514/7410"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"dc6925182589d86dd2cc10d877ba004611ca76d64825ebc993694c042e3e3376\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "655b9698b302f94442380a07bbd661a91405bc68869174f5aacc85e2d15f500d",
+      "decoded_bytes": 496,
+      "decoded_sha256": "655b9698b302f94442380a07bbd661a91405bc68869174f5aacc85e2d15f500d",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review-missing.json",
+      "accept_encoding": "identity",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review.json",
+      "accept_encoding": "identity",
+      "range": "bytes=7410-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */7410"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review.json",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 200,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Length": [
+          "1374"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"ccfa7d80e7b230a01e592b246f05062373ff37c2cc472a1e0fc1f582ef88c69d\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 1374,
+      "wire_sha256": "ccfa7d80e7b230a01e592b246f05062373ff37c2cc472a1e0fc1f582ef88c69d",
+      "decoded_bytes": 7410,
+      "decoded_sha256": "dc6925182589d86dd2cc10d877ba004611ca76d64825ebc993694c042e3e3376",
+      "byte_match": true,
+      "sidecar_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review.json",
+      "accept_encoding": "gzip",
+      "range": "bytes=19-514",
+      "if_range": null,
+      "status": 206,
+      "headers": {
+        "Cache-Control": [
+          "public, max-age=31536000, immutable"
+        ],
+        "Content-Encoding": [
+          "gzip"
+        ],
+        "Content-Range": [
+          "bytes 19-514/1374"
+        ],
+        "Content-Length": [
+          "496"
+        ],
+        "Content-Type": [
+          "application/json"
+        ],
+        "Accept-Ranges": [
+          "bytes"
+        ],
+        "Vary": [
+          "Accept-Encoding"
+        ],
+        "ETag": [
+          "\"ccfa7d80e7b230a01e592b246f05062373ff37c2cc472a1e0fc1f582ef88c69d\""
+        ],
+        "Last-Modified": [
+          "Tue, 22 Dec 2026 15:34:45 GMT"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 496,
+      "wire_sha256": "fdfaf9fa80e4d2b9959b6457d676044ce01ba126fb51b76a36e2895f70796717",
+      "fragment": "Raw gzip interval checked against the complete negotiated representation",
+      "byte_match": true
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review-missing.json",
+      "accept_encoding": "gzip",
+      "range": null,
+      "if_range": null,
+      "status": 404,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Length": [
+          "14"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 14,
+      "wire_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9",
+      "decoded_bytes": 14,
+      "decoded_sha256": "5099d27284c2257d2983450585cbd4bede6475519755508047e213d985cbc7c9"
+    },
+    {
+      "url": "http://127.0.0.1:17886/dutch/quick/r/384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6/game/edu/review.json",
+      "accept_encoding": "gzip",
+      "range": "bytes=1374-",
+      "if_range": null,
+      "status": 416,
+      "headers": {
+        "Cache-Control": [
+          "no-store"
+        ],
+        "Content-Range": [
+          "bytes */1374"
+        ],
+        "Content-Length": [
+          "26"
+        ],
+        "Content-Type": [
+          "text/plain; charset=utf-8"
+        ],
+        "Cross-Origin-Opener-Policy": [
+          "same-origin"
+        ],
+        "Cross-Origin-Embedder-Policy": [
+          "require-corp"
+        ],
+        "Cross-Origin-Resource-Policy": [
+          "same-origin"
+        ],
+        "Content-Security-Policy": [
+          "default-src 'none'"
+        ],
+        "X-Content-Type-Options": [
+          "nosniff"
+        ]
+      },
+      "wire_bytes": 26,
+      "wire_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0",
+      "decoded_bytes": 26,
+      "decoded_sha256": "ebee4d0f9486b1c42b764f3dc574c764663eb81d34a296659c61c85f340fc8a0"
+    }
+  ],
+  "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6"
+}

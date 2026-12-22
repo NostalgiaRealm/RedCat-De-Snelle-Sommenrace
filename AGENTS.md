@@ -49,7 +49,7 @@ node tools/test/performance.mjs "$url" work/performance
 
 ## Reuse and preservation
 
-The portable Windows ZIP passed eight offline launches in Wine 11.23 Staging. The Linux tarball passed create, drive and reopen with Mesa under Xvfb. Both Mac downloads passed archive and ad hoc signature verification only. No native Windows or macOS run, physical gamepad or phone was available.
+The portable Windows ZIP passed eight offline launches in Wine 11.23 Staging. The Linux tarball passed create, drive and reopen with Mesa under Xvfb. Both Mac downloads passed archive and ad hoc signature checks. Native Windows and Intel Mac startup checks showed the opening film advancing before input. Apple silicon native startup remains unverified. The native probes cover startup only. Physical phones and gamepads were not used.
 
 Use the [credits](THIRD_PARTY.md) and [graphics](docs/graphics.md) for component histories. A2 Racer 4 c8b10b437 and RedCat SuperKarts eb1c3463 supplied the x86 translation, DirectX and input components. Adjustments include fixed PE addresses, the shared game DLL, launcher transitions, HUD and per-program imports. The older race variants lack the installed game's full gate path. Do not point the compiler at them. Repeat the build checks, steering trace, palette and route tests after changes. Compare the CD records before substituting a similar archive reader.
 
