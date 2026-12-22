@@ -1,0 +1,17 @@
+{
+  "name": "redcat-sommenrace",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "RedCat Rekenen 2 – De Snelle Sommenrace",
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.58.2"
+  },
+  "scripts": {
+    "build": "python3 -B tools/build.py",
+    "export": "node tools/web/export.mjs",
+    "serve": "python3 -B tools/web/serve.py --root dist/web --port 8080",
+    "desktop": "python3 -B tools/desktop/package.py --web dist/web --out dist/desktop"
+  }
+}

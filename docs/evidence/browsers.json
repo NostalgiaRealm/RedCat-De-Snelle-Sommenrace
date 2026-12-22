@@ -1,0 +1,230 @@
+[
+  {
+    "url": "http://127.0.0.1:17265/redcatsommenrace/",
+    "engine": "firefox",
+    "version": "146.0.1",
+    "errors": [],
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "film": {
+      "requests": 10,
+      "bytes": 7276696,
+      "refused": 0
+    },
+    "shell": {
+      "requests": 17,
+      "bytes": 13535609,
+      "refused": 0
+    },
+    "cockpit": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "pickgame": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "brief": {
+      "requests": 35,
+      "bytes": 40356098,
+      "refused": 0
+    },
+    "steering": {
+      "start": 5,
+      "frame": 68,
+      "steer": 89.23006439208984,
+      "gas": 100,
+      "chunk": 0
+    },
+    "race": {
+      "requests": 64,
+      "bytes": 136516546,
+      "refused": 0
+    },
+    "garage": {
+      "requests": 70,
+      "bytes": 146711518,
+      "refused": 0
+    },
+    "saved": {
+      "name": "Pip",
+      "group": 3,
+      "slot": 0,
+      "savegame": 0,
+      "stage": 1,
+      "points": 0
+    }
+  },
+  {
+    "url": "http://127.0.0.1:17265/redcatsommenrace/",
+    "engine": "chromium",
+    "version": "145.0.7632.6",
+    "errors": [],
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "film": {
+      "requests": 10,
+      "bytes": 7276696,
+      "refused": 0
+    },
+    "shell": {
+      "requests": 17,
+      "bytes": 11684954,
+      "refused": 0
+    },
+    "cockpit": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "pickgame": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "brief": {
+      "requests": 35,
+      "bytes": 40356098,
+      "refused": 0
+    },
+    "steering": {
+      "start": 9,
+      "frame": 39,
+      "steer": 94.6102066040039,
+      "gas": 100,
+      "chunk": 0
+    },
+    "race": {
+      "requests": 64,
+      "bytes": 136516546,
+      "refused": 0
+    },
+    "garage": {
+      "requests": 70,
+      "bytes": 146711518,
+      "refused": 0
+    },
+    "saved": {
+      "name": "Pip",
+      "group": 3,
+      "slot": 0,
+      "savegame": 0,
+      "stage": 1,
+      "points": 0
+    }
+  },
+  {
+    "url": "http://127.0.0.1:17265/redcatsommenrace/",
+    "engine": "chrome",
+    "version": "159.0.8154.112",
+    "errors": [],
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "film": {
+      "requests": 10,
+      "bytes": 7276696,
+      "refused": 0
+    },
+    "shell": {
+      "requests": 17,
+      "bytes": 13535609,
+      "refused": 0
+    },
+    "cockpit": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "pickgame": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "brief": {
+      "requests": 35,
+      "bytes": 40356098,
+      "refused": 0
+    },
+    "steering": {
+      "start": 4,
+      "frame": 68,
+      "steer": 88.84595489501953,
+      "gas": 100,
+      "chunk": 0
+    },
+    "race": {
+      "requests": 64,
+      "bytes": 136516546,
+      "refused": 0
+    },
+    "garage": {
+      "requests": 70,
+      "bytes": 146711518,
+      "refused": 0
+    },
+    "saved": {
+      "name": "Pip",
+      "group": 3,
+      "slot": 0,
+      "savegame": 0,
+      "stage": 1,
+      "points": 0
+    }
+  },
+  {
+    "url": "http://127.0.0.1:17265/redcatsommenrace/",
+    "engine": "webkit",
+    "version": "26.0",
+    "errors": [],
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "film": {
+      "requests": 10,
+      "bytes": 7276696,
+      "refused": 0
+    },
+    "shell": {
+      "requests": 17,
+      "bytes": 15476173,
+      "refused": 0
+    },
+    "cockpit": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "pickgame": {
+      "requests": 18,
+      "bytes": 19137173,
+      "refused": 0
+    },
+    "brief": {
+      "requests": 35,
+      "bytes": 40356098,
+      "refused": 0
+    },
+    "steering": {
+      "start": 4,
+      "frame": 70,
+      "steer": 89.4856948852539,
+      "gas": 100,
+      "chunk": 0
+    },
+    "race": {
+      "requests": 64,
+      "bytes": 136516546,
+      "refused": 0
+    },
+    "garage": {
+      "requests": 70,
+      "bytes": 146711518,
+      "refused": 0
+    },
+    "saved": {
+      "name": "Pip",
+      "group": 3,
+      "slot": 0,
+      "savegame": 0,
+      "stage": 1,
+      "points": 0
+    }
+  }
+]

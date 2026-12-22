@@ -1,0 +1,80 @@
+[
+  {
+    "path": "/redcatsommenrace/r/2cfdc30c0d3e2dfc471918d541bf489ea9434e8e54c89f4df5ede545e7d32798/game/intro.webm",
+    "request": {
+      "Accept-Encoding": "identity",
+      "Range": "bytes=17-127"
+    },
+    "status": 206,
+    "headers": {
+      "ETag": "\"0d84b4b19df8474d8a1f37e535a05b4ebb32a6a4978b6e0ca35c57c7e74af4ab\"",
+      "Last-Modified": "Tue, 22 Dec 2026 15:16:54 GMT",
+      "Content-Range": "bytes 17-127/6233341",
+      "Content-Length": "111"
+    },
+    "byte_match": true,
+    "body": [
+      111,
+      "d40c96533cb7cdcbb5d8f97bf9a0e2f3f0eba7206c80c64154cdc7042f8f40dc"
+    ]
+  },
+  {
+    "path": "/redcatsommenrace/r/2cfdc30c0d3e2dfc471918d541bf489ea9434e8e54c89f4df5ede545e7d32798/game/intro.webm",
+    "request": {
+      "Accept-Encoding": "identity",
+      "Range": "bytes=17-127"
+    },
+    "status": 206,
+    "headers": {
+      "ETag": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\"",
+      "Last-Modified": "Tue, 22 Dec 2026 15:17:54 GMT",
+      "Content-Range": "bytes 17-127/6233341",
+      "Content-Length": "111"
+    },
+    "byte_match": true,
+    "body": [
+      111,
+      "d40c96533cb7cdcbb5d8f97bf9a0e2f3f0eba7206c80c64154cdc7042f8f40dc"
+    ]
+  },
+  {
+    "path": "/redcatsommenrace/r/2cfdc30c0d3e2dfc471918d541bf489ea9434e8e54c89f4df5ede545e7d32798/game/intro.webm",
+    "request": {
+      "Accept-Encoding": "identity",
+      "Range": "bytes=17-127",
+      "If-Range": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\""
+    },
+    "status": 206,
+    "headers": {
+      "ETag": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\"",
+      "Last-Modified": "Tue, 22 Dec 2026 15:17:54 GMT",
+      "Content-Range": "bytes 17-127/6233341",
+      "Content-Length": "111"
+    },
+    "byte_match": true,
+    "body": [
+      111,
+      "d40c96533cb7cdcbb5d8f97bf9a0e2f3f0eba7206c80c64154cdc7042f8f40dc"
+    ]
+  },
+  {
+    "path": "/redcatsommenrace/r/2cfdc30c0d3e2dfc471918d541bf489ea9434e8e54c89f4df5ede545e7d32798/game/intro.webm",
+    "request": {
+      "Accept-Encoding": "identity",
+      "Range": "bytes=17-127",
+      "If-Range": "\"0d84b4b19df8474d8a1f37e535a05b4ebb32a6a4978b6e0ca35c57c7e74af4ab\""
+    },
+    "status": 200,
+    "headers": {
+      "ETag": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\"",
+      "Last-Modified": "Tue, 22 Dec 2026 15:17:54 GMT",
+      "Content-Range": null,
+      "Content-Length": "6233341"
+    },
+    "byte_match": true,
+    "body": [
+      6233341,
+      "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe"
+    ]
+  }
+]

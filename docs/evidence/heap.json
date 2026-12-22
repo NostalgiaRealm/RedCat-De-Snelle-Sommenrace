@@ -1,0 +1,251 @@
+{
+  "version": "159.0.8154.112",
+  "cycles": [
+    {
+      "phase": "race-0",
+      "before": {
+        "usedSize": 7175868,
+        "totalSize": 16867328,
+        "embedderHeapUsedSize": 3524088,
+        "backingStorageSize": 210841925
+      },
+      "modules": [
+        {
+          "peak": 28717440,
+          "program": "spel",
+          "allocs": 9023,
+          "reused": 178,
+          "live": 21612496,
+          "bump": 61076816,
+          "limit": 134217728,
+          "free": 71043760
+        }
+      ],
+      "urls": 0,
+      "audio": 56,
+      "audioBytes": 12416124,
+      "texture": 42,
+      "save": 169231,
+      "after": {
+        "usedSize": 6350376,
+        "totalSize": 6905856,
+        "embedderHeapUsedSize": 1908904,
+        "backingStorageSize": 120642013
+      },
+      "dom": {
+        "documents": 4,
+        "nodes": 660,
+        "jsEventListeners": 96
+      }
+    },
+    {
+      "phase": "garage-0",
+      "before": {
+        "usedSize": 7297836,
+        "totalSize": 10313728,
+        "embedderHeapUsedSize": 6633352,
+        "backingStorageSize": 19039003
+      },
+      "modules": [
+        {
+          "peak": 6832,
+          "program": "rrm",
+          "allocs": 161,
+          "reused": 68,
+          "live": 6736,
+          "bump": 16785536,
+          "limit": 67108864,
+          "free": 50323328
+        }
+      ],
+      "urls": 11,
+      "audio": 1,
+      "audioBytes": 12892080,
+      "texture": 0,
+      "save": 169231,
+      "after": {
+        "usedSize": 5621576,
+        "totalSize": 6643712,
+        "embedderHeapUsedSize": 1982152,
+        "backingStorageSize": 13381793
+      },
+      "dom": {
+        "documents": 4,
+        "nodes": 732,
+        "jsEventListeners": 144
+      }
+    },
+    {
+      "phase": "race-1",
+      "before": {
+        "usedSize": 8163604,
+        "totalSize": 12673024,
+        "embedderHeapUsedSize": 3468616,
+        "backingStorageSize": 210755768
+      },
+      "modules": [
+        {
+          "peak": 28744384,
+          "program": "spel",
+          "allocs": 9028,
+          "reused": 175,
+          "live": 21601104,
+          "bump": 61103888,
+          "limit": 134217728,
+          "free": 71016688
+        }
+      ],
+      "urls": 0,
+      "audio": 56,
+      "audioBytes": 12323068,
+      "texture": 42,
+      "save": 169245,
+      "after": {
+        "usedSize": 6520340,
+        "totalSize": 7430144,
+        "embedderHeapUsedSize": 1866320,
+        "backingStorageSize": 120549124
+      },
+      "dom": {
+        "documents": 4,
+        "nodes": 669,
+        "jsEventListeners": 98
+      }
+    },
+    {
+      "phase": "garage-1",
+      "before": {
+        "usedSize": 7359828,
+        "totalSize": 10838016,
+        "embedderHeapUsedSize": 9552304,
+        "backingStorageSize": 13116648
+      },
+      "modules": [
+        {
+          "peak": 6832,
+          "program": "rrm",
+          "allocs": 161,
+          "reused": 68,
+          "live": 6736,
+          "bump": 16785536,
+          "limit": 67108864,
+          "free": 50323328
+        }
+      ],
+      "urls": 11,
+      "audio": 1,
+      "audioBytes": 12892080,
+      "texture": 0,
+      "save": 169245,
+      "after": {
+        "usedSize": 5738844,
+        "totalSize": 6381568,
+        "embedderHeapUsedSize": 2041208,
+        "backingStorageSize": 13381821
+      },
+      "dom": {
+        "documents": 4,
+        "nodes": 732,
+        "jsEventListeners": 144
+      }
+    },
+    {
+      "phase": "race-2",
+      "before": {
+        "usedSize": 7647400,
+        "totalSize": 12148736,
+        "embedderHeapUsedSize": 3506968,
+        "backingStorageSize": 210777018
+      },
+      "modules": [
+        {
+          "peak": 28660544,
+          "program": "spel",
+          "allocs": 9025,
+          "reused": 176,
+          "live": 21531296,
+          "bump": 61019984,
+          "limit": 134217728,
+          "free": 71100592
+        }
+      ],
+      "urls": 0,
+      "audio": 56,
+      "audioBytes": 12351120,
+      "texture": 42,
+      "save": 169243,
+      "after": {
+        "usedSize": 6593904,
+        "totalSize": 7168000,
+        "embedderHeapUsedSize": 1950928,
+        "backingStorageSize": 120577172
+      },
+      "dom": {
+        "documents": 4,
+        "nodes": 669,
+        "jsEventListeners": 98
+      }
+    },
+    {
+      "phase": "garage-2",
+      "before": {
+        "usedSize": 7493984,
+        "totalSize": 10575872,
+        "embedderHeapUsedSize": 6567384,
+        "backingStorageSize": 19039027
+      },
+      "modules": [
+        {
+          "peak": 6832,
+          "program": "rrm",
+          "allocs": 161,
+          "reused": 68,
+          "live": 6736,
+          "bump": 16785536,
+          "limit": 67108864,
+          "free": 50323328
+        }
+      ],
+      "urls": 11,
+      "audio": 1,
+      "audioBytes": 12892080,
+      "texture": 0,
+      "save": 169243,
+      "after": {
+        "usedSize": 5850340,
+        "totalSize": 7168000,
+        "embedderHeapUsedSize": 1999544,
+        "backingStorageSize": 13381817
+      },
+      "dom": {
+        "documents": 4,
+        "nodes": 732,
+        "jsEventListeners": 144
+      }
+    }
+  ],
+  "peak": {
+    "movie": {
+      "live": 512,
+      "bump": 16777744,
+      "limit": 67108864,
+      "base": 16777216,
+      "minFree": 50331120
+    },
+    "rrm": {
+      "live": 7504,
+      "bump": 16786640,
+      "limit": 67108864,
+      "base": 16777216,
+      "minFree": 50322224
+    },
+    "spel": {
+      "live": 28744384,
+      "bump": 61103888,
+      "limit": 134217728,
+      "base": 16777216,
+      "minFree": 71016688
+    }
+  },
+  "errors": []
+}

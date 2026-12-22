@@ -1,0 +1,30 @@
+{
+ "functions": 118,
+ "instructions": 6457,
+ "mode_b": 5,
+ "wasm_bytes": 220801,
+ "problems": {
+  "data_refs_outside_functions": [
+   "0040409c<-0040408f"
+  ],
+  "register_input_functions": [
+   "00401980 motor_exe_FUN_00401980_00401980 [7]",
+   "00401e9c motor_exe_FUN_00401e9c_00401e9c [5]",
+   "00402d4e motor_exe_FUN_00402d4e_00402d4e [6]",
+   "0040415a motor_exe_FUN_0040415a_0040415a [5]",
+   "004052cb motor_exe_FUN_004052cb_004052cb [5]",
+   "0040537f motor_exe_FUN_0040537f_0040537f [5]",
+   "00405503 motor_exe_FUN_00405503_00405503 [5]"
+  ],
+  "irreducible": [
+   "motor_exe__strncpy_00401b20",
+   "motor_exe_FUN_00403bf4_00403bf4",
+   "motor_exe_FUN_00405ba8_00405ba8"
+  ],
+  "failed": []
+ },
+ "fpu_input_functions": [],
+ "fpu_return_functions": 0,
+ "fpu_notes": [],
+ "indirect_float_calls": 0
+}

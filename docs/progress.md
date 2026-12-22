@@ -1,0 +1,15 @@
+# Sommenrace release checklist
+
+See [version 1.0.0](releases/1.0.0.md) for the current release status and [functional parity](functional-parity.md) for the evidence and test scope.
+
+- [x] Verify the release and edition search, CD, raw sectors, collection, installation, 12 executable images and WinHelp records.
+- [x] Complete the indexed decompilation before implementation. Audit the Ghidra export, gaps, manual seeds, cross-references, controls, database, media and saved state. Compare with [the original](../original-game-decompiled/docs/reference.md).
+- [x] Recompile the game programs to WebAssembly at build time. Check host calls, callbacks, translated steering and answers.
+- [x] Win in Spain, answer five questions, buy paint, start Austria, quit and reopen a persistent groep 3 player. Test fourth place, cancellation and another attempt. Run smoke checks on the other content.
+- [x] Verify browser engines, Android emulation, graphics, throttled active play, memory reuse, slow loading, HTTP limits, errors and staged upgrades.
+- [x] Build from clean source at a separate origin, verify all offline archives and test Windows under Wine and Linux under Xvfb.
+- [ ] Verify both annotated tags, generated source archives, rebuilds and signed-out release downloads.
+- [ ] Activate the public site, prepare existing sessions, switch directories, verify saved and fresh profiles, check all public responses and record rollback.
+- [ ] Publish the Ready to Play card and verify the image, alternative text and Play destination signed out.
+
+Repeat the checks with the [repository guide](../AGENTS.md). Keep this checklist separate from the recovery manifest. Original evidence and the port can have different results.

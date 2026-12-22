@@ -1,0 +1,193 @@
+{
+  "url": "http://127.0.0.1:17265/redcatsommenrace/",
+  "version": "159.0.8154.112",
+  "fixtures": "Recompiled RRM with synthetic finishes",
+  "cases": {
+    "night": {
+      "fixture": {
+        "group": 5,
+        "track": 2,
+        "league": 2,
+        "laps": 4,
+        "upgrade": 0,
+        "car": 3,
+        "cash": 2400,
+        "points": 48
+      },
+      "errors": [],
+      "before": {
+        "cash": 2400,
+        "league": 2,
+        "upgrade": 0,
+        "group": 5,
+        "track": 2,
+        "choice": 0,
+        "answer": 0
+      },
+      "after": {
+        "cash": 1950,
+        "league": 2,
+        "upgrade": 1,
+        "group": 5,
+        "track": 2,
+        "choice": 0,
+        "answer": 0
+      },
+      "cost": 450,
+      "runtime": {
+        "track": 2,
+        "group": 5,
+        "laps": 4,
+        "cash": 1950,
+        "renderer": "ANGLE (AMD, AMD Radeon RX 6700 XT (radeonsi navi22 ACO), OpenGL ES 3.2)"
+      },
+      "driving": {
+        "start": 5,
+        "frame": 68,
+        "steer": 88.84603118896484,
+        "gas": 100,
+        "chunk": 0
+      },
+      "returned": {
+        "cash": 1950,
+        "league": 2,
+        "upgrade": 1,
+        "group": 5,
+        "track": 2,
+        "choice": 0,
+        "answer": 0
+      },
+      "downloads": {
+        "requests": 81,
+        "bytes": 161690877,
+        "refused": 0
+      },
+      "build": "fa77d644608d176afe64a221fab6c71a45171ff2b82aa4a654f572040f842677",
+      "ok": true,
+      "ms": 5483
+    },
+    "winter": {
+      "fixture": {
+        "group": 8,
+        "track": 3,
+        "league": 1,
+        "laps": 5,
+        "upgrade": 1,
+        "car": 7,
+        "cash": 1800,
+        "points": 104
+      },
+      "errors": [],
+      "before": {
+        "cash": 1800,
+        "league": 1,
+        "upgrade": 1,
+        "group": 8,
+        "track": 3,
+        "choice": 0,
+        "answer": 0
+      },
+      "after": {
+        "cash": 900,
+        "league": 1,
+        "upgrade": 2,
+        "group": 8,
+        "track": 3,
+        "choice": 0,
+        "answer": 0
+      },
+      "cost": 900,
+      "runtime": {
+        "track": 3,
+        "group": 8,
+        "laps": 5,
+        "cash": 900,
+        "renderer": "ANGLE (AMD, AMD Radeon RX 6700 XT (radeonsi navi22 ACO), OpenGL ES 3.2)"
+      },
+      "driving": {
+        "start": 5,
+        "frame": 69,
+        "steer": 88.84603881835938,
+        "gas": 100,
+        "chunk": 280
+      },
+      "returned": {
+        "cash": 900,
+        "league": 1,
+        "upgrade": 2,
+        "group": 8,
+        "track": 3,
+        "choice": 0,
+        "answer": 0
+      },
+      "downloads": {
+        "requests": 81,
+        "bytes": 163436365,
+        "refused": 0
+      },
+      "build": "fa77d644608d176afe64a221fab6c71a45171ff2b82aa4a654f572040f842677",
+      "ok": true,
+      "ms": 6026
+    },
+    "quiz": {
+      "fixture": {
+        "group": 3,
+        "track": 1,
+        "league": 3,
+        "laps": 3,
+        "upgrade": 0,
+        "car": 0,
+        "cash": 180,
+        "points": 0
+      },
+      "errors": [],
+      "source": "RRM host with synthetic finished game.ini",
+      "book": "ch01pa01",
+      "responses": [
+        {
+          "text": "5+8=",
+          "choice": 1,
+          "input": 2,
+          "correct": true,
+          "before": 180,
+          "after": 195
+        },
+        {
+          "text": "Brutus heeft nu 2 kluiven,\nals hij er nog 2 kluiven bij krijgt,\nhoeveel kluiven heeft hij dan?",
+          "choice": 0,
+          "input": 5,
+          "correct": false,
+          "before": 195,
+          "after": 195
+        },
+        {
+          "text": "7+9=",
+          "choice": 1,
+          "input": 2,
+          "correct": true,
+          "before": 195,
+          "after": 210
+        },
+        {
+          "text": "Didier heeft nu 16 moertjes,\nals hij 12 moertjes weg doet,\nhoeveel moertjes houdt hij dan over?",
+          "choice": 0,
+          "input": 4,
+          "correct": true,
+          "before": 210,
+          "after": 225
+        },
+        {
+          "text": "Jack heeft nu 6 appels,\nals hij 6 appels weg doet,\nhoeveel appels houdt hij dan over?",
+          "choice": 0,
+          "input": 0,
+          "correct": true,
+          "before": 225,
+          "after": 240
+        }
+      ],
+      "ok": true,
+      "ms": 1730
+    }
+  },
+  "ms": 13962
+}

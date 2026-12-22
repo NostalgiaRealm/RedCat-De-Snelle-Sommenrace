@@ -1,0 +1,171 @@
+# Verification record
+
+The reference is the Dutch Windows CD labelled 1.0.2.2. The first two tables record the original scope and risks. Results below distinguish the original run, the port, synthetic cases, measurements and [release status](releases/1.0.0.md).
+
+## Representative route
+
+Make a fresh groep 3 player from the common shell. Record the displayed track and the actual sequence. The observed league 3 sequence is Spanje (etappe1) followed by Oostenrijk (etappe0). Start with the one offered. Record readings before and after the on-track answer objects, the result, the educational questions and a legal garage purchase. Give both right and wrong answers. Include loss and retry if offered. Continue to the next activity, exit and reopen. Check identity, group, balance, upgrades, competition, settings and the correct slot. Keep retail and port records separate. Do not initialize a player from the CD's populated slot 0.
+
+## Smoke list
+
+| Area | Evidence to collect |
+| --- | --- |
+| NL shell | Shelltro, selection, create and reopen player, slot handling 0–9, delete on a disposable profile, sound, keyboard, help, Zoekboek and credits |
+| Game | Intro, league pages, briefing, racing, finish, cancellation, debriefing, education, garage, promotion and outro |
+| Track families | etappe0, etappe1, etappe2 and etappe3 with their own preview, map data, music, scenery, collision, answer triggers and checkpoints |
+| Competitions | League 3, 2 and 1, opponents 1–10, car variants and installed upgrades, lap handling, results, replay where supported |
+| Exercises | Groep 3, 4, 5, 6, 7 and 8. Four authored banks each, on-track generation, mental arithmetic, estimation, context questions, images, euro amounts, decimal commas and fractions where authored |
+| Settings and input | Display, sound, pause, controls, help, mouse, keyboard, controller, simultaneous touch input and release. Confirm whether the game exposes printing or rumble |
+| Port controls | Settings cog, scale 0.25× through 5×, presets, MSAA and fallback, FPS, skip, F9, restore, orientation, full screen and resize without restart |
+
+Run the same real interaction on installed Chrome and Firefox, Playwright Chromium, Firefox and WebKit as soon as playable and on the release build. Test Android Chrome in both orientations. Check offline packages including visible startup in new Wine prefixes. Verify the shared rendering, file, audio, input, persistence and loading layers. Record corrected bugs and regressions below. No full campaign is required.
+
+## Initial observations from the disc
+
+| Evidence on the NL disc | Risk and required check |
+| --- | --- |
+| `game.ini` equals slot 0, `gamenew.sav` starts with €0 and league 3. The original database has empty player tables. | A populated save can incorrectly skip the beginning. Follow the actual new-player branch and verify restart. |
+| `rrm.exe` uses +15 for the five-question activity. `spel.dat` uses +50 for correct track choices. | Test these separately and observe whether other pickups alter the balance. |
+| Several authored question records have questionable values or formatting. | Validate each against the original parser, document corrections on derived data and replay the relevant case. |
+| `rrm.ini` contains gar_c_00 through 03, missing in the database. Code references g_car_0.jpg. | Trace the live garage image lookup before assuming a missing car. |
+| Zoekboek chapter links ch02pa03 and ch03pa03 lead to a multiplication table instead of 1000-veld. ch02pa05 points to an euro topic for positieschema. | Check the visible topics, correct links in the derived viewer and test navigation. |
+| Portugal HIT_BY_RC has PAOLGW vs PAOLWG. Sound IDs 226–228 repeat. ID 270 uses an equals sign. | 0x4729af calls 0x485660 with default delimiters ",=:" at 0x4c5fec. ID 270 parses successfully. Only ten Portugal entries are numbered. HIT_BY_RC and SHOT_RC are extra keys. Check whether these are actually consulted. Preserve repeated entries. |
+| etappe2.omp has two records beyond the declared count. | Preserve source bytes and confirm how many records load. |
+
+## Original game under Wine
+
+An isolated maximum installation, 3D option and a cleared profile selected groep 3, slot 0. The selector showed Oostenrijk with zero points. The briefing showed Spanje, the launch wrote etappe 1, league 3, three laps and €0. The selector was wrong on this new slot. See [the original trace](../original-game-decompiled/docs/reference.md). The port tests below cover the selector and game slots.
+
+These observations refer to Windows. The browser results are separate.
+
+## Performance and release gates
+
+- Measure warmed play at 800×360 CSS, DPR 2, 8× CPU throttle, 1600×720 actual buffer at Auto 1×. Record effective MSAA, game clock, unique frames, frame times and the 30 FPS result.
+- Measure slow Android cold and warm starts, transitions, compression, stalls and heap headroom. Repeat the same activity to check reuse.
+- Exercise local 429 and 503 responses, then verify range and gzip data, 404 and 416 policies, new and returning profiles and live tabs across staging and public updates.
+- Build from clean source, launch on a second origin, verify independent desktop downloads and hashes, signed-out release pages, tags, archives, Ready to Play screenshot and Play link. Track public checks separately from the local rehearsal.
+
+The original run completed the three-lap Spanje race in first place, earning €165 and 8 points. Two correct gates added €50 each. An incorrect gate added nothing. A separate replay of the debrief with the disc WebBrowser control was required because Wine's default control aborted on numeric entry. Four of five correct Rekenstation answers increased €165 to €225. The book returned to the same fifth question. The €300 motor button did not charge the player. Blue paint cost €20. After starting Oostenrijk and restarting the game, Pip, 3, score 8, league 3, blue paint and €205 survived. The browser tests below cover both paint and engine purchases. The port bypasses the unreliable Wine redraws and stale prompt. It also avoids requesting the absent OUTTRO.MOV on shell exit.
+
+## Development builds, 22 December 2026
+
+The initial clean build translates all seven runtime targets with zero failed lifts. A Node race using the original clean pre-race state, steering key input only and a 25 ms clock completed three laps of etappe1 at tick 11069. The first gate accepted 16 for 7 + 8 as wrong and left €15 unchanged. The second accepted 10 for 1 + 9 (€40 to €90), and the third accepted 9 for 8 + 1 (€120 to €170). The original shutdown wrote Finished=1 and €185. The €20 difference from the Windows run is the sum of additional pickups, not a difference in the reward per gate.
+
+The first live rendering probe on Playwright 1.58.2 Chromium 145.0.7632.6, Firefox 146.0.1, WebKit 26.0 and installed Chrome 159.0.8154.112 exercised the countdown and accelerator, then held Left, checked negative steering and distinct 3D positions. All accepted both inputs. WebKit required compatible ICU, AVIF and JPEG XL libraries in an isolated test directory on Fedora. Installed Firefox 162.0 was identified separately. Original browser screenshots exposed an incorrectly cleared HUD and a 4:3 camera inside the available space. Viewport clears, a persistent dashboard copy, clipping the money display and recomputing the camera corrected these in the Chromium landscape and portrait retest.
+
+The integrated Chromium run created Pip in groep 3 via keyboard and mouse after skipping Shelltro, opened the globe and game selector, skipped the race intro, reached the original Spain briefing, accelerated, steered and selected Esc then J. The guest returned to the garage. The selector still said Oostenrijk on that run. It now reads the actual race rather than the sample slot. Retest pending.
+
+Initial 8× check on an AMD Radeon RX 6700 XT with ANGLE OpenGL and installed Chrome. Emulation.setCPUThrottlingRate was 8, CSS viewport 800 by 360 at DPR 2, native scale 1, MSAA off and verified drawing buffer 1600 by 720. After warm-up, 240 distinct car positions, original ticks and presented frames from chunk 1 to 23 in active play gave 30.004 FPS. Wall time was 7.9657 s and game time 7.9663 s. Median, p95 and maximum intervals were 33.3, 34.4 and 35.2 ms. Corresponding tick costs were 4.6, 7.1 and 9 ms. This is a desktop CPU throttle, not a physical phone result.
+
+## Candidate retests
+
+This section supersedes earlier open questions where the same path was retested. Measurements apply to these builds of the Dutch edition. Build identifiers and test data are linked below. The same program is used for desktop and web.
+
+### Real driving and other content
+
+- A real Chrome run won Spain with €180 and 8 points. The wrong lane left €15 unchanged and two correct lanes added €50 each. In Rekenstation one wrong and four correct key responses raised €180 to €240. The motor upgrade was unaffordable. Paint 3 cost €20 and the subsequent Austrian race showed the blue kart and €220. The first attempt asked to quit during the fly-in, which the game ignores. The repeat skipped the fly-in, verified active driving before Escape, confirmed the quit and returned to the cockpit. Reload showed the real player selector with Pip in groep 3. The first test incorrectly expected an automatic login.
+- The [variant smoke](evidence/variants.json) entered Nacht, groep 5, league 2, four laps and Winter, groep 8, league 1, five laps using fixture slots advanced through RRM. The first engine purchase reduced €2,400 to €1,950. The second reduced €1,800 to €900. Both accepted steering and acceleration and returned to the upgraded garage. A separate simulated result using the production RRM source opened the five-question activity, followed Erbij tot 20 to its diagram, returned to the unchanged question and checked numeric and multiple-choice input. This exercise used synthetic progression in the original modules. The night and winter races were left before finishing.
+- The Node checks in [the shell guide](../tools/shell/README.md) include group selection, switching, remapping, deletion, score routes, help, RedChat and creation of a name with the controller keyboard. [RRM checks](../source/rrm/README.md) exercise all 24 banks for groups 3–8, generated answers, 52 book links and the last championship score. With simulated results a fourth place adds one point and advances the circuit. An interrupted drive offers the same race again. There is no separate retry requirement on an ordinary fourth-place finish. Coverage of the final championship result uses injected race outcomes.
+- The disc has no installed print action. The dormant button callback and printer property probe are identified in the [shell trace](../original-game-decompiled/docs/shell.md). No matching console edition was identified. The SideWinder selection has no handler producing motor output in this edition, as detailed in [controls](../original-game-decompiled/docs/race.md). No artificial vibration was added. Physical gamepads and printers were not tested.
+
+### Browser, inputs and rendering
+
+The integrated development checks reached the garage in Chromium, Firefox, WebKit and installed Chrome. The installed Firefox 162.0 run used a separate WebDriver profile under Xvfb. It reached the visible first race, drove, quit and returned to the garage. It appended Pip to the default name in that run. See the [repeatable commands](../AGENTS.md).
+
+The [graphics test](evidence/graphics.json) passed 19 settings checks and eight layouts, with changing measured FPS, a persistent restart, simultaneous touch input, the simulated gamepad, three-finger and stick-click restore, fullscreen and F9. The 1× native scene used 1600 × 720. A 5× selection rendered 8000 × 3600. The test covered preset heights from 360 to 1440, scale 0.25, 0.75, 1, 2 and 5, and MSAA off, 2, 4 and 8 samples on the RX 6700 XT. Unsupported allocations are reported in the panel. The first touch restore test exposed a compatibility-click guard eating mouse clicks anywhere on the game for 320 ms. The fix limits it to a click from the same tap. The next assertion measured an empty wrapper instead of its visible, absolutely positioned controls. The corrected test measured the wheel and pedals.
+
+The [active benchmark](evidence/performance.json) on Chrome 159.0.8154.112, Linux, ANGLE OpenGL and RX 6700 XT measured 30.13 FPS with 241 distinct updates, poses and submitted frames. Elapsed time was 7.9655 s and game time 7.9830 s. The median, p95 and longest frame intervals were 33.38, 35.46 and 38.34 ms. Maximum measured callback time was 11.15 ms. The game used 7 to 15 concurrent voices during sampling. The viewport was 800 × 360 CSS at DPR 2, 8× CPU throttle, Auto 1×, MSAA off. Both the actual drawing buffer and the render target were 1600 × 720. This measures a repeatable active section on throttled desktop Chrome. It excludes loading and does not predict every phone's frame rate.
+
+### Android Chrome and compression
+
+A dedicated Android 15 API 35 x86-64 emulator with host GPU, three cores, 4 GiB, 1080 × 2400 display and 420 dpi ran Chrome 124.0.6367.219. DevTools throttled the page CPU 4× and the connection to 10 Mbit/s down, 1.2 Mbit/s up and 120 ms latency at the same time. The game had no browser worker. The emulator used an isolated profile, Chrome's disk cache, localhost port forwarding and actual HTTP responses. The startup film was skipped as soon as the video element appeared. Its full bytes were transferred first. A warm launch used the same origin after the cold menu requests settled. Only the warm route then entered the race, closing it after the touch and rotation tests. The older case needed a manual Android rotation lock command during play. The revised command uses that lock throughout. Times below are single runs. Network values use the browser's transferSize, including estimated HTTP overhead.
+
+| Measurement | [Initial pack](evidence/android-before.json) | [Grouped and filtered](evidence/android-after.json) |
+| --- | ---: | ---: |
+| Cold to film | 6.246 s | 6.081 s |
+| Cold to interactive menu | 13.183 s | 8.095 s |
+| Cold requests / transferred bytes at menu | 18 / 13,435,651 | 16 / 6,840,326 |
+| Warm to interactive menu | 1.376 s | 1.312 s |
+| Warm bytes at menu | 300 | 300 |
+| Briefing Start to driving with fly-in skipped | 48.823 s | 42.497 s |
+| Requests during that transition | 29 | 31 |
+| Warm navigation through first drive, bytes | 74,803,936 | 61,978,666 |
+| Longest task during transition | 2,804 ms | 2,733 ms |
+| Return to garage | 1.047 s | 1.653 s |
+
+Both passed the simultaneous wheel and accelerator test, turned while moving, rotated portrait → landscape → portrait in one session and saved the player. The viewport and backing buffer went from 412 × 811 and 1082 × 2129 to 915 × 308 and 2402 × 809, then back. Buttons stayed separated. CPU and network throttling were active even during play. The empty Android crash log and physical screen captures were checked. No physical phone was used.
+
+The menu now loads graphics grouped by first use. Predictive filters reduced the evaluated gzip archive blocks from 109,766,844 to 96,118,097 bytes, with byte-for-byte reconstruction checked before acceptance. The film and the guest's synchronous asset reads still dominate. All four circuits use the same material and sound archive, including alternative characters, voices, bonus items and camera resources. The archive is delivered in bounded requests before entering native code. Later races reuse those URLs. Remaining delays include the original scene construction on the main thread. The extra garage time is a trade-off in these runs. With a single verified language there is no second edition to merge or compare.
+
+### Differences and fixes
+
+| Original or observed issue | Port behavior and verification |
+| --- | --- |
+| The shell can report Austria for a new player. A first group choice can latch incorrectly. | The selector follows the active ETAPPE section and the current group is reapplied on submit. New-player and saved-slot checks cover the stale PLAYER.Etappe case. |
+| The original Win32 processes wait for event handles, modal windows and Internet Explorer frames. Wine could abort numeric input or leave a stale choice. | An asynchronous host runs the translated callbacks and authored HTML. The quiz tests switch between numeric and choice answers. Original saves are represented in origin-local storage. |
+| A garage-only paint change did not reach the race grid in an early build. An animation callback could run with a negative counter index. | The native garage-exit procedure now writes CHARDATA. The browser displayed blue on the next track. The counter clamps its first frame and both motor costs passed on retest. |
+| The native championship end path could omit the last race from the displayed points. | The profile uses the slot score getter on the terminal transition. A regression covers the sentinel and reopening. |
+| Malformed bank entries, wrong book links and a legacy frame over the index could prevent the intended answer or help. | The [derived corrections](../original-game-decompiled/education/review.json) leave the disc untouched. Corrected links and the book return were checked. A click on a choice can use its visible text. |
+| Windows uses a fixed window, supported hardware and CD movie playback. The configured outro movie is absent. | Menus and videos fit their authored aspect. Racing fills the viewport. The port provides controller, touch, overlay, skip and graphics controls, converts the selected AVIs, and exits without requesting the missing file. Browser tabs that cannot close provide another play button. |
+
+### Persistent profile and gate feedback
+
+In the [1920 × 1080 run](evidence/drive.json) on Chrome 159 the translated launchers created Pip in groep 3 from an empty browser directory. The menu showed Spanje and the briefing offered three laps. Only browser controls changed the car or the profile. The driver read telemetry for steering decisions. Choosing 1 for 1 − 1 left €15 unchanged. [Choosing 17 for 8 + 9](evidence/spain.png) changed €45 to €95. Choosing 10 for 3 + 7 changed €125 to €175. The first-place finish showed €190 and the competition awarded eight points. The difference between the two correct answers and the total came from collecting money on the road. The route and questions vary per run.
+
+One wrong choice in Rekenstation kept €190. Four right answers, including a typed 12, produced €205, €220, €235 and €250. Buying blue paint changed €250 to €230. Pip drove the blue car in Oostenrijk, stopped, confirmed the exit, returned to the UFO, selected Stop and Ja, and closed Chrome. Reopening the browser with the same profile restored the FPS option, Pip in groep 3, slot 0, league 3, eight points, Oostenrijk, the same blue paint and €230. There were no page exceptions. This verifies a completed race, a purchase and an interrupted second race. It leaves later championships outside the real-input play-through.
+
+### Heap capacity
+
+The [memory probe](evidence/heap.json) used Chrome 159 and the same game modules loaded separately to instrument allocations. Run `node tools/test/heap.mjs work/heap` after building. In one continuous session it loaded Spain, drove, quit and returned to the garage three times. It checked the Wasm heaps as allocations occurred, then forced garbage collection at the same two idle points each cycle and tested weak references to the old objects.
+
+| At rest after collection | First | Second | Third |
+| --- | ---: | ---: | ---: |
+| Race live allocation, bytes | 21,612,496 | 21,601,104 | 21,531,296 |
+| Race allocations reusing a freed block | 178 | 175 | 176 |
+| Garage live allocation, bytes | 6,736 | 6,736 | 6,736 |
+| Garage heap end, bytes | 16,785,536 | 16,785,536 | 16,785,536 |
+| Garage JS used, bytes | 5,621,576 | 5,738,844 | 5,850,340 |
+| Garage backing storage, bytes | 13,381,793 | 13,381,821 | 13,381,817 |
+
+Race memory is 128 MiB at both startup and maximum, with the allocator beginning at 16 MiB. The highest live demand was 28,744,384 bytes. The highest bump address of 61,103,888 left at least 71,016,688 bytes untouched. RRM and movie memory are each fixed at 64 MiB with at least 50,322,224 bytes of headroom during these transitions. This measures the game allocator directly, separate from browser resources. The browser also temporarily held over 210 MB of backing storage before collection. It released the previous module at each boundary. After each drive there were 42 live textures, 56 audio buffers and zero object URLs. After each return there were zero textures, one audio buffer, eleven URLs, 732 DOM nodes and 144 listeners. The persistent profile remained available. JS heap use at the garage rose about 229 KB across two returns without corresponding growth in the counted resources. Three cycles do not establish an upper bound on browser memory over a complete championship.
+
+## Release candidate fixes and retests
+
+### Camera and audio options
+
+The first isolated Linux drive exposed two issues. Chromium blocked WebGL on a bare software X display. Using Mesa llvmpipe with an explicit blocklist override for this test exposed a second failure, an integer divide by zero at the beginning of the fly-in. Turning off music in **Opties → Geluid** before starting a fresh Spain race reproduced the divide in a regular Chrome profile too.
+
+At 0043bcc0 the original program reserves 36 bytes on the stack. It passes the new camera record to 0043d6f0. That routine copies the record to the live slot, computes the duration at 0043d75a and clears elapsed frames at 0043d764. The first call of 0043bd50 uses the stack copy, whose corresponding words were never written. With music disabled the stale duration could make the divisor at 0043d1e3 zero. [The race adapter](../source/race/engine.js) now copies those two initialized values from the matching live slot before the initial interpolation. All subsequent interpolation, timing and steering use the original functions. This is a confirmed issue in the translation with an uninitialized input in the Windows code. A retail Windows crash under those conditions was not independently confirmed.
+
+The [four Chrome runs](evidence/audio-options.json) created a new player and used the on-screen options before starting, accelerating, steering and returning to the garage. The two digits denote music and effects, respectively. All four passed. The isolated Linux drive with music off also passed. On Wine the original Chromium Direct3D backend displayed both movies and the menu, then lost the WebGL context before the grid. Wine now selects ANGLE Vulkan only when both Wine environment markers exist. The race ran with zero GPU exits on the test GPU. The window appeared before any input. The first-frame repaint workaround was unnecessary.
+
+### Video and speech
+
+A rapid WebKit start intermittently rejected play() for the second WebM. Replaying both clips showed that the installed decoder supported them. The playback code now retries the verified object URL once after resetting the media element. A skip can interrupt pending playback. A second decode failure shows a Dutch notice and yields to the game. WebKit 26 then reached the briefing, race, pause and garage. The [speech and video check](evidence/skip.json) compares normal media completion with E, simulated Square and touch. The full opening clip uses 8× playback without seeking for the end-event check. Three distinct help lines play at normal speed. The check compares decoded sources, time, visual highlights, held and repeated controls, and a tap on top of a game choice. It covers the four combinations of skip-button setting and F9. No subsequent line or menu choice was activated by the held input.
+
+### HTTP, request limits and staged updates
+
+The [web receipt](evidence/web.json) lists 91 logical URLs and 179 files including precompressed siblings. At the application boundary the fresh Chrome run used 10 requests to the opening film, 17 to name entry, 35 to briefing, 64 to drive and 70 to the garage. The race transition therefore added 29. These counts exclude the navigation request. The client verifies decoded lengths and hashes, and the HTTP tests separately compare bytes on the wire.
+
+[The isolated response tests](evidence/limits.json) limited the server to five asset requests per 800 ms, refused 20 requests with HTTP 429 and a one-second Retry-After, then ran separate cases for five 429s without Retry-After and five 503s with a two-second delay. Repeated launches showed the wait message, including the corrected singular “1 seconde”. In the last case the road archive was deliberately omitted and restored only after the retry prompt appeared. Pip continued after choosing **Opnieuw proberen**. All four runs reached the race, steered, quit, saved and restored the same player. Each verified 83 successful responses with 88,229,621 wire bytes against the export. All refusals had the no-store policy. No third-party service was subjected to these tests.
+
+The [two builds](evidence/upgrade/builds.json) used separate physical files on loopback HTTPS with Chrome's private hostname mapping. This was the first release, so the predecessor had a modified bundle and other URLs. The [browser result](evidence/upgrade/upgrade.json) covers the open tab, returning player and clean launch, their RedChat progress, FPS setting, player slot, previously unopened book, range reads, driving, garage and restart. A second warm restart of the former old tab was necessary because the new build has different resource URLs. Both warm restarts showed 21 disk hits. Across all sessions there were 120 disk hits, 238 server requests and 270,693,901 body bytes. The game has no background worker to update.
+
+An initial speculative request for the changed movie with a stale If-Range downloaded a complete 6,233,341-byte response, and playback then requested it again. The rehearsal now follows the game's real playback order. The archive's validators are preserved on independent, hash-identical copies, and the movie's ETag and date deliberately change. Chrome canceled one stale response before the server recorded any full body block written, obtained the complete film once per player and subsequently returned correct slices. Each browser saw 16,384-byte 206 reads at 32768–49151 and 131072–147455 when requested. A warm HTTP 304 used a matching ETag and zero body bytes. The client reconstructed the correct 206 from its cache. A separate [validator test](evidence/upgrade/validators.json) compares complete stale and exact partial responses. The [server log](evidence/upgrade/wire.jsonl) records Range, If-Range, validators, bytes, conditional responses and cancellations.
+
+The [staging predecessor](evidence/upgrade/previous-http.json) and [candidate](evidence/upgrade/current-http.json) each passed 66 signed-out HTTP checks across eight resource policies. These include identity and gzip, 200, exact 206, missing 404 and invalid 416. These staging-only results do not establish that the public route is live.
+
+
+## Release build 1.0.0
+
+The latest [browser runs](evidence/browsers.json) used Chromium 145.0.7632.6, Firefox 146.0.1, WebKit 26.0 and installed Chrome 159.0.8154.112. Each reported the same web revision beginning `384f894b91323fc6`, played a short Spain session and returned to the garage without a page error. [Installed Firefox](../tools/test/firefox.mjs) 162.0 repeated this test through geckodriver with the same revision and a groep 3 player. The [fourth-place test](loss.md) covers a complete losing race, Austria, two abandonments and a restart. The longer Chrome win, Android network comparison and timed gameplay measurements were made during development. Later changes fixed the initial camera, playback retries and Wine graphics.
+
+### Offline desktop
+
+The [timestamped checks](evidence/desktop/checks.json) identify the archive, executable, test input, pre-input samples, saved screenshots, log digest, audio stream and exit status. See the [reproduction commands](native-builds.md#windows-portable-checks-under-wine). These tests used the portable Windows ZIP and Linux tarball, isolated from the network and game installation. Each launch matched two actual desktop samples to the opening film before the first input. A private audio monitor captured 16 kHz mono samples with nonzero signal on each launch. This checks output and timing without a subjective listening test.
+
+* **Windows x64 under Wine 11.23 Staging.** The three cold starts first matched at 4.132, 3.746 and 3.784 seconds. Creation matched at 3.774 seconds. Three restarts matched at 4.258, 3.405 and 3.796 seconds. The [driving launch](evidence/desktop/wine-8-010-shelltro.png) matched at 3.337 seconds. See [the player](evidence/desktop/wine-8-014-game.png), [fullscreen](evidence/desktop/wine-8-019-fullscreen.png), [the turn](evidence/desktop/wine-8-020-racing.png) and [the road after steering](evidence/desktop/wine-8-021-road.png). Escape and J returned to the garage. The captures during exit include transitions. All eight launches exited with status zero and zero GPU process failures. The logs still include COM class, pen device, DRI3 and network notification warnings. They did not prevent launch, audible-signal capture, driving, exit or restoration.
+* **Linux x64.** The three matches were 1.877, 1.951 and 1.899 seconds. The test used the Mesa override on a virtual display. See [the player](evidence/desktop/linux-2-015-game.png), [acceleration](evidence/desktop/linux-2-020-accelerating.png), [steering](evidence/desktop/linux-2-021-driving.png), [stop confirmation](evidence/desktop/linux-2-022-confirm-quit.png) and [garage](evidence/desktop/linux-2-023-after-race.png). Creation, driving, exit and resume all passed.
+* **macOS.** Checked both architectures, nested components, signatures and archive inventory. A Mac was unavailable to verify a visible first frame or actual play. Windows was exercised through Wine only.
+
+The [separate-origin build](releases/1.0.0.md#what-was-verified) reproduced the full web receipt and passed the independent HTTP and gameplay checks. The public route needs its own successful verification after activation.

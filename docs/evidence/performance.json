@@ -1,0 +1,150 @@
+{
+  "url": "http://127.0.0.1:17265/redcatsommenrace/",
+  "viewport": {
+    "width": 800,
+    "height": 360
+  },
+  "dpr": 2,
+  "throttle": 8,
+  "intervalMS": 8000,
+  "ok": true,
+  "started": "2026-12-22T14:49:41.871Z",
+  "browser": "159.0.8154.112",
+  "flags": [
+    "--enable-gpu",
+    "--use-angle=gl"
+  ],
+  "beforeRace": {
+    "requests": 31,
+    "bytes": 29338986,
+    "refused": 0
+  },
+  "toActiveMS": 1139,
+  "raceFiles": {
+    "requests": 64,
+    "bytes": 136515842,
+    "refused": 0
+  },
+  "info": {
+    "build": "5a72f19aeb69f5a30a9c2e69a31eaee143f1d71ab3686ac3e155483fe95a35d8",
+    "dpr": 2,
+    "css": [
+      800,
+      360
+    ],
+    "drawingBuffer": [
+      1600,
+      720
+    ],
+    "target": [
+      1600,
+      720
+    ],
+    "samples": 0,
+    "device": "ANGLE (AMD, AMD Radeon RX 6700 XT (radeonsi navi22 ACO), OpenGL ES 3.2)",
+    "resolution": "auto",
+    "scale": 1,
+    "msaa": 0,
+    "actual": "1600 × 720 · 1× · MSAA uit",
+    "status": 0,
+    "audio": "running",
+    "starts": 39,
+    "voices": 11,
+    "wasmBytes": 134217728
+  },
+  "measurement": {
+    "fps": 30.130029910333185,
+    "elapsedMS": 7965.4749999996275,
+    "count": 241,
+    "first": {
+      "time": 5699.980000000447,
+      "present": 137,
+      "frame": 121,
+      "state": 0,
+      "lap": 0,
+      "chunk": 3,
+      "x": -6637.4990234375,
+      "z": 4060.8798828125,
+      "steer": 0,
+      "gas": 100,
+      "seconds": 0.033330678939819336,
+      "voices": 15,
+      "raf": 5691.94,
+      "callbackMS": 8.360000001266599
+    },
+    "last": {
+      "time": 13665.455000000075,
+      "present": 377,
+      "frame": 361,
+      "state": 0,
+      "lap": 0,
+      "chunk": 23,
+      "x": -8870.28125,
+      "z": 2533.723876953125,
+      "steer": 0,
+      "gas": 100,
+      "seconds": 0.033331166952848434,
+      "voices": 10,
+      "raf": 13658.29,
+      "callbackMS": 6.60499999858439
+    },
+    "gameSeconds": 7.983019173145294,
+    "presents": 241,
+    "updates": 241,
+    "poses": 241,
+    "chunks": 21,
+    "minVoices": 7,
+    "maxVoices": 15,
+    "frameMS": {
+      "p0": 14.464999999850988,
+      "p50": 33.375,
+      "p90": 34.92500000074506,
+      "p95": 35.46499999985099,
+      "p99": 36.38499999977648,
+      "p100": 38.33500000089407
+    },
+    "callbackMS": {
+      "p0": 4.544999999925494,
+      "p50": 6.814999999478459,
+      "p90": 8.410000000149012,
+      "p95": 8.785000000149012,
+      "p99": 9.68500000052154,
+      "p100": 11.150000000372529
+    },
+    "over50MS": 0,
+    "over100MS": 0,
+    "rafFPS": 30.12672051817959
+  },
+  "steering": {
+    "frame": 380,
+    "state": 0,
+    "lap": 0,
+    "chunk": 24,
+    "x": -8876.9736328125,
+    "z": 2455.261962890625,
+    "fx": -0.31591522693634033,
+    "fz": -0.9369572401046753,
+    "steer": 83.58440399169922,
+    "gas": 100,
+    "brake": 0,
+    "cash": 0,
+    "q": 0,
+    "correct": 0,
+    "a": 0,
+    "b": 0,
+    "given": 0,
+    "lhs": 0,
+    "rhs": 0,
+    "op": 0,
+    "ai": 0,
+    "dt": 0.033328719437122345
+  },
+  "toGarageMS": 326,
+  "after": {
+    "requests": 70,
+    "bytes": 146710814,
+    "refused": 0
+  },
+  "errors": [],
+  "finished": "2026-12-22T14:49:56.627Z"
+}

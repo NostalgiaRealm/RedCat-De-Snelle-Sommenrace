@@ -1,0 +1,25 @@
+{
+ "functions": 73,
+ "instructions": 4171,
+ "mode_b": 2,
+ "wasm_bytes": 195667,
+ "problems": {
+  "data_refs_outside_functions": [
+   "00402db8<-00402dab",
+   "004035c0<-00406018"
+  ],
+  "register_input_functions": [
+   "004013da inet_dat_FUN_004013da_004013da [5]",
+   "004013ef inet_dat_FUN_004013ef_004013ef [5]",
+   "00402e76 inet_dat_FUN_00402e76_00402e76 [5]"
+  ],
+  "irreducible": [
+   "inet_dat__strncpy_00404000"
+  ],
+  "failed": []
+ },
+ "fpu_input_functions": [],
+ "fpu_return_functions": 0,
+ "fpu_notes": [],
+ "indirect_float_calls": 0
+}

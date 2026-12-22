@@ -1,0 +1,127 @@
+// Load the build's actual shell Wasm, simulate only the browser's form events.
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {createMachine} from '../../source/host/runtime.js';
+import {initializeShell} from '../../source/shell/native.js';
+const m=await createMachine('shell',{profiles:[]});
+const redchat=fs.readFileSync('original-game-decompiled/original/disc/RTTMenu/redchat.ini','latin1');
+const options={first:true,redchat};
+function log(){if(process.env.TRACE)console.log(...arguments)}
+let trace=[];
+const original=m.hook.bind(m);
+m.hook=(a,n,f)=>original(a,n,(s,...args)=>{
+  if(process.env.TRACE){
+    trace.push(a.toString(16));
+    if(trace.length>500)throw Error('Possible busy loop');
+  }
+  return f(s,...args);
+});
+const template=Uint8Array.of(9,8,7);
+m.vfs.add('rrrdata/gamenew.sav',template);
+m.vfs.add('rrrdata/slot0.sav',Uint8Array.of(1));
+const shell=initializeShell(m,options);
+function press(id,mode){
+  trace=[];
+  try{shell.press(id)}
+  finally{log(id,'→',shell.mode,shell.slot,trace.join(' '))}
+  if(mode)assert.equal(shell.mode,mode);
+}
+assert.equal(shell.mode,'new');
+press(3,'new');
+shell.name='Pip';
+press(1,'main');
+assert.equal(m.host.profiles[0].name,'Pip');
+assert.deepEqual(m.vfs.read('rrrdata/slot0.sav'),template);
+assert.equal(m.host.profiles[0].group,3);
+press(2,'game');
+press(3,'game');
+log(shell.help);
+assert.ok(shell.help.length);
+press(4);
+assert.equal(shell.done?.action,'race');
+console.log(m.host.profiles[0],new TextDecoder().decode(m.vfs.read('rrrdata/settings.ini')));
+initializeShell(m,options);
+assert.equal(shell.mode,'pick');
+press(2,'new');
+press(5,'new');
+press(8,'new');
+shell.name='Vivian';
+press(1,'pick');
+assert.equal(m.host.profiles[1].group,8);
+press(5,'pick');
+assert.equal(shell.slot,0);
+press(6,'pick');
+assert.equal(shell.slot,1);
+press(1,'main');
+press(4,'scores');
+m.host.profiles[0].points=99;
+assert.equal(shell.ranking()[0].points,99);
+press(2,'result');
+press(1,'scores');
+press(0,'main');
+press(5,'players');
+press(3,'sound');
+press(6,'sound');
+assert.equal(shell.music,false);
+press(7,'sound');
+assert.equal(shell.effects,false);
+press(2,'controls');
+press(7,'controls');
+assert.equal(shell.control,1);
+press(6,'controls');
+assert.equal(shell.control,0);
+press(11,'keys');
+press(0,'keys');
+for(const key of [87,87,83,65,68,17,18])shell.typeKey(key);
+assert.deepEqual(shell.keys,[87,83,65,68,17,18]);
+press(1,'controls');
+assert.equal(shell.keys[0],87);
+press(12,'controls');
+assert.equal(shell.keys[0],38);
+press(1,'players');
+press(10,'players');
+assert.equal(shell.slot,0);
+press(8,'delete');
+press(0,'players');
+assert.equal(m.host.profiles.length,2);
+press(8,'delete');
+press(1,'players');
+assert.equal(m.host.profiles.length,1);
+assert.equal(shell.profile.savegame,1);
+press(7,'new');
+shell.name='Pieter';
+press(1,'players');
+assert.equal(shell.profile.savegame,0);
+press(6,'players');
+press(0,'main');
+press(7,'credits');
+press(0,'main');
+press(3,'book');
+press(0,'main');
+press(2,'game');
+press(2,'restart');
+press(4,'again');
+press(0,'restart');
+press(4,'again');
+press(1);
+assert.equal(shell.done?.action,'race');
+assert.equal(m.vfs.iniGet('rrrdata/settings.ini','GAME_SETTINGS','NEW'),'1');
+initializeShell(m,{...options,first:false});
+assert.equal(shell.mode,'main');
+press(0,'exit');
+press(1,'main');
+press(0,'exit');
+press(0);
+assert.equal(shell.done.action,'exit');
+console.log('PASS profile options ranking launch exit');
+initializeShell(m,{...options,first:false});
+press(6,'chat');
+console.log(shell.chat);
+assert.ok(shell.chat.text.startsWith('Welkom'));
+for(let i=0;i<5;i++){
+  press(3,'chat');
+  assert.ok(shell.chat.choices.every(Boolean));
+  log(shell.chat);
+}
+press(0,'main');
+console.log('PASS RedChat');

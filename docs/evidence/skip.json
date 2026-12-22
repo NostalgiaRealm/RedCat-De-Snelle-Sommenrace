@@ -1,0 +1,761 @@
+{
+  "url": "http://127.0.0.1:17265/redcatsommenrace/",
+  "started": "2026-12-22T15:21:01.991Z",
+  "ok": true,
+  "filmRate": 8,
+  "controls": "Chromium keyboard and touchscreen, simulated standard gamepad button 2",
+  "intro": [
+    {
+      "method": "natural",
+      "show": true,
+      "hidden": false,
+      "video": {
+        "duration": 104.334,
+        "time": 0.081918
+      },
+      "name": "Speler 1",
+      "movie": [
+        {
+          "kind": "playing",
+          "at": 217,
+          "time": 0,
+          "duration": 104.334,
+          "rate": 1,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        },
+        {
+          "kind": "playing",
+          "at": 564,
+          "time": 0.777796,
+          "duration": 104.334,
+          "rate": 8,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        },
+        {
+          "kind": "ended",
+          "at": 13529,
+          "time": 104.334,
+          "duration": 104.334,
+          "rate": 8,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP030",
+            "verified": true,
+            "sha256": "ec43f10addf51deff35ebcb10c71d9cc588f369fc07f6a83942f7247d6cd8b07"
+          },
+          "at": 13634,
+          "start": 13.365333333333334,
+          "duration": 7.7089791666666665,
+          "screen": "new",
+          "rate": 1
+        }
+      ],
+      "inputs": [],
+      "screen": "new",
+      "errors": []
+    },
+    {
+      "method": "E",
+      "show": false,
+      "hidden": false,
+      "video": {
+        "duration": 104.334,
+        "time": 0.09017
+      },
+      "name": "Speler 1",
+      "movie": [
+        {
+          "kind": "playing",
+          "at": 61,
+          "time": 0,
+          "duration": 104.334,
+          "rate": 1,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        },
+        {
+          "kind": "playing",
+          "at": 174,
+          "time": 0.021333,
+          "duration": 104.334,
+          "rate": 1,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP030",
+            "verified": true,
+            "sha256": "ec43f10addf51deff35ebcb10c71d9cc588f369fc07f6a83942f7247d6cd8b07"
+          },
+          "at": 379,
+          "start": 0.2986666666666667,
+          "duration": 7.7089791666666665,
+          "screen": "new",
+          "rate": 1
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "keydown",
+          "at": 311,
+          "key": "KeyE",
+          "repeat": false,
+          "trusted": true
+        },
+        {
+          "kind": "keydown",
+          "at": 391,
+          "key": "KeyE",
+          "repeat": true,
+          "screen": "new",
+          "trusted": true
+        },
+        {
+          "kind": "keyup",
+          "at": 532,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "new",
+          "trusted": true
+        }
+      ],
+      "screen": "new",
+      "errors": []
+    },
+    {
+      "method": "Square",
+      "show": false,
+      "hidden": true,
+      "video": {
+        "duration": 104.334,
+        "time": 0.083921
+      },
+      "name": "Speler 1",
+      "movie": [
+        {
+          "kind": "playing",
+          "at": 61,
+          "time": 0,
+          "duration": 104.334,
+          "rate": 1,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP030",
+            "verified": true,
+            "sha256": "ec43f10addf51deff35ebcb10c71d9cc588f369fc07f6a83942f7247d6cd8b07"
+          },
+          "at": 314,
+          "start": 0.23466666666666666,
+          "duration": 7.7089791666666665,
+          "screen": "new",
+          "rate": 1
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "square-down",
+          "at": 244
+        },
+        {
+          "kind": "square-up",
+          "at": 464
+        }
+      ],
+      "screen": "new",
+      "errors": []
+    },
+    {
+      "method": "tap",
+      "show": true,
+      "hidden": true,
+      "video": {
+        "duration": 104.334,
+        "time": 0.081482
+      },
+      "name": "Speler 1",
+      "movie": [
+        {
+          "kind": "playing",
+          "at": 75,
+          "time": 0,
+          "duration": 104.334,
+          "rate": 1,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        },
+        {
+          "kind": "playing",
+          "at": 173,
+          "time": 0,
+          "duration": 104.334,
+          "rate": 1,
+          "width": 320,
+          "height": 200,
+          "trusted": true
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP030",
+            "verified": true,
+            "sha256": "ec43f10addf51deff35ebcb10c71d9cc588f369fc07f6a83942f7247d6cd8b07"
+          },
+          "at": 414,
+          "start": 0.33066666666666666,
+          "duration": 7.7089791666666665,
+          "screen": "new",
+          "rate": 1
+        }
+      ],
+      "inputs": [
+        {
+          "kind": "pointerdown",
+          "at": 340,
+          "pointer": "touch",
+          "x": 265,
+          "y": 380,
+          "trusted": true
+        },
+        {
+          "kind": "pointerup",
+          "at": 340,
+          "pointer": "touch",
+          "x": 265,
+          "y": 380,
+          "trusted": true
+        }
+      ],
+      "screen": "new",
+      "errors": []
+    }
+  ],
+  "help": [
+    {
+      "methods": [
+        "natural"
+      ],
+      "show": true,
+      "hidden": false,
+      "inputs": [],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP026",
+            "verified": true,
+            "sha256": "9762b117eae9305f087a3205e35d40e35e8a5a5a107b5195ee64c9f26581af87"
+          },
+          "at": 1403,
+          "start": 1.3226666666666667,
+          "duration": 5.288291666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 6.613333333333333,
+          "end": 6.613333333333333,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP025",
+            "verified": true,
+            "sha256": "b4de980c4b349acbd12536b2a03c56f973cd692d67ace0924cfda545a10b9c20"
+          },
+          "at": 6691,
+          "start": 6.613333333333333,
+          "duration": 3.076041666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 9.696,
+          "end": 9.696,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP017",
+            "verified": true,
+            "sha256": "d93b5c7cb49e17bf5cefe3f6671aff8147d102179b719d2f353e567e140228fc"
+          },
+          "at": 9774,
+          "start": 9.696,
+          "duration": 3.0803125,
+          "screen": "game",
+          "rate": 1,
+          "stop": 12.778666666666666,
+          "end": 12.778666666666666,
+          "trusted": true
+        }
+      ],
+      "screen": "game"
+    },
+    {
+      "methods": [
+        "E",
+        "Square",
+        "tap"
+      ],
+      "show": true,
+      "hidden": false,
+      "inputs": [
+        {
+          "kind": "keydown",
+          "at": 13147,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keydown",
+          "at": 13173,
+          "key": "KeyE",
+          "repeat": true,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keyup",
+          "at": 13313,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "square-down",
+          "at": 13420
+        },
+        {
+          "kind": "square-up",
+          "at": 13582
+        },
+        {
+          "kind": "pointerdown",
+          "at": 13722,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "pointerup",
+          "at": 13722,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP026",
+            "verified": true,
+            "sha256": "9762b117eae9305f087a3205e35d40e35e8a5a5a107b5195ee64c9f26581af87"
+          },
+          "at": 13123,
+          "start": 13.045333333333334,
+          "duration": 5.288291666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 13.066666666666666,
+          "end": 13.077333333333334,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP025",
+            "verified": true,
+            "sha256": "b4de980c4b349acbd12536b2a03c56f973cd692d67ace0924cfda545a10b9c20"
+          },
+          "at": 13156,
+          "start": 13.077333333333334,
+          "duration": 3.076041666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 13.344,
+          "end": 13.344,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP017",
+            "verified": true,
+            "sha256": "d93b5c7cb49e17bf5cefe3f6671aff8147d102179b719d2f353e567e140228fc"
+          },
+          "at": 13427,
+          "start": 13.344,
+          "duration": 3.0803125,
+          "screen": "game",
+          "rate": 1,
+          "stop": 13.642666666666667,
+          "end": 13.664,
+          "trusted": true
+        }
+      ],
+      "screen": "game"
+    },
+    {
+      "methods": [
+        "tap",
+        "E",
+        "Square"
+      ],
+      "show": false,
+      "hidden": false,
+      "inputs": [
+        {
+          "kind": "pointerdown",
+          "at": 14589,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "pointerup",
+          "at": 14589,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keydown",
+          "at": 15061,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keydown",
+          "at": 15089,
+          "key": "KeyE",
+          "repeat": true,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keyup",
+          "at": 15230,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "square-down",
+          "at": 15336
+        },
+        {
+          "kind": "square-up",
+          "at": 15497
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP026",
+            "verified": true,
+            "sha256": "9762b117eae9305f087a3205e35d40e35e8a5a5a107b5195ee64c9f26581af87"
+          },
+          "at": 14556,
+          "start": 14.474666666666666,
+          "duration": 5.288291666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 14.506666666666666,
+          "end": 14.528,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP025",
+            "verified": true,
+            "sha256": "b4de980c4b349acbd12536b2a03c56f973cd692d67ace0924cfda545a10b9c20"
+          },
+          "at": 14606,
+          "start": 14.528,
+          "duration": 3.076041666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 14.986666666666666,
+          "end": 14.997333333333334,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP017",
+            "verified": true,
+            "sha256": "d93b5c7cb49e17bf5cefe3f6671aff8147d102179b719d2f353e567e140228fc"
+          },
+          "at": 15073,
+          "start": 14.997333333333334,
+          "duration": 3.0803125,
+          "screen": "game",
+          "rate": 1,
+          "stop": 15.264,
+          "end": 15.274666666666667,
+          "trusted": true
+        }
+      ],
+      "screen": "game"
+    },
+    {
+      "methods": [
+        "Square",
+        "tap",
+        "E"
+      ],
+      "show": true,
+      "hidden": true,
+      "inputs": [
+        {
+          "kind": "square-down",
+          "at": 16097
+        },
+        {
+          "kind": "square-up",
+          "at": 16264
+        },
+        {
+          "kind": "pointerdown",
+          "at": 16406,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "pointerup",
+          "at": 16406,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keydown",
+          "at": 16877,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keydown",
+          "at": 16906,
+          "key": "KeyE",
+          "repeat": true,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keyup",
+          "at": 17046,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP026",
+            "verified": true,
+            "sha256": "9762b117eae9305f087a3205e35d40e35e8a5a5a107b5195ee64c9f26581af87"
+          },
+          "at": 16073,
+          "start": 15.989333333333333,
+          "duration": 5.288291666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 16.021333333333335,
+          "end": 16.032,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP025",
+            "verified": true,
+            "sha256": "b4de980c4b349acbd12536b2a03c56f973cd692d67ace0924cfda545a10b9c20"
+          },
+          "at": 16110,
+          "start": 16.032,
+          "duration": 3.076041666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 16.330666666666666,
+          "end": 16.341333333333335,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP017",
+            "verified": true,
+            "sha256": "d93b5c7cb49e17bf5cefe3f6671aff8147d102179b719d2f353e567e140228fc"
+          },
+          "at": 16422,
+          "start": 16.341333333333335,
+          "duration": 3.0803125,
+          "screen": "game",
+          "rate": 1,
+          "stop": 16.8,
+          "end": 16.810666666666666,
+          "trusted": true
+        }
+      ],
+      "screen": "game"
+    },
+    {
+      "methods": [
+        "E",
+        "Square",
+        "tap"
+      ],
+      "show": false,
+      "hidden": true,
+      "inputs": [
+        {
+          "kind": "keydown",
+          "at": 17681,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keydown",
+          "at": 17706,
+          "key": "KeyE",
+          "repeat": true,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "keyup",
+          "at": 17847,
+          "key": "KeyE",
+          "repeat": false,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "square-down",
+          "at": 17955
+        },
+        {
+          "kind": "square-up",
+          "at": 18130
+        },
+        {
+          "kind": "pointerdown",
+          "at": 18272,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        },
+        {
+          "kind": "pointerup",
+          "at": 18272,
+          "pointer": "touch",
+          "x": 381.25,
+          "y": 390.9375,
+          "screen": "game",
+          "trusted": true
+        }
+      ],
+      "voices": [
+        {
+          "clip": {
+            "name": "HLP026",
+            "verified": true,
+            "sha256": "9762b117eae9305f087a3205e35d40e35e8a5a5a107b5195ee64c9f26581af87"
+          },
+          "at": 17656,
+          "start": 17.578666666666667,
+          "duration": 5.288291666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 17.6,
+          "end": 17.610666666666667,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP025",
+            "verified": true,
+            "sha256": "b4de980c4b349acbd12536b2a03c56f973cd692d67ace0924cfda545a10b9c20"
+          },
+          "at": 17689,
+          "start": 17.610666666666667,
+          "duration": 3.076041666666667,
+          "screen": "game",
+          "rate": 1,
+          "stop": 17.888,
+          "end": 17.898666666666667,
+          "trusted": true
+        },
+        {
+          "clip": {
+            "name": "HLP017",
+            "verified": true,
+            "sha256": "d93b5c7cb49e17bf5cefe3f6671aff8147d102179b719d2f353e567e140228fc"
+          },
+          "at": 17976,
+          "start": 17.898666666666667,
+          "duration": 3.0803125,
+          "screen": "game",
+          "rate": 1,
+          "stop": 18.197333333333333,
+          "end": 18.208,
+          "trusted": true
+        }
+      ],
+      "screen": "game"
+    }
+  ],
+  "errors": [],
+  "browser": "159.0.8154.112",
+  "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+  "profile": {
+    "name": "Pip",
+    "group": 3,
+    "slot": 0,
+    "savegame": 0,
+    "stage": 0,
+    "points": 0
+  },
+  "finished": "2026-12-22T15:21:36.714Z"
+}

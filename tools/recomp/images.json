@@ -1,0 +1,70 @@
+{
+  "spel": [
+    {
+      "id": "spel_dat",
+      "path": "original/disc/RRRData/spel.dat",
+      "sha256": "3d3648f9f7c374d6a127b7f6d15bbb22c893a6779a712187cb7659824d3c8298",
+      "inventory": "ddfdcd7faad8b8fc539b53fc94f2e7726c05a9104187a9ecd81b85cf7cdf044d"
+    }
+  ],
+  "rrm": [
+    {
+      "id": "rrm_exe",
+      "path": "original/disc/RRRData/rrm.exe",
+      "sha256": "86a32dfcab739e8b0d36a6cd3c1f7d999f7130b355e83668982a943dac360cd3",
+      "inventory": "afd2e0385111e0dda52420586d34e6729a682574c47a68959f182ea15bb68de2"
+    },
+    {
+      "id": "dbrctijd_dll",
+      "path": "original/disc/RRRData/dBRctijd.dll",
+      "sha256": "a4aa112ea934fac74d3dfba6774a8bc9cdfd8a991d3a0e951d0ab2ea8f5971b3",
+      "inventory": "0912b191407b6e11a153bf59ed63352341f203afed935e8372bbe4c64143a494"
+    }
+  ],
+  "shell": [
+    {
+      "id": "rttmenu_dat",
+      "path": "original/disc/RTTMenu/rttmenu.dat",
+      "sha256": "b9a427a02ada7522262707ab8a571fb63269a9e9cc6a32116cd2a778daeae857",
+      "inventory": "373a424f997415631b0d58751063144d6cc581d05d087e10c57b8b103487430f"
+    },
+    {
+      "id": "dbrctijd_dll",
+      "path": "original/disc/RRRData/dBRctijd.dll",
+      "sha256": "a4aa112ea934fac74d3dfba6774a8bc9cdfd8a991d3a0e951d0ab2ea8f5971b3",
+      "inventory": "0912b191407b6e11a153bf59ed63352341f203afed935e8372bbe4c64143a494"
+    }
+  ],
+  "motor": [
+    {
+      "id": "motor_exe",
+      "path": "original/disc/RRRData/motor.exe",
+      "sha256": "5ab347c8848b84765352e13375082dd60246264709de32ce59bb400b50a8197d",
+      "inventory": "180c913fc856f55b46e59ad4ad7f9dc2e22b9b2165f17b8717455bfb56e9ad33"
+    }
+  ],
+  "redcat": [
+    {
+      "id": "redcat_dat",
+      "path": "original/disc/RTTMenu/RedCat.dat",
+      "sha256": "c680d48f66295a8d51eaa188abd5e9664d9574a56e6cedb72deca24260199364",
+      "inventory": "2eb7de35ea254849c125d6440035c71174334d8e3a40d80aaddaa67251b0c95b"
+    }
+  ],
+  "movie": [
+    {
+      "id": "rcmovie_dat",
+      "path": "original/disc/RTTMenu/RCMovie.dat",
+      "sha256": "2f38f352cbe0af983f9b95bf78eec1edeefc25fd8f727bc67155ba57996d25f7",
+      "inventory": "baf04274bddb7be81f0522ce61244d136206e9a6e90ee6c33bf1b150c20e2f3c"
+    }
+  ],
+  "inet": [
+    {
+      "id": "inet_dat",
+      "path": "original/disc/RTTMenu/inet.dat",
+      "sha256": "433299154fb7a098642bf1dca5c5b4452f6dee94c3d1545ed4ea2550beb04b0e",
+      "inventory": "ae5a12584092578f498db9e8dd794f4a1bd4cd209378e1eccaf36d5771978d47"
+    }
+  ]
+}

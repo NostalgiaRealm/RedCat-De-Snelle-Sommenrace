@@ -1,0 +1,164 @@
+[
+  {
+    "mode": "backoff",
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "menu": {
+      "requests": 20,
+      "bytes": 11684954,
+      "refused": 3
+    },
+    "before": {
+      "requests": 39,
+      "bytes": 40356098,
+      "refused": 4
+    },
+    "start": {
+      "requests": 69,
+      "bytes": 136516546,
+      "refused": 5
+    },
+    "drive": {
+      "start": 5,
+      "frame": 68,
+      "steer": 88.8460464477539,
+      "gas": 100,
+      "chunk": 0
+    },
+    "notices": [
+      "De server is druk. We proberen het over 1 seconde opnieuw."
+    ],
+    "after": {
+      "requests": 84,
+      "bytes": 162597567,
+      "refused": 5
+    },
+    "restored": true,
+    "success": 83,
+    "bytes": 88229621,
+    "errors": {
+      "429": 5
+    },
+    "ok": true
+  },
+  {
+    "mode": "burst",
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "menu": {
+      "requests": 20,
+      "bytes": 11684954,
+      "refused": 5
+    },
+    "before": {
+      "requests": 42,
+      "bytes": 40356098,
+      "refused": 7
+    },
+    "start": {
+      "requests": 78,
+      "bytes": 136516546,
+      "refused": 14
+    },
+    "drive": {
+      "start": 4,
+      "frame": 68,
+      "steer": 88.84603118896484,
+      "gas": 100,
+      "chunk": 0
+    },
+    "notices": [
+      "De server is druk. We proberen het over 1 seconde opnieuw."
+    ],
+    "after": {
+      "requests": 96,
+      "bytes": 162597567,
+      "refused": 17
+    },
+    "restored": true,
+    "success": 83,
+    "bytes": 88229621,
+    "errors": {
+      "429": 20
+    },
+    "ok": true
+  },
+  {
+    "mode": "busy",
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "menu": {
+      "requests": 18,
+      "bytes": 11684954,
+      "refused": 2
+    },
+    "before": {
+      "requests": 38,
+      "bytes": 40356098,
+      "refused": 3
+    },
+    "start": {
+      "requests": 69,
+      "bytes": 136516546,
+      "refused": 5
+    },
+    "drive": {
+      "start": 4,
+      "frame": 68,
+      "steer": 88.84599304199219,
+      "gas": 100,
+      "chunk": 0
+    },
+    "notices": [
+      "De server is druk. We proberen het over 2 seconden opnieuw."
+    ],
+    "after": {
+      "requests": 84,
+      "bytes": 162597567,
+      "refused": 5
+    },
+    "restored": true,
+    "success": 83,
+    "bytes": 88229621,
+    "errors": {
+      "503": 5
+    },
+    "ok": true
+  },
+  {
+    "mode": "retry",
+    "build": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+    "menu": {
+      "requests": 17,
+      "bytes": 11684954,
+      "refused": 0
+    },
+    "before": {
+      "requests": 35,
+      "bytes": 40356098,
+      "refused": 0
+    },
+    "start": {
+      "requests": 65,
+      "bytes": 136516546,
+      "refused": 0
+    },
+    "drive": {
+      "start": 4,
+      "frame": 68,
+      "steer": 88.84606170654297,
+      "gas": 100,
+      "chunk": 0
+    },
+    "notices": [],
+    "after": {
+      "requests": 80,
+      "bytes": 162597567,
+      "refused": 0
+    },
+    "restored": true,
+    "success": 83,
+    "bytes": 88229621,
+    "errors": {
+      "404": 1
+    },
+    "ok": true
+  }
+]

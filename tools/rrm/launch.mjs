@@ -1,0 +1,62 @@
+import assert from 'node:assert/strict';
+import {readFileSync as read} from 'node:fs';
+import {Vfs} from '../../source/host/vfs.js';
+import {route} from '../../source/rrm/launch.js';
+
+const index = JSON.parse(read('public/game/index.json')), vfs = new Vfs();
+const base = read('public/game/base.bin');
+for (const name of ['movie.ini','redcat.ini','rrrdata/game.ini']) {
+  const [file,start,sz] = index.files[name];
+  assert.equal(file,'base.bin');
+  vfs.add(name,new Uint8Array(base.subarray(start,start+sz)));
+}
+const ctx = {vfs,profiles:[],media:index.media};
+const first = await route('redcat',ctx,{first:true});
+assert.equal(first.target,'shell');
+assert.equal(first.args,'/FIRST');
+assert.equal(first.movie,'D:\\RTTMENU\\SHELLTRO.AVI');
+const start = await route('movie',ctx,first.movie);
+assert.equal(start.target,'play');
+assert.equal(start.args,'shelltro');
+assert.equal(start.format,'avi');
+assert.equal(start.mode,0);
+const reload = await route('redcat',ctx,{first:false});
+assert.equal(reload.target,'shell');
+assert.equal(reload.movie,'');
+assert.equal(reload.args,'');
+for (const code of [40,41]) {
+  const play = await route('redcat',ctx,{first:false,code});
+  assert.equal(play.target,'motor');
+  assert.equal(play.movie,'D:\\RRRDATA\\INTRO.AVI');
+  assert.equal(play.status,1);
+  assert.deepEqual(play.calls.map(c=>c.file.toLowerCase()),['rttmenu.dat','rcmovie.dat','motor.exe']);
+  const movie = await route('movie',ctx,play.movie);
+  assert.equal(movie.args,'intro');
+  assert.equal(movie.format,'avi');
+}
+vfs.iniSet('rrrdata/game.ini','PLAYER','TO_SHELL','1');
+const launch = await route('motor',ctx);
+assert.equal(launch.target,'rrm');
+assert.equal(launch.args,'1');
+assert.equal(launch.event,'RC_RACE_FINISCHED');
+assert.equal(vfs.iniGet('rrrdata/game.ini','PLAYER','TO_SHELL'),'0');
+const exit = await route('redcat',ctx,{first:false,code:255});
+assert.equal(exit.target,'exit');
+assert.equal(exit.movie,'D:\\RTTMENU\\OUTTRO.MOV');
+const absent = await route('movie',ctx,exit.movie);
+assert.equal(absent.target,'skip');
+assert.equal(absent.status,1);
+const noAVI = {...ctx, media:{...index.media}};
+delete noAVI.media['rrrdata/intro.avi'];
+const mov = await route('redcat',noAVI,{first:false,code:40});
+assert.equal(mov.movie,'D:\\RRRDATA\\INTRO.MOV');
+vfs.iniSet('movie.ini','PLAYER','MODE','1');
+const fallback = await route('movie',noAVI,mov.movie);
+assert.equal(fallback.target,'play');
+assert.equal(fallback.format,'smk');
+assert.equal(fallback.mode,1);
+vfs.iniSet('movie.ini','PLAYER','MODE','-1');
+const disabled = await route('movie',ctx,first.movie);
+assert.equal(disabled.target,'skip');
+assert.equal(disabled.status,0);
+console.log('Guest launch tests passed: Redcat.EXE shell, resume, game and exit, Motor initial event, RCMovie AVI, MOV, missing media and disabled playback.');

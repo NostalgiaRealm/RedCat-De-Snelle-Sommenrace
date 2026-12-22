@@ -1,0 +1,54 @@
+{
+ "functions": 489,
+ "instructions": 28397,
+ "mode_b": 8,
+ "wasm_bytes": 640445,
+ "problems": {
+  "data_refs_outside_functions": [
+   "00416570<-0042ab1c",
+   "0041e410<-0040b706",
+   "0041f5b0<-00429fec",
+   "00420288<-0042027b"
+  ],
+  "register_input_functions": [
+   "0041f368 rcmovie_dat_FUN_0041f368_0041f368 [7]",
+   "0041f5b0 sub_0041f5b0 [5]",
+   "0041f5c4 rcmovie_dat_FUN_0041f5c4_0041f5c4 [5]",
+   "0042033d rcmovie_dat___NLG_Notify1_0042033d [5]",
+   "00420346 rcmovie_dat_FUN_00420346_00420346 [5]",
+   "00422ebb rcmovie_dat_FUN_00422ebb_00422ebb [6]",
+   "00423bc1 rcmovie_dat_FUN_00423bc1_00423bc1 [5]",
+   "00423bcb rcmovie_dat_FUN_00423bcb_00423bcb [5]",
+   "00423d25 rcmovie_dat_FUN_00423d25_00423d25 [5]",
+   "00423d2f rcmovie_dat_FUN_00423d2f_00423d2f [5]",
+   "00423d47 rcmovie_dat_FUN_00423d47_00423d47 [5]",
+   "00423d4f rcmovie_dat_FUN_00423d4f_00423d4f [4, 5, 6, 7]",
+   "00423f7b rcmovie_dat_FUN_00423f7b_00423f7b [5]",
+   "00423fd9 rcmovie_dat_FUN_00423fd9_00423fd9 [5]",
+   "00423fe2 rcmovie_dat_FUN_00423fe2_00423fe2 [5]",
+   "0042409d rcmovie_dat_FUN_0042409d_0042409d [5]",
+   "004240f3 rcmovie_dat_FUN_004240f3_004240f3 [5]",
+   "0042416f rcmovie_dat_FUN_0042416f_0042416f [4]",
+   "00424dea rcmovie_dat_FUN_00424dea_00424dea [4]",
+   "00425431 rcmovie_dat_FUN_00425431_00425431 [5]",
+   "0042581b rcmovie_dat_FUN_0042581b_0042581b [6]",
+   "00426030 rcmovie_dat__strcmp_00426030 [7]",
+   "00426415 rcmovie_dat_FUN_00426415_00426415 [5]",
+   "004264c9 rcmovie_dat_FUN_004264c9_004264c9 [5]",
+   "004275f0 rcmovie_dat_FUN_004275f0_004275f0 [5]",
+   "0042765f rcmovie_dat_FUN_0042765f_0042765f [5]",
+   "00427ef0 Unwind@00427ef0 [4, 5, 6, 7]",
+   "00427f10 Unwind@00427f10 [4, 5, 6, 7]"
+  ],
+  "irreducible": [
+   "rcmovie_dat__strncpy_0041fa70",
+   "rcmovie_dat_FUN_0041fb70_0041fb70",
+   "rcmovie_dat_FUN_00420fb1_00420fb1"
+  ],
+  "failed": []
+ },
+ "fpu_input_functions": [],
+ "fpu_return_functions": 0,
+ "fpu_notes": [],
+ "indirect_float_calls": 0
+}

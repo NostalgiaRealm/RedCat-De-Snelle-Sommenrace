@@ -1,0 +1,31 @@
+{
+ "functions": 126,
+ "instructions": 7303,
+ "mode_b": 5,
+ "wasm_bytes": 236991,
+ "problems": {
+  "data_refs_outside_functions": [
+   "004044dc<-004044cf"
+  ],
+  "register_input_functions": [
+   "00401a00 redcat_dat_FUN_00401a00_00401a00 [7]",
+   "00401efd redcat_dat_FUN_00401efd_00401efd [5]",
+   "0040318e redcat_dat_FUN_0040318e_0040318e [6]",
+   "0040459a redcat_dat_FUN_0040459a_0040459a [5]",
+   "00404820 redcat_dat_FUN_00404820_00404820 [4]",
+   "00405c08 redcat_dat_FUN_00405c08_00405c08 [5]",
+   "00405cbc redcat_dat_FUN_00405cbc_00405cbc [5]",
+   "00405e40 redcat_dat_FUN_00405e40_00405e40 [5]"
+  ],
+  "irreducible": [
+   "redcat_dat__strncpy_00401b30",
+   "redcat_dat_FUN_00404034_00404034",
+   "redcat_dat_FUN_00406568_00406568"
+  ],
+  "failed": []
+ },
+ "fpu_input_functions": [],
+ "fpu_return_functions": 0,
+ "fpu_notes": [],
+ "indirect_float_calls": 0
+}

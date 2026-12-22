@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#061b39">
+  <title>RedCat Rekenen 2 – De Snelle Sommenrace</title>
+  <link rel="icon" href="game/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="game"></main>
+  <div id="overlay">
+    <div id="status" role="status">Even geduld…</div>
+    <div id="toast" role="status" hidden></div>
+    <div id="tools">
+      <button id="mute" aria-label="Geluid uit" title="Geluid uit">
+        <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path id="waves" d="M15 8q4 4 0 8m3-11q7 7 0 14"/><path id="cross" d="m16 9 6 6m-6 0 6-6"/></svg>
+      </button>
+      <button id="settings" title="Instellingen" aria-label="Instellingen">
+        <svg viewBox="0 0 24 24"><path d="M9 5l1-3h4l1 3 2 1 3-.4 2 3.5-2 2v2l2 2-2 3.4-3-.5-2 1-1 3h-4l-1-3-2-1-3 .5L2 15l2-2v-2L2 9l2-3.5L7 6z"/><circle cx="12" cy="12" r="3.3"/></svg>
+      </button>
+    </div>
+    <button id="skip" hidden>Overslaan <svg viewBox="0 0 24 24"><path d="m5 5 10 7L5 19zM18 5v14"/></svg></button>
+    <output id="fps" hidden></output>
+    <div id="drive" hidden>
+      <div id="touch-wheel" role="group" aria-label="Stuur, boven gas geven en onder remmen of achteruit">
+        <img src="assets/touch/steering-wheel.svg" alt="" draggable="false">
+        <span>▲ Gas</span><span>Rem ▼</span>
+      </div>
+      <div id="pedals">
+        <button data-button="0" aria-label="Bonus gebruiken">Bonus</button>
+        <button data-button="1" aria-label="Handrem"><img src="assets/touch/brake-pedal.svg" alt=""></button>
+        <button data-button="2" aria-label="Gas geven">Gas</button>
+        <button data-button="3" aria-label="Remmen of achteruit">Rem</button>
+      </div>
+      <button id="pause" aria-label="Pauze">Ⅱ</button>
+      <button id="stop" aria-label="Race stoppen">Stop</button>
+      <button id="continue" hidden>Verder</button>
+    </div>
+    <section id="panel" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="settingstitle">
+      <div class="card">
+        <h1 id="settingstitle">Instellingen</h1>
+        <label>Resolutie <select id="resolution"><option value="auto">Automatisch</option></select></label>
+        <label>Renderschaal <output id="scaleValue">1×</output><input type="range" min="0.25" max="5" step="0.25" value="1" id="scale"></label>
+        <label>MSAA <select id="msaa"><option value="0">Uit</option><option value="2">2×</option><option value="4">4×</option><option value="8">8×</option></select></label>
+        <output id="details"></output>
+        <label>FPS-teller tonen <input id="showFps" type="checkbox"></label>
+        <label>Knop Overslaan tonen <input id="showSkip" type="checkbox" checked></label>
+        <label>Aanraakbediening <select id="touch"><option value="auto">Automatisch</option><option value="yes">Aan</option><option value="no">Uit</option></select></label>
+        <button id="full">Volledig scherm</button>
+        <details><summary>Bediening</summary>
+          <p>Stuur met ← en →. Geef gas met ↑ en rem met ↓. Houd ↓ vast om achteruit te rijden. Ctrl gebruikt een bonus en Alt is de handrem. P pauzeert en Esc stopt de race.</p>
+          <p>Gebruik op je controller de linker stick, R2 en L2. Met A kies je, met B ga je terug en met Select open je dit menu.</p>
+          <p>Sla een filmpje of tekst over met E, vierkant of één tik. Verberg of toon de extra knoppen met F9, L3 + R3 of drie vingers tegelijk.</p>
+        </details>
+        <button id="close" class="action">Verder</button>
+      </div>
+    </section>
+    <section id="dialog" class="modal" hidden role="dialog" aria-modal="true">
+      <div class="card"><h1 id="question"></h1><div id="actions"></div></div>
+    </section>
+  </div>
+  <script type="module" src="main.js"></script>
+</body>
+</html>

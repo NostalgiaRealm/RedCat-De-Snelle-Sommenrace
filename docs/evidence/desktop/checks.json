@@ -1,0 +1,2183 @@
+{
+  "version": "1.0.0",
+  "webBuild": "384f894b91323fc602f2e1fcac8c8eba8066d507584aa5a61215592413723df6",
+  "packages": {
+    "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip": {
+      "bytes": 283428522,
+      "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz": {
+      "bytes": 248353870,
+      "sha256": "cbbfebe6b05e6ce371765b84db283a19d93c44d7304c71f4fc9eb165ec379622"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-x64.zip": {
+      "bytes": 248949195,
+      "sha256": "eea41683c96f493b169a5e4eb30d7ddb4402d05d688d82f892f5884069255aca"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.0-mac-arm64.zip": {
+      "bytes": 243865382,
+      "sha256": "068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8"
+    }
+  },
+  "runs": {
+    "wine": [
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "cold",
+        "start": "2026-12-22T15:22:26.904+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:22:45.572+00:00",
+            "commands": [
+              "keydown Alt_L",
+              "key F4",
+              "keyup Alt_L"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:22:41.016Z",
+        "firstVisible": "012-shelltro.png",
+        "shelltroMatches": [
+          "012-shelltro.png",
+          "013-shelltro.png"
+        ],
+        "exitCode": 0,
+        "closed": "2026-12-22T15:22:45.824+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 288000,
+          "rms": 1251.98,
+          "peak": 16591,
+          "sha256": "a66cee3a4bca0639a943ac62147183ef393f40cc60aabaf8972f7f03ab6fd88b"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "91eb003ecad01506a0626620ede228fc6eac2871a89da6321d8750c5e6751fb0"
+        },
+        "end": "2026-12-22T15:22:45.852+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:22:45.167+00:00",
+            "elapsed": 4.132,
+            "name": "012-shelltro.png",
+            "sha256": "7890787cbd9c51d020d114b8dd8457425afd63e7855ff6e8f7c282b770cc2a51",
+            "movieError": 8.0,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ],
+            "published": "wine-1-012-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:22:45.555+00:00",
+            "elapsed": 4.52,
+            "name": "013-shelltro.png",
+            "sha256": "c856ca2ec8b13e63ee3914eeba2c80b9013312fbaa201836be98d3e4ea65d4f5",
+            "movieError": 3.0,
+            "referenceSecond": 1.6,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          }
+        ]
+      },
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "cold",
+        "start": "2026-12-22T15:22:46.083+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:22:50.794+00:00",
+            "commands": [
+              "keydown Alt_L",
+              "key F4",
+              "keyup Alt_L"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:22:46.600Z",
+        "firstVisible": "011-shelltro.png",
+        "shelltroMatches": [
+          "011-shelltro.png",
+          "012-shelltro.png"
+        ],
+        "exitCode": 0,
+        "closed": "2026-12-22T15:22:51.046+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 64000,
+          "rms": 2401.37,
+          "peak": 16555,
+          "sha256": "03ed77f7e824989b756f506d0067c0c141134e8f52d4d82dc33c5183f5500b76"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "6fb9aecb44899862da5d9515ae2f457b16b4cf6863c692fdcead587e2b3f56cb"
+        },
+        "end": "2026-12-22T15:22:51.060+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:22:50.390+00:00",
+            "elapsed": 3.746,
+            "name": "011-shelltro.png",
+            "sha256": "b60a28fe499eb63a3f6ca347142d0a7b82839cad95d9487644fb52838ddc577b",
+            "movieError": 8.0,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ],
+            "published": "wine-2-011-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:22:50.778+00:00",
+            "elapsed": 4.133,
+            "name": "012-shelltro.png",
+            "sha256": "df103281fc300071d9e478c5be215dd372593e702ff1987429fd79f01439bf1d",
+            "movieError": 3.0,
+            "referenceSecond": 1.6,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          }
+        ]
+      },
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "cold",
+        "start": "2026-12-22T15:22:51.278+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:22:55.982+00:00",
+            "commands": [
+              "keydown Alt_L",
+              "key F4",
+              "keyup Alt_L"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:22:51.746Z",
+        "firstVisible": "011-shelltro.png",
+        "shelltroMatches": [
+          "011-shelltro.png",
+          "012-shelltro.png"
+        ],
+        "exitCode": 0,
+        "closed": "2026-12-22T15:22:56.233+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 64000,
+          "rms": 2358.03,
+          "peak": 16591,
+          "sha256": "c654734db8b8ecccdb196053a1e222e26d9ff14f4892161ac21c6e2908a08583"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "15e0aff1637d9ce3301d2caceac8ff96e7aef8e576d10228aa795e1167343ce0"
+        },
+        "end": "2026-12-22T15:22:56.249+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:22:55.574+00:00",
+            "elapsed": 3.784,
+            "name": "011-shelltro.png",
+            "sha256": "aa453aaad6399366dc0eb7b06d7139532115ddca6db9ff31df375e4fb92d50bb",
+            "movieError": 8.0,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ],
+            "published": "wine-3-011-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:22:55.962+00:00",
+            "elapsed": 4.172,
+            "name": "012-shelltro.png",
+            "sha256": "5c2171ba1adf0a440570c4782a4289896027138e3b21458558bbcddfa2680989",
+            "movieError": 3.0,
+            "referenceSecond": 1.6,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          }
+        ]
+      },
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "create",
+        "start": "2026-12-22T15:22:56.468+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:23:01.171+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:02.923+00:00",
+            "commands": [
+              "keydown Shift_L",
+              "key p",
+              "keyup Shift_L",
+              "key i",
+              "key p"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:03.204+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:06.675+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:07.198+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:10.653+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:10.905+00:00",
+            "commands": [
+              "mousemove 260 187",
+              "usleep 150000",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:12.385+00:00",
+            "commands": [
+              "mousemove 432 711",
+              "usleep 180000",
+              "mouseclick 1"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:22:56.943Z",
+        "firstVisible": "011-shelltro.png",
+        "shelltroMatches": [
+          "011-shelltro.png",
+          "012-shelltro.png"
+        ],
+        "exitCode": 0,
+        "closed": "2026-12-22T15:23:12.818+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 224000,
+          "rms": 5162.54,
+          "peak": 32768,
+          "sha256": "11cdeb095e3f7941e811973499019f384422435c4b390eb49551b00b1b6b14be"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "ee3a492364d3bf936b3497cbb570329c3db53f1012697d27ee54ace98e1c7594"
+        },
+        "end": "2026-12-22T15:23:12.849+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:23:00.762+00:00",
+            "elapsed": 3.774,
+            "name": "011-shelltro.png",
+            "sha256": "38bb92856a435e13beac497dfa0d7338564aefea0a3bde5d1d6de8206113cb01",
+            "movieError": 12.67,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ],
+            "published": "wine-4-011-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:23:01.152+00:00",
+            "elapsed": 4.164,
+            "name": "012-shelltro.png",
+            "sha256": "c532be5919a3a00f15a8bd2b5f5da7bf9076da2c59db8130182fc614acd4393f",
+            "movieError": 3.0,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:02.891+00:00",
+            "elapsed": 5.903,
+            "name": "013-new.png",
+            "sha256": "753bde0280a198e1fc060b919d66b4c4cc9e9622461f8f24f2f155fed4b913c6",
+            "formError": 10.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:03.178+00:00",
+            "elapsed": 6.19,
+            "name": "014-entered-Pip.png",
+            "sha256": "753bde0280a198e1fc060b919d66b4c4cc9e9622461f8f24f2f155fed4b913c6"
+          },
+          {
+            "time": "2026-12-22T15:23:06.644+00:00",
+            "elapsed": 9.656,
+            "name": "015-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:07.171+00:00",
+            "elapsed": 10.183,
+            "name": "016-game.png",
+            "sha256": "63add0e6eeafc346cfab2e77bd65637a01af257d0a918611c032dc06b5e035fd",
+            "formError": 11.0,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:10.624+00:00",
+            "elapsed": 13.636,
+            "name": "017-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:11.554+00:00",
+            "elapsed": 14.566,
+            "name": "018-exit.png",
+            "sha256": "50ebcd339a81a3094caf9b0c7653401bff2e72d5bd6cd1e46e5e9f445ff1bc72",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          }
+        ]
+      },
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "resume",
+        "start": "2026-12-22T15:23:13.087+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:23:18.291+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:20.038+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:23.737+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:24.264+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:27.705+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:27.957+00:00",
+            "commands": [
+              "mousemove 260 187",
+              "usleep 150000",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:29.426+00:00",
+            "commands": [
+              "mousemove 432 711",
+              "usleep 180000",
+              "mouseclick 1"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:23:13.583Z",
+        "firstVisible": "012-shelltro.png",
+        "shelltroMatches": [
+          "012-shelltro.png",
+          "013-shelltro.png"
+        ],
+        "exitCode": 0,
+        "closed": "2026-12-22T15:23:29.858+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 256000,
+          "rms": 4675.9,
+          "peak": 32768,
+          "sha256": "54a98918fd0ab870eab190a0a998e8183938101119b7c5042a3e3cfd8b97e1c7"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "4bf807c8d7355bc4396ecb1837d11d073a4105135af2eaf162f14377806943d4"
+        },
+        "end": "2026-12-22T15:23:29.886+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:23:17.883+00:00",
+            "elapsed": 4.258,
+            "name": "012-shelltro.png",
+            "sha256": "a4afb32cb1347257819dc8a5b42ad0c4f0b56bf6746a28ad8f10fe08fe579f64",
+            "movieError": 12.67,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ],
+            "published": "wine-5-012-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:23:18.273+00:00",
+            "elapsed": 4.648,
+            "name": "013-shelltro.png",
+            "sha256": "f8775502307bd3f05942b2191fed946098c97cdc072638183f53b8f6cb321ad2",
+            "movieError": 2.67,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:20.012+00:00",
+            "elapsed": 6.387,
+            "name": "014-pick.png",
+            "sha256": "d3db1847e9f3e75b19181e560f6ece8469780ca67da45bef44981d0ba6085e58",
+            "formError": 11.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:23.707+00:00",
+            "elapsed": 10.082,
+            "name": "015-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:24.234+00:00",
+            "elapsed": 10.608,
+            "name": "016-game.png",
+            "sha256": "63add0e6eeafc346cfab2e77bd65637a01af257d0a918611c032dc06b5e035fd",
+            "formError": 11.0,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:27.676+00:00",
+            "elapsed": 14.051,
+            "name": "017-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:28.602+00:00",
+            "elapsed": 14.977,
+            "name": "018-exit.png",
+            "sha256": "50ebcd339a81a3094caf9b0c7653401bff2e72d5bd6cd1e46e5e9f445ff1bc72",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          }
+        ]
+      },
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "resume",
+        "start": "2026-12-22T15:23:30.099+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:23:34.404+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:36.374+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:40.040+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:40.574+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:43.998+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:44.250+00:00",
+            "commands": [
+              "mousemove 260 187",
+              "usleep 150000",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:45.719+00:00",
+            "commands": [
+              "mousemove 432 711",
+              "usleep 180000",
+              "mouseclick 1"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:23:30.550Z",
+        "firstVisible": "010-shelltro.png",
+        "shelltroMatches": [
+          "010-shelltro.png",
+          "011-shelltro.png"
+        ],
+        "exitCode": 0,
+        "closed": "2026-12-22T15:23:46.151+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 224000,
+          "rms": 4946.31,
+          "peak": 32768,
+          "sha256": "fee613c1b54e86bcdbc39a619d3bdc43cdba172e84708053213ad04f38410154"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "1c0c442302848d5526380cb1947e74c9907de663672569936edfebdb4652ef53"
+        },
+        "end": "2026-12-22T15:23:46.177+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:23:34.000+00:00",
+            "elapsed": 3.405,
+            "name": "010-shelltro.png",
+            "sha256": "38bb92856a435e13beac497dfa0d7338564aefea0a3bde5d1d6de8206113cb01",
+            "movieError": 12.67,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ],
+            "published": "wine-6-010-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:23:34.386+00:00",
+            "elapsed": 3.791,
+            "name": "011-shelltro.png",
+            "sha256": "c532be5919a3a00f15a8bd2b5f5da7bf9076da2c59db8130182fc614acd4393f",
+            "movieError": 3.0,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:36.349+00:00",
+            "elapsed": 5.754,
+            "name": "012-pick.png",
+            "sha256": "d3db1847e9f3e75b19181e560f6ece8469780ca67da45bef44981d0ba6085e58",
+            "formError": 11.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:40.011+00:00",
+            "elapsed": 9.416,
+            "name": "013-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:40.548+00:00",
+            "elapsed": 9.952,
+            "name": "014-game.png",
+            "sha256": "63add0e6eeafc346cfab2e77bd65637a01af257d0a918611c032dc06b5e035fd",
+            "formError": 11.0,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:43.971+00:00",
+            "elapsed": 13.375,
+            "name": "015-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:44.895+00:00",
+            "elapsed": 14.299,
+            "name": "016-exit.png",
+            "sha256": "50ebcd339a81a3094caf9b0c7653401bff2e72d5bd6cd1e46e5e9f445ff1bc72",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          }
+        ]
+      },
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "resume",
+        "start": "2026-12-22T15:23:46.390+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:23:51.103+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:52.591+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:56.265+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:56.796+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:00.220+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:00.472+00:00",
+            "commands": [
+              "mousemove 260 187",
+              "usleep 150000",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:01.938+00:00",
+            "commands": [
+              "mousemove 432 711",
+              "usleep 180000",
+              "mouseclick 1"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:23:46.846Z",
+        "firstVisible": "011-shelltro.png",
+        "shelltroMatches": [
+          "011-shelltro.png",
+          "012-shelltro.png"
+        ],
+        "exitCode": 0,
+        "closed": "2026-12-22T15:24:02.371+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 224000,
+          "rms": 4970.91,
+          "peak": 32768,
+          "sha256": "e5cee87f9406af78eb29ff84f0b94f8842a18c21e3b4cc169dc8b247adb36dd8"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "3dba765b30dfe4741b50e745e3fd7a9dc3bb115fa40960f07b79dc7594b4d34d"
+        },
+        "end": "2026-12-22T15:24:02.397+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:23:50.687+00:00",
+            "elapsed": 3.796,
+            "name": "011-shelltro.png",
+            "sha256": "b60a28fe499eb63a3f6ca347142d0a7b82839cad95d9487644fb52838ddc577b",
+            "movieError": 8.0,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ],
+            "published": "wine-7-011-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:23:51.073+00:00",
+            "elapsed": 4.182,
+            "name": "012-shelltro.png",
+            "sha256": "df103281fc300071d9e478c5be215dd372593e702ff1987429fd79f01439bf1d",
+            "movieError": 3.0,
+            "referenceSecond": 1.6,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:52.566+00:00",
+            "elapsed": 5.675,
+            "name": "013-pick.png",
+            "sha256": "d3db1847e9f3e75b19181e560f6ece8469780ca67da45bef44981d0ba6085e58",
+            "formError": 11.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:56.238+00:00",
+            "elapsed": 9.347,
+            "name": "014-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:23:56.771+00:00",
+            "elapsed": 9.88,
+            "name": "015-game.png",
+            "sha256": "63add0e6eeafc346cfab2e77bd65637a01af257d0a918611c032dc06b5e035fd",
+            "formError": 11.0,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:00.194+00:00",
+            "elapsed": 13.303,
+            "name": "016-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:01.116+00:00",
+            "elapsed": 14.225,
+            "name": "017-exit.png",
+            "sha256": "50ebcd339a81a3094caf9b0c7653401bff2e72d5bd6cd1e46e5e9f445ff1bc72",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          }
+        ]
+      },
+      {
+        "zip": "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip",
+        "sha256": "2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06",
+        "case": "drive",
+        "start": "2026-12-22T15:24:02.598+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:24:07.009+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:08.981+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:12.654+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:13.178+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:13.877+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:16.658+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:26.938+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:27.203+00:00",
+            "commands": [
+              "key F11"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:28.490+00:00",
+            "commands": [
+              "keydown Up"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:33.775+00:00",
+            "commands": [
+              "keydown Left"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:34.528+00:00",
+            "commands": [
+              "keyup Left"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:37.781+00:00",
+            "commands": [
+              "keyup Up"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:38.069+00:00",
+            "commands": [
+              "key F11"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:39.324+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:40.303+00:00",
+            "commands": [
+              "key j"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:42.582+00:00",
+            "commands": [
+              "keydown Alt_L",
+              "key F4",
+              "keyup Alt_L"
+            ]
+          }
+        ],
+        "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+        "command": "wine redcatsommenrace.exe",
+        "isolated": true,
+        "wine": "wine-11.23 (Staging)",
+        "launched": "2026-12-22T15:24:03.219Z",
+        "firstVisible": "010-shelltro.png",
+        "shelltroMatches": [
+          "010-shelltro.png",
+          "011-shelltro.png"
+        ],
+        "introMatches": [
+          "015-intro.png",
+          "016-intro.png"
+        ],
+        "trackDifference": 81.33333333333333,
+        "exitCode": 0,
+        "closed": "2026-12-22T15:24:42.849+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 608000,
+          "rms": 3158.43,
+          "peak": 32768,
+          "sha256": "7b18c31dadd7a6ea31882d359b7384db7a6c036b7d1d87c55304f142bf51ecd8"
+        },
+        "diagnostics": {
+          "gpuFailures": 0,
+          "fatals": 0,
+          "sha256": "111daa0d6bdfe78f86d6fd297ffb416f98a2fcff151a6d9b089f1a7d9a3b40c1"
+        },
+        "end": "2026-12-22T15:24:42.902+00:00",
+        "frames": [
+          {
+            "time": "2026-12-22T15:24:06.601+00:00",
+            "elapsed": 3.337,
+            "name": "010-shelltro.png",
+            "sha256": "38bb92856a435e13beac497dfa0d7338564aefea0a3bde5d1d6de8206113cb01",
+            "movieError": 12.67,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ],
+            "published": "wine-8-010-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:24:06.989+00:00",
+            "elapsed": 3.725,
+            "name": "011-shelltro.png",
+            "sha256": "c532be5919a3a00f15a8bd2b5f5da7bf9076da2c59db8130182fc614acd4393f",
+            "movieError": 3.0,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:08.955+00:00",
+            "elapsed": 5.691,
+            "name": "012-pick.png",
+            "sha256": "d3db1847e9f3e75b19181e560f6ece8469780ca67da45bef44981d0ba6085e58",
+            "formError": 11.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:12.626+00:00",
+            "elapsed": 9.362,
+            "name": "013-main.png",
+            "sha256": "539eed1495f4123b89203ddd7dc997f1c1a8c6953555d0b6c5e8d4372deac09e",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              466,
+              966
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:13.150+00:00",
+            "elapsed": 9.886,
+            "name": "014-game.png",
+            "sha256": "63add0e6eeafc346cfab2e77bd65637a01af257d0a918611c032dc06b5e035fd",
+            "formError": 11.0,
+            "geometry": [
+              640,
+              466,
+              966
+            ],
+            "published": "wine-8-014-game.png"
+          },
+          {
+            "time": "2026-12-22T15:24:13.454+00:00",
+            "elapsed": 10.19,
+            "name": "015-intro.png",
+            "sha256": "30df822a20a99143a4dfa8fb780fade63f2b93dc42c932f00cdf33ec3adb9ac4",
+            "movieError": 6.0,
+            "referenceSecond": 6.6,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:13.850+00:00",
+            "elapsed": 10.586,
+            "name": "016-intro.png",
+            "sha256": "b82929333289b6fecfbfb500cc8bff33344fd993fc5dd42c69c203f30cee456d",
+            "movieError": 4.67,
+            "referenceSecond": 0.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:16.633+00:00",
+            "elapsed": 13.369,
+            "name": "017-briefing.png",
+            "sha256": "7f99d74a642e117c58679b47bfa440aa708dd5697cb05578d2818fff33d76347"
+          },
+          {
+            "time": "2026-12-22T15:24:26.914+00:00",
+            "elapsed": 23.65,
+            "name": "018-track.png",
+            "sha256": "e8ae41343992c5330457b286141c0b4324b095bdade63024c4e9507cb5ccd065"
+          },
+          {
+            "time": "2026-12-22T15:24:28.460+00:00",
+            "elapsed": 25.197,
+            "name": "019-fullscreen.png",
+            "sha256": "674165680c029652a683f6be50cc910f72fb54bd06861dd7a1d2823854afdf7c",
+            "published": "wine-8-019-fullscreen.png"
+          },
+          {
+            "time": "2026-12-22T15:24:33.747+00:00",
+            "elapsed": 30.483,
+            "name": "020-racing.png",
+            "sha256": "6b36c96569da9d9d8c27b63d8633628b7454e6c890ec48cb522c9c704f5a29fa",
+            "published": "wine-8-020-racing.png"
+          },
+          {
+            "time": "2026-12-22T15:24:38.039+00:00",
+            "elapsed": 34.775,
+            "name": "021-road.png",
+            "sha256": "99c807a5598a6f5209e24a190d238de745545643d4d8833f25d5acfab3bf5bbd",
+            "published": "wine-8-021-road.png"
+          },
+          {
+            "time": "2026-12-22T15:24:40.282+00:00",
+            "elapsed": 37.018,
+            "name": "022-confirm-quit.png",
+            "sha256": "63ad097c682cdf3034d466614b8ee364129e27f915c3a8088f5f9d153cbcd992",
+            "published": "wine-8-022-confirm-quit.png"
+          },
+          {
+            "time": "2026-12-22T15:24:42.560+00:00",
+            "elapsed": 39.296,
+            "name": "023-after-race.png",
+            "sha256": "55d20b0b95d6ecb9125c055d8681ef6176a64c7dc2e8c67269117eb01e3c5976",
+            "published": "wine-8-023-after-race.png"
+          }
+        ]
+      }
+    ],
+    "linux": [
+      {
+        "tarball": "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz",
+        "sha256": "cbbfebe6b05e6ce371765b84db283a19d93c44d7304c71f4fc9eb165ec379622",
+        "case": "create",
+        "start": "2026-12-22T15:24:43.825+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:24:46.547+00:00",
+            "commands": [
+              "focus"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:46.548+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:47.069+00:00",
+            "commands": [
+              "keydown Shift_L",
+              "key p",
+              "keyup Shift_L",
+              "key i",
+              "key p"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:47.349+00:00",
+            "commands": [
+              "mousemove 345 495",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:47.601+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:48.124+00:00",
+            "commands": [
+              "mousemove 270 614",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:48.655+00:00",
+            "commands": [
+              "mousemove 680 533",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:49.219+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:49.742+00:00",
+            "commands": [
+              "mousemove 513 692",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:50.269+00:00",
+            "commands": [
+              "mousemove 221 410",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:50.808+00:00",
+            "commands": [
+              "mousemove 610 244",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:51.551+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:52.074+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:52.606+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:53.138+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:53.403+00:00",
+            "commands": [
+              "mousemove 240 160",
+              "usleep 150000",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:54.891+00:00",
+            "commands": [
+              "mousemove 421 711",
+              "usleep 180000",
+              "mouseclick 1"
+            ]
+          }
+        ],
+        "exeSha256": "987e306bbab3d7d377a08d336a4002de3edaf790e4cfd2e941546fa6f21e1256",
+        "command": [
+          "./redcatsommenrace",
+          "--enable-gpu",
+          "--use-angle=gl",
+          "--ignore-gpu-blocklist"
+        ],
+        "isolated": true,
+        "launched": "2026-12-22T15:24:44.269+00:00",
+        "firstVisible": "006-shelltro.png",
+        "shelltroMatches": [
+          "006-shelltro.png",
+          "007-shelltro.png"
+        ],
+        "musicChange": 35.0,
+        "exitCode": 0,
+        "closed": "2026-12-22T15:24:55.324+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 160000,
+          "rms": 6046.18,
+          "peak": 32768,
+          "sha256": "7a8a0fec1b15c700a717cee111bc2acc84998752309a8f37ee93697a0fffe101"
+        },
+        "end": "2026-12-22T15:24:55.346+00:00",
+        "diagnostics": {
+          "fatals": 0,
+          "sha256": "47cbc57265a1ab2d1d9192d2f5983dc0eddc0866e3ff72e1c9ee9e003df8cbfe"
+        },
+        "frames": [
+          {
+            "time": "2026-12-22T15:24:46.147+00:00",
+            "elapsed": 1.877,
+            "name": "006-shelltro.png",
+            "sha256": "e27587b0d7d7906802bf25f219bf7911907e2f5715c522a2d62f6d5da9080812",
+            "movieError": 15.67,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              466,
+              1008
+            ],
+            "published": "linux-1-006-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:24:46.532+00:00",
+            "elapsed": 2.263,
+            "name": "007-shelltro.png",
+            "sha256": "6864c1e77b60df83783524cb84dd537734cc6ee7bcf354ebf5dee279d4438d86",
+            "movieError": 3.33,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:47.042+00:00",
+            "elapsed": 2.773,
+            "name": "008-new.png",
+            "sha256": "398830cbed694469c951b895760fe1dabf0e84e672a3e9aec1c80e68c1072219",
+            "formError": 9.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:47.324+00:00",
+            "elapsed": 3.055,
+            "name": "009-entered-Pip.png",
+            "sha256": "0915d55ccb076c854e112ea17147b177b271c156d9c6fad0171b101194e76d20"
+          },
+          {
+            "time": "2026-12-22T15:24:48.096+00:00",
+            "elapsed": 3.826,
+            "name": "010-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:48.619+00:00",
+            "elapsed": 4.35,
+            "name": "011-chat.png",
+            "sha256": "7a638714da839135bbcf4f945d712a6e6df237c9959f45ba0242ac9ac8c8ada0",
+            "formError": 6.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:49.155+00:00",
+            "elapsed": 4.886,
+            "name": "012-chat.png",
+            "sha256": "fd81736781ae1d520594ecd595a90425a7eaceb600e23b1dc56532d203e34d01",
+            "formError": 6.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:49.189+00:00",
+            "elapsed": 4.92,
+            "name": "013-conversation.png",
+            "sha256": "fd81736781ae1d520594ecd595a90425a7eaceb600e23b1dc56532d203e34d01"
+          },
+          {
+            "time": "2026-12-22T15:24:49.713+00:00",
+            "elapsed": 5.444,
+            "name": "014-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:50.240+00:00",
+            "elapsed": 5.97,
+            "name": "015-players.png",
+            "sha256": "32e166e95df92b7dad69394f2dc05f11153c589bc49a4ff198e5dd460c7e3d7f",
+            "formError": 10.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:50.777+00:00",
+            "elapsed": 6.508,
+            "name": "016-sound.png",
+            "sha256": "0022b568399b702c55dbe5acda0392f6c292414d8bd251a514081284ec6d8905",
+            "formError": 7.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:51.516+00:00",
+            "elapsed": 7.246,
+            "name": "017-music-off.png",
+            "sha256": "40099abda0755fbeea271af4c0fb483dc87ede9fd71cc082243d2d3a83edd5a4"
+          },
+          {
+            "time": "2026-12-22T15:24:52.046+00:00",
+            "elapsed": 7.776,
+            "name": "018-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:52.569+00:00",
+            "elapsed": 8.3,
+            "name": "019-game.png",
+            "sha256": "31a4b096cbfebafd7d172434a8d901c2aa6137337253e17f55e5527cb376477f",
+            "formError": 9.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:53.109+00:00",
+            "elapsed": 8.839,
+            "name": "020-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:54.066+00:00",
+            "elapsed": 9.796,
+            "name": "021-exit.png",
+            "sha256": "559317bdee68d7df31076e860d96e9772eb73bbdfd5c8d8fd42dc7dac7290900",
+            "formError": 4.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          }
+        ]
+      },
+      {
+        "tarball": "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz",
+        "sha256": "cbbfebe6b05e6ce371765b84db283a19d93c44d7304c71f4fc9eb165ec379622",
+        "case": "drive",
+        "start": "2026-12-22T15:24:55.571+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:24:58.546+00:00",
+            "commands": [
+              "focus"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:58.547+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:59.072+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:59.596+00:00",
+            "commands": [
+              "mousemove 270 614",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:00.128+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:00.658+00:00",
+            "commands": [
+              "mousemove 513 692",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:01.192+00:00",
+            "commands": [
+              "mousemove 221 410",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:01.732+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:02.255+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:02.795+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:03.492+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:06.276+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:16.558+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:16.823+00:00",
+            "commands": [
+              "keydown Up"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:22.101+00:00",
+            "commands": [
+              "keydown Left"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:22.966+00:00",
+            "commands": [
+              "keyup Left"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:26.218+00:00",
+            "commands": [
+              "keyup Up"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:26.496+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:27.283+00:00",
+            "commands": [
+              "key j"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:29.563+00:00",
+            "commands": [
+              "WM_DELETE_WINDOW"
+            ]
+          }
+        ],
+        "exeSha256": "987e306bbab3d7d377a08d336a4002de3edaf790e4cfd2e941546fa6f21e1256",
+        "command": [
+          "./redcatsommenrace",
+          "--enable-gpu",
+          "--use-angle=gl",
+          "--ignore-gpu-blocklist"
+        ],
+        "isolated": true,
+        "launched": "2026-12-22T15:24:56.188+00:00",
+        "firstVisible": "006-shelltro.png",
+        "shelltroMatches": [
+          "006-shelltro.png",
+          "007-shelltro.png"
+        ],
+        "topicDifference": 11.0,
+        "musicRestoreDifference": 0.0,
+        "profileDifference": 0.0,
+        "introMatches": [
+          "016-intro.png",
+          "017-intro.png"
+        ],
+        "trackDifference": 81.33333333333333,
+        "exitCode": 0,
+        "closed": "2026-12-22T15:25:29.603+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 512000,
+          "rms": 3660.99,
+          "peak": 32768,
+          "sha256": "6d0472781929d3f8e90c9a2f6394c3a24dd4720902ec0189aa12f1d0a04499b0"
+        },
+        "end": "2026-12-22T15:25:29.647+00:00",
+        "diagnostics": {
+          "fatals": 0,
+          "sha256": "2a4450882ea2e26449d89eef46f199c468e092e1224a5307926a058e1caa5600"
+        },
+        "frames": [
+          {
+            "time": "2026-12-22T15:24:58.139+00:00",
+            "elapsed": 1.951,
+            "name": "006-shelltro.png",
+            "sha256": "51f1ad6805e78e77c59291b3ecdd81613196298b706a184c284cb3119b916c00",
+            "movieError": 3.33,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ],
+            "published": "linux-2-006-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:24:58.529+00:00",
+            "elapsed": 2.341,
+            "name": "007-shelltro.png",
+            "sha256": "916696c5c51012907c7a5f079c505b536fecedbe875ecd24b831f0680467beb6",
+            "movieError": 4.0,
+            "referenceSecond": 1.8,
+            "geometry": [
+              640,
+              454,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:59.047+00:00",
+            "elapsed": 2.859,
+            "name": "008-pick.png",
+            "sha256": "df752ed83591c7c61eba9131f2c94fad48917fb919193d9f741c18650cf93075",
+            "formError": 10.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:24:59.568+00:00",
+            "elapsed": 3.379,
+            "name": "009-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:00.090+00:00",
+            "elapsed": 3.902,
+            "name": "010-chat.png",
+            "sha256": "ceac1800a6d363fe9f5a347eef77b54d489518a117a1fdd2df6dc10e56714d59",
+            "formError": 6.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:00.629+00:00",
+            "elapsed": 4.441,
+            "name": "011-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:01.165+00:00",
+            "elapsed": 4.977,
+            "name": "012-players.png",
+            "sha256": "32e166e95df92b7dad69394f2dc05f11153c589bc49a4ff198e5dd460c7e3d7f",
+            "formError": 10.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:01.700+00:00",
+            "elapsed": 5.512,
+            "name": "013-sound.png",
+            "sha256": "d5f7e33e7e438af5a13d356cbdcac5d85dee0dc0d40282e7bfbef7c07cae9d17",
+            "formError": 9.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:02.227+00:00",
+            "elapsed": 6.039,
+            "name": "014-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:02.763+00:00",
+            "elapsed": 6.575,
+            "name": "015-game.png",
+            "sha256": "2f1d367b6ea75b5ecb8eba7bfe284fcbfc01713921ad430640f8ee8ffbf7526c",
+            "formError": 9.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ],
+            "published": "linux-2-015-game.png"
+          },
+          {
+            "time": "2026-12-22T15:25:03.077+00:00",
+            "elapsed": 6.889,
+            "name": "016-intro.png",
+            "sha256": "6370673772b42b60532ae42e98d5ccda928407f93d75a6531e3e2dd482fd4e05",
+            "movieError": 5.67,
+            "referenceSecond": 0.2,
+            "geometry": [
+              640,
+              454,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:03.471+00:00",
+            "elapsed": 7.283,
+            "name": "017-intro.png",
+            "sha256": "b36222b10ad6cd321245a0e297e9a395d3630de7cf1339679a57e00b828b4ff3",
+            "movieError": 5.67,
+            "referenceSecond": 0.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:06.249+00:00",
+            "elapsed": 10.061,
+            "name": "018-briefing.png",
+            "sha256": "c1c746ac85d0032a000f1a36a6c90be28372a2fec4ba46b41c7c1ebfad7402b7"
+          },
+          {
+            "time": "2026-12-22T15:25:16.532+00:00",
+            "elapsed": 20.344,
+            "name": "019-track.png",
+            "sha256": "d69c156514a1ffb1e7f11bd1fff596ee4a1d2cd433a8f1a21710b047a55f8ccc"
+          },
+          {
+            "time": "2026-12-22T15:25:22.080+00:00",
+            "elapsed": 25.892,
+            "name": "020-accelerating.png",
+            "sha256": "dee48e32fe5d5f7424e9a51bd677322314e739ad24ca6fbff27e4bcddb35ca3a",
+            "published": "linux-2-020-accelerating.png"
+          },
+          {
+            "time": "2026-12-22T15:25:26.474+00:00",
+            "elapsed": 30.286,
+            "name": "021-driving.png",
+            "sha256": "932154c38402f11e42aa1a84c55843735805d97f2847b80eb225678afa898576",
+            "published": "linux-2-021-driving.png"
+          },
+          {
+            "time": "2026-12-22T15:25:27.265+00:00",
+            "elapsed": 31.077,
+            "name": "022-confirm-quit.png",
+            "sha256": "786cc6451566362391d4a97dea920db2d8a992b4f2366633a5d8a0bc0f5ef4ac",
+            "published": "linux-2-022-confirm-quit.png"
+          },
+          {
+            "time": "2026-12-22T15:25:29.540+00:00",
+            "elapsed": 33.352,
+            "name": "023-after-race.png",
+            "sha256": "e98cceccdd787df0b7eb5498d9f9d8c94d3bc2d0d62950a6655b555443e6668d",
+            "published": "linux-2-023-after-race.png"
+          }
+        ]
+      },
+      {
+        "tarball": "RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz",
+        "sha256": "cbbfebe6b05e6ce371765b84db283a19d93c44d7304c71f4fc9eb165ec379622",
+        "case": "resume",
+        "start": "2026-12-22T15:25:29.852+00:00",
+        "inputs": [
+          {
+            "time": "2026-12-22T15:25:32.590+00:00",
+            "commands": [
+              "focus"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:32.591+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:33.113+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:33.636+00:00",
+            "commands": [
+              "mousemove 270 614",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:34.189+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:34.716+00:00",
+            "commands": [
+              "mousemove 513 692",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:35.254+00:00",
+            "commands": [
+              "mousemove 221 410",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:35.796+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:36.328+00:00",
+            "commands": [
+              "key Return"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:36.854+00:00",
+            "commands": [
+              "key Escape"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:37.388+00:00",
+            "commands": [
+              "key e"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:37.654+00:00",
+            "commands": [
+              "mousemove 240 160",
+              "usleep 150000",
+              "mouseclick 1",
+              "mousemove 20 20"
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:39.125+00:00",
+            "commands": [
+              "mousemove 421 711",
+              "usleep 180000",
+              "mouseclick 1"
+            ]
+          }
+        ],
+        "exeSha256": "987e306bbab3d7d377a08d336a4002de3edaf790e4cfd2e941546fa6f21e1256",
+        "command": [
+          "./redcatsommenrace",
+          "--enable-gpu",
+          "--use-angle=gl",
+          "--ignore-gpu-blocklist"
+        ],
+        "isolated": true,
+        "launched": "2026-12-22T15:25:30.288+00:00",
+        "firstVisible": "006-shelltro.png",
+        "shelltroMatches": [
+          "006-shelltro.png",
+          "007-shelltro.png"
+        ],
+        "topicDifference": 11.0,
+        "musicRestoreDifference": 0.0,
+        "profileDifference": 0.0,
+        "exitCode": 0,
+        "closed": "2026-12-22T15:25:39.558+00:00",
+        "sound": {
+          "rate": 16000,
+          "frames": 128000,
+          "rms": 6129.2,
+          "peak": 32768,
+          "sha256": "6193fc3794257f64449d1e3847f618155ea8c4fbd814bc63fce8bf1a461c7f14"
+        },
+        "end": "2026-12-22T15:25:39.576+00:00",
+        "diagnostics": {
+          "fatals": 0,
+          "sha256": "71f4a02e4cb2b50d37259cc98c4d911e71b3ed9c602c09d2caaf920b547ce34b"
+        },
+        "frames": [
+          {
+            "time": "2026-12-22T15:25:32.188+00:00",
+            "elapsed": 1.899,
+            "name": "006-shelltro.png",
+            "sha256": "cabbd1423ad3e4987802d70f67171f1e4906f2d6a7698191af8c228a97b06fe1",
+            "movieError": 3.33,
+            "referenceSecond": 1.4,
+            "geometry": [
+              640,
+              454,
+              1008
+            ],
+            "published": "linux-3-006-shelltro.png"
+          },
+          {
+            "time": "2026-12-22T15:25:32.575+00:00",
+            "elapsed": 2.287,
+            "name": "007-shelltro.png",
+            "sha256": "916696c5c51012907c7a5f079c505b536fecedbe875ecd24b831f0680467beb6",
+            "movieError": 4.0,
+            "referenceSecond": 1.8,
+            "geometry": [
+              640,
+              454,
+              1008
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:33.087+00:00",
+            "elapsed": 2.799,
+            "name": "008-pick.png",
+            "sha256": "df752ed83591c7c61eba9131f2c94fad48917fb919193d9f741c18650cf93075",
+            "formError": 10.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:33.607+00:00",
+            "elapsed": 3.319,
+            "name": "009-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:34.147+00:00",
+            "elapsed": 3.859,
+            "name": "010-chat.png",
+            "sha256": "ceac1800a6d363fe9f5a347eef77b54d489518a117a1fdd2df6dc10e56714d59",
+            "formError": 6.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:34.688+00:00",
+            "elapsed": 4.4,
+            "name": "011-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:35.226+00:00",
+            "elapsed": 4.938,
+            "name": "012-players.png",
+            "sha256": "32e166e95df92b7dad69394f2dc05f11153c589bc49a4ff198e5dd460c7e3d7f",
+            "formError": 10.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:35.762+00:00",
+            "elapsed": 5.474,
+            "name": "013-sound.png",
+            "sha256": "d5f7e33e7e438af5a13d356cbdcac5d85dee0dc0d40282e7bfbef7c07cae9d17",
+            "formError": 9.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:36.294+00:00",
+            "elapsed": 6.006,
+            "name": "014-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:36.822+00:00",
+            "elapsed": 6.534,
+            "name": "015-game.png",
+            "sha256": "2f1d367b6ea75b5ecb8eba7bfe284fcbfc01713921ad430640f8ee8ffbf7526c",
+            "formError": 9.67,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:37.358+00:00",
+            "elapsed": 7.07,
+            "name": "016-main.png",
+            "sha256": "4db820ef3032353ef4b092471f0b8542ed32b896b1c0952d45ef724f921277a7",
+            "formError": 5.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          },
+          {
+            "time": "2026-12-22T15:25:38.300+00:00",
+            "elapsed": 8.012,
+            "name": "017-exit.png",
+            "sha256": "559317bdee68d7df31076e860d96e9772eb73bbdfd5c8d8fd42dc7dac7290900",
+            "formError": 4.33,
+            "geometry": [
+              640,
+              454,
+              1016
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
