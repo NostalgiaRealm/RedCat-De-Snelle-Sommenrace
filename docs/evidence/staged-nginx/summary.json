@@ -1,0 +1,54 @@
+{
+  "nginx": "nginx version: nginx/1.26.3",
+  "scope": "private HTTPS server on Debian loopback, production service untouched",
+  "webReceipt": "ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+  "sha256": {
+    "redcatsommenrace.conf": "fc3ad65bbfc43aa037e6e11ca78362a884cbedd803b3f2abd83801f8758853d8",
+    "check.py": "01bd7716701513711d3b7c2606f2f6bdda3a582790e95a4086b038687f21e164",
+    "games-cache-errors.conf": "8435c1d1c507a80c325af80d95bd72f0366299ba603e0a46732b518a9bbec604",
+    "security-headers.conf": "969885ea14276c37d09b77df717d926a4cc65dff177a87122b842704c5261bb9"
+  },
+  "stages": [
+    {
+      "operation": "stage",
+      "confirmation": [
+        "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+        "VERIFIED v1.0.0-384f894b91323fc6-b 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+        "READY v1.0.0-384f894b91323fc6-a v1.0.0-384f894b91323fc6-b current none"
+      ]
+    },
+    {
+      "operation": "first",
+      "confirmation": [
+        "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+        "CURRENT v1.0.0-384f894b91323fc6-a PREVIOUS none"
+      ],
+      "ok": true,
+      "requests": 149,
+      "matchingValidators": 99
+    },
+    {
+      "operation": "switch",
+      "confirmation": [
+        "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+        "VERIFIED v1.0.0-384f894b91323fc6-b 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+        "CURRENT v1.0.0-384f894b91323fc6-b PREVIOUS v1.0.0-384f894b91323fc6-a"
+      ],
+      "ok": true,
+      "requests": 149,
+      "matchingValidators": 99
+    },
+    {
+      "operation": "revert",
+      "confirmation": [
+        "VERIFIED v1.0.0-384f894b91323fc6-b 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+        "VERIFIED v1.0.0-384f894b91323fc6-a 179 files 321975778 ad75016436bb8e431a0ba786268528f954a1f22d1ac7e6c2e5eb74b86ab30b7f",
+        "CURRENT v1.0.0-384f894b91323fc6-a PREVIOUS v1.0.0-384f894b91323fc6-b"
+      ],
+      "ok": true,
+      "requests": 149,
+      "matchingValidators": 99
+    }
+  ],
+  "serverExit": 0
+}

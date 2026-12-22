@@ -10,6 +10,7 @@ See [version 1.0.0](releases/1.0.0.md) for the current release status and [funct
 - [x] Build from clean source at a separate origin, verify all offline archives and test Windows under Wine and Linux under Xvfb.
 - [x] Check the visible opening movie on native Windows, macOS Intel and macOS Apple silicon using the published packages.
 - [x] Verify both annotated tags, generated source archives, rebuilds and signed-out release downloads.
+- [x] Rehearse placement, switch and rollback with the staged export on a private Debian Nginx instance.
 - [ ] Activate the public site, prepare existing sessions, switch directories, verify saved and fresh profiles, check all public responses and record rollback.
 - [ ] Publish the Ready to Play card and verify the image, alternative text and Play destination signed out.
 
