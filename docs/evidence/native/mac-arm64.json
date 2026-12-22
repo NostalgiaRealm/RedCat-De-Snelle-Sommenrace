@@ -1,0 +1,74 @@
+{
+  "os": "15.8.3",
+  "arch": "arm64",
+  "start": "2026-12-22T15:47:05.119763+00:00",
+  "frames": [
+    {
+      "time": "2026-12-22T15:47:06.129669+00:00",
+      "elapsed": 1.009,
+      "file": "desktop-01.png",
+      "status": 0,
+      "bytes": 78097,
+      "sha256": "bdcaf395f55a85467fd15cd7597b73f6fe514728b806892c08087c8188546f5b"
+    },
+    {
+      "time": "2026-12-22T15:47:07.184116+00:00",
+      "elapsed": 2.063,
+      "file": "desktop-02.png",
+      "status": 0,
+      "bytes": 78398,
+      "sha256": "3887394194cd92deaaa26689058cc56188c99197ced5517ab0719fe3f0f97eed"
+    },
+    {
+      "time": "2026-12-22T15:47:08.123312+00:00",
+      "elapsed": 3.002,
+      "file": "desktop-03.png",
+      "status": 0,
+      "bytes": 92874,
+      "sha256": "4c9979eb73005464357aecbaef690860c31cc85a7d5850b105fd6e5f7d8a1883"
+    },
+    {
+      "time": "2026-12-22T15:47:10.125091+00:00",
+      "elapsed": 5.003,
+      "file": "desktop-05.png",
+      "status": 0,
+      "bytes": 123102,
+      "sha256": "2aa710fbfb82bcf9a5194f9f51bcc1d154478d53c9d7a560d303776ac2e83b9f"
+    },
+    {
+      "time": "2026-12-22T15:47:13.191937+00:00",
+      "elapsed": 8.068,
+      "file": "desktop-08.png",
+      "status": 0,
+      "bytes": 283526,
+      "sha256": "71fd929f61a3cbea8647536e5f5c44480d0eb131a2653973ef486bfc1a190b35"
+    },
+    {
+      "time": "2026-12-22T15:47:17.145192+00:00",
+      "elapsed": 12.019,
+      "file": "desktop-12.png",
+      "status": 0,
+      "bytes": 589584,
+      "sha256": "363fd27564b7e525dd75a0bc90aa85aed359a8b850f99d68a754cf4650851062"
+    },
+    {
+      "time": "2026-12-22T15:47:22.201417+00:00",
+      "elapsed": 17.073,
+      "file": "desktop-17.png",
+      "status": 0,
+      "bytes": 638508,
+      "sha256": "37d809b61b8aed4c5e1e27b26458fb8b0953902897bbffb793f365913d89781b"
+    },
+    {
+      "time": "2026-12-22T15:47:29.208557+00:00",
+      "elapsed": 24.077,
+      "file": "desktop-24.png",
+      "status": 0,
+      "bytes": 653114,
+      "sha256": "4ef31bcce130d84cd1f62da22e429d0f5f667eeb4ba2b39ba63fcdf5caf5bff3"
+    }
+  ],
+  "runningAtEnd": true,
+  "exit": 0,
+  "end": "2026-12-22T15:47:30.019955+00:00"
+}

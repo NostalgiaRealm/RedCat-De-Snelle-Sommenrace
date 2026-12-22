@@ -8,6 +8,7 @@ See [version 1.0.0](releases/1.0.0.md) for the current release status and [funct
 - [x] Win in Spain, answer five questions, buy paint, start Austria, quit and reopen a persistent groep 3 player. Test fourth place, cancellation and another attempt. Run smoke checks on the other content.
 - [x] Verify browser engines, Android emulation, graphics, throttled active play, memory reuse, slow loading, HTTP limits, errors and staged upgrades.
 - [x] Build from clean source at a separate origin, verify all offline archives and test Windows under Wine and Linux under Xvfb.
+- [x] Check the visible opening movie on native Windows, macOS Intel and macOS Apple silicon using the published packages.
 - [x] Verify both annotated tags, generated source archives, rebuilds and signed-out release downloads.
 - [ ] Activate the public site, prepare existing sessions, switch directories, verify saved and fresh profiles, check all public responses and record rollback.
 - [ ] Publish the Ready to Play card and verify the image, alternative text and Play destination signed out.

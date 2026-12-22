@@ -1,13 +1,13 @@
 {
   "host": "gitlab",
   "status": "passed",
-  "started": "2026-12-22T15:44:08+00:00",
+  "started": "2026-12-22T15:48:18+00:00",
   "expected": {
     "tag": "v1.0.0",
     "tag_object": "2094ab4fbe323491d97c63aad5fe26be8f24cbd3",
     "commit": "d977cd6e257160d4eb96734ceeb0c043751d3a40",
     "title": "RedCat Rekenen 2 – De Snelle Sommenrace 1.0.0",
-    "notes_sha256": "df9aeae60ab2347a09bd5debfdde4d9dadb40d460e41e26a70a49f32420e489f",
+    "notes_sha256": "9b835c817b8725c07a9e5894970b4e4fca6bec2456e6c56e09e4a5fdc6551a3f",
     "files": {
       "RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip": {
         "bytes": 283428522,
@@ -41,26 +41,26 @@
       "url": "https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases/v1.0.0",
       "status": 200,
       "redirects": 0,
-      "bytes": 40688,
-      "sha256": "e40a9f4d8f4814517f9ffac46180c90aeb84c6b0fcb7bfa8c6ca07cb82cf379e",
-      "at": "2026-12-22T15:44:08+00:00",
+      "bytes": 40717,
+      "sha256": "b995f68b322125a7daf8dafa5995e5a79620b3c1a656fbca2898397604750702",
+      "at": "2026-12-22T15:48:19+00:00",
       "tag_in_html": true
     },
     "release_api": {
       "url": "https://gitlab.com/api/v4/projects/90624466/releases/v1.0.0",
       "status": 200,
       "redirects": 0,
-      "bytes": 8381,
-      "sha256": "94958cc07636a9890f304dfb553ff005eca957bb250f12682f4ef92236e374a9",
-      "at": "2026-12-22T15:44:08+00:00"
+      "bytes": 8351,
+      "sha256": "dd7477208e8f0271d77b54a94d70acd5f6782b21c9be9ff7bda6b12c93e4ff46",
+      "at": "2026-12-22T15:48:19+00:00"
     },
     "tag_object": {
       "url": "https://gitlab.com/api/v4/projects/90624466/repository/tags/v1.0.0",
       "status": 200,
       "redirects": 0,
-      "bytes": 4305,
-      "sha256": "1f830b088062db16ec97a8d9fbc29237344a7daa107bfe1c82d8d1825ab41547",
-      "at": "2026-12-22T15:44:08+00:00"
+      "bytes": 4275,
+      "sha256": "44cdab521f7f2af709df2a2a0485063ad88e567f769da4ced6a2011be3d782fc",
+      "at": "2026-12-22T15:48:19+00:00"
     }
   },
   "assets": {
@@ -197,5 +197,5 @@
       "id": 15347374
     }
   },
-  "finished": "2026-12-22T15:44:09+00:00"
+  "finished": "2026-12-22T15:48:20+00:00"
 }
