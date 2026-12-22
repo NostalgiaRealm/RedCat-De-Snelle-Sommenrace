@@ -1,6 +1,6 @@
 # Fourth place and retry in groep 3
 
-**Passed.** Finishing fourth in Spain awarded one league point and advanced Pip to Austria. Abandoning Austria offered the same race again. The saved balance remained €260 even after Pip picked up an extra euro before each exit.
+**Passed.** We used **Pip** as a short name for the temporary player profile so we could identify the save after each restart. Finishing fourth in Spain earned us one league point and advanced us to Austria. Abandoning Austria offered the same race again. The saved balance remained €260 even after we picked up an extra euro before each exit.
 
 ## Reproduce offline
 
@@ -23,21 +23,21 @@ This is a deterministic logic check. It uses RRM seed 2344, the in-process game 
 
 ## Completed loss
 
-Pip started in league 3 with €0, zero points and zero races. The first briefing loaded Spanje, etappe 1, three laps. On lap one the driver took the gate for 16 when the answer was 15 and earned €0. It took the correct gates for 10 and 9 on the next laps, earning €50 each. Together with coins this gave €185.
+The Pip profile started in league 3 with €0, zero points and zero races. The first briefing loaded Spanje, etappe 1, three laps. On lap one the driver took the gate for 16 when the answer was 15 and earned €0. It took the correct gates for 10 and 9 on the next laps, earning €50 each. Together with coins this gave €185.
 
 | Game frame | Place | Input and observation |
 | ---: | ---: | --- |
 | 10802 | 1 | At road section 265 on lap three, released the accelerator and held Alt, the handbrake. |
 | 11000 | 2 | Held the brake while the next two opponents caught up. |
 | 12000 | 3 | Stayed at section 266. |
-| 12402 | 4 | Released Alt and pressed left and accelerate. The three rivals had reached cumulative sections 841, 852 and 845 against Pip's 828. |
+| 12402 | 4 | Released Alt and pressed left and accelerate. The three rivals had reached cumulative sections 841, 852 and 845. We had reached 828. |
 | 12722 | 4 | Crossed forward, entered finish state 3 and pressed Enter for the result. |
 
 The translated `spel.dat` finish handlers at `438990` and `438880` checked the crossing and counted the third lap. The writer at `4296a0` recorded `Finished=1`, zero-based `Position=3`, `TrackTime=301649` ms and `Euro=185`. The three opponent times in finish order were 276750, 288349 and 294024 ms.
 
-On return, `rrm.exe` at `41c230` consumed and cleared the completion flag. The result screen requested `rr4.wav`. The accounting path at `402a4c` through `402a74` read the finish order, added one point for fourth via `415aa0`, counted one race and advanced the course via `41c2a0`. Pip stood eleventh of eleven in league 3. There was no mandatory restart after finishing last.
+On return, `rrm.exe` at `41c230` consumed and cleared the completion flag. The result screen requested `rr4.wav`. The accounting path at `402a4c` through `402a74` read the finish order, added one point for fourth via `415aa0`, counted one race and advanced the course via `41c2a0`. The standings listed Pip eleventh of eleven in league 3. There was no mandatory restart after finishing last.
 
-Two multiple-choice responses and three keypad answers through the quiz controls added €15 each. Pip left the garage without a purchase. The next briefing selected `tr_1.jpg` for Oostenrijk, etappe 0. The profile and save slot held one league point, one race and €260. Stage 0 is a valid course here.
+Two multiple-choice responses and three keypad answers through the quiz controls added €15 each. We left the garage without a purchase. The next briefing selected `tr_1.jpg` for Oostenrijk, etappe 0. The profile and save slot held one league point, one race and €260. Stage 0 is a valid course here.
 
 ## Unfinished retry
 

@@ -63,7 +63,7 @@ The development checks passed on the Dutch game index, both encodings and four r
 
 Use a Fedora-like Linux test host with Wine, bubblewrap, Xvfb, xauth, xdpyinfo, xte, Python with Pillow and X11 support, FFmpeg, pactl and parec. Use a user session with a running PulseAudio or PipeWire Pulse server. The helper creates its own monitor sink. It confines Wine to a fresh test directory, platform libraries, a private X display, audio socket and isolated network namespace. The original game files and source checkout stay outside that sandbox. The ordinary packaged executable receives no diagnostic launch flags.
 
-Prepare the comparison images from the same build. Each invocation below performs **one launch**. Run several cold starts before creating Pip. After creation, run several saved-profile restarts and the drive check. Use one new output directory per ZIP hash. Keep the same directory for its cold, create, resume and drive invocations. These commands illustrate a 1.0.1 build.
+Prepare the comparison images from the same build. Each invocation below performs **one launch**. Run several cold starts before creating the temporary player profile. The helper uses **Pip** as a short name to identify the save on restart. Then run several saved-profile restarts and the drive check. Use one new output directory per ZIP hash. Keep the same directory for its cold, create, resume and drive invocations. These commands illustrate a 1.0.1 build.
 
 ```sh
 mkdir -p work/shell
