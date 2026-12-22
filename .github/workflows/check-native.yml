@@ -1,0 +1,62 @@
+name: Check native release startup
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+
+# Manual only. Use fresh hosted desktops without installing the project.
+jobs:
+  launch:
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - runner: windows-2025
+            build: win-x64
+            digest: 2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06
+          - runner: macos-15-intel
+            build: mac-x64
+            digest: eea41683c96f493b169a5e4eb30d7ddb4402d05d688d82f892f5884069255aca
+          - runner: macos-15
+            build: mac-arm64
+            digest: 068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - name: Fetch the public 1.0.0 download and the test scripts
+        shell: bash
+        env:
+          BUILD: ${{ matrix.build }}
+          DIGEST: ${{ matrix.digest }}
+        run: |
+          set -euo pipefail
+          mkdir check
+          cd check
+          curl --proto '=https' -fLsS -o package.zip "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases/download/v1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-${BUILD}.zip"
+          actual=$(openssl dgst -sha256 package.zip | awk '{print $NF}')
+          echo "$actual"
+          test "$actual" = "$DIGEST"
+          case "$BUILD" in
+            mac-*) file=native-mac.py ;;
+            win-*) file=native-windows.ps1 ;;
+            *) exit 1 ;;
+          esac
+          curl --proto '=https' -fLsS -o "$file" "https://raw.githubusercontent.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/${GITHUB_SHA}/.github/qa/$file"
+      - name: Sample the Windows desktop
+        if: runner.os == 'Windows'
+        working-directory: check
+        shell: pwsh
+        run: ./native-windows.ps1
+      - name: Verify the Mac bundle and sample the desktop
+        if: runner.os == 'macOS'
+        working-directory: check
+        shell: bash
+        run: python3 -I -B native-mac.py
+      - name: Retain desktop samples for manual review
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: startup-${{ matrix.build }}
+          path: check/evidence/
+          if-no-files-found: error
+          retention-days: 1

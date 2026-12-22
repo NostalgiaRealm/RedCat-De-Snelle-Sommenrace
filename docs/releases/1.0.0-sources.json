@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "commit": "d977cd6e257160d4eb96734ceeb0c043751d3a40",
+  "project": {
+    "files": 23953,
+    "bytes": 886078294,
+    "inventory_sha256": "0896eb8d9c11732e9ed37303a28d8b3287b9132ba51d817b83f1066c2e851e78"
+  },
+  "manifest": {
+    "path": "original-game-decompiled/manifest.csv",
+    "bytes": 2984688,
+    "sha256": "b8d07e626d0d643bbff2eb0103d9c85bb1783e6e22dffb36ac2543b5302c0325"
+  },
+  "recovery_excluding_manifest": {
+    "files": 23790,
+    "bytes": 870716713,
+    "inventory_sha256": "3a26cb5ec5a2cf908a046a5ad6270f930784a2d4a3a706f5413de0d0a65c408b"
+  },
+  "archives": [
+    {
+      "archive": "github-source.tar.gz",
+      "root": "RedCat-De-Snelle-Sommenrace-1.0.0",
+      "compressed_bytes": 562344429,
+      "archive_sha256": "f837b0459fed013111d6f69b4411af996a41ed5ea429a8d670a876230a99c377",
+      "files": 23953,
+      "bytes": 886078294,
+      "inventory_sha256": "0896eb8d9c11732e9ed37303a28d8b3287b9132ba51d817b83f1066c2e851e78"
+    },
+    {
+      "archive": "gitlab-source.tar.gz",
+      "root": "RedCat-De-Snelle-Sommenrace-v1.0.0",
+      "compressed_bytes": 562338920,
+      "archive_sha256": "bba91993e6270b7164ea8742310e8889ee8cf958d3d440d1624fd20c3aa74732",
+      "files": 23953,
+      "bytes": 886078294,
+      "inventory_sha256": "0896eb8d9c11732e9ed37303a28d8b3287b9132ba51d817b83f1066c2e851e78"
+    }
+  ]
+}
