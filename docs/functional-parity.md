@@ -241,3 +241,50 @@ Pip raced three laps in groep 3. At the first gate, 11 for 9 + 3 left the balanc
 ### Ready to Play
 
 The [signed-out listing check](evidence/live/public-verification.json) loaded a cached copy of [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/). The 18 prior primary Play links remained in order and the new game appeared once as the nineteenth card. The [rendered card](evidence/live/public-card.png) showed Spain, the kart, the 8 + 9 question, both answer gates and the HUD. The 768 × 432 responsive image kept the 16∶9 proportions in the 396-pixel column. The Dutch alt text described the sum and the left and right answers. The 1920 × 1080 [uploaded PNG](https://www.nostalgiarealm.com/wp-content/uploads/2026/12/redcat-sommenrace-spanje-7109e66f9bc5.png) matched [the gameplay frame](evidence/spain.png) byte for byte. Clicking the card’s Play button opened the [public game](https://games.nostalgiarealm.com/redcatsommenrace/) at the expected release revision. Pressing E reached the [player name and group selection](evidence/live/public-play.png).
+
+## Display rate in 1.0.1
+
+The original Windows race and the 1.0.0 port both tied drawing to game updates. The 1.0.0 host waited 24.8 ms per update, producing around 30 FPS on a typical 60 Hz display. Removing the wait alone made braking fail when the translated integer calculation received very short timesteps. The [new renderer](graphics.md#race-timing-since-101) keeps the original logic at the 60 Hz port's usual 30 updates per second. It draws intermediate views between them. The 3D picture can lag the simulation by one tick. Menus, inset views, dashboard animations and videos retain their own timing. Discrete mesh and visibility changes can still pop.
+
+A first candidate submitted 480 frames with only 240 different cameras. A dashboard blit had already consumed the game's camera update. Restoring the matrices on entering the world view fixed that result. A separate trace showed an animated attachment changing mesh while its parent held the same transform. The renderer now uses that parent’s motion for the attachment.
+
+The [timing test](../tools/test/timing.mjs) exercised simulated refresh schedules from 24 to 360 Hz, duplicate callbacks, stalls, suspension, transform pairing, insets and camera cuts. In the compiled Spain race, all 150 consecutive positions, steering, acceleration and braking values matched at simulated 30, 60, 120, 144 and 240 Hz. In the browser, the input checks after each sample confirmed steering, brake engagement and release.
+
+Chrome 159.0.8154.112 used the RX 6700 XT with ANGLE OpenGL, Auto 1×, MSAA off and 800 × 360 CSS pixels at DPR 2. Both the scene and canvas measured 1600 × 720. Each active sample ran for eight seconds with sound and acceleration.
+
+| Sample | FPS | Submissions | Different cameras | Between updates | 95th percentile interval |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Display paced](evidence/1.0.1/performance-native.json) | 60.01 | 480 | 480 | 240 | 17.80 ms |
+| [8× CPU slowdown](evidence/1.0.1/performance-throttle.json) | 60.01 | 481 | 481 | 240 | 26.39 ms |
+
+The [unpaced stress test](evidence/1.0.1/performance-fast.json) disabled the browser limiter and vertical sync. It submitted distinct camera views well above 80 per second while eight seconds passed in the game. The readings are browser submissions. No physical high-refresh display or device scanout was measured.
+
+### 1.0.1 browser checks
+
+Repeated the [launch and race checks](../AGENTS.md#build-and-regression-route) on the first export `48e71409be6631acfc56ddfda0ed77245e6123f806de4c423e9343a1360c7af1` and the [release export](evidence/1.0.1/web.json). The first export passed these functional checks before the independent camera test caught repeated views. The [release browser results](evidence/1.0.1/browsers.json) include 19 graphics settings checks, eight layouts and the skip controls.
+
+| Browser | First export | Release export |
+| --- | --- | --- |
+| Installed Chrome 159.0.8154.112 | Passed | Steering, acceleration, pause, garage and saved slot passed |
+| Playwright Chromium 145.0.7632.6 | Passed | Same route passed |
+| Playwright Firefox 146.0.1 | Passed | Same route passed |
+| Playwright WebKit 26.0 | Passed | Same route passed |
+| Installed Firefox 162.0 | Passed | WebDriver accelerated, captured movement and exited to the garage with a saved slot |
+
+The graphics exercise displayed 60.0 FPS after warmup and covered Auto, presets, representative scales from 0.25× to 5× and MSAA off, 2×, 4× and 8×. Intro and speech checks passed for keyboard, touch and simulated Square, including hidden skip controls. Tests used dedicated player profiles.
+
+### 1.0.1 driving and arithmetic
+
+[Chrome’s groep 3 run](evidence/1.0.1/journey.json) used a fresh profile, the full release export, keyboard and pointer input, and read-only steering telemetry. On lap one, choosing 8 for 8 − 1 kept the balance at €10. Choosing 4 for 8 − 4 and 0 for 5 − 5 earned €50 each. Pip placed first with eight points and €190 including pickups. Rekenstation left the total unchanged for one wrong answer and added €15 four times for correct answers. Buying blue paint changed €250 to €230. The test drove in Austria, closed the browser and opened the saved slot. The next race, paint, eight points and €230 survived.
+
+### 1.0.1 mobile, sound and memory checks
+
+[Chrome 124 in Android 15](evidence/1.0.1/android.json) accelerated and steered together in portrait, landscape and portrait again in a single session. The buffers were 1082 × 2129 and 2402 × 809 at DPR 2.625. No control collisions were detected. Pip returned to the garage and saved. The emulator ran with a 3072 MiB guest in a 1.5 CPU, 5 GiB job, Chrome 4× slowdown, 120 ms latency and a 10 Mbit/s transfer cap. Cold and warm menu times were 18.338 and 6.385 seconds. Loading from race start to active play took 55.013 seconds. The earlier setup used different resource limits. These times describe this constrained emulator only.
+
+All [four music and effects combinations](evidence/1.0.1/browsers.json) reached active steering with no reported errors. A separate three-cycle heap check using the same source modules measured a peak live allocation of 28,660,544 bytes in the translated race. The highest bump address was 61,024,096, leaving 73,193,632 bytes before the fixed 128 MiB memory limit. This excludes browser and GPU allocations.
+
+### 1.0.1 offline packages
+
+The [desktop checks](evidence/1.0.1/desktop.json) cover 14 Windows ZIP launches under Wine 11.23 Staging and three Linux x64 tarball launches using Mesa on Xvfb. Both were offline, used disposable profiles and showed two matching frames from the opening movie before the first input in every run. Recorded audio was non-silent. Driving changed the road view and the same player returned on restart. The two Mac bundles passed archive checks, 14 signatures and 10 nested code links each.
+
+**Wine display limitation.** In Wine with ANGLE Vulkan and Xvfb, the quit prompt could accept J while the screen still showed the road. This appeared in the retained 1.0.0 captures as well. In 1.0.1, increasing the waits reproduced the unchanged image, followed by a garage whose car and engine preview panels could still look empty. Opening the prompt before leaving fullscreen and pressing F11 while paused revealed the dialog. J then returned to the garage. No crash, lost save, fatal diagnostic or GPU process failure was recorded. Linux and the browser showed the prompt normally. These results do not establish native Windows race behavior.

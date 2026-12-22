@@ -1,0 +1,286 @@
+{
+  "version": "1.0.1",
+  "status": "passed",
+  "macStatic": {
+    "mac-x64": {
+      "binaries": 14,
+      "codePages": 56968,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "status": "passed"
+    },
+    "mac-arm64": {
+      "binaries": 14,
+      "codePages": 55538,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "status": "passed"
+    }
+  },
+  "runs": {
+    "wine": [
+      {
+        "case": "cold",
+        "launched": "2026-12-22T17:39:47.232+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.826,
+        "firstVisibleSha256": "75df9ee1b0be5ad68f44f14105ca7081b5e91086e0fb60b27753cf67fc171a30",
+        "audioPeak": 16596,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "status": "passed"
+      },
+      {
+        "case": "cold",
+        "launched": "2026-12-22T17:39:52.478+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.017,
+        "firstVisibleSha256": "214b6814299739889656717e8483b1d8c38b4b6e598603dc97dc22d21760ee02",
+        "audioPeak": 10579,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "status": "passed"
+      },
+      {
+        "case": "cold",
+        "launched": "2026-12-22T17:39:56.886+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.397,
+        "firstVisibleSha256": "5e9e90675f708dd6d0e92f5268788cc21b0ee872d7e97930ecc536a28e41e0b9",
+        "audioPeak": 16591,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "status": "passed"
+      },
+      {
+        "case": "create",
+        "launched": "2026-12-22T17:40:01.636+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.346,
+        "firstVisibleSha256": "aa453aaad6399366dc0eb7b06d7139532115ddca6db9ff31df375e4fb92d50bb",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      },
+      {
+        "case": "resume",
+        "launched": "2026-12-22T17:40:17.844+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.346,
+        "firstVisibleSha256": "b60a28fe499eb63a3f6ca347142d0a7b82839cad95d9487644fb52838ddc577b",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      },
+      {
+        "case": "resume",
+        "launched": "2026-12-22T17:40:33.866+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 2.99,
+        "firstVisibleSha256": "38bb92856a435e13beac497dfa0d7338564aefea0a3bde5d1d6de8206113cb01",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      },
+      {
+        "case": "drive",
+        "launched": "2026-12-22T17:40:50.135+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 2.962,
+        "firstVisibleSha256": "38bb92856a435e13beac497dfa0d7338564aefea0a3bde5d1d6de8206113cb01",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "introMatches": 2,
+        "roadDifference": 80.0,
+        "status": "passed"
+      },
+      {
+        "case": "resume",
+        "launched": "2026-12-22T17:41:30.270+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.404,
+        "firstVisibleSha256": "b60a28fe499eb63a3f6ca347142d0a7b82839cad95d9487644fb52838ddc577b",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      },
+      {
+        "case": "drive",
+        "launched": "2026-12-22T17:42:58.323+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.774,
+        "firstVisibleSha256": "b60a28fe499eb63a3f6ca347142d0a7b82839cad95d9487644fb52838ddc577b",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "introMatches": 2,
+        "roadDifference": 79.0,
+        "status": "passed"
+      },
+      {
+        "case": "resume",
+        "launched": "2026-12-22T17:43:43.775+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.397,
+        "firstVisibleSha256": "b60a28fe499eb63a3f6ca347142d0a7b82839cad95d9487644fb52838ddc577b",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      },
+      {
+        "case": "drive",
+        "launched": "2026-12-22T17:48:18.774+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 4.155,
+        "firstVisibleSha256": "5e9e90675f708dd6d0e92f5268788cc21b0ee872d7e97930ecc536a28e41e0b9",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "introMatches": 2,
+        "roadDifference": 80.0,
+        "status": "passed"
+      },
+      {
+        "case": "resume",
+        "launched": "2026-12-22T17:49:12.511+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.352,
+        "firstVisibleSha256": "38bb92856a435e13beac497dfa0d7338564aefea0a3bde5d1d6de8206113cb01",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      },
+      {
+        "case": "drive",
+        "launched": "2026-12-22T17:49:57.989+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.37,
+        "firstVisibleSha256": "c1be612c2687541764c93879fe581dad7236f038e8eeb322f4f5c363af3edc53",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "introMatches": 2,
+        "roadDifference": 80.0,
+        "status": "passed"
+      },
+      {
+        "case": "resume",
+        "launched": "2026-12-22T17:50:44.789+00:00",
+        "wine": "wine-11.23 (Staging)",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 3.37,
+        "firstVisibleSha256": "c1be612c2687541764c93879fe581dad7236f038e8eeb322f4f5c363af3edc53",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gpuFailures": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      }
+    ],
+    "linux": [
+      {
+        "case": "create",
+        "launched": "2026-12-22T17:41:47.226+00:00",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 1.867,
+        "firstVisibleSha256": "4840e6d9a19e8f810cb27a4d83eb9c111e32239417b948a876e1df15a902e461",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gamePickerMatched": true,
+        "status": "passed"
+      },
+      {
+        "case": "drive",
+        "launched": "2026-12-22T17:41:59.129+00:00",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 1.903,
+        "firstVisibleSha256": "cabbd1423ad3e4987802d70f67171f1e4906f2d6a7698191af8c228a97b06fe1",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gamePickerMatched": true,
+        "restoreMatched": true,
+        "introMatches": 2,
+        "roadDifference": 81.0,
+        "status": "passed"
+      },
+      {
+        "case": "resume",
+        "launched": "2026-12-22T17:42:33.163+00:00",
+        "exitCode": 0,
+        "preInputMatches": 2,
+        "firstVisibleSeconds": 1.516,
+        "firstVisibleSha256": "e27587b0d7d7906802bf25f219bf7911907e2f5715c522a2d62f6d5da9080812",
+        "audioPeak": 32768,
+        "fatals": 0,
+        "gamePickerMatched": true,
+        "restoreMatched": true,
+        "status": "passed"
+      }
+    ]
+  },
+  "webBuild": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+  "packages": {
+    "RedCat-De-Snelle-Sommenrace-1.0.1-linux-x64.tar.gz": {
+      "bytes": 248354890,
+      "sha256": "eb9eee6e40d9dc74d97fc7a41605362ea860f46a078734258c3ef9221ec61caa"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.1-win-x64.zip": {
+      "bytes": 283429925,
+      "sha256": "a8fa6ffed6cfd23e4b07ad74f91dbef671a456e1e9a779d3520edb1bc3effbe5"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.1-mac-arm64.zip": {
+      "bytes": 243866794,
+      "sha256": "e08a1cee931a5310f7a0f9d2833c4bafc13ceda5cb7c74734f87e772b0d878fc"
+    },
+    "RedCat-De-Snelle-Sommenrace-1.0.1-mac-x64.zip": {
+      "bytes": 248950608,
+      "sha256": "54f5b713f8ddb31cfa611b668d27f4e23eaef8fe61847890b9ddede4b9ce1aa6"
+    }
+  }
+}

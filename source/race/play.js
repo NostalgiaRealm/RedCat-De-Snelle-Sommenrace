@@ -1,5 +1,6 @@
 import {D3DRenderer} from '../render/d3d-renderer.js';
 import {raceSkip} from '../rrm/skip-race.js';
+import {RaceTiming,TICK_SECONDS} from './timing.js';
 import {Race} from './engine.js';
 import {Input} from './input.js';
 import {$} from '../overlay.js';
@@ -16,9 +17,13 @@ export async function playRace({m,signal,root,ui,files,audio,save}){
   const race=new Race(m);
   host.render=new D3DRenderer(canvas,m,host);
   host.clock.origin=Date.now()%0x40000000;
-  let frames=0,last=0,from=0,frame,finish=false,skip;
+  const timing=new RaceTiming();
+  let frames=0,from=0,frame,finish=false,skip,paused=false;
   ui.onSuspend=value=>{
-    last=0;
+    if(paused===value)return;
+    paused=value;
+    timing.suspend();
+    frames=from=0;
     if(value)host.sounds.pauseAll();else host.sounds.resumeAll();
   };
   host.onDialog=async kind=>{
@@ -40,11 +45,11 @@ export async function playRace({m,signal,root,ui,files,audio,save}){
       const step=t=>{
         try{
           if(!ui.suspended&&!document.hidden&&!host.render.lost){
-            const elapsed=last?t-last:25;
-            if(elapsed>=24.8){
-              last=t;
+            const ticks=timing.advance(t);
+            for(let i=0;i<ticks;i++){
+              host.render.beginTick(timing.phase);
               host.input.poll();
-              const keep=race.tick(Math.min(.1,elapsed/1000));
+              const keep=race.tick(TICK_SECONDS);
               host.input.one.clear();
               skip.tick();
               if(!keep){resolve(true);return;}
@@ -56,13 +61,16 @@ export async function playRace({m,signal,root,ui,files,audio,save}){
                 $('continue').hidden=!done;
                 ui.release();
               }
+              if(ui.suspended||race.dialog)break;
+            }
+            if(host.render.display(timing.phase,ticks>0)){
               if(!from||t-from>1800){from=t;frames=0;}
               if(++frames>1&&t-from>=700){
                 $('fps').textContent=((frames-1)*1000/(t-from)).toFixed(1)+' fps';
                 frames=1;from=t;
               }
             }
-          }else{last=0;from=0;}
+          }else{timing.suspend();frames=from=0;}
           frame=requestAnimationFrame(step);
         }catch(e){reject(e)}
       };

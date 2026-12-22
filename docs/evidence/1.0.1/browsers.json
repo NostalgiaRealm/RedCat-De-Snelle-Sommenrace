@@ -1,0 +1,278 @@
+{
+  "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+  "engines": [
+    {
+      "engine": "chrome",
+      "version": "159.0.8154.112",
+      "steering": {
+        "start": 7,
+        "frame": 70,
+        "steer": 88.84693145751953,
+        "gas": 100,
+        "chunk": 0
+      },
+      "garage": {
+        "requests": 70,
+        "bytes": 146715497,
+        "refused": 0
+      },
+      "errors": []
+    },
+    {
+      "engine": "chromium",
+      "version": "145.0.7632.6",
+      "steering": {
+        "start": 25,
+        "frame": 66,
+        "steer": 77.18950653076172,
+        "gas": 88.66667175292969,
+        "chunk": 0
+      },
+      "garage": {
+        "requests": 70,
+        "bytes": 146715497,
+        "refused": 0
+      },
+      "errors": []
+    },
+    {
+      "engine": "firefox",
+      "version": "146.0.1",
+      "steering": {
+        "start": 4,
+        "frame": 68,
+        "steer": 88.8469467163086,
+        "gas": 100,
+        "chunk": 0
+      },
+      "garage": {
+        "requests": 70,
+        "bytes": 146715497,
+        "refused": 0
+      },
+      "errors": []
+    },
+    {
+      "engine": "webkit",
+      "version": "26.0",
+      "steering": {
+        "start": 4,
+        "frame": 68,
+        "steer": 88.8469467163086,
+        "gas": 100,
+        "chunk": 0
+      },
+      "garage": {
+        "requests": 70,
+        "bytes": 146715497,
+        "refused": 0
+      },
+      "errors": []
+    },
+    {
+      "engine": "Firefox (installed, WebDriver)",
+      "version": "162.0",
+      "passed": true,
+      "checks": [
+        "intro",
+        "groep 3",
+        "Spain",
+        "accelerate",
+        "exit to garage",
+        "saved slot"
+      ]
+    }
+  ],
+  "graphics": {
+    "browser": "159.0.8154.112",
+    "msaa": [
+      [
+        0,
+        false
+      ],
+      [
+        2,
+        false
+      ],
+      [
+        4,
+        false
+      ],
+      [
+        8,
+        false
+      ]
+    ],
+    "errors": [],
+    "fps": [
+      {
+        "t": 2493.5699999965727,
+        "text": "20.9 fps",
+        "visible": true
+      },
+      {
+        "t": 3208.619999997318,
+        "text": "60.0 fps",
+        "visible": true
+      }
+    ],
+    "settings": [
+      "auto-1",
+      "scale-0.25",
+      "scale-0.75",
+      "scale-1",
+      "scale-2",
+      "scale-5",
+      "scale-1",
+      "preset-360",
+      "preset-480",
+      "preset-600",
+      "preset-720",
+      "preset-900",
+      "preset-1080",
+      "preset-1440",
+      "msaa-0",
+      "msaa-2",
+      "msaa-4",
+      "msaa-8",
+      "auto-restored"
+    ],
+    "layouts": 8
+  },
+  "skip": {
+    "browser": "159.0.8154.112",
+    "ok": true,
+    "errors": [],
+    "controls": "Chromium keyboard and touchscreen, simulated standard gamepad button 2"
+  },
+  "audio": [
+    {
+      "version": "159.0.8154.112",
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+      "options": "00",
+      "driving": {
+        "start": 6,
+        "frame": 70,
+        "steer": 90.33401489257812,
+        "gas": 100,
+        "chunk": 0
+      },
+      "errors": []
+    },
+    {
+      "version": "159.0.8154.112",
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+      "options": "10",
+      "driving": {
+        "start": 6,
+        "frame": 70,
+        "steer": 90.33401489257812,
+        "gas": 100,
+        "chunk": 0
+      },
+      "errors": []
+    },
+    {
+      "version": "159.0.8154.112",
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+      "options": "01",
+      "driving": {
+        "start": 6,
+        "frame": 69,
+        "steer": 88.84693908691406,
+        "gas": 100,
+        "chunk": 0
+      },
+      "errors": []
+    },
+    {
+      "version": "159.0.8154.112",
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+      "options": "11",
+      "driving": {
+        "start": 6,
+        "frame": 69,
+        "steer": 88.84693908691406,
+        "gas": 100,
+        "chunk": 0
+      },
+      "errors": []
+    }
+  ],
+  "spelMemoryBytes": [
+    {
+      "peak": 28660544,
+      "program": "spel",
+      "allocs": 9026,
+      "reused": 176,
+      "live": 21531296,
+      "bump": 61024096,
+      "limit": 134217728,
+      "free": 71096480
+    },
+    {
+      "peak": 28606208,
+      "program": "spel",
+      "allocs": 9030,
+      "reused": 175,
+      "live": 21581264,
+      "bump": 60965744,
+      "limit": 134217728,
+      "free": 71154832
+    },
+    {
+      "peak": 28640512,
+      "program": "spel",
+      "allocs": 9024,
+      "reused": 173,
+      "live": 21483536,
+      "bump": 60999984,
+      "limit": 134217728,
+      "free": 71120592
+    }
+  ],
+  "preparedCases": {
+    "night": {
+      "ok": true,
+      "fixture": {
+        "group": 5,
+        "track": 2,
+        "league": 2,
+        "laps": 4,
+        "upgrade": 0,
+        "car": 3,
+        "cash": 2400,
+        "points": 48
+      },
+      "errors": []
+    },
+    "winter": {
+      "ok": true,
+      "fixture": {
+        "group": 8,
+        "track": 3,
+        "league": 1,
+        "laps": 5,
+        "upgrade": 1,
+        "car": 7,
+        "cash": 1800,
+        "points": 104
+      },
+      "errors": []
+    },
+    "quiz": {
+      "ok": true,
+      "fixture": {
+        "group": 3,
+        "track": 1,
+        "league": 3,
+        "laps": 3,
+        "upgrade": 0,
+        "car": 0,
+        "cash": 180,
+        "points": 0
+      },
+      "errors": []
+    }
+  }
+}

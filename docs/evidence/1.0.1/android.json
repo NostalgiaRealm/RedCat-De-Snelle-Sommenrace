@@ -1,0 +1,282 @@
+{
+  "chrome": "124.0.6367.219",
+  "cpu": 4,
+  "mbit": 10,
+  "rtt": 120,
+  "screen": "Physical size: 1080x2400",
+  "density": "Physical density: 420",
+  "errors": [],
+  "guestMiB": 3072,
+  "workerCpus": 1.5,
+  "workerMemoryGiB": 5,
+  "androidVersion": 15,
+  "marks": [
+    {
+      "label": "cold-film",
+      "ms": 13669,
+      "delta": 13669,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 11,
+      "transferred": 5889876,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "cold-skip",
+      "ms": 15339,
+      "delta": 1670,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 11,
+      "transferred": 5889876,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "cold-menu",
+      "ms": 18338,
+      "delta": 2999,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 16,
+      "transferred": 6842268,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "warm-film",
+      "ms": 3787,
+      "delta": 3787,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 11,
+      "transferred": 300,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "warm-skip",
+      "ms": 4506,
+      "delta": 719,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 12,
+      "transferred": 300,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "warm-menu",
+      "ms": 6385,
+      "delta": 1879,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 18,
+      "transferred": 300,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "registered",
+      "ms": 16177,
+      "delta": 9792,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 19,
+      "transferred": 1742986,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "intro",
+      "ms": 35570,
+      "delta": 19393,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 26,
+      "transferred": 7976627,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "brief",
+      "ms": 44473,
+      "delta": 8903,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 34,
+      "transferred": 11607670,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "start",
+      "ms": 46861,
+      "delta": 2388,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 34,
+      "transferred": 11607670,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "active",
+      "ms": 101874,
+      "delta": 55013,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 65,
+      "transferred": 61978666,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "exit",
+      "ms": 125511,
+      "delta": 23637,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 65,
+      "transferred": 61978666,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "garage",
+      "ms": 128266,
+      "delta": 2755,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 71,
+      "transferred": 61978666,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    },
+    {
+      "label": "saved",
+      "ms": 133582,
+      "delta": 5316,
+      "viewport": [
+        412,
+        811,
+        2.625
+      ],
+      "requests": 80,
+      "transferred": 61978666,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+    }
+  ],
+  "portrait": {
+    "viewport": [
+      412,
+      811,
+      2.625
+    ],
+    "css": [
+      412,
+      811
+    ],
+    "buffer": [
+      1082,
+      2129
+    ],
+    "collisions": []
+  },
+  "landscape": {
+    "viewport": [
+      915,
+      308,
+      2.625
+    ],
+    "css": [
+      915,
+      308
+    ],
+    "buffer": [
+      2402,
+      809
+    ],
+    "collisions": []
+  },
+  "return": {
+    "viewport": [
+      412,
+      811,
+      2.625
+    ],
+    "css": [
+      412,
+      811
+    ],
+    "buffer": [
+      1082,
+      2129
+    ],
+    "collisions": []
+  },
+  "dual": {
+    "before": {
+      "frame": 130,
+      "steer": 0,
+      "gas": 0
+    },
+    "during": {
+      "frame": 170,
+      "steer": -99.5212173461914,
+      "gas": 84
+    }
+  },
+  "turn": {
+    "before": {
+      "frame": 320,
+      "steer": 0,
+      "gas": 0
+    },
+    "during": {
+      "frame": 362,
+      "steer": -99.58505249023438,
+      "gas": 86.33336639404297
+    }
+  },
+  "steer": {
+    "before": {
+      "frame": 514,
+      "steer": 0,
+      "gas": 0
+    },
+    "during": {
+      "frame": 557,
+      "steer": -99.64037322998047,
+      "gas": 88.66629791259766
+    }
+  },
+  "saved": true
+}

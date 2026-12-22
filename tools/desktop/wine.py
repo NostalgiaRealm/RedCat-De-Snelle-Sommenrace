@@ -299,13 +299,16 @@ exec wine redcatsommenrace.exe
         diff=distance(before.crop((300,225,980,660)), road.crop((300,225,980,660)))
         self.report['trackDifference']=diff
         require(diff>4, 'Driving did not change the road image')
-        self.input('key F11')
-        time.sleep(1)
+        # Check the prompt in the same display mode as the driving sample.
+        # Also resize while paused and capture the windowed result.
         self.input('key Escape')
-        time.sleep(.7)
-        self.capture('confirm-quit')
-        self.input('key j')
         time.sleep(2)
+        self.capture('confirm-quit')
+        self.input('key F11')
+        time.sleep(2)
+        self.capture('windowed')
+        self.input('key j')
+        time.sleep(6)
         self.capture('after-race')
         self.input('keydown Alt_L', 'key F4', 'keyup Alt_L')
 

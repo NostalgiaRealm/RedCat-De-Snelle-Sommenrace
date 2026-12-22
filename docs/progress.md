@@ -1,6 +1,15 @@
 # Sommenrace release checklist
 
-See [version 1.0.0](releases/1.0.0.md) for the current release status and [functional parity](functional-parity.md) for the evidence and test scope.
+See [version 1.0.1](releases/1.0.1.md) for the current release status and [functional parity](functional-parity.md) for the evidence and test scope.
+
+## Frame rate update
+
+- [x] Separate the race clock from presentation and check steering, brakes, game time and distinct road views at higher rates.
+- [x] Repeat the [browser and mobile route](functional-parity.md#101-browser-checks) and complete the groep 3 race, questions, garage and save test.
+- [x] Check the [four packages](releases/1.0.1.md#desktop-verification), Wine and Linux offline play and both Mac signatures.
+- [x] Rehearse the upgrade from 1.0.0, local transfer failures, Debian placement, the switch and rollback.
+
+## Original release
 
 - [x] Verify the release and edition search, CD, raw sectors, collection, installation, 12 executable images and WinHelp records.
 - [x] Complete the indexed decompilation before implementation. Audit the Ghidra export, gaps, manual seeds, cross-references, controls, database, media and saved state. Compare with [the original](../original-game-decompiled/docs/reference.md).

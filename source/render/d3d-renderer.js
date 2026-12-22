@@ -1,6 +1,7 @@
 // Direct3DDevice2 / DirectDrawSurface2 output of the translated spel.dat.
 // The game supplies vertices, matrices, draw order, render states, surfaces,
 // paletted fonts and effects. The bridge keeps the guest's virtual video mode.
+import { Motion } from './motion.js';
 import { HudLayout } from '../host/hud-layout.js';
 import { decodeSurface, pixelRGBA } from './pixels.js';
 import { RenderTargets, dimensions } from './targets.js';
@@ -58,6 +59,7 @@ export class D3DRenderer {
   }
 
   setup() {
+    this.motion = new Motion();
     const gl = this.gl;
     this.streamV = this.streamI = 0;
     this.active = false;
@@ -115,6 +117,7 @@ export class D3DRenderer {
     this.dirty |= VIEWPORT;
     // The guest refreshes the static dashboard only on its first two flips.
     // Reconstruct that layer from the DirectDraw backing surface on reallocation.
+    if (previous !== this.targets.target) this.motion.valid = false;
     if (previous !== this.targets.target && this.dashboard) {
       const {surface, rect} = this.dashboard;
       this.blitToScreen(surface,rect,surface,rect,0);
@@ -243,6 +246,7 @@ export class D3DRenderer {
     const t = this.textureCache.get(surface);
     if (!t) return;
     if (t === this.batchTexture) this.flush();
+    this.motion.valid = false;
     this.gl.deleteTexture(t.handle);
     if (this.bound === t) this.bound = null;
     this.textureCache.delete(surface);
@@ -255,21 +259,27 @@ export class D3DRenderer {
   clear(flags) {
     this.flush();
     if (this.lost) return;
+    if (this.motion.capturing) this.motion.clear(this,flags);
+    this.clearViewport(flags,this.vp,this.background);
+  }
+
+  clearViewport(flags,vp,background) {
     const gl = this.gl;
     gl.bindFramebuffer(gl.FRAMEBUFFER,this.targets.target.scene);
     // The guest blits the 2D dashboard BEFORE it clears the world view.
     // 00480900 clears one active viewport, including the small 3D HUD insets.
     gl.enable(gl.SCISSOR_TEST);
-    gl.scissor(...this.layout.viewport(this.vp));
+    gl.scissor(...this.layout.viewport(vp));
     gl.depthMask(true);
     this.dirty |= STATE;
     gl.clearDepth(1);
-    gl.clearColor(...this.background);
+    gl.clearColor(...background);
     gl.clear((flags & 1 ? gl.COLOR_BUFFER_BIT : 0) | (flags & 2 ? gl.DEPTH_BUFFER_BIT : 0));
     gl.disable(gl.SCISSOR_TEST);
   }
 
   fillScreen(dst, dr, value) {
+    this.motion.valid = false;
     this.flush();
     if (this.lost) return;
     const gl = this.gl, l = this.layout;
@@ -340,6 +350,9 @@ export class D3DRenderer {
     // Rotate through GPU storage. Repeatedly overwriting byte zero forces
     // synchronization with the previous draw on some WebGL drivers.
     if (this.streamV+nv>MAX_VERTS || this.streamI+ni>MAX_INDICES) {
+      // Previously submitted batches may now overlap. The original frame
+      // is already drawn, but it is no longer safe to replay this tick.
+      if (this.motion.capturing) this.motion.valid = false;
       this.streamI = this.streamV = 0;
     }
     this.prim = prim;
@@ -355,6 +368,7 @@ export class D3DRenderer {
   drawIndexed(prim,vtype,p,n,ip,count) {
     if (this.lost || !n || !count) return;
     const tex = this.texture(this.host.renderState.texture,!!this.states[41]);
+    const mesh = p;
     let first = 0;
     if (ip && !(ip & 1) && n > 768 && count < n) {
       // The road mesh can hold an entire circuit. The visible range wraps
@@ -373,6 +387,7 @@ export class D3DRenderer {
       }
     }
     this.reserve(prim,vtype,n,count,tex,false);
+    if (!this.ni) this.mesh = mesh;
     // Packed overlay vertices are frequently unaligned (e.g. +0xd36 at
     // 00450de0). Preserve all 32 bytes including RHW, specular and BGRA.
     this.vertexData.set(this.m.u8.subarray(p,p+n*32),this.nv*32);
@@ -390,8 +405,21 @@ export class D3DRenderer {
 
   flush() {
     if (!this.ni || this.lost) return;
-    const gl = this.gl, s = this.states, u = this.scene.uniforms, image = this.image;
-    const tex = this.batchTexture, t = tex || this.fallback, l = this.layout;
+    const gl = this.gl, motion = this.motion;
+    this.bindScene();
+    gl.bufferSubData(gl.ARRAY_BUFFER,this.streamV*32,this.vertexData,0,this.nv*32);
+    gl.bufferSubData(gl.ELEMENT_ARRAY_BUFFER,this.streamI*4,this.indices,0,this.ni);
+    if (motion.capturing) {
+      motion.draw(this,motion.capture(this),motion.alpha);
+    } else this.drawBatch(this,this.matrices[1],this.matrices[2],this.matrices[3]);
+    this.streamV += this.nv;
+    this.streamI += this.ni;
+    this.nv = this.ni = 0;
+    this.batches++;
+  }
+
+  bindScene() {
+    const gl = this.gl;
     if (!this.active) {
       gl.bindFramebuffer(gl.FRAMEBUFFER,this.targets.target.scene);
       gl.useProgram(this.scene.program);
@@ -400,30 +428,41 @@ export class D3DRenderer {
       this.active = true;
       this.dirty |= STATE | VIEWPORT;
     }
-    gl.bufferSubData(gl.ARRAY_BUFFER,this.streamV*32,this.vertexData,0,this.nv*32);
-    gl.bufferSubData(gl.ELEMENT_ARRAY_BUFFER,this.streamI*4,this.indices,0,this.ni);
+  }
+
+  drawBatch(b,world,view,projection) {
+    const gl = this.gl, s = b.states, u = this.scene.uniforms, image = b.image;
+    const tex = b.batchTexture, t = tex || this.fallback, l = this.layout;
+    this.bindScene();
+    // A dashboard blit can consume the guest's view update before the
+    // road draw. Switch to the interpolated transforms on entry, and back
+    // to the original ones for insets, even without another SetTransform.
+    if (!!b.moving !== this.lastMoving) {
+      this.dirty |= WORLD | VIEW;
+      this.lastMoving = !!b.moving;
+    }
     if (image !== this.lastImage) this.dirty |= STATE | VIEWPORT;
-    if (this.type !== this.lastType) {
+    if (b.type !== this.lastType) {
       this.dirty |= VIEWPORT;
-      gl.uniform1i(u.vertexType,this.type);
-      this.lastType = this.type;
+      gl.uniform1i(u.vertexType,b.type);
+      this.lastType = b.type;
     }
     this.lastImage = image;
     const dirty = this.dirty;
     if (dirty & VIEWPORT) {
-      if (this.type === 3) {
+      if (b.type === 3) {
         gl.viewport(0,0,l.outW,l.outH);
-        const y = image || !this.vp ? l.y : l.anchorY(this.vp.y,this.vp.y+this.vp.height);
+        const y = image || !b.vp ? l.y : l.anchorY(b.vp.y,b.vp.y+b.vp.height);
         gl.uniform4f(u.screenMap,2*l.sx/l.outW,-2*l.sy/l.outH,-1/l.xr,1-2*y/l.outH);
       } else {
-        gl.viewport(...l.viewport(this.vp));
-        gl.uniform4fv(u.clipMap,this.clip);
+        gl.viewport(...l.viewport(b.vp));
+        gl.uniform4fv(u.clipMap,b.clip);
       }
     }
-    if (dirty & WORLD) gl.uniformMatrix4fv(u.world,false,this.matrices[1]);
-    if (dirty & VIEW) gl.uniformMatrix4fv(u.view,false,this.matrices[2]);
-    if (dirty & PROJECTION) gl.uniformMatrix4fv(u.projection,false,this.matrices[3]);
-    if (dirty & MATERIAL) gl.uniform4fv(u.material,this.material);
+    if (dirty & WORLD) gl.uniformMatrix4fv(u.world,false,world);
+    if (dirty & VIEW) gl.uniformMatrix4fv(u.view,false,view);
+    if (dirty & PROJECTION) gl.uniformMatrix4fv(u.projection,false,projection);
+    if (dirty & MATERIAL) gl.uniform4fv(u.material,b.material);
     if (dirty & STATE) {
       if (!image && s[7]) {
         gl.enable(gl.DEPTH_TEST);
@@ -447,7 +486,7 @@ export class D3DRenderer {
       gl.uniform1i(u.fogEnabled,!image && s[28] ? 1 : 0);
       gl.uniform1i(u.alphaTest,!image && s[15] ? 1 : 0);
       gl.uniform1f(u.alphaRef,s[24]/255);
-      gl.uniform3fv(u.fogColor,this.fogColor);
+      gl.uniform3fv(u.fogColor,b.fogColor);
     }
     this.dirty = 0;
     if (this.bound !== t) {
@@ -473,22 +512,44 @@ export class D3DRenderer {
     // D3DTLVERTEX holds absolute screen coordinates but still obeys the
     // current viewport. The 260-wide text panel overlaps the lap counter
     // unless clipped to its 200-wide bounds at 00451016.
-    const inset = !image && this.type === 3 && this.vp;
+    const inset = !image && b.type === 3 && b.vp;
     if (inset) {
       gl.enable(gl.SCISSOR_TEST);
-      gl.scissor(...l.viewport(this.vp));
+      gl.scissor(...l.viewport(b.vp));
     }
-    gl.drawElements(this.primitive[this.prim],this.ni,gl.UNSIGNED_INT,this.streamI*4);
-    this.streamV += this.nv;
-    this.streamI += this.ni;
+    gl.drawElements(this.primitive[b.prim],b.ni,gl.UNSIGNED_INT,b.streamI*4);
     if (inset) gl.disable(gl.SCISSOR_TEST);
-    this.nv = this.ni = 0;
-    this.batches++;
+  }
+
+  beginTick(alpha) {
+    // Leave at least half the ring for this scene. Replaying the previous
+    // tick is finished, so we can reuse its vertex and index ranges.
+    if (this.streamV > MAX_VERTS/2 || this.streamI > MAX_INDICES/2)
+      this.streamI = this.streamV = 0;
+    this.motion.begin(alpha);
+  }
+
+  display(alpha,updated) {
+    if (this.lost) return false;
+    this.motion.capturing = false;
+    if (!updated) {
+      this.dirty |= WORLD | VIEW | PROJECTION | MATERIAL;
+      if (!this.motion.replay(this,alpha)) return false;
+      this.dirty |= WORLD | VIEW | PROJECTION | MATERIAL;
+    }
+    this.present(false);
+    return true;
   }
 
   present(advance = true) {
     if (this.lost) return;
     this.flush();
+    if (advance) {
+      this.frame++;
+      this.lastFrame = {frame:this.frame,draws:this.draws,batches:this.batches,triangles:this.triangles};
+      this.draws = this.batches = this.triangles = 0;
+    }
+    if (this.motion.capturing) return;
     const gl = this.gl, u = this.screen.uniforms;
     this.active = false;
     this.bound = null;
@@ -513,11 +574,6 @@ export class D3DRenderer {
       gl.uniform2f(u.footprint,1/this.canvas.width,1/this.canvas.height);
       gl.drawArrays(gl.TRIANGLES,0,3);
       gl.bindTexture(gl.TEXTURE_2D,null);
-    }
-    if (advance) {
-      this.frame++;
-      this.lastFrame = {frame:this.frame,draws:this.draws,batches:this.batches,triangles:this.triangles};
-      this.draws = this.batches = this.triangles = 0;
     }
   }
 

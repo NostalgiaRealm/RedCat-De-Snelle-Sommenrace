@@ -1,0 +1,118 @@
+{
+  "version": "159.0.8154.112",
+  "gates": [
+    {
+      "lap": 0,
+      "chunk": 141,
+      "lhs": 8,
+      "rhs": 1,
+      "op": "-",
+      "correct": 7,
+      "given": 8,
+      "before": 10,
+      "after": 10
+    },
+    {
+      "lap": 1,
+      "chunk": 141,
+      "lhs": 8,
+      "rhs": 4,
+      "op": "-",
+      "correct": 4,
+      "given": 4,
+      "before": 45,
+      "after": 95
+    },
+    {
+      "lap": 2,
+      "chunk": 141,
+      "lhs": 5,
+      "rhs": 5,
+      "op": "-",
+      "correct": 0,
+      "given": 0,
+      "before": 125,
+      "after": 175
+    }
+  ],
+  "quiz": [
+    [
+      0,
+      12,
+      13,
+      190,
+      190
+    ],
+    [
+      1,
+      0,
+      0,
+      190,
+      205
+    ],
+    [
+      0,
+      13,
+      13,
+      205,
+      220
+    ],
+    [
+      1,
+      1,
+      1,
+      220,
+      235
+    ],
+    [
+      0,
+      10,
+      10,
+      235,
+      250
+    ]
+  ],
+  "balance": {
+    "cash": 250,
+    "rank": 1,
+    "league": 3,
+    "paint": 0,
+    "upgrade": 0,
+    "stage": 0,
+    "choice": 0,
+    "answer": 10,
+    "score": 0
+  },
+  "painted": {
+    "cash": 230,
+    "rank": 1,
+    "league": 3,
+    "paint": 2,
+    "upgrade": 0,
+    "stage": 0,
+    "choice": 0,
+    "answer": 10,
+    "score": 0
+  },
+  "saved": {
+    "name": "Pip",
+    "group": 3,
+    "slot": 0,
+    "savegame": 0,
+    "stage": 0,
+    "points": 8
+  },
+  "reopened": {
+    "cash": 230,
+    "rank": 1,
+    "league": 3,
+    "paint": 2,
+    "upgrade": 0,
+    "stage": 0,
+    "choice": 0,
+    "answer": 0,
+    "score": 8
+  },
+  "errors": [],
+  "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+}

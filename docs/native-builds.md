@@ -63,13 +63,13 @@ The development checks passed on the Dutch game index, both encodings and four r
 
 Use a Fedora-like Linux test host with Wine, bubblewrap, Xvfb, xauth, xdpyinfo, xte, Python with Pillow and X11 support, FFmpeg, pactl and parec. Use a user session with a running PulseAudio or PipeWire Pulse server. The helper creates its own monitor sink. It confines Wine to a fresh test directory, platform libraries, a private X display, audio socket and isolated network namespace. The original game files and source checkout stay outside that sandbox. The ordinary packaged executable receives no diagnostic launch flags.
 
-Prepare the comparison images from the same build. Each invocation below performs **one launch**. Run several cold starts before creating Pip. After creation, run several saved-profile restarts and the drive check. Use one new output directory per ZIP hash. Keep the same directory for its cold, create, resume and drive invocations. These commands illustrate a 1.0.0 build.
+Prepare the comparison images from the same build. Each invocation below performs **one launch**. Run several cold starts before creating Pip. After creation, run several saved-profile restarts and the drive check. Use one new output directory per ZIP hash. Keep the same directory for its cold, create, resume and drive invocations. These commands illustrate a 1.0.1 build.
 
 ```sh
 mkdir -p work/shell
 node --liftoff-only --wasm-num-compilation-tasks=1 tools/shell/check-display.mjs work/shell
-zipfile=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.0-win-x64.zip
-testdir=work/wine-portable-1.0.0
+zipfile=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.1-win-x64.zip
+testdir=work/wine-portable-1.0.1
 python3 -B tools/desktop/wine.py "$zipfile" --out "$testdir" --case cold
 python3 -B tools/desktop/wine.py "$zipfile" --out "$testdir" --case create
 python3 -B tools/desktop/wine.py "$zipfile" --out "$testdir" --case resume
@@ -99,8 +99,8 @@ Prepare the comparison frames once. Start each release in a new destination and 
 ```sh
 mkdir -p work/shell
 node --liftoff-only --wasm-num-compilation-tasks=1 tools/shell/check-display.mjs work/shell
-tarball=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.0-linux-x64.tar.gz
-testdir=work/linux-portable-1.0.0
+tarball=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.1-linux-x64.tar.gz
+testdir=work/linux-portable-1.0.1
 python3 -B tools/desktop/linux.py "$tarball" --out "$testdir" --case create
 python3 -B tools/desktop/linux.py "$tarball" --out "$testdir" --case drive
 python3 -B tools/desktop/linux.py "$tarball" --out "$testdir" --case resume
@@ -110,10 +110,10 @@ Create enters Pip in group 3, records the initial RedChat topics, selects an ans
 
 For a virtual display without accelerated graphics, repeat with `--mesa` and record that it requests GL through Mesa llvmpipe and overrides the Chromium software GPU blocklist for this private test only. `--load-seconds N` controls the wait before driving. Check the command, screenshots, `desktop.log`, monitor recording and `result.json` in each timestamped run directory. Keep the profile and raw recordings outside the release. A nonzero monitor peak confirms audio activity. Listen to the recording to verify the intended sound and timing.
 
-## Release 1.0.0 graphics prerequisites
+## Graphics prerequisites
 
 Use WebGL 2 capable graphics. On Wine the portable app requests ANGLE Vulkan when it sees both WINELOADER and WINECONFIGDIR. This follows RedCat SuperKarts eb1c3463. Default Direct3D through DXVK displayed both films but its GPU processes failed and WebGL 2 was unavailable at the track. Vulkan restored gameplay. No disabling of the renderer sandbox, GPU or browser security, forced repaints or opt-in to software WebGL was added to the application. Normal Windows, Linux and macOS startup paths keep Electron's default acceleration choices.
 
 For the verified hardware Wine setup, add `--render-node /dev/dri/renderD128` to **each** Wine command above. Check the node number for your host first. This exposes one GPU render node and read-only system hardware records to the disposable test container. It keeps the network, user data and source directories isolated. Without this option the helper uses a software ICD when installed. That configuration cannot establish hardware support. On Linux the dedicated Xvfb display has no attached GPU. The test-only `--mesa` option supplies Mesa llvmpipe with `--enable-gpu --use-angle=gl --ignore-gpu-blocklist`. These flags apply only to the private test.
 
-The [release checksums](releases/1.0.0-SHA256SUMS.txt) identify the packages. The Linux x64 build host used Python 3.15.3 for packaging and Python 3.12.13 for the web build. The optional archive fixture reads pinned downloads from the project cache or the Electron cache. Archive timestamps, directory and executable modes, uid/gid and tool inputs are normalized. Use the same tool versions for reproduction. Compare rebuilt archives and verify the enclosed [runtime receipt](evidence/web.json) separately.
+The [release checksums](releases/1.0.1-SHA256SUMS.txt) identify the packages. The Linux x64 build host used Python 3.15.3 for packaging and Python 3.12.13 for the web build. The optional archive fixture reads pinned downloads from the project cache or the Electron cache. Archive timestamps, directory and executable modes, uid/gid and tool inputs are normalized. Use the same tool versions for reproduction. Compare rebuilt archives and verify the enclosed [runtime receipt](evidence/web.json) separately.

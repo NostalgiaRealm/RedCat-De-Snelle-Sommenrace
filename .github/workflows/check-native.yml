@@ -33,7 +33,7 @@ jobs:
           ) }}
     runs-on: ${{ matrix.runner }}
     steps:
-      - name: Fetch the public 1.0.0 download and the test scripts
+      - name: Fetch the public 1.0.1 download and the test scripts
         shell: bash
         env:
           BUILD: ${{ matrix.build }}
@@ -41,11 +41,11 @@ jobs:
           set -euo pipefail
           mkdir check
           cd check
-          curl --proto '=https' -fLsS -o package.zip "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases/download/v1.0.0/RedCat-De-Snelle-Sommenrace-1.0.0-${BUILD}.zip"
+          curl --proto '=https' -fLsS -o package.zip "https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases/download/v1.0.1/RedCat-De-Snelle-Sommenrace-1.0.1-${BUILD}.zip"
           case "$BUILD" in
-            mac-arm64) DIGEST=068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8 ;;
-            mac-x64) DIGEST=eea41683c96f493b169a5e4eb30d7ddb4402d05d688d82f892f5884069255aca ;;
-            win-x64) DIGEST=2a60a228f2cb5f1ce2cfc3367a0296525c7aa6d6958265f3f04e014049238d06 ;;
+            mac-arm64) DIGEST=e08a1cee931a5310f7a0f9d2833c4bafc13ceda5cb7c74734f87e772b0d878fc ;;
+            mac-x64) DIGEST=54f5b713f8ddb31cfa611b668d27f4e23eaef8fe61847890b9ddede4b9ce1aa6 ;;
+            win-x64) DIGEST=a8fa6ffed6cfd23e4b07ad74f91dbef671a456e1e9a779d3520edb1bc3effbe5 ;;
             *) exit 2 ;;
           esac
           actual=$(openssl dgst -sha256 package.zip | awk '{print $NF}')

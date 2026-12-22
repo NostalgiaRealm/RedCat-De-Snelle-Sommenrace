@@ -41,15 +41,30 @@ The allocation guard uses the browser's texture, renderbuffer and viewport limit
 - A short run through the real compiled game's boot and 13 race ticks submitted 145,185 indexed elements including two resizes. Trimming each road section to the referenced interval reduced vertex and index transfers from 23,242,500 to 3,092,996 bytes. A capture of all indexed 32-byte vertices in draw order produced the same SHA-256 before and after the optimization, `092b0d74a08a892de9a5ed5cfb244f39485504f85f7c31eba0665104aaff551c`. This was a command-stream comparison. Browser rendering and frame timing require separate checks.
 - Chromium captures at 800 × 450 and 370 × 740 showed the progress strip, dashboard, lap counter, speedometer and animated insets after resizing during a race. Compare these elements against the original Windows evidence in `reference/race/`. See the [verification record](functional-parity.md) for broader browser and performance results.
 
+## Race timing since 1.0.1
+
+The old port skipped animation callbacks until at least 24.8 ms had passed. At 60 Hz this typically gave 30 drawings a second. Simply removing the wait would change braking. The recovered update in `spel.dat` at `0042ea4d` converts the increment from 40 times the timestep to an integer. In a three-second experiment with the brake held, the brake value reached 90 at 30 updates per second and stayed at zero at 60 and 120.
+
+[RaceTiming](../source/race/timing.js) accumulates elapsed wall time and feeds the same 1/30 second steps to the translated game regardless of display rate. It keeps the fractional part for rendering, drops suspended time and limits catch-up to 100 ms per callback. The race can still slow down under longer sustained stalls. The game polls input and advances the race, quiz gates and sound logic on native steps. The counter measures successful screen submissions.
+
+[Motion](../source/render/motion.js) keeps the last two sets of transforms. The [renderer](../source/render/d3d-renderer.js) reuses the current GPU geometry between ticks. It interpolates the main view and pairs objects by mesh and proximity. An animated part sharing the body transform can follow that body across a mesh change. Newly visible geometry uses the same camera. Camera cuts and large position jumps start fresh. The dashboard, text and inset views use the original transforms. The renderer restores the correct matrices when switching between those layers and the road, even when the game sets the camera before a dashboard blit.
+
+This adds up to one update of visual delay. A sharp turn, a changing mesh, a texture change or a new track segment can still show a discrete step. A discarded render target or overwritten buffer range prevents replay until the next complete scene. The technique builds on A2 Racer 4 and RedCat SuperKarts, with pairing specific to the shared matrix address in Sommenrace.
+
 ## Repeat the integrated checks
 
 Serve a complete web build using the [hosting instructions](hosting.md). Run each check separately on an otherwise idle machine. Use a fresh output directory for each run. Both scripts default to installed Chrome with hardware graphics. The optional `--chromium` and `--swiftshader` flags select Playwright Chromium and software rendering respectively. Record the reported device with the results.
 
 ```sh
 node tools/test/graphics.mjs http://127.0.0.1:8080/ work/graphics/run-1
+node --single-threaded tools/test/timing.mjs
 node tools/test/performance.mjs http://127.0.0.1:8080/ work/performance/run-1
+node tools/test/performance.mjs http://127.0.0.1:8080/ work/performance/display --native
+node tools/test/performance.mjs http://127.0.0.1:8080/ work/performance/unpaced --native --fast
 ```
 
 The graphics check uses two launches of a disposable profile. It controls the actual settings panel and observes WebGL renderbuffer sizes, sample counts, resolve texture dimensions, downsampling uniforms and canvas submissions. It checks the bounds of the race viewport and overlays after rotation and fullscreen changes. Screenshots allow manual comparison of the 3D image and original dashboard. Read `graphics.json` for the tested choices, unsupported sample levels, allocation fallback and layout conflicts. The gamepad is a standard-mapping stub. Touch comes from Chromium's input dispatcher. Physical device and Android results require their own checks.
 
 The performance check fixes the viewport at 800 × 360 CSS pixels and DPR 2. It requires Auto at 1× with MSAA off and a 1600 × 720 drawing buffer and scene target. It starts the real race, holds the accelerator, applies an 8× CPU slowdown through Chrome DevTools Protocol and allows warmup. The eight-second sample excludes screenshots, navigation and loading. Each row of `frames.json` records a canvas submission with an original game frame counter, pose, control state and game timestep. `performance.json` reports presentation intervals, browser animation callback duration, updated positions, sound sources and transition times. The recorded FPS counts completed submissions to the browser canvas. Measuring physical display scanout would require separate equipment. The test uses Playwright keyboard input to check steering after the timing interval and exits through the game's garage path. Results and any outstanding gaps belong in the [verification record](functional-parity.md).
+
+The timing test compares 150 updates of the compiled Spain race across five simulated display schedules. The browser test records the view matrix at the road draw. It requires distinct camera translations on more than 95% of the moving sample and checks elapsed game time, steering, braking and release. `--native` leaves CPU speed unchanged. Adding `--fast` disables Chrome’s frame limiter and vertical sync to stress the rendering path above 80 submissions per second. It does not measure a high-refresh monitor.
