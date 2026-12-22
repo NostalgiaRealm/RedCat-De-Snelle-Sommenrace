@@ -12,6 +12,8 @@ See [version 1.0.1](releases/1.0.1.md) for the current release status and [funct
 - [x] Upgrade the live entry, verify open tabs and saved settings, check both revisions, play the live race and follow the Ready to Play card.
 - [x] Verify both rendered release pages, source links, tags and all ten download hashes signed out.
 - [x] Check the native opening movie on Windows and Intel macOS.
+- [x] Compare the Apple silicon archive with 1.0.0 and its bundled resources with the Intel package.
+- [ ] Native 1.0.1 Apple silicon startup remains unverified. GitHub could not assign a runner in [three attempts](releases/1.0.1.md#apple-silicon).
 
 ## Original release
 

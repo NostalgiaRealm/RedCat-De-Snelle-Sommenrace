@@ -1,0 +1,75 @@
+{
+  "matchedResourcesInIntelBuild": 162,
+  "scope": "Static comparison only. Game revision directory names normalized to REVISION. No native launch.",
+  "versions": {
+    "1.0.0": "068f12516b0980290a0b9decbab44e35211696e981e0c4c7c3b2cabbdb72cea8",
+    "1.0.1": "e08a1cee931a5310f7a0f9d2833c4bafc13ceda5cb7c74734f87e772b0d878fc"
+  },
+  "entries": 703,
+  "unchanged": 688,
+  "changed": [
+    "Frameworks/RedCat Sommenrace Helper (GPU).app/Contents/Info.plist",
+    "Frameworks/RedCat Sommenrace Helper (GPU).app/Contents/MacOS/RedCat Sommenrace Helper (GPU)",
+    "Frameworks/RedCat Sommenrace Helper (Plugin).app/Contents/Info.plist",
+    "Frameworks/RedCat Sommenrace Helper (Plugin).app/Contents/MacOS/RedCat Sommenrace Helper (Plugin)",
+    "Frameworks/RedCat Sommenrace Helper (Renderer).app/Contents/Info.plist",
+    "Frameworks/RedCat Sommenrace Helper (Renderer).app/Contents/MacOS/RedCat Sommenrace Helper (Renderer)",
+    "Frameworks/RedCat Sommenrace Helper.app/Contents/Info.plist",
+    "Frameworks/RedCat Sommenrace Helper.app/Contents/MacOS/RedCat Sommenrace Helper",
+    "Info.plist",
+    "MacOS/RedCat Sommenrace",
+    "Resources/app/manifest.json",
+    "Resources/app/package.json",
+    "Resources/game/index.html.gz",
+    "Resources/game/r/REVISION/main.js.gz",
+    "_CodeSignature/CodeResources"
+  ],
+  "matchedArm64TextSections": {
+    "Frameworks/RedCat Sommenrace Helper (GPU).app/Contents/MacOS/RedCat Sommenrace Helper (GPU)": {
+      "bytes": 141020,
+      "sha256": "b479ff578cce704cb132b0dc6eeba6156825c8c72e6fb503b91ed4c16bff203f"
+    },
+    "Frameworks/RedCat Sommenrace Helper (Plugin).app/Contents/MacOS/RedCat Sommenrace Helper (Plugin)": {
+      "bytes": 141020,
+      "sha256": "b479ff578cce704cb132b0dc6eeba6156825c8c72e6fb503b91ed4c16bff203f"
+    },
+    "Frameworks/RedCat Sommenrace Helper (Renderer).app/Contents/MacOS/RedCat Sommenrace Helper (Renderer)": {
+      "bytes": 141020,
+      "sha256": "b479ff578cce704cb132b0dc6eeba6156825c8c72e6fb503b91ed4c16bff203f"
+    },
+    "Frameworks/RedCat Sommenrace Helper.app/Contents/MacOS/RedCat Sommenrace Helper": {
+      "bytes": 141020,
+      "sha256": "b479ff578cce704cb132b0dc6eeba6156825c8c72e6fb503b91ed4c16bff203f"
+    },
+    "MacOS/RedCat Sommenrace": {
+      "bytes": 348,
+      "sha256": "2b05c409f2800a91c6adac4f3bff7027871da534c31a29f669ac311cd412d672"
+    }
+  },
+  "changedVersionFields": {
+    "Frameworks/RedCat Sommenrace Helper (GPU).app/Contents/Info.plist": [
+      "CFBundleShortVersionString",
+      "CFBundleVersion"
+    ],
+    "Frameworks/RedCat Sommenrace Helper (Plugin).app/Contents/Info.plist": [
+      "CFBundleShortVersionString",
+      "CFBundleVersion"
+    ],
+    "Frameworks/RedCat Sommenrace Helper (Renderer).app/Contents/Info.plist": [
+      "CFBundleShortVersionString",
+      "CFBundleVersion"
+    ],
+    "Frameworks/RedCat Sommenrace Helper.app/Contents/Info.plist": [
+      "CFBundleShortVersionString",
+      "CFBundleVersion"
+    ],
+    "Info.plist": [
+      "CFBundleShortVersionString",
+      "CFBundleVersion"
+    ],
+    "Resources/app/package.json": [
+      "version"
+    ]
+  },
+  "allModesMatched": true
+}
