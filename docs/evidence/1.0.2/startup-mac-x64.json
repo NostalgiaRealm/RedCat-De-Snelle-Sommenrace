@@ -1,0 +1,66 @@
+{
+  "os": "15.8.3",
+  "arch": "x86_64",
+  "start": "2026-12-24T13:42:59.757455+00:00",
+  "frames": [
+    {
+      "time": "2026-12-24T13:43:00.767013+00:00",
+      "elapsed": 1.009,
+      "file": "desktop-01.png",
+      "status": 0,
+      "bytes": 161313
+    },
+    {
+      "time": "2026-12-24T13:43:02.971155+00:00",
+      "elapsed": 3.212,
+      "file": "desktop-02.png",
+      "status": 0,
+      "bytes": 161484
+    },
+    {
+      "time": "2026-12-24T13:43:03.455187+00:00",
+      "elapsed": 3.695,
+      "file": "desktop-03.png",
+      "status": 0,
+      "bytes": 161565
+    },
+    {
+      "time": "2026-12-24T13:43:04.762364+00:00",
+      "elapsed": 5.002,
+      "file": "desktop-05.png",
+      "status": 0,
+      "bytes": 185716
+    },
+    {
+      "time": "2026-12-24T13:43:07.831987+00:00",
+      "elapsed": 8.07,
+      "file": "desktop-08.png",
+      "status": 0,
+      "bytes": 387047
+    },
+    {
+      "time": "2026-12-24T13:43:11.831276+00:00",
+      "elapsed": 12.067,
+      "file": "desktop-12.png",
+      "status": 0,
+      "bytes": 609152
+    },
+    {
+      "time": "2026-12-24T13:43:16.833727+00:00",
+      "elapsed": 17.067,
+      "file": "desktop-17.png",
+      "status": 0,
+      "bytes": 727245
+    },
+    {
+      "time": "2026-12-24T13:43:23.785898+00:00",
+      "elapsed": 24.016,
+      "file": "desktop-24.png",
+      "status": 0,
+      "bytes": 750372
+    }
+  ],
+  "runningAtEnd": true,
+  "exit": 0,
+  "end": "2026-12-24T13:43:24.838854+00:00"
+}

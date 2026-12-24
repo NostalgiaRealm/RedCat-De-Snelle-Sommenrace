@@ -23,7 +23,8 @@ See [version 1.0.1](releases/1.0.1.md) for the current release status and [funct
 - [x] Repeat Android, Windows under Wine, Linux and Mac signature checks on the [1.0.2 packages](releases/1.0.2.md#checks).
 - [x] Rehearse the website upgrade from 1.0.1 over local HTTPS.
 - [ ] Capture the original league and closing pages. The quiz and result pages have Wine pictures only.
-- [ ] Verify the public downloads and the live website after publication.
+- [x] Verify the [public downloads and the live website](releases/1.0.2.md#public-website) after publication.
+- [ ] Native 1.0.2 Apple silicon startup remains unverified.
 
 ## Original release
 

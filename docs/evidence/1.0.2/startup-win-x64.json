@@ -1,0 +1,151 @@
+{
+  "platform": "Windows x64",
+  "osVersion": "10.0.26100.0",
+  "source": "CopyFromScreen, visible application client area before input",
+  "samples": [
+    {
+      "utc": "2026-12-24T13:42:53.5012255+00:00",
+      "elapsedMs": 543,
+      "status": "window-not-ready"
+    },
+    {
+      "utc": "2026-12-24T13:42:54.0982138+00:00",
+      "elapsedMs": 1141,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-01141ms.png",
+      "sha256": "6b750efee90a01f3ec3088a0907e4436f57d2ab45a95851c178ff2760592b74c"
+    },
+    {
+      "utc": "2026-12-24T13:42:54.5584680+00:00",
+      "elapsedMs": 1600,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-01600ms.png",
+      "sha256": "784d525f9c1adebc78b737b3d88552c2ad9a6b9dfd87495b277f145c5f61296f"
+    },
+    {
+      "utc": "2026-12-24T13:42:55.2589552+00:00",
+      "elapsedMs": 2301,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-02301ms.png",
+      "sha256": "b10dd5b2e06b3f8f3c27d5bc0f8627044c2473c059aa64db16e0773e4547be2e"
+    },
+    {
+      "utc": "2026-12-24T13:42:56.0595703+00:00",
+      "elapsedMs": 3101,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-03101ms.png",
+      "sha256": "f6b4decb69bfd8d983b651e6038d0f9972753d59e0a41ff844ad4216cb7b3c4c"
+    },
+    {
+      "utc": "2026-12-24T13:42:56.9593018+00:00",
+      "elapsedMs": 4001,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-04001ms.png",
+      "sha256": "bd2cf61a5fb19b308015a23beb05a966e52181589cd5c8ff48ae655085a5d04d"
+    },
+    {
+      "utc": "2026-12-24T13:42:57.9592764+00:00",
+      "elapsedMs": 5001,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-05001ms.png",
+      "sha256": "ecf9ad10395fee5c01b910e82950e46231b52633fc29de6c6782408fa9b2aefd"
+    },
+    {
+      "utc": "2026-12-24T13:42:59.4601074+00:00",
+      "elapsedMs": 6502,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-06502ms.png",
+      "sha256": "d5c5ce78b528c4f42851029c2b8f09593597da763dafb0e617148ff964248000"
+    },
+    {
+      "utc": "2026-12-24T13:43:01.4585839+00:00",
+      "elapsedMs": 8500,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-08500ms.png",
+      "sha256": "a3c156fc2bc7643d20491c933cb51512a7176b3cb38c2f32bb0d4fecbe6f4373"
+    },
+    {
+      "utc": "2026-12-24T13:43:03.9592801+00:00",
+      "elapsedMs": 11001,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-11001ms.png",
+      "sha256": "cebc201e8273a07a9950dd89807871852b4879bb34a90314e52031d88cc19a6c"
+    },
+    {
+      "utc": "2026-12-24T13:43:06.9600377+00:00",
+      "elapsedMs": 14002,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-14002ms.png",
+      "sha256": "e1e40b14de43af84c85735c2e12cb8bff1de0a083f3ff319a9b9667f6996dc41"
+    },
+    {
+      "utc": "2026-12-24T13:43:10.4608274+00:00",
+      "elapsedMs": 17503,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-17503ms.png",
+      "sha256": "8a62231ef6741eef77de28ef8049a2735fe2dcf20f5db5de336ef43fc1f4efa7"
+    },
+    {
+      "utc": "2026-12-24T13:43:14.4600706+00:00",
+      "elapsedMs": 21502,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-21502ms.png",
+      "sha256": "ad088bb017109d7001ee6d17e2d3367e6c5cf5246a20eb247658f6bfcb34bd16"
+    },
+    {
+      "utc": "2026-12-24T13:43:18.9597693+00:00",
+      "elapsedMs": 26001,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-26001ms.png",
+      "sha256": "ed1cef0784ef83717019cffaf4b51bee53f682dfb6529a740621c83c00149df2"
+    },
+    {
+      "utc": "2026-12-24T13:43:22.9596368+00:00",
+      "elapsedMs": 30001,
+      "status": "captured",
+      "width": 1000,
+      "height": 673,
+      "file": "desktop-30001ms.png",
+      "sha256": "e181f4ef4a989fe821da355f51712a6e21bfc70f72734de0463ab0ecb538640a"
+    }
+  ],
+  "closeRequested": true,
+  "exited": true,
+  "reviewRequired": true,
+  "packageSha256": "175914285031c74d64df001d66c7276d1c0a9fa8978805173adedd3e694506a2",
+  "gameVersion": "1.0.2",
+  "electronVersion": "45.3.2",
+  "exeSha256": "7ae7a76540172dba12a731974dac752be374ca1c35b3d0833ce7db60a07c8a3d",
+  "startUtc": "2026-12-24T13:42:52.9533937+00:00",
+  "closeAfterMs": 30062,
+  "exitCode": 0,
+  "elapsedMs": 30164,
+  "finishUtc": "2026-12-24T13:43:23.1224455+00:00",
+  "captured": 14
+}

@@ -1,0 +1,165 @@
+{
+ "address": "https://games.nostalgiarealm.com/redcatsommenrace/",
+ "build": "841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66",
+ "receipt": "1d4754d6e7633f63ff3e2beb57ebb6c4f51c0e182931128f414a2a9c0c8e28b7",
+ "before": [
+  "v1.0.1-500af3ef1980d2c1-web",
+  "v1.0.0-384f894b91323fc6-keep-500af3ef1980d2c1"
+ ],
+ "after": [
+  "v1.0.2-841a63ea1368a042-web",
+  "v1.0.1-500af3ef1980d2c1-keep-841a63ea1368a042"
+ ],
+ "switched": "2026-12-24T13:40:46.426Z",
+ "rehearsal": {
+  "ok": true,
+  "steps": [
+   {
+    "operation": "status",
+    "checks": [
+     {
+      "requests": 149,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+     }
+    ]
+   },
+   {
+    "operation": "switch",
+    "checks": [
+     {
+      "requests": 149,
+      "build": "841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66"
+     },
+     {
+      "requests": 34,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+     }
+    ]
+   },
+   {
+    "operation": "rollback",
+    "checks": [
+     {
+      "requests": 149,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b"
+     },
+     {
+      "requests": 34,
+      "build": "841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66"
+     }
+    ]
+   }
+  ]
+ },
+ "signedOut": {
+  "current": {
+   "ok": true,
+   "requests": 149,
+   "statuses": {
+    "200": 100,
+    "206": 17,
+    "404": 16,
+    "416": 16
+   }
+  },
+  "previousBuild": {
+   "ok": true,
+   "requests": 34,
+   "statuses": {
+    "200": 9,
+    "206": 9,
+    "404": 8,
+    "416": 8
+   }
+  },
+  "http2": {
+   "ok": true,
+   "requests": 20,
+   "statuses": {
+    "200": 4,
+    "206": 4,
+    "304": 4,
+    "404": 4,
+    "416": 4
+   }
+  }
+ },
+ "browser": {
+  "ok": true,
+  "errors": [],
+  "network": {
+   "requests": 359,
+   "reusedFromDisk": 118,
+   "validatorsCompared": 125
+  },
+  "sessions": [
+   {
+    "name": "return-before",
+    "phase": "before",
+    "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+    "browser": "159.0.8154.112",
+    "requests": 25,
+    "diskHits": 0
+   },
+   {
+    "name": "open-tab",
+    "phase": "before",
+    "route": "r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/",
+    "browser": "159.0.8154.112",
+    "requests": 90,
+    "diskHits": 26
+   },
+   {
+    "name": "tab-restart",
+    "phase": "after",
+    "route": "r/841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66/",
+    "browser": "159.0.8154.112",
+    "requests": 22,
+    "diskHits": 0
+   },
+   {
+    "name": "return-after",
+    "phase": "after",
+    "route": "r/841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66/",
+    "browser": "159.0.8154.112",
+    "requests": 90,
+    "diskHits": 26
+   },
+   {
+    "name": "returning-restart",
+    "phase": "after",
+    "route": "r/841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66/",
+    "browser": "159.0.8154.112",
+    "requests": 22,
+    "diskHits": 21
+   },
+   {
+    "name": "clean",
+    "phase": "after",
+    "route": "r/841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66/",
+    "browser": "159.0.8154.112",
+    "requests": 88,
+    "diskHits": 26
+   },
+   {
+    "name": "clean-restart",
+    "phase": "after",
+    "route": "r/841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66/",
+    "browser": "159.0.8154.112",
+    "requests": 22,
+    "diskHits": 19
+   }
+  ]
+ },
+ "diploma": {
+  "engine": "Chromium 145.0.7632.6",
+  "test": "tools/test/diploma.mjs on the public address",
+  "status": "passed",
+  "identicalPictures": [
+   "diploma",
+   "scores-full",
+   "pick-down",
+   "race-menu"
+  ]
+ }
+}
