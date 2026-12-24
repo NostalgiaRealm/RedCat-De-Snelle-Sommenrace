@@ -1,6 +1,6 @@
 # RedCat Rekenen 2 – De Snelle Sommenrace
 
-Maintain the Dutch Windows CD port and the indexed recovery together. Read [README](README.md), [the test and differences record](docs/functional-parity.md), [progress](docs/progress.md), [the release record](docs/releases/1.0.1.md) and [the recovery guide](original-game-decompiled/LLM_GUIDE.md) first. Use the repository root as the working directory. Work on copies. Keep original media unchanged, profiles and deployment credentials private, and unrelated projects untouched.
+Maintain the Dutch Windows CD port and the indexed recovery together. Read [README](README.md), [the test and differences record](docs/functional-parity.md), [progress](docs/progress.md), [the release record](docs/releases/1.0.2.md) and [the recovery guide](original-game-decompiled/LLM_GUIDE.md) first. Use the repository root as the working directory. Work on copies. Keep original media unchanged, profiles and deployment credentials private, and unrelated projects untouched.
 
 ## Where the game runs
 
@@ -35,6 +35,10 @@ EVIDENCE=work/firefox node tools/test/firefox.mjs "$url"
 node tools/test/journey.mjs "$url" work/journey
 node tools/test/variants.mjs "$url" work/variants
 node tools/test/graphics.mjs "$url" work/graphics
+node tools/test/diploma.mjs "$url" work/diploma chromium firefox webkit chrome
+node tools/test/racemenu.mjs "$url" work/racemenu chromium firefox webkit chrome
+node tools/test/screens.mjs "$url" docs/screens/port
+node tools/screens.mjs check docs/screens.json --out work/screens
 node tools/test/skip.mjs "$url" work/skip
 SOUND=01 node tools/test/sound.mjs "$url" work/music-off
 node tools/test/heap.mjs work/heap
@@ -44,6 +48,7 @@ node tools/test/performance.mjs "$url" work/refresh --native
 node tools/test/performance.mjs "$url" work/unpaced --native --fast
 ```
 
+* Every screen belongs in [docs/screens.json](docs/screens.json) with a picture of the original or other evidence. After a change to a menu, run `tools/test/screens.mjs` on the served build, then `tools/screens.mjs check`. A screen that differs needs a fix or a stated reason.
 * The Chrome journey uses real keyboard and pointer input with read-only telemetry. Night, winter, engine changes and league results use fixtures. All 24 banks and 52 book entries have separate checks. Do not equate synthetic results with a complete championship. Repeat the sound test with 00, 10 and 11 for the remaining combinations of music and effects. The [functional record](docs/functional-parity.md) distinguishes Playwright engines, installed browsers, the emulator, reference Wine and desktop packages.
 * Android testing uses `tools/test/android.mjs` with a dedicated emulator, explicit ANDROID_SERIAL and a reversed local port. It changes the test device's orientation. Recheck simultaneous steering and pedals in both orientations. The slow Android test reduced time to the interactive menu from 13.183 to 8.095 seconds. At 1× native on throttled desktop Chrome the 1.0.1 race averaged 60.01 FPS with 1600 × 720 actual pixels. Check distinct camera matrices and game time as well as canvas submissions. Retain the 30 Hz simulation because higher native update rates can disable the integer brake. The unpaced test measures submissions only. Race allocator headroom exceeded 71 MB over three cycles. These measurements do not establish end-of-game or physical phone performance.
 * Preserve the demonstrated steering, throttle and brake bindings and multi-touch releases. Repeat F9, three-finger, stick chord and skip checks with the button enabled and disabled. Exercise 0.25× through 5× and the separate MSAA settings on a live road. Verify actual dimensions, fallback, settings and input after resize or fullscreen.

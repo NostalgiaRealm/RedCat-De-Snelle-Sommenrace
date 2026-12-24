@@ -1,0 +1,147 @@
+{
+  "builds": {
+    "url": "https://games.nostalgiarealm.com/redcatsommenrace/",
+    "simulated": false,
+    "old": {
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+      "html": [
+        68211,
+        "ee6387b8813b6e420120b32ec702ddb152ef526adfd3fd254e9600fae0afa15b"
+      ],
+      "main": [
+        157035,
+        "d988535a37ec6f3ac77313dabbe8c37d774dbb1c57f55c805fe39feb03c5a869"
+      ],
+      "index": [
+        156998,
+        "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7"
+      ],
+      "game_files": 88,
+      "verified_game_bytes": 214916948,
+      "sidecars": 88
+    },
+    "current": {
+      "build": "841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66",
+      "html": [
+        68897,
+        "2cee83618d724e61bf69ab54e4d4c70d8d711d09d29f84245a3ee9e6de82b914"
+      ],
+      "main": [
+        166288,
+        "5acc9c3cf996db56af6551bc4ee6f9334d68046c547821d1a4ca17f4f1a45a39"
+      ],
+      "index": [
+        156998,
+        "ec65f1808459d3035d0d98e85ea8139661c2088f4256e7660da2572cb99b4cf7"
+      ],
+      "game_files": 88,
+      "verified_game_bytes": 214916948,
+      "sidecars": 88
+    }
+  },
+  "upgrade": {
+    "channel": "chrome",
+    "ok": true,
+    "errors": [],
+    "network": {
+      "requests": 238,
+      "wireBytes": 270712044,
+      "ranges": 9,
+      "diskHits": 120
+    },
+    "start": "2026-12-24T13:24:37.479Z",
+    "end": "2026-12-24T13:24:56.989Z"
+  },
+  "validators": [
+    {
+      "path": "/redcatsommenrace/r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/game/intro.webm",
+      "request": {
+        "Accept-Encoding": "identity",
+        "Range": "bytes=17-127"
+      },
+      "status": 206,
+      "headers": {
+        "ETag": "\"0d84b4b19df8474d8a1f37e535a05b4ebb32a6a4978b6e0ca35c57c7e74af4ab\"",
+        "Last-Modified": "Thu, 24 Dec 2026 13:22:34 GMT",
+        "Content-Range": "bytes 17-127/6233341",
+        "Content-Length": "111"
+      },
+      "byte_match": true,
+      "body": [
+        111,
+        "d40c96533cb7cdcbb5d8f97bf9a0e2f3f0eba7206c80c64154cdc7042f8f40dc"
+      ]
+    },
+    {
+      "path": "/redcatsommenrace/r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/game/intro.webm",
+      "request": {
+        "Accept-Encoding": "identity",
+        "Range": "bytes=17-127"
+      },
+      "status": 206,
+      "headers": {
+        "ETag": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\"",
+        "Last-Modified": "Thu, 24 Dec 2026 13:23:34 GMT",
+        "Content-Range": "bytes 17-127/6233341",
+        "Content-Length": "111"
+      },
+      "byte_match": true,
+      "body": [
+        111,
+        "d40c96533cb7cdcbb5d8f97bf9a0e2f3f0eba7206c80c64154cdc7042f8f40dc"
+      ]
+    },
+    {
+      "path": "/redcatsommenrace/r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/game/intro.webm",
+      "request": {
+        "Accept-Encoding": "identity",
+        "Range": "bytes=17-127",
+        "If-Range": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\""
+      },
+      "status": 206,
+      "headers": {
+        "ETag": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\"",
+        "Last-Modified": "Thu, 24 Dec 2026 13:23:34 GMT",
+        "Content-Range": "bytes 17-127/6233341",
+        "Content-Length": "111"
+      },
+      "byte_match": true,
+      "body": [
+        111,
+        "d40c96533cb7cdcbb5d8f97bf9a0e2f3f0eba7206c80c64154cdc7042f8f40dc"
+      ]
+    },
+    {
+      "path": "/redcatsommenrace/r/500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b/game/intro.webm",
+      "request": {
+        "Accept-Encoding": "identity",
+        "Range": "bytes=17-127",
+        "If-Range": "\"0d84b4b19df8474d8a1f37e535a05b4ebb32a6a4978b6e0ca35c57c7e74af4ab\""
+      },
+      "status": 200,
+      "headers": {
+        "ETag": "\"0c5ac1c7a0c21f72a2439a43965467721d994509ea7c98deac6ad6c096d0c58b\"",
+        "Last-Modified": "Thu, 24 Dec 2026 13:23:34 GMT",
+        "Content-Range": null,
+        "Content-Length": "6233341"
+      },
+      "byte_match": true,
+      "body": [
+        6233341,
+        "a8f6d9f5f756ca58bde2a88f72a12aae9f6efda1712da2ff3920a470696d86fe"
+      ]
+    }
+  ],
+  "http": {
+    "current-http": {
+      "ok": true,
+      "build": "841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66",
+      "requests": 66
+    },
+    "previous-http": {
+      "ok": true,
+      "build": "500af3ef1980d2c1fdd7809028272f549618c0ffca703446fd399f1973d7ce6b",
+      "requests": 66
+    }
+  }
+}

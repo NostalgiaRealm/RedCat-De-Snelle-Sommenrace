@@ -124,7 +124,7 @@ try {
  await page.waitForFunction(()=>currentModule.getInt32(0x500196,true)===0,null,{timeout:35000});
  await page.keyboard.down('ArrowUp');await page.waitForTimeout(4400);
  await screenshot('austria-driving');console.log('SECOND',await capture());
- await page.keyboard.up('ArrowUp');await key('Escape');await page.locator('#dialog').waitFor();await key('j');
+ await page.keyboard.up('ArrowUp');await key('Escape');await click('UFO');await button('Nee').first().waitFor();await key('j');
  await button('Naar de race').waitFor();await click('Terug naar de UFO');
  await screen('main');await shot('back');const saved=await profile();
  console.log('SAVED',saved);

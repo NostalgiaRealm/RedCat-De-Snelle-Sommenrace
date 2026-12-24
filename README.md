@@ -4,9 +4,9 @@ Drive through the gate with the right answer, earn money for your kart and take 
 
 [Play in your browser](https://games.nostalgiarealm.com/redcatsommenrace/) · [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) · [GitHub downloads](https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases)
 
-Version 1.0.1 lets the track and karts move at your display’s refresh rate. The race still runs at the same speed. Open the cogwheel and enable the FPS counter to check the frame rate on your device.
+Version 1.0.2 shows the diploma to players who finish the championship, also in saves from earlier versions. The player lists scroll properly, the menus look like the original again and Escape opens the original race menu. The track and karts still move at your display’s refresh rate.
 
-Progress stays in the browser or desktop profile you play in. The [release record](docs/releases/1.0.1.md) covers the downloads, live tests and hosting status.
+Progress stays in the browser or desktop profile you play in. The [release record](docs/releases/1.0.2.md) covers the downloads, live tests and hosting status.
 
 ![In Spain the signs show 18 on the left and 17 on the right. RedCat needs the right lane for 8 + 9.](docs/evidence/spain.png)
 
@@ -16,6 +16,7 @@ Progress stays in the browser or desktop profile you play in. The [release recor
 2. Select **Start de race**. Spain is first. Steer between the flags to answer the sum. A correct choice earns €50. Other pickups can increase the total too.
 3. After the race, continue to **Rekenstation**. Each correct answer earns €15. Open the **Zoekboek** for help and return to the same question.
 4. Spend your earnings at the garage. A new paint colour costs €20. Continue to Austria or choose **Terug naar de UFO**, then **Stop** and **Ja**. Select the same name when you return.
+5. Win the last race of the championship to earn the diploma. In the UFO open **Score** and then **Diploma**.
 
 Progress belongs to this browser profile and site, or to the separate [offline application profile](docs/native-builds.md). Clearing site data removes browser saves. Keep the same app profile across desktop updates. The verified edition is Dutch. The collection copy has the same playable files. No additional language download is needed.
 
@@ -61,6 +62,8 @@ For the [public playthrough](docs/functional-parity.md#public-race-and-arithmeti
 Starting with an empty Chrome profile, we drove all three laps in Spain, tried both right and wrong answer lanes and finished first. We then answered five Rekenstation questions, bought blue paint and drove in Austria. When we reopened the game and selected **Pip**, the save still had €230 and eight points.
 
 A separate [fourth-place run](docs/loss.md) checked advancement and retry after quitting. Other circuits, leagues, engine upgrades and the final championship result used shorter tests or prepared states. The quiz checks cover all 24 banks. They do not exhaust every random question or every campaign.
+
+In 1.0.2 we compared [39 screens](docs/screens.json) with the original. 33 have a picture from Windows 98 next to the port, and the others name their evidence. The diploma, player lists and race menu were tested in Chromium, Firefox, WebKit and Chrome with a prepared winner. The league and closing pages of the original were not captured.
 
 The browser checks exercised Chromium, Firefox, WebKit and installed Chrome and Firefox. Android Chrome ran in an emulator in portrait and landscape with simultaneous steering and pedal input. The [warmed race in 1.0.1](docs/evidence/1.0.1/performance-throttle.json) measured 60.01 FPS with 481 distinct camera positions in eight seconds at 800 × 360 CSS pixels, DPR 2, native 1600 × 720, MSAA off and 8× CPU throttling. That figure describes desktop Chrome under emulation. The renderer interpolates between game updates, which can add one update (about 33 ms) of visual delay. The dashboard and original films keep their own timing. Under Wine, the Windows ZIP passed driving in Spain, exit and saved-player restarts. On the [Wine virtual display](docs/functional-parity.md#101-offline-packages) a quit prompt sometimes needed F11 to redraw and garage previews could stay blank. The Linux tarball passed offline driving and reopening with Mesa in a virtual display. Both Mac archives passed package and ad hoc signature checks. The opening film advanced before input on native Windows and Intel Mac in 1.0.1. The last native Apple silicon startup check was on 1.0.0. GitHub could not allocate an Apple silicon runner for 1.0.1. See the [package comparison](docs/releases/1.0.1.md#apple-silicon). The native Windows and macOS checks covered startup only. Physical phones and gamepads were not tested.
 

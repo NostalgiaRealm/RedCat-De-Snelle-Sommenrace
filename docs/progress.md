@@ -15,6 +15,16 @@ See [version 1.0.1](releases/1.0.1.md) for the current release status and [funct
 - [x] Compare the Apple silicon archive with 1.0.0 and its bundled resources with the Intel package.
 - [ ] Native 1.0.1 Apple silicon startup remains unverified. GitHub could not assign a runner in [three attempts](releases/1.0.1.md#apple-silicon).
 
+## Display corrections
+
+- [x] Compare the shell, race menu, briefing and garage with Windows 98 in 86Box and [correct the differences](functional-parity.md#display-corrections-after-101), including the diploma.
+- [x] Test the diploma, player list and race menu in Chromium, Firefox, WebKit and installed Chrome.
+- [x] List [39 screens](screens.json) and compare 33 pairs of pictures with `tools/screens.mjs`.
+- [x] Repeat Android, Windows under Wine, Linux and Mac signature checks on the [1.0.2 packages](releases/1.0.2.md#checks).
+- [x] Rehearse the website upgrade from 1.0.1 over local HTTPS.
+- [ ] Capture the original league and closing pages. The quiz and result pages have Wine pictures only.
+- [ ] Verify the public downloads and the live website after publication.
+
 ## Original release
 
 - [x] Verify the release and edition search, CD, raw sectors, collection, installation, 12 executable images and WinHelp records.

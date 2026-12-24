@@ -22,3 +22,7 @@ The native check creates a temporary player profile named **Pip** in group 3, la
 ## Picker correction
 
 The original picker showed Oostenrijk to a new player because the shell initialized its stage to zero. The [first briefing and the next saved track](../../original-game-decompiled/docs/reference.md) and [translated track order](../../original-game-decompiled/docs/education.md) establish which circuit comes next. The port displays ETAPPE.Etappe from gamenew.sav on creation and restart (1, Spanje) or from the selected slot on resume (0, Oostenrijk after the first race). The separate PLAYER.Etappe value remains 1 in the first updated slot. The translated save writer at 41be60 updates ETAPPE.Etappe instead. This changes the displayed label only. The display check asserts these cases and a later Etappe 2 (Nacht).
+
+## Diploma and lists
+
+The display check also requires the diploma parchment and “CatPloma!” at stage 667 and the blue panel before it. `node tools/test/diploma.mjs URL OUTPUT` repeats this in real browsers after a restart, drags the player list and assigns keys. [The comparison with Windows 98](../../docs/functional-parity.md#display-corrections-after-101) lists the corrected screens.

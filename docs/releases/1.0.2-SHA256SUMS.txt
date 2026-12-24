@@ -1,0 +1,4 @@
+175914285031c74d64df001d66c7276d1c0a9fa8978805173adedd3e694506a2  RedCat-De-Snelle-Sommenrace-1.0.2-win-x64.zip
+d8356ee41b41034da60f5c30caa503051f7ad152657eb2d06df9b107bf138af9  RedCat-De-Snelle-Sommenrace-1.0.2-linux-x64.tar.gz
+8c7d8c4e4846c4d561b3cc28240a333f2137f2ce7846dfa72a8a508911717b09  RedCat-De-Snelle-Sommenrace-1.0.2-mac-x64.zip
+9eddbf910c99d394ffbfe60d4cd68e7955b1a83b1ef7712e2285e17daba09b22  RedCat-De-Snelle-Sommenrace-1.0.2-mac-arm64.zip

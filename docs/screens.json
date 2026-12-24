@@ -1,0 +1,762 @@
+{
+ "reference": "Dutch CD 1.0.2.2 at 640 × 480 on Windows 98 SE in 86Box with a Voodoo3",
+ "port": "Release build in Chromium at 640 × 480 by tools/test/screens.mjs, with F9 pressed",
+ "gamma": 1.3,
+ "screens": [
+  {
+   "id": "main",
+   "source": "RTTMenu.dat 40b352 cockpit form of RTTMenu.dat",
+   "how": "Start the game and enter a name",
+   "reference": "screens/original/main.png",
+   "port": "screens/port/main.png",
+   "ignore": [
+    {
+     "box": [
+      310,
+      235,
+      48,
+      48
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "game",
+   "source": "RTTMenu.dat 4105ca game form",
+   "how": "Spel spelen on the globe",
+   "reference": "screens/original/game.png",
+   "port": "screens/port/game.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      500,
+      248,
+      108,
+      32
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ],
+   "difference": "The original names Oostenrijk for a new player and then starts in Spanje. The port names Spanje."
+  },
+  {
+   "id": "restart",
+   "source": "RTTMenu.dat 410a9d second tab of the game form",
+   "how": "Spel overnieuw beginnen",
+   "reference": "screens/original/restart.png",
+   "port": "screens/port/restart.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      500,
+      248,
+      108,
+      32
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ],
+   "difference": "The original names Oostenrijk for a new player and then starts in Spanje. The port names Spanje."
+  },
+  {
+   "id": "again",
+   "source": "RTTMenu.dat 411155 yes and no dialog",
+   "how": "Spel spelen on the second tab",
+   "reference": "screens/original/again.png",
+   "port": "screens/port/again.png",
+   "ignore": [
+    {
+     "box": [
+      616,
+      456,
+      24,
+      24
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "scores",
+   "source": "RTTMenu.dat 40f5fc top ten form",
+   "how": "Score in the cockpit",
+   "reference": "screens/original/scores.png",
+   "port": "screens/port/scores.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      138,
+      110,
+      100,
+      34
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "source": "RTTMenu.dat 40f835 result form, before the last win",
+   "how": "Score, then Diploma",
+   "reference": "screens/original/result.png",
+   "port": "screens/port/result.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    }
+   ]
+  },
+  {
+   "id": "players",
+   "source": "RTTMenu.dat 40cc27 player list form",
+   "how": "Opties in the cockpit",
+   "reference": "screens/original/players.png",
+   "port": "screens/port/players.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      150,
+      100,
+      180,
+      36
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "controls",
+   "source": "RTTMenu.dat 40d972 controls form",
+   "how": "Opties, then Besturing",
+   "reference": "screens/original/controls.png",
+   "port": "screens/port/controls.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "source": "RTTMenu.dat 40a1cb key form",
+   "how": "Toetsen kiezen",
+   "reference": "screens/original/keys.png",
+   "port": "screens/port/keys.png"
+  },
+  {
+   "id": "key-prompt",
+   "source": "RTTMenu.dat 409e53 key capture",
+   "how": "Instellen on the key page",
+   "reference": "screens/original/key-prompt.png",
+   "port": "screens/port/key-prompt.png",
+   "ignore": [
+    {
+     "box": [
+      140,
+      400,
+      60,
+      56
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "source": "RTTMenu.dat 40c927 sound form",
+   "how": "Opties, then Geluid",
+   "reference": "screens/original/sound.png",
+   "port": "screens/port/sound.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    }
+   ]
+  },
+  {
+   "id": "pick",
+   "source": "RTTMenu.dat 40e97b player picker",
+   "how": "Start again with one saved player",
+   "reference": "screens/original/pick.png",
+   "port": "screens/port/pick.png",
+   "ignore": [
+    {
+     "box": [
+      196,
+      98,
+      218,
+      40
+     ],
+     "why": "The name of the captured player is covered"
+    },
+    {
+     "box": [
+      316,
+      232,
+      56,
+      60
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "pick-full",
+   "source": "RTTMenu.dat 40e97b player picker",
+   "how": "Start again with eight saved players",
+   "reference": "screens/original/pick-full.png",
+   "port": "screens/port/pick-full.png",
+   "ignore": [
+    {
+     "box": [
+      196,
+      98,
+      218,
+      40
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "pick-down",
+   "source": "RTTMenu.dat 414f6d scrollbar thumb",
+   "how": "One row down in the full picker",
+   "reference": "screens/original/pick-down.png",
+   "port": "screens/port/pick-down.png"
+  },
+  {
+   "id": "pick-end",
+   "source": "RTTMenu.dat 414f6d scrollbar thumb",
+   "how": "Last rows of the full picker",
+   "reference": "screens/original/pick-end.png",
+   "port": "screens/port/pick-end.png"
+  },
+  {
+   "id": "scores-full",
+   "source": "RTTMenu.dat 40f08b descending ranking",
+   "how": "Score with eight players",
+   "reference": "screens/original/scores-full.png",
+   "port": "screens/port/scores-full.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      138,
+      110,
+      100,
+      34
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "diploma",
+   "source": "RTTMenu.dat 40f835 result form, stage 667",
+   "how": "Win the championship, then Score and Diploma",
+   "reference": "screens/original/diploma.png",
+   "port": "screens/port/diploma.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      240,
+      168,
+      100,
+      32
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "game-finished",
+   "source": "RTTMenu.dat 406c10 finished label",
+   "how": "Spel spelen after the championship",
+   "reference": "screens/original/game-finished.png",
+   "port": "screens/port/game-finished.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      500,
+      248,
+      108,
+      32
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "restart-finished",
+   "source": "RTTMenu.dat 406c10 finished label",
+   "how": "Spel overnieuw beginnen after the championship",
+   "reference": "screens/original/restart-finished.png",
+   "port": "screens/port/restart-finished.png",
+   "ignore": [
+    {
+     "box": [
+      498,
+      22,
+      110,
+      118
+     ],
+     "why": "The talking Redcat head moves by itself"
+    },
+    {
+     "box": [
+      500,
+      248,
+      108,
+      32
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "finished",
+   "source": "RTTMenu.dat 4560e0 finished notice",
+   "how": "Spel spelen on the globe after the championship",
+   "reference": "screens/original/finished.png",
+   "port": "screens/port/finished.png",
+   "ignore": [
+    {
+     "box": [
+      500,
+      95,
+      48,
+      48
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "delete",
+   "source": "RTTMenu.dat 411155 yes and no dialog",
+   "how": "Speler verwijderen",
+   "reference": "screens/original/delete.png",
+   "port": "screens/port/delete.png",
+   "ignore": [
+    {
+     "box": [
+      250,
+      170,
+      150,
+      26
+     ],
+     "why": "The name of the captured player is covered"
+    }
+   ]
+  },
+  {
+   "id": "credits",
+   "source": "RTTMenu.dat 456040 credits form",
+   "how": "Credits in the cockpit",
+   "reference": "screens/original/credits.png",
+   "port": "screens/port/credits.png"
+  },
+  {
+   "id": "exit",
+   "source": "RTTMenu.dat 411155 yes and no dialog",
+   "how": "Stop in the cockpit",
+   "reference": "screens/original/exit.png",
+   "port": "screens/port/exit.png"
+  },
+  {
+   "id": "chat",
+   "source": "RTTMenu.dat 4526f8 conversation form",
+   "how": "Praten met RedCat",
+   "reference": "screens/original/chat.png",
+   "port": "screens/port/chat.png",
+   "difference": "The game chooses the three questions at random. The rest of the page is the same."
+  },
+  {
+   "id": "book",
+   "source": "zoekboek.htm in the RCMFILES archive",
+   "how": "Catcomputer in the cockpit",
+   "reference": "screens/original/book.png",
+   "port": "screens/port/book.png",
+   "difference": "The title bar of the port names the group and chapter, and its left buttons browse the groups. Windows 98 drew these letters without smoothing. The browser smooths them. Layout and line height match."
+  },
+  {
+   "id": "brief",
+   "source": "402130 briefing, bri.htm",
+   "how": "Spel spelen in the game form",
+   "reference": "screens/original/brief.png",
+   "port": "screens/port/brief.png",
+   "difference": "Windows 98 drew these letters without smoothing. The browser smooths them. Layout and line height match."
+  },
+  {
+   "id": "race-menu",
+   "source": "461fa0 options page of dialogs.dat",
+   "how": "Escape during a race",
+   "reference": "screens/original/race-menu.png",
+   "port": "screens/port/race-menu.png",
+   "ignore": [
+    {
+     "box": [
+      588,
+      300,
+      52,
+      76
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "race-help",
+   "source": "45cfe0 help page of dialogs.dat",
+   "how": "Help in the race menu",
+   "reference": "screens/original/race-help.png",
+   "port": "screens/port/race-help.png",
+   "ignore": [
+    {
+     "box": [
+      588,
+      300,
+      52,
+      76
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "race-display",
+   "source": "461fa0 display page of dialogs.dat",
+   "how": "Beeld in the race menu",
+   "reference": "screens/original/race-display.png",
+   "port": "screens/port/race-display.png",
+   "ignore": [
+    {
+     "box": [
+      588,
+      300,
+      52,
+      76
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "race-sound",
+   "source": "45e520 sound page of dialogs.dat",
+   "how": "Geluid in the race menu",
+   "reference": "screens/original/race-sound.png",
+   "port": "screens/port/race-sound.png",
+   "ignore": [
+    {
+     "box": [
+      588,
+      300,
+      52,
+      76
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "race-quit",
+   "source": "4535d0 STOPPEN in Raser.ini",
+   "how": "UFO in the race menu",
+   "reference": "screens/original/race-quit.png",
+   "port": "screens/port/race-quit.png",
+   "ignore": [
+    {
+     "box": [
+      588,
+      300,
+      52,
+      76
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "new",
+   "source": "RTTMenu.dat 40bb20 name and group form",
+   "how": "First start without players",
+   "reference": "screens/original/new.png",
+   "port": "screens/port/new.png",
+   "ignore": [
+    {
+     "box": [
+      100,
+      104,
+      436,
+      36
+     ],
+     "why": "The number in the suggested name depends on the players present"
+    },
+    {
+     "box": [
+      306,
+      398,
+      64,
+      64
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ]
+  },
+  {
+   "id": "garage",
+   "source": "405290 garage, gar.htm",
+   "how": "After a race",
+   "reference": "screens/original/garage.png",
+   "port": "screens/port/garage.png",
+   "ignore": [
+    {
+     "box": [
+      294,
+      290,
+      52,
+      56
+     ],
+     "why": "The hand pointer of the original"
+    }
+   ],
+   "difference": "The browser smooths the amount of money."
+  },
+  {
+   "id": "race-result",
+   "source": "402830 debrief, debrief.htm",
+   "how": "Finish a race and press Enter",
+   "evidence": "The Wine picture original-game-decompiled/reference/race/results.png was compared by eye with the page after a real race. Money and points depend on the race"
+  },
+  {
+   "id": "quiz-number",
+   "source": "406410 quiz, edu_top.htm, edu_left.htm and edu_rig0.htm",
+   "how": "Continue after the race result",
+   "evidence": "The Wine pictures original-game-decompiled/reference/quiz/one.png and two.png were compared by eye. The questions are random"
+  },
+  {
+   "id": "quiz-choice",
+   "source": "406410 quiz, edu_rig1.htm",
+   "how": "A question with answers A, B and C",
+   "evidence": "The Wine picture original-game-decompiled/reference/quiz/four.png was compared by eye. The questions are random"
+  },
+  {
+   "id": "league",
+   "source": "league1.htm to league3.htm in RRRData.dat",
+   "how": "Finish the last race of a league",
+   "evidence": "Not captured from the original. The authored pages are displayed from a prepared save in tools/rrm/smoke.mjs"
+  },
+  {
+   "id": "outro",
+   "source": "4055b0 closing page, outro.htm",
+   "how": "Win the last league",
+   "evidence": "Not captured from the original. The authored page is displayed from a prepared save in tools/rrm/smoke.mjs"
+  },
+  {
+   "id": "race-road",
+   "source": "spel.dat race with the arrow, lap, place and speed panels",
+   "how": "Start any race",
+   "evidence": "The Wine pictures under original-game-decompiled/reference/race and a race in 86Box were compared by eye. The colored backgrounds of the catcam, money and bonus panels occur only under Wine. Windows 98 shows the plain dark panels of the port. Size and detail of the 3D picture are adjustable in the port"
+  }
+ ],
+ "replaced": [
+  {
+   "original": "Name and group form",
+   "port": "A browser text field over the original form",
+   "screens": [
+    "new"
+   ]
+  },
+  {
+   "original": "Player list",
+   "port": "Drawn from the original artwork with the browser's canvas",
+   "screens": [
+    "pick",
+    "pick-full",
+    "pick-down",
+    "pick-end",
+    "players"
+   ]
+  },
+  {
+   "original": "Internet Explorer pages",
+   "port": "The browser displays the authored pages",
+   "screens": [
+    "book",
+    "brief",
+    "race-result",
+    "quiz-number",
+    "quiz-choice",
+    "garage",
+    "league",
+    "outro"
+   ]
+  },
+  {
+   "original": "Race menu drawn by spel.dat",
+   "port": "Drawn from the original dialog artwork above the 3D picture",
+   "screens": [
+    "race-menu",
+    "race-help",
+    "race-display",
+    "race-sound",
+    "race-quit"
+   ]
+  }
+ ],
+ "cases": {
+  "first-start": [
+   "new",
+   "game"
+  ],
+  "every-menu": [
+   "main",
+   "game",
+   "restart",
+   "scores",
+   "result",
+   "players",
+   "controls",
+   "sound",
+   "keys",
+   "chat",
+   "book",
+   "credits"
+  ],
+  "settings": [
+   "controls",
+   "keys",
+   "key-prompt",
+   "sound",
+   "race-display",
+   "race-sound"
+  ],
+  "in-game-menu": [
+   "race-menu",
+   "race-help",
+   "race-display",
+   "race-sound"
+  ],
+  "quit": [
+   "exit",
+   "race-quit"
+  ],
+  "failure": [
+   "race-result"
+  ],
+  "result": [
+   "race-result",
+   "quiz-number",
+   "garage"
+  ],
+  "finished-game": [
+   "finished",
+   "game-finished",
+   "restart-finished",
+   "outro"
+  ],
+  "reward": [
+   "diploma",
+   "result"
+  ],
+  "full-list": [
+   "pick-full",
+   "pick-down",
+   "pick-end",
+   "scores-full"
+  ],
+  "longest-text": [
+   "finished",
+   "credits",
+   "again"
+  ],
+  "control-states": [
+   "key-prompt",
+   "pick",
+   "race-display"
+  ]
+ }
+}

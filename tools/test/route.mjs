@@ -43,7 +43,9 @@ export async function route(p,dir,{touch=false,timeout=40000}={}) {
   };
   const quit=async()=>{
     if(touch)await tap(p.locator('#stop'));else await key('Escape');
-    await p.locator('#dialog').waitFor();
+    // The original menu first, then its question behind UFO.
+    await button('Spel',{exact:true}).waitFor();
+    await click('UFO');
     if(touch)await click('Ja');else await key('j');
     await button('Naar de race').waitFor();
   };

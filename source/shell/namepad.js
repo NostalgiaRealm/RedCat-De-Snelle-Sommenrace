@@ -65,7 +65,7 @@ export class NamePad {
       for(let col=0;col<count;col++){
         const x=80+col*width,y=196+row*43;
         const chosen=this.row===row&&this.column===col;
-        ctx.fillStyle=chosen?'#ae2500':'#12366b';
+        ctx.fillStyle=chosen?'#0025ae':'#12366b';
         ctx.fillRect(x+1,y+1,width-2,41);
         if(chosen)display.mark(x,y,width,43);
         const c=row===4?actions[col]:chars[row*10+col];

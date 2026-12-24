@@ -25,7 +25,7 @@ For a separate release checkout use `--repo /path/to/checkout` and `--manifest /
 Confirm that both public tags resolve to the reviewed commit. Download the hosting services' generated source tarballs as a signed-out visitor. Save them under distinct local names. Run the same check against the tag and both downloaded files, replacing the example tag and paths as needed.
 
 ```sh
-python3 -B tools/test/check-source.py --ref v1.0.1 \
+python3 -B tools/test/check-source.py --ref v1.0.2 \
   --archive work/github-source.tar.gz \
   --archive work/gitlab-source.tar.gz \
   > work/source-verification.json

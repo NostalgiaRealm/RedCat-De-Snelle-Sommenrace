@@ -294,7 +294,9 @@ async function play(){
   event('driving',{before,after});
   await shot('drive');
   await key('Escape');
-  await page.locator('#dialog').waitFor();
+  // 1.0.1 asks at once. Later versions open the original race menu first.
+  await page.locator('#dialog:not([hidden]),.racemenu:not([hidden]) button').first().waitFor();
+  if(await page.locator('.racemenu:not([hidden])').count())await button('UFO').click();
   await key('j');
   await button('Naar de race').waitFor();
   await shot('garage');

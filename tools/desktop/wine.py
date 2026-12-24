@@ -307,6 +307,9 @@ exec wine redcatsommenrace.exe
         self.input('key F11')
         time.sleep(2)
         self.capture('windowed')
+        # Up twice reaches UFO in the race menu. J answers its question.
+        self.input('key Up', 'key Up', 'key Return')
+        time.sleep(1)
         self.input('key j')
         time.sleep(6)
         self.capture('after-race')

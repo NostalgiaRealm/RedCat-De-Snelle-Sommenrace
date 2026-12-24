@@ -35,15 +35,17 @@ const labels={
   keys:['Instellen','Terug'],scores,result:scores,credits:[null,'Terug'],finished:[null,'Okee'],chat:['UFO']
 };
 const actions=['gas geven','remmen','links','rechts','bonus','handrem'];
+// RedCat.ini lists "RRR, De Snelle Sommenrace". The original keeps the space.
+const title=' De Snelle Sommenrace';
 const levels=['Oostenrijk','Spanje','Nacht','Winter']; // Level.Naam in RRRData.dat
 // 41b5b0 loads the slot on resume and gamenew.sav on a fresh game.
 // Shell stage zero is ambiguous before the first race. The slot's Etappe
 // already contains the next circuit, including after a league promotion.
 export function nextLevel(s){
+  if(s.completed)return 'CatPloma!'; // 406c10, for both play tabs
   const fresh=s.mode==='restart'||!s.profile.points;
   const file=fresh?'gamenew':'slot'+s.profile.savegame;
   const n=s.vfs.iniGet('rrrdata/'+file+'.sav','ETAPPE','Etappe');
-  if(!fresh&&s.completed)return 'Uitgespeeld';
   return levels[n]||levels[fresh?1:s.profile.stage]||'';
 }
 function texture(img){
@@ -65,6 +67,7 @@ export class ShellDisplay {
     this.textures=new Map();
     this.fonts={};
     this.letters=new Map();
+    this.tints=new Map();
     this.hover=-1;
     this.down=-1;
     this.focus=-1;
@@ -105,6 +108,7 @@ export class ShellDisplay {
     this.mode=mode;
     this.hover=this.down=this.focus=-1;
     this.guide=null;
+    this.tints.clear();
     this.head=Array.isArray(background)&&mode!=='chat';
     this.background=Array.isArray(background)?this.img(...background):background;
     this.moves=bindings?hoverMap(m,mode==='chat'&&s.chat.binary?0x452840:bindings,step):new Map();
@@ -135,7 +139,7 @@ export class ShellDisplay {
     }
     if(mode==='pick'||mode==='players'){
       const pick=mode==='pick';
-      need(pick?13:66,0);
+      need(pick?13:70,0);
       for(let a=0;a<10;a++)for(const frame of [0,2])need((pick?18:73)+a,frame);
       for(const frame of [0,1])need(pick?14:67,frame);
     }
@@ -147,9 +151,10 @@ export class ShellDisplay {
       const keys=mode==='keys'&&s.capture?s.capture:s.keys;
       for(const key of keys)need(104,m.call(0x40a434,[key]));
       need(104,0);
+      if(mode==='keys')need(163,0);
     }
-    if(mode==='scores')this.ranking=s.ranking();
-    if(mode==='result')need(31,+s.completed);
+    if(mode==='scores'){need(32,0);this.ranking=s.ranking()}
+    if(mode==='result')need(31,+!s.completed);
     if(mode==='sound'){need(102,+s.music);need(103,+s.effects)}
     if(mode==='finished')need(164,0);
     if(mode==='chat'){
@@ -157,18 +162,24 @@ export class ShellDisplay {
       controls=controls.filter(c=>c.id===0 || (c.id>=3&&c.id<3+s.chat.choices.length));
     }
     if(mode==='scores'||mode==='result')controls=controls.filter(c=>c.id<6);
-    this.controls=controls.map(c=>{
+    this.layout=controls;
+    this.arrange();
+    // Keep requests within the active screen. No background downloads.
+    await Promise.all([...assets].map(id=>this.load(id)));
+    if(generation!==this.generation)return;
+    this.ready=true;
+    this.draw();
+  }
+  // The five player rows change with the scrollbar.
+  arrange(){
+    const mode=this.mode,s=this.shell;
+    this.controls=this.layout.map(c=>{
       let label=labels[mode]?.[c.id];
       if(mode==='chat'&&c.id>=3)label=s.chat.choices[c.id-3];
       if((mode==='players'&&c.id>=10)||(mode==='pick'&&c.id>=5))
         label=s.profiles[s.scroll+c.id%5]?.name;
       return {...c,label};
     }).filter(c=>c.label);
-    // Keep requests within the active screen. No background downloads.
-    await Promise.all([...assets].map(id=>this.load(id)));
-    if(generation!==this.generation)return;
-    this.ready=true;
-    this.draw();
   }
   hit(x,y){
     return this.controls.find(c=>x>=c.x&&x<c.x+c.w&&y>=c.y&&y<c.y+c.h);
@@ -187,36 +198,73 @@ export class ShellDisplay {
     }
     return this.letters.get(k);
   }
-  width(text,font='tekto14'){
+  // 426000: every letter advances by its own width plus the spacing set by 4027d0.
+  width(text,font='tekto14',spacing=0){
     let n=0;
-    for(const c of text)n+=this.letter(font,c.charCodeAt(0))?.width||5;
+    for(const c of text)n+=(this.letter(font,c.charCodeAt(0))?.width||5)+spacing;
     return n;
   }
-  text(value,x,y,w,font='tekto14',center=true){
+  // 41862c centers in w, 4257c0 starts at x and 4187e3 ends at x. Text that
+  // does not fit is shortened with dots, never squeezed.
+  text(value,x,y,w,font='tekto14',align='center',spacing=0){
     if(value==null)return;
-    const text=String(value),width=this.width(text,font);
-    const left=Math.round(x+(center?Math.max(0,(w-width)/2):0));
-    const ctx=this.ctx;
-    ctx.save();ctx.translate(left,Math.round(y));
-    if(width>w)ctx.scale(w/width,1);
-    let at=0;
+    let text=String(value).trimEnd();
+    if(this.width(text,font,spacing)>=w){
+      let n=text.length-4;
+      while(n>0&&this.width(text.slice(0,n)+'...',font,spacing)>=w)n--;
+      if(n>0)text=text.slice(0,n)+'...';
+    }
+    const width=this.width(text,font,spacing);
+    let at=x+(align==='center'?Math.trunc((w-width)/2):align==='right'?-width:0);
     for(const c of text){
       const ch=this.letter(font,c.charCodeAt(0));
-      if(ch)ctx.drawImage(ch,at,0);
-      at+=ch?.width||5;
+      if(ch)this.ctx.drawImage(ch,at,y);
+      at+=(ch?.width||5)+spacing;
     }
-    ctx.restore();
   }
-  paragraph(text,x,y,w,h){
-    const lines=[];
-    let line='';
-    for(const word of text.split(/\s+/)){
-      if(line&&this.width(line+' '+word)>w){lines.push(line);line=''}
-      line+=(line?' ':'')+word;
+  // 418150 and 418872. A word carries the space before it, and loses it
+  // at the start of a line. Letters use -2 and lines -4 on the chat screen.
+  wrap(text,w,spacing=-2){
+    const words=[];
+    let at=0,line=0,width=0;
+    for(let word of text.match(/\s*\S+/g)||[]){
+      let n=this.width(word,'tekto14',spacing)-spacing;
+      const breaks=word.match(/^\s*/)[0].split('\n').length-1;
+      if(breaks||w<=at+n){
+        line+=breaks||1;at=0;
+        word=word.trimStart();
+        n=this.width(word,'tekto14',spacing)-spacing;
+      }
+      words.push([word,at,line]);
+      at+=n;width=Math.max(width,at);
     }
-    if(line)lines.push(line);
-    const step=Math.min(21,h/Math.max(1,lines.length));
-    lines.forEach((value,i)=>this.text(value,x,y+(h-step*lines.length)/2+i*step,w));
+    return {words,width,height:(line+1)*22};
+  }
+  paragraph({words},x,y,spacing=-2){
+    for(const [word,at,line] of words)this.text(word,x+at,y+line*18,640,'tekto14','left',spacing);
+  }
+  // 415ee0 inverts the row with PATINVERT and COLORREF ae2500. The artwork
+  // underneath is fixed, so each inverted area is made once per screen.
+  tint(x,y,w,h){
+    const key=[x,y,w,h].join();
+    if(!this.tints.has(key)){
+      const img=this.ctx.getImageData(x,y,w,h),d=img.data;
+      for(let i=0;i<d.length;i+=4){d[i+1]^=0x25;d[i+2]^=0xae}
+      this.tints.set(key,texture(img));
+    }
+    this.ctx.drawImage(this.tints.get(key),x,y);
+  }
+  // Track 44c448 or 44c460 inside its control, thumb placement from 414f6d.
+  bar(){
+    const pick=this.mode==='pick';
+    const c=this.controls.find(c=>c.id===(pick?3:9));
+    if(!c||!['pick','players'].includes(this.mode))return null;
+    const [left,top,right,bottom]=pick?[16,14,29,252]:[13,17,22,244];
+    const thumb=this.textures.get(this.img(pick?14:67,0));
+    const range=bottom-top-thumb.height;
+    return {id:c.id,anim:pick?14:67,range,height:thumb.height,top:c.y+top,
+      x:c.x+left+Math.trunc((right-left)/2)-Math.trunc(thumb.width/2),
+      y:c.y+top+Math.trunc(this.shell.scroll*range/5)};
   }
   mark(x,y,w,h){
     const c=this.ctx;
@@ -228,10 +276,14 @@ export class ShellDisplay {
   draw(){
     if(!this.ready)return;
     const mode=this.mode,s=this.shell,m=s.m;
-    const ctx=this.ctx;
     this.graphic(this.background);
     if(mode==='main')this.stamp(143,2,195,140);
     if(this.head)this.stamp(2,this.frame%5,501,25);
+    // These panels lie below the buttons on top of them.
+    if(mode==='controls')this.stamp(69,[0,2,3][s.control]??0,129,226);
+    if(mode==='pick')this.stamp(13,0,200,102);
+    if(mode==='players')this.stamp(70,0,138,90);
+    if(mode==='scores')this.stamp(32,0,127,100);
     for(const c of this.controls){
       const a=this.moves.get(c.id);
       if(a==null)continue;
@@ -244,83 +296,88 @@ export class ShellDisplay {
       for(const c of this.controls)if(c.id>=3){
         this.stamp(c.id+1,s.group===c.id?2:this.hover===c.id?0:1,c.x,c.y);
       }
-      this.text(s.name,109,108,414,'dctest',false);
+      this.text(s.name,109,108,414,'dctest','left');
       if(this.namepad)this.namepad.draw(this);
       else if(this.padUsed)this.text('Y  Naam wijzigen',120,141,400);
     }else if(mode==='delete'){
-      this.text(s.profile?.name,158,150,324,'tekto17');
+      this.text(s.profile?.name,0,174,640);
+    }else if(mode==='again'){
+      this.text(title,0,174,640);
     }else if(mode==='game'||mode==='restart'){
       this.graphic('picture',160,73);
       this.stamp(mode==='game'?62:63,0,491,205);
       [s.profile.name,s.profile.group,s.total,nextLevel(s)].forEach((value,i)=>{
-        this.text(value,505,253+57*i,97);
+        this.text(value,505,[253,311,368,425][i],97,'tekto14','center',-2);
       });
     }else if(mode==='pick'||mode==='players'){
       const pick=mode==='pick';
-      this.stamp(pick?13:66,0,pick?200:138,pick?102:90);
       for(let i=0;i<5;i++){
         const slot=s.scroll+i,p=s.profiles[slot],selected=s.slot===slot;
-        const y=s.get((pick?0x459450:0x458250)+i*4),x=pick?200:190;
+        const y=s.get((pick?0x459450:0x458250)+i*4);
         const sy=pick?s.get(0x459464+i*4):[97,145,192,240,288][i];
         this.stamp((pick?18:73)+slot,selected?2:0,pick?152:143,sy);
-        if(!p)continue;
-        if(selected){
-          ctx.fillStyle='#ae2500';
-          ctx.fillRect(x,y,pick?212:208,24);
-          ctx.fillRect(pick?426:416,y,27,24);
+        if(p&&selected){
+          this.tint(pick?200:190,y,pick?212:208,24);
+          this.tint(pick?426:416,y,27,24);
         }
-        this.text(p.name,pick?210:190,y,202,'tekto14',false);
-        this.text(p.group,pick?426:416,y,27);
+        this.text(p?.name,pick?210:190,y,202,'tekto14','left');
+        this.text(p?.group??0,pick?445:430,y,40,'tekto14','right');
       }
-      const bar=this.controls.find(c=>c.id===(pick?3:9));
-      if(bar)this.stamp(pick?14:67,this.down===bar.id?1:0,bar.x+(bar.w-14>>1),bar.y+18+s.scroll*40);
+      const bar=this.bar();
+      if(bar)this.stamp(bar.anim,this.down===bar.id?1:0,bar.x,bar.y);
     }else if(mode==='controls'||mode==='keys'){
-      if(mode==='controls'){
+      if(mode==='controls')
         for(let i=0;i<3;i++)this.stamp(84+i,+(i===s.control),[129,246,364][i],87);
-        this.stamp(69,[0,2,3][s.control]??0,129,226);
-      }
       if(mode==='keys'||!s.control){
         const remap=mode==='keys', current=(remap&&s.capture)||s.keys;
         const labels=(s.vfs.iniGet('redcat.ini','GAMES','RRRkeynames')||'').split(';');
         for(let i=0;i<6;i++){
-          const y=(remap?99:243)+i*32;
+          const y=remap?99+i*29:243+i*32;
           const index=current[i]?m.call(0x40a434,[current[i]]):0;
           this.stamp(104,index,remap?240:160,y);
-          this.text(labels[i]||actions[i],remap?295:190,y,remap?180:111,'tekto17',false);
+          this.text(labels[i]||actions[i],remap?295:190,y,remap?180:140,'tekto17','left',-2);
         }
-        if(remap&&s.capture){
-          this.mark(235,95+s.capture.length*32,34,32);
-          this.text('Kies een toets voor '+actions[s.capture.length],100,300,430);
+        if(remap&&(s.capture||s.captured)){
+          const next=s.capture?.length;
+          this.stamp(163,0,100,300);
+          this.text(s.capture?'Druk op toets voor '+(labels[next]||actions[next]):'Okidoki!',100,300,430);
         }
       }
     }else if(mode==='sound'){
       this.stamp(102,+s.music,214,43);
       this.stamp(103,+s.effects,214,263);
     }else if(mode==='scores'){
-      this.ranking.forEach((row,i)=>{
-        const y=119+Math.round(i*30);
-        this.text(row.name,144,y,140,'tekto14',false);
-        this.text(row.group,303,y,28);
-        this.text(row.points,381,y,72,'tekto14',false);
-      });
+      let y=119;
+      for(const row of this.ranking){
+        this.text(row.name,144,y,150,'tekto14','left');
+        this.text(row.group,303,y,60,'tekto14','left');
+        this.text(row.points,381,y,100,'tekto14','left');
+        y=Math.trunc(y+26.4); // 1.2 times the 22-pixel line, 40ee71
+      }
     }else if(mode==='result'){
-      this.stamp(31,+s.completed,s.completed?137:188,s.completed?64:79);
       if(s.completed){
+        this.stamp(31,0,137,64);
         this.text(s.profile.name,183,173,210);
-        this.text('De Snelle Sommenrace',189,235,215);
+        this.text(title,189,235,215);
         this.text(s.total,195,297,220);
       }else{
-        this.text(s.profile.name,132,128,345);
+        this.stamp(31,1,188,79);
+        this.text(title,132,128,345);
         this.text(s.total,132,238,345);
       }
     }else if(mode==='chat'){
-      this.paragraph(s.chat.text,327,39,287,155);
-      s.chat.choices.forEach((text,i)=>this.paragraph(text,383,[278,340,404][i],227,48));
+      const text=this.wrap(s.chat.text,287);
+      this.paragraph(text,327+Math.trunc((287-text.width)/2),39+Math.trunc((155-text.height)/2));
+      s.chat.choices.forEach((text,i)=>{
+        const y=[278,340,404][i];
+        if(this.down===i+3)this.tint(380,y,227,44);
+        this.paragraph(this.wrap(text,227),383,y+3);
+      });
     }else if(mode==='finished'){
       this.stamp(164,0,268,361);
     }
     if(['game','restart','controls','scores','result'].includes(mode))
-      this.text('De Snelle Sommenrace',162,25,283);
+      this.text(title,162,25,283,'tekto14','center',-2);
     const focus=this.controls.find(c=>c.id===this.focus);
     if(focus)this.mark(focus.x,focus.y,focus.w,focus.h);
     if(this.guide?.w)this.mark(this.guide.x,this.guide.y,this.guide.w,this.guide.h);

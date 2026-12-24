@@ -3,6 +3,7 @@ import {raceSkip} from '../rrm/skip-race.js';
 import {RaceTiming,TICK_SECONDS} from './timing.js';
 import {Race} from './engine.js';
 import {Input} from './input.js';
+import {RaceMenu} from './menu.js';
 import {$} from '../overlay.js';
 
 export async function playRace({m,signal,root,ui,files,audio,save}){
@@ -18,6 +19,7 @@ export async function playRace({m,signal,root,ui,files,audio,save}){
   host.render=new D3DRenderer(canvas,m,host);
   host.clock.origin=Date.now()%0x40000000;
   const timing=new RaceTiming();
+  const menu=new RaceMenu({m,files,root,ui,audio});
   let frames=0,from=0,frame,finish=false,skip,paused=false;
   ui.onSuspend=value=>{
     if(paused===value)return;
@@ -27,10 +29,11 @@ export async function playRace({m,signal,root,ui,files,audio,save}){
     if(value)host.sounds.pauseAll();else host.sounds.resumeAll();
   };
   host.onDialog=async kind=>{
-    const yes=kind===2
-      ?await ui.ask('Stoppen met de race?',['Nee','Ja'],{j:1,y:1,n:0,escape:0})
-      :await ui.ask('Pauze',['Verder'],{escape:0,p:0,' ':0});
-    race.resume(yes===1);
+    // P freezes the original without a message. Escape opens its menu.
+    let quit=false;
+    if(kind===2)quit=await menu.open().catch(e=>{ui.notify(e.message);return false});
+    else await ui.ask('Pauze',['Verder'],{escape:0,p:0,' ':0});
+    if(!signal.aborted)race.resume(quit);
   };
   try{
     ui.paint();ui.resize();
@@ -82,7 +85,7 @@ export async function playRace({m,signal,root,ui,files,audio,save}){
       await save();
     }
   } finally{
-    skip?.close();ui.onSuspend=null;ui.release();
+    skip?.close();ui.onSuspend=null;menu.dispose();ui.release();
     cancelAnimationFrame(frame);
     host.sounds.stopAll();host.sounds.master?.disconnect();
     host.render.dispose();

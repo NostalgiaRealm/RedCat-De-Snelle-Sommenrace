@@ -113,7 +113,9 @@ export class Overlay{
     requestAnimationFrame(()=>this.pollPad());
   }
   save(){try{localStorage.setItem(settingsKey,JSON.stringify(this.opts))}catch{this.notify('Instellingen konden niet worden bewaard.')}}
-  get suspended(){return !!(this.open||this.answer)}
+  // The race menu is part of the game, so it stays usable under the settings.
+  get modal(){return !!(this.open||this.answer)}
+  get suspended(){return !!(this.modal||this.menu)}
   release(){this.touch.releaseAll();this.host?.input?.releaseAll?.()}
   toggle(){
     this.hidden=!this.hidden;
@@ -169,7 +171,7 @@ export class Overlay{
     $('overlay').hidden=!!this.hidden;
     $('panel').hidden=!this.open;
     $('dialog').hidden=!this.answer;
-    $('tools').hidden=this.suspended;
+    $('tools').hidden=this.modal;
     $('skip').hidden=!(this.skip&&o.showSkip&&!this.suspended);
     $('fps').hidden=!(o.showFps&&race&&!this.suspended);
     $('mute').setAttribute('aria-pressed',String(o.mute));
@@ -179,7 +181,7 @@ export class Overlay{
     this.audio.mute(o.mute);
     this.touch.setVisible(!this.hidden&&!this.suspended&&race&&(o.touch==='yes'||(o.touch==='auto'&&this.touched)));
     if(this.host)this.host.suspended=this.suspended;
-    $('game').inert=this.suspended;
+    $('game').inert=this.modal;
     this.onSuspend?.(this.suspended||document.hidden);
   }
   pollPad(){
@@ -193,14 +195,14 @@ export class Overlay{
     const both=b[10]&&b[11];
     if(both&&!this.both)this.toggle();
     else if(hit(8)&&!this.hidden)this.settings(!this.open);
-    else if(this.suspended&&!this.hidden){
+    else if(this.modal?!this.hidden:this.menu){
       const scope=this.open?$('panel'):$('dialog');
-      const list=[...scope.querySelectorAll('button,input,select,summary')].filter(el=>!el.disabled);
+      const list=this.modal?[...scope.querySelectorAll('button,input,select,summary')].filter(el=>!el.disabled):this.menu.buttons();
       const item=document.activeElement,idx=list.indexOf(item);
       const delta=hit(13)?1:hit(12)?-1:0;
       if(delta)list[(idx+list.length+delta)%list.length]?.focus();
       if(hit(0))item?.click();
-      if(hit(1)){if(this.open)this.settings(false);else this.answer?.(0);}
+      if(hit(1)){if(this.open)this.settings(false);else if(this.answer)this.answer(0);else this.menu.back();}
       const step=hit(15)?1:hit(14)?-1:0;
       if(step&&idx>=0){
         if(item.tagName==='SELECT'){

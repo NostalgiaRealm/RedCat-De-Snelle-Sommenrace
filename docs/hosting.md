@@ -1,6 +1,6 @@
 # Hosting De Snelle Sommenrace
 
-The public game runs at [games.nostalgiarealm.com/redcatsommenrace/](https://games.nostalgiarealm.com/redcatsommenrace/). See the [live checks and rollback target](releases/1.0.1.md#public-website). A separate host can use any directory ending in a slash. Serve the exported files together on one HTTPS origin. Players open the URL and the game loads automatically. The [desktop packages](native-builds.md) use the same export offline.
+The public game runs at [games.nostalgiarealm.com/redcatsommenrace/](https://games.nostalgiarealm.com/redcatsommenrace/). See the [live checks and rollback target](releases/1.0.1.md#public-website) of the first upgrade and the [current release](releases/1.0.2.md). A separate host can use any directory ending in a slash. Serve the exported files together on one HTTPS origin. Players open the URL and the game loads automatically. The [desktop packages](native-builds.md) use the same export offline.
 
 ## Build from a release checkout
 

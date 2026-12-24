@@ -238,17 +238,22 @@ export async function runShell({
     const rect=canvas.getBoundingClientRect();
     return {x:Math.floor((e.clientX-rect.left)*640/rect.width),y:Math.floor((e.clientY-rect.top)*480/rect.height)};
   };
-  function scrollAt(y,c){
-    const value=between(Math.round((y-c.y-28)/40),0,5);
+  function scrollTo(value){
+    value=between(value,0,5);
     if(value===active.scroll)return;
     active.scroll=value;
+    display.arrange();
     display.draw();
+    installTargets();
   }
   function move(e){
     if(blocked()||e.target===input||display.namepad)return;
     if(held&&held.pointer!==e.pointerId)return;
     const p=position(e),id=display.hit(p.x,p.y)?.id??-1;
-    if(held?.scroll)scrollAt(p.y,held.scroll);
+    if(held?.drag!=null){
+      const bar=display.bar();
+      scrollTo(Math.round((p.y-held.drag-bar.top)/bar.range*5));
+    }
     if(display.hover!==id)cue(id);
     display.hover=id;display.focus=-1;
     pointer=e.pointerType==='touch'?null:p;
@@ -278,8 +283,11 @@ export async function runShell({
     const c=display.hit(p.x,p.y);
     if(!c){input.blur();return}
     area.focus({preventScroll:true});
-    const scrolling=(active.mode==='pick'&&c.id===3)||(active.mode==='players'&&c.id===9);
-    held={pointer:e.pointerId,id:c.id,scroll:scrolling?c:null};
+    // The thumb follows the pointer. The arrows and the track move one row.
+    const bar=display.bar(),scroll=bar?.id===c.id;
+    const grip=scroll?p.y-bar.y:-1,drag=grip>=0&&grip<bar.height?grip:null;
+    if(scroll&&drag===null)scrollTo(active.scroll+(grip<0?-1:1));
+    held={pointer:e.pointerId,id:c.id,scroll,drag};
     area.setPointerCapture?.(e.pointerId);
     display.down=c.id;
     move(e);
@@ -295,15 +303,13 @@ export async function runShell({
     const p=position(e),c=display.hit(p.x,p.y),prev=held;
     release();
     if(c?.id===prev.id&&!blocked()){
-      if(prev.scroll)installTargets();
-      else void activate(c.id);
+      if(!prev.scroll)void activate(c.id);
     }
   },listen);
   area.addEventListener('wheel',e=>{
     if(blocked()||!['players','pick'].includes(active.mode))return;
     e.preventDefault();
-    active.scroll=between(active.scroll+Math.sign(e.deltaY),0,5);
-    display.draw();installTargets();
+    scrollTo(active.scroll+Math.sign(e.deltaY));
   },{...listen,passive:false});
   input.addEventListener('input',()=>{
     if(blocked())return;
@@ -331,7 +337,7 @@ export async function runShell({
     }
     if(best)focus(best.id);
     else if((active.mode==='pick'||active.mode==='players')&&dy){
-      active.scroll=between(active.scroll+dy,0,5);display.draw();installTargets();
+      scrollTo(active.scroll+dy);
     }
   }
   function accept(){void activate(display.focus>=0?display.focus:(confirm[active.mode]??0))}

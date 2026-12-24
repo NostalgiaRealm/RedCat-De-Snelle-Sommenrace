@@ -246,6 +246,9 @@ class Linux(Run):
             self.input('key Escape')
             time.sleep(.5)
             self.capture('confirm-quit')
+            # Up twice reaches UFO in the race menu. J answers its question.
+            self.input('key Up', 'key Up', 'key Return')
+            time.sleep(.5)
             self.input('key j')
             time.sleep(2)
             self.capture('after-race')

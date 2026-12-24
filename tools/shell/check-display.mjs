@@ -47,7 +47,15 @@ const ctx={
     }
   },
   save(){}, restore(){x0=y0=0;xScale=1},translate(x,y){x0=x;y0=y},scale(x){xScale=x},
-  fillRect(){},strokeRect(){}
+  fillRect(){},strokeRect(){},
+  getImageData(x,y,width,height){
+    const data=new Uint8ClampedArray(width*height*4);
+    for(let v=0;v<height;v++)for(let u=0;u<width;u++){
+      const from=3*((y+v)*640+x+u),to=4*(v*width+u);
+      data.set(screen.subarray(from,from+3),to);data[to+3]=255;
+    }
+    return {data,width,height};
+  }
 };
 globalThis.document={createElement(){const target={getContext:()=>({putImageData(img){target.img=img}})};return target}};
 globalThis.ImageData=class{constructor(data,width,height){Object.assign(this,{data,width,height})}};
@@ -87,7 +95,22 @@ assert.equal(nextLevel(shell),'Nacht');
 shell.press(2);await render('restart');
 assert.equal(nextLevel(shell),'Spanje');
 shell.press(4);await render('again');shell.press(0);shell.press(0);
-shell.press(4);await render('scores');shell.press(2);await render('result');shell.press(0);
+const mean=(x,y,w,h)=>{
+  const sum=[0,0,0];
+  for(let v=y;v<y+h;v++)for(let u=x;u<x+w;u++)for(let i=0;i<3;i++)sum[i]+=screen[3*(v*640+u)+i]/(w*h);
+  return sum;
+};
+shell.press(4);await render('scores');shell.press(2);await render('result');
+// The blue panel makes way for the diploma parchment at stage 667 only.
+let [red,,blue]=mean(200,110,20,100);assert.ok(blue>red,'Diploma before the championship');
+shell.press(0);
+const stage=shell.profile.stage;
+shell.profile.stage=667;
+assert.equal(nextLevel(shell),'CatPloma!');
+shell.press(4);await render('scores');shell.press(2);await render('result');
+[red,,blue]=mean(200,110,20,100);assert.ok(red>150&&red>blue+30,'No diploma at stage 667');
+shell.press(0);
+shell.profile.stage=stage;
 shell.press(5);await render('players');shell.press(2);await render('controls');
 shell.press(11);await render('keys');shell.press(1);
 shell.press(3);await render('sound');shell.press(0);

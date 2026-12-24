@@ -294,3 +294,32 @@ The [desktop checks](evidence/1.0.1/desktop.json) cover 14 Windows ZIP launches 
 Before input, the opening movie advanced in 13 captured client images on [Windows Server 2025 x64](evidence/1.0.1/startup-win-x64.json) and in the visible application frames on [Intel macOS 15.8.3](evidence/1.0.1/startup-mac-x64.json). These were startup checks on fresh hosted systems. The [Apple silicon jobs](releases/1.0.1.md#apple-silicon) were cancelled for runner capacity before launch. The package passed static checks and reproduced from both public archives. Native Windows and macOS gameplay was not tested.
 
 The [live deployment](evidence/1.0.1/deployment.json) preserved the old tab and restored the saved player on 1.0.1. A separate [drive on the public site](evidence/1.0.1/live-driving.json) recorded 480 different camera translations in 480 submissions. Both [release hosts](releases/1.0.1.md#distribution) served all expected files to signed-out clients. The [listing](evidence/1.0.1/listing.json) opened the new build and both latest links resolved to 1.0.1.
+
+## Display corrections after 1.0.1
+
+A player who had finished 1.0.1 reported a misplaced scrollbar in the player list, no diploma and a wrong score page. These corrections are part of [1.0.2](releases/1.0.2.md).
+
+The reference was Windows 98 SE in 86Box with a Voodoo3, running the installed Dutch CD 1.0.2.2 at 640 × 480. Its finished player was a prepared save (level 667, 130 points). Port and reference were compared per pixel after correcting for the Voodoo gamma and 16-bit color.
+
+| Cause | Correction |
+| --- | --- |
+| The two diploma pictures were exchanged, so a finished player saw the empty page. Both play tabs showed “Uitgespeeld”. | Stage 667 shows the parchment with name, game and points under Score, Diploma. The play tabs show “CatPloma!” as in 406c10. Existing saves need no repair. |
+| The scrollbar thumb was drawn at a fixed place and could not be dragged. Labels stayed behind while scrolling. | The thumb follows 414f6d in the player list and the player picker. Arrows, wheel and dragging move the list and its click areas together. |
+| Score rows had the wrong pitch, alignment and panel. Long names ran out of their column. | Rows, spacing and “...” truncation follow 41862c, 4257c0 and 4187e3. |
+| Panels covered “Toetsen kiezen” and “Standaard toetsen”. The key page lacked its prompt and showed a chosen key in the wrong color. | Drawing order, prompt panel, “Okidoki!” and color match the reference. |
+| Selected player, chat text, restart, deletion and game pages differed in place or spacing. | Matched to the reference. The new-player circuit remains the documented difference above. |
+| Escape in a race showed a plain question. The executable has its own menu. | [The race menu](../source/race/menu.js) reads its pages from dialogs.dat and Raser.ini STOPPEN and uses the disc's artwork: Help, Beeld, Geluid with five volume steps, UFO with Ja and Nee, and Spel. |
+| Briefing and Catcomputer text had 15 px lines. The sound and settings buttons covered Help around 4:3. | Lines are 16 px as in Internet Explorer. The buttons move into the title bar while the Catcomputer is open. |
+
+Deliberate differences: the port always renders in 3D, so the two software resolutions under Beeld open the port's own graphics settings. P keeps a visible Pauze message with a button for touch, where the original only freezes. The Catcomputer title bar names the group and chapter. The sound, settings and skip buttons remain on top of the original pages.
+
+[docs/screens.json](screens.json) lists 39 screens. For 33 of them it stores the original and the port at 640 × 480, and `tools/screens.mjs` compares each pair. The covered names and pointer positions are marked. Six pairs differ on purpose and give the reason. The race, race result and quiz were compared by eye. The colored panel backgrounds in the older Wine race pictures do not occur on Windows 98, which shows the plain dark panels of the port. No race was won in 86Box, so the result and quiz pictures come from Wine and the league and closing pages were not captured. The number of finished-player checks through real play is also zero: `tools/rrm/smoke.mjs` reaches stage 667 with simulated victories and the browser test uses a fixture.
+
+```sh
+node tools/test/diploma.mjs "$url" work/diploma-test chromium firefox webkit chrome
+node tools/test/racemenu.mjs "$url" work/racemenu chromium firefox webkit chrome
+node tools/test/screens.mjs "$url" docs/screens/port
+node tools/screens.mjs check docs/screens.json --out work/screens
+```
+
+Both tests and the smoke route passed in Playwright Chromium 145, Firefox 146 and WebKit 26. The two tests, graphics and skip checks also passed in installed Chrome 159, and the short route in installed Firefox 162. The full Chrome journey won Spain, answered five exercises, bought paint, left Austria through the new menu and reopened with eight points and €230. The same journey passed on 1.0.1 beside it. An earlier attempt on a busy host stalled at section 54 when the test driver steered too late. WebKit closed its page once at the opening film while five browsers ran together. Three later runs of the same test passed. The 1.0.2 build then repeated the diploma, race menu and smoke checks in the three Playwright engines and Chrome. Android 15 and the Windows and Linux packages drove and used the new race menu. See the [release record](releases/1.0.2.md#checks).

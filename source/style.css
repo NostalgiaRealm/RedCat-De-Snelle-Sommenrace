@@ -4,6 +4,11 @@ body,#game,#overlay,.modal,.film,.road{position:fixed;inset:0;overflow:hidden}
 body,#overlay{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 .road,.film{width:100%;height:100%;display:block}
+.racemenu{position:absolute;inset:0;background:#000;overflow:hidden}
+.racemenu>div{position:absolute;left:50%;top:50%;width:640px;height:480px;user-select:none;touch-action:manipulation;cursor:none}
+.racemenu canvas{display:block}
+.racemenu button{position:absolute;padding:0;border:0;background:none;outline:none;cursor:none;min-width:0;min-height:0}
+.racemenu .option:focus-visible{outline:3px solid #fff770;outline-offset:-3px;border-radius:8px}
 .film{object-fit:contain}
 #overlay{pointer-events:none;z-index:10}
 #overlay :is(button,input,select,summary),#touch-wheel,.modal{pointer-events:auto}
@@ -14,6 +19,8 @@ body,#overlay{touch-action:none;user-select:none;-webkit-user-select:none;-webki
 #overlay :focus-visible{outline:3px solid #fff770;outline-offset:3px}
 #tools{display:flex;position:absolute;gap:6px;right:var(--safe-r);top:var(--safe-t)}
 body[data-scene=spel] #tools,body[data-scene=spel] #fps,#stop{top:calc(min(4.6vw,6.25vh) + var(--safe-t))}
+/* Around 4:3 the corner holds the Catcomputer's Help paw. Use its title bar. */
+@media (min-aspect-ratio:1/1) and (max-aspect-ratio:8/5){body[data-book] #tools{--w:min(100vw,133.333vh);right:calc((100vw - var(--w))/2 + var(--w)*.147)}}
 #tools button{padding:7px;display:grid;place-items:center;width:var(--edge);height:var(--edge);border-radius:50%;opacity:.84}
 #tools button:hover{opacity:1}
 #overlay svg{width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}

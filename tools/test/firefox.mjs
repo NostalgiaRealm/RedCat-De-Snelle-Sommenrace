@@ -45,7 +45,8 @@ try{
  await wait('!!document.querySelector(".road")&&!document.getElementById("skip").hidden');
  await key('e');const a=await shot('start');await key('\uE013',2100);const b=await shot('gas');
  assert.notEqual(a,b);await key('\uE00C');
- await wait('!document.getElementById("dialog").hidden');await shot('quit');await key('j');
+ await wait('!!document.querySelector(".racemenu:not([hidden]) button[aria-label=UFO]")');await shot('race-menu');
+ await click('UFO');await wait('!!document.querySelector(".racemenu button[aria-label=Nee]")');await shot('quit');await key('j');
  await wait('document.body.dataset.scene==="rrm"&&document.getElementById("game").firstElementChild?.shadowRoot?.querySelector("[role=button]")!=null');
  await shot('garage');
  console.log('PASS',await js('return [document.querySelector("meta[name=redcat-build]").content,JSON.parse(localStorage.getItem("redcat.rrr.game.1")).profiles[0]]'));

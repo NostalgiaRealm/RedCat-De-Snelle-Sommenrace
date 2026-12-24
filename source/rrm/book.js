@@ -95,6 +95,7 @@ export async function openBook(ctx, shared, play) {
   }
   try {
     page.view.classList.add('book');
+    document.body.dataset.book = '';
     const outer = await page.frame('zoekboek.htm');
     // frame() has removed the old IFRAMEs. Their now-empty z-index 10
     // holder would intercept taps meant for the replacement index links.
@@ -109,5 +110,5 @@ export async function openBook(ctx, shared, play) {
     button('btnNext','Volgende bladzijde','cir_re',() => turn(1),['pagedown']);
     await show('index');
     await page.wait();
-  } finally { page.close(); }
+  } finally { delete document.body.dataset.book; page.close(); }
 }

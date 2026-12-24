@@ -11,20 +11,20 @@ const css =
   'section { position:absolute; overflow:hidden; }' +
   'img { border:0; vertical-align:top; -webkit-user-drag:none; }' +
   'p { margin:0; }' +
-  // Three lines occupied 45 px in IE. A default 16 px paragraph otherwise
-  // pushes the smaller <font> rows beyond the 46 px debrief panels.
+  // IE sets 13 px Arial in 16 px lines (three rows at 121, 137 and 153 on
+  // Windows 98). A default paragraph uses the larger body font instead.
   '[data-page="bri.htm"] p,[data-page="debrief.htm"] p:not([name=debrief_par_euro]),' +
-  'p[name=par_edu_process],p[name^=edu_par_] { font:13px/15px Arial,Helvetica,sans-serif; }' +
+  'p[name=par_edu_process],p[name^=edu_par_] { font:13px/16px Arial,Helvetica,sans-serif; }' +
   'p[name=par_edu_process] img { vertical-align:middle; }' +
   '[role=button],a { cursor:pointer; outline:none; }' +
   '[role=button]:focus-visible, a:focus-visible, .selected { outline:3px solid #fff000; outline-offset:0;' +
   ' box-shadow:0 0 0 5px #00326b; border-radius:4px; }' +
   '[hidden] {display:none!important;}' +
-  '.book { font:13px/15px Arial,Helvetica,sans-serif; color:#fff; }' +
+  '.book { font:13px/16px Arial,Helvetica,sans-serif; color:#fff; }' +
   '.book a { color:#64a6f6; text-decoration:underline; } .book a:hover { color:#fff; }' +
   '.book .parahead { font-size:14pt; line-height:22px; font-weight:bold; margin-bottom:18px; }' +
   '.book table { font:inherit; color:inherit; } .book p img {vertical-align:middle;}' +
-  '.book ol {padding-left:22px; margin:0; font-size:12px;}' +
+  '.book ol {padding-left:22px; margin:0; font-size:12px; line-height:15px;}' +
   '.book .scroll {overflow:auto; overscroll-behavior:contain; touch-action:pan-y; scrollbar-width:thin;}' +
   '.book .scroll p:first-child:not(.parahead) {margin:0 0 6px;} .book .scroll ol br:first-child {display:none;}' +
   '.book .scroll img {vertical-align:middle;}';

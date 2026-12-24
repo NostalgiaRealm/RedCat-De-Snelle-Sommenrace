@@ -164,6 +164,7 @@ class NativeShell {
     return rows;
   }
   go(mode){
+    this.captured=false;
     this.mode=mode;
   }
   openNew(){
@@ -250,6 +251,7 @@ class NativeShell {
     const ret=this.run(0x409e53,[...this.capture,code]);
     if(ret===1){
       this.capture=null;
+      this.captured=true; // 409e53 ends with "Okidoki!"
       this.saveShell();
     }else{
       const used=defaultKeys.map((_,i)=>this.get(0x455924+i*16)).filter(Boolean);
@@ -358,7 +360,7 @@ class NativeShell {
     ui(0x40a146,'keys');
     // 409e53 iterates all six actions, rejecting duplicate bindings at
     // 409fed. Restore the accepted prefix when another key arrives.
-    hook(0x40a0fc,()=>{this.capture=[];throw pause});
+    hook(0x40a0fc,()=>{this.capture=[];this.captured=false;throw pause});
     hook(0x409d70,()=>{if(!this.queue.length)throw pause;return this.queue.shift()});
     hook(0x4099c5,()=>{this.keys=defaultKeys.map((_,i)=>this.get(0x455924+i*16))});
     for(const a of [0x40a02a,0x409c19,0x423d90,0x40a290,0x426cc0])hook(a,silent);

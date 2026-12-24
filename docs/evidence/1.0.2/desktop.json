@@ -1,0 +1,119 @@
+{
+ "version": "1.0.2",
+ "build": "841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66",
+ "packages": {
+  "RedCat-De-Snelle-Sommenrace-1.0.2-win-x64.zip": {
+   "sha256": "175914285031c74d64df001d66c7276d1c0a9fa8978805173adedd3e694506a2",
+   "bytes": 281116117
+  },
+  "RedCat-De-Snelle-Sommenrace-1.0.2-linux-x64.tar.gz": {
+   "sha256": "d8356ee41b41034da60f5c30caa503051f7ad152657eb2d06df9b107bf138af9",
+   "bytes": 247827649
+  },
+  "RedCat-De-Snelle-Sommenrace-1.0.2-mac-x64.zip": {
+   "sha256": "8c7d8c4e4846c4d561b3cc28240a333f2137f2ce7846dfa72a8a508911717b09",
+   "bytes": 247754395
+  },
+  "RedCat-De-Snelle-Sommenrace-1.0.2-mac-arm64.zip": {
+   "sha256": "9eddbf910c99d394ffbfe60d4cd68e7955b1a83b1ef7712e2285e17daba09b22",
+   "bytes": 241264674
+  }
+ },
+ "macStatic": {
+  "mac-x64": {
+   "status": "passed",
+   "method": "Independent CodeDirectory code-page and special-slot hashes; ad-hoc CMS structure; JIT entitlements; nested CodeResources cdhash links",
+   "appleTrustValidation": false,
+   "codePages": 56968,
+   "specialSlots": 42,
+   "nestedCodeLinks": 10,
+   "binaries": 14
+  },
+  "mac-arm64": {
+   "status": "passed",
+   "method": "Independent CodeDirectory code-page and special-slot hashes; ad-hoc CMS structure; JIT entitlements; nested CodeResources cdhash links",
+   "appleTrustValidation": false,
+   "codePages": 55538,
+   "specialSlots": 42,
+   "nestedCodeLinks": 10,
+   "binaries": 14
+  }
+ },
+ "runs": {
+  "wine": [
+   {
+    "case": "cold",
+    "wine": "wine-11.23 (Staging)",
+    "exitCode": 0,
+    "launched": "2026-12-24T13:18:57.576+00:00",
+    "captures": 12,
+    "audioPeak": 16596
+   },
+   {
+    "case": "cold",
+    "wine": "wine-11.23 (Staging)",
+    "exitCode": 0,
+    "launched": "2026-12-24T13:19:13.058+00:00",
+    "captures": 11,
+    "audioPeak": 12776
+   },
+   {
+    "case": "create",
+    "wine": "wine-11.23 (Staging)",
+    "exitCode": 0,
+    "launched": "2026-12-24T13:19:17.345+00:00",
+    "captures": 17,
+    "audioPeak": 32768
+   },
+   {
+    "case": "resume",
+    "wine": "wine-11.23 (Staging)",
+    "exitCode": 0,
+    "launched": "2026-12-24T13:19:33.408+00:00",
+    "captures": 16,
+    "audioPeak": 32768
+   },
+   {
+    "case": "drive",
+    "wine": "wine-11.23 (Staging)",
+    "exitCode": 0,
+    "trackDifference": 81.0,
+    "launched": "2026-12-24T13:19:49.345+00:00",
+    "captures": 24,
+    "audioPeak": 32768
+   },
+   {
+    "case": "resume",
+    "wine": "wine-11.23 (Staging)",
+    "exitCode": 0,
+    "launched": "2026-12-24T13:20:36.851+00:00",
+    "captures": 16,
+    "audioPeak": 32768
+   }
+  ],
+  "linux": [
+   {
+    "case": "create",
+    "exitCode": 0,
+    "launched": "2026-12-24T13:20:53.947+00:00",
+    "captures": 22,
+    "audioPeak": 32768
+   },
+   {
+    "case": "drive",
+    "exitCode": 0,
+    "trackDifference": 80.66666666666667,
+    "launched": "2026-12-24T13:21:05.800+00:00",
+    "captures": 23,
+    "audioPeak": 32768
+   },
+   {
+    "case": "resume",
+    "exitCode": 0,
+    "launched": "2026-12-24T13:21:40.153+00:00",
+    "captures": 17,
+    "audioPeak": 32768
+   }
+  ]
+ }
+}

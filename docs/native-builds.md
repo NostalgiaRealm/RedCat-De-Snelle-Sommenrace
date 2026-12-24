@@ -68,8 +68,8 @@ Prepare the comparison images from the same build. Each invocation below perform
 ```sh
 mkdir -p work/shell
 node --liftoff-only --wasm-num-compilation-tasks=1 tools/shell/check-display.mjs work/shell
-zipfile=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.1-win-x64.zip
-testdir=work/wine-portable-1.0.1
+zipfile=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.2-win-x64.zip
+testdir=work/wine-portable-1.0.2
 python3 -B tools/desktop/wine.py "$zipfile" --out "$testdir" --case cold
 python3 -B tools/desktop/wine.py "$zipfile" --out "$testdir" --case create
 python3 -B tools/desktop/wine.py "$zipfile" --out "$testdir" --case resume
@@ -99,8 +99,8 @@ Prepare the comparison frames once. Start each release in a new destination and 
 ```sh
 mkdir -p work/shell
 node --liftoff-only --wasm-num-compilation-tasks=1 tools/shell/check-display.mjs work/shell
-tarball=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.1-linux-x64.tar.gz
-testdir=work/linux-portable-1.0.1
+tarball=dist/desktop/RedCat-De-Snelle-Sommenrace-1.0.2-linux-x64.tar.gz
+testdir=work/linux-portable-1.0.2
 python3 -B tools/desktop/linux.py "$tarball" --out "$testdir" --case create
 python3 -B tools/desktop/linux.py "$tarball" --out "$testdir" --case drive
 python3 -B tools/desktop/linux.py "$tarball" --out "$testdir" --case resume
@@ -116,4 +116,4 @@ Use WebGL 2 capable graphics. On Wine the portable app requests ANGLE Vulkan whe
 
 For the verified hardware Wine setup, add `--render-node /dev/dri/renderD128` to **each** Wine command above. Check the node number for your host first. This exposes one GPU render node and read-only system hardware records to the disposable test container. It keeps the network, user data and source directories isolated. Without this option the helper uses a software ICD when installed. That configuration cannot establish hardware support. On Linux the dedicated Xvfb display has no attached GPU. The test-only `--mesa` option supplies Mesa llvmpipe with `--enable-gpu --use-angle=gl --ignore-gpu-blocklist`. These flags apply only to the private test.
 
-The [release checksums](releases/1.0.1-SHA256SUMS.txt) identify the packages. The Linux x64 build host used Python 3.15.3 for packaging and Python 3.12.13 for the web build. The optional archive fixture reads pinned downloads from the project cache or the Electron cache. Archive timestamps, directory and executable modes, uid/gid and tool inputs are normalized. Use the same tool versions for reproduction. Compare rebuilt archives and verify the enclosed [runtime receipt](evidence/web.json) separately.
+The [release checksums](releases/1.0.2-SHA256SUMS.txt) identify the packages. The 1.0.2 packages were made with Python 3.11.2 and zlib 1.2.13, and 1.0.1 with Python 3.15.3. Another zlib gives the same files with a different archive checksum. The game programs were built with Python 3.12.13. The optional archive fixture reads pinned downloads from the project cache or the Electron cache. Archive timestamps, directory and executable modes, uid/gid and tool inputs are normalized. Use the same tool versions for reproduction. Compare rebuilt archives and verify the enclosed [runtime receipt](evidence/web.json) separately.
