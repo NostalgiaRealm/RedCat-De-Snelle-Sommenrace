@@ -24,6 +24,7 @@ export class Gate {
     }
   }
   async attempt(url,expected) {
+    let failure='De server is nog bezet.';
     for(let tries=0;tries<8;tries++){
       if(this.active>=this.limit)await new Promise(r=>this.queue.push(r));
       this.active++;
@@ -31,24 +32,34 @@ export class Gate {
         for(let ms=this.resume-Date.now();ms>0;ms=this.resume-Date.now())await pause(ms);
         const sent=Date.now();
         this.count++;
-        const res=await fetch(url,{credentials:'same-origin',redirect:'error'});
-        if(res.status===429||res.status===503){
+        // A second request goes past the browser's cache, which may have kept a short body.
+        let res,data;
+        try { res=await fetch(url,{credentials:'same-origin',redirect:'error',cache:tries?'reload':'default'}); }
+        catch(error) { if(!(error instanceof TypeError))throw error; }
+        const busy=res&&(res.status===429||res.status===503);
+        if(res&&!busy) {
+          if(res.status!==200||res.headers.has('Content-Range'))throw Error('HTTP '+res.status+' bij '+url);
+          try { data=new Uint8Array(await res.arrayBuffer()); }
+          catch(error) { if(!(error instanceof TypeError))throw error; }
+          const length=res.headers.get('Content-Length');
+          // A body that ends early waits and is asked again, like a refusal.
+          if(data && (!data.length || (expected && data.length<expected[0]) ||
+            (length && !res.headers.get('Content-Encoding') && +length>data.length)))data=null;
+        }
+        if(!data){
           this.refused++;
           this.limit=2;
-          const header=res.headers.get('Retry-After');
+          const header=busy&&res.headers.get('Retry-After');
           const asked=header?(/^\d+$/.test(header)?Number(header)*1000:Date.parse(header)-Date.now()):0;
           const delay=Math.max(asked||0,Math.min(30000,1000*2**tries));
           if(sent>=this.resume || asked>0)this.resume=Math.max(this.resume,Date.now()+delay);
           this.busy?.(this.resume);
-          await res.body?.cancel();
+          if(busy)await res.body?.cancel();
+          else failure='Onvolledige download van '+url;
           continue;
         }
-        if(res.status!==200||res.headers.has('Content-Range'))throw Error('HTTP '+res.status+' bij '+url);
-        const data=new Uint8Array(await res.arrayBuffer());
-        const length=res.headers.get('Content-Length');
-        if(!data.length || (expected && data.length!==expected[0]) ||
-          (length && !res.headers.get('Content-Encoding') && +length!==data.length))
-          throw Error('Onvolledige download van '+url);
+        if(expected && data.length!==expected[0])
+          throw Error('Verkeerde lengte van '+url);
         if(expected && globalThis.crypto?.subtle){
           const digest=hex(await crypto.subtle.digest('SHA-256',data));
           if(digest!==expected[1])throw Error('Verkeerde versie van '+url);
@@ -60,7 +71,7 @@ export class Gate {
         if(this.active<this.limit)this.queue.shift()?.();
       }
     }
-    throw Error('De server is nog bezet.');
+    throw Error(failure);
   }
 }
 

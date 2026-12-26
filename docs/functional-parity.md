@@ -323,3 +323,11 @@ node tools/screens.mjs check docs/screens.json --out work/screens
 ```
 
 Both tests and the smoke route passed in Playwright Chromium 145, Firefox 146 and WebKit 26. The two tests, graphics and skip checks also passed in installed Chrome 159, and the short route in installed Firefox 162. The full Chrome journey won Spain, answered five exercises, bought paint, left Austria through the new menu and reopened with eight points and €230. The same journey passed on 1.0.1 beside it. An earlier attempt on a busy host stalled at section 54 when the test driver steered too late. WebKit closed its page once at the opening film while five browsers ran together. Three later runs of the same test passed. The 1.0.2 build then repeated the diploma, race menu and smoke checks in the three Playwright engines and Chrome. Android 15 and the Windows and Linux packages drove and used the new race menu. See the [release record](releases/1.0.2.md#checks).
+
+## Downloads that end early (26 December 2026)
+
+- Symptom: A download that ended early (a 200 or 206 with too few bytes, or a broken connection) was not asked for again by itself. The port stopped with an error, asked the player or used the short data. Servers that limit requests cause this: Chromium joins a cached piece with a refused one and reports no error.
+- Correction: Too few bytes now count as a refusal: all downloads wait 1, 2, 4, 8, 16 and 30 seconds (or as long as Retry-After asks) and the file is asked for again, past the browser's cache. The player is asked only after the last attempt.
+- Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
+- In the game: `tools/test/limits.mjs backoff` passed on a new export. The whole game was not played with cut answers.
+- Not released yet.
