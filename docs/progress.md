@@ -19,7 +19,7 @@ See [version 1.0.1](releases/1.0.1.md) for the current release status and [funct
 
 - [x] Ask again by itself when a download ends early or the connection breaks, and [check it](functional-parity.md#downloads-that-end-early-26-december-2026).
 - [x] Prepare [1.0.3](releases/1.0.3.md) with the unchanged game data of 1.0.2.
-- [ ] Verify the public downloads and the live website of 1.0.3 after publication.
+- [x] Verify the [public downloads and the live website](releases/1.0.3.md#public-website) of 1.0.3 after publication.
 
 ## Display corrections
 

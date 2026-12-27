@@ -1,0 +1,94 @@
+{
+ "address": "https://games.nostalgiarealm.com/redcatsommenrace/",
+ "build": "ff2525cbae4dcc15a649faad89ca763f988d7be60924edd2214481b23c8c9e99",
+ "receipt": "1d4b0bddea85bb0fc5493c03870340f849328e3a2cffa20332b1ef8b269a46b5",
+ "before": [
+  "v1.0.2-841a63ea1368a042-web",
+  "v1.0.1-500af3ef1980d2c1-keep-841a63ea1368a042"
+ ],
+ "after": [
+  "v1.0.3-ff2525cbae4dcc15-web",
+  "v1.0.2-841a63ea1368a042-keep-ff2525cbae4dcc15"
+ ],
+ "switched": "2026-12-27T11:02:56.796Z",
+ "rehearsal": {
+  "ok": true,
+  "nginx": "nginx version: nginx/1.26.3",
+  "scope": "private HTTPS server on Debian loopback"
+ },
+ "chrome": {
+  "ok": true,
+  "errors": [],
+  "sessions": [
+   {
+    "name": "return-before",
+    "profile": "returning",
+    "phase": "before",
+    "route": "r/841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66/",
+    "browser": "159.0.8154.112",
+    "requests": 25,
+    "diskHits": 0
+   },
+   {
+    "name": "open-tab",
+    "profile": "tab",
+    "phase": "before",
+    "route": "r/841a63ea1368a04241511b8744997f91c3111b4e7b9721b11875e01011e70b66/",
+    "browser": "159.0.8154.112",
+    "requests": 90,
+    "diskHits": 26
+   },
+   {
+    "name": "tab-restart",
+    "profile": "tab",
+    "phase": "after",
+    "route": "r/ff2525cbae4dcc15a649faad89ca763f988d7be60924edd2214481b23c8c9e99/",
+    "browser": "159.0.8154.112",
+    "requests": 22,
+    "diskHits": 0
+   },
+   {
+    "name": "return-after",
+    "profile": "returning",
+    "phase": "after",
+    "route": "r/ff2525cbae4dcc15a649faad89ca763f988d7be60924edd2214481b23c8c9e99/",
+    "browser": "159.0.8154.112",
+    "requests": 90,
+    "diskHits": 26
+   },
+   {
+    "name": "returning-restart",
+    "profile": "returning",
+    "phase": "after",
+    "route": "r/ff2525cbae4dcc15a649faad89ca763f988d7be60924edd2214481b23c8c9e99/",
+    "browser": "159.0.8154.112",
+    "requests": 22,
+    "diskHits": 21
+   },
+   {
+    "name": "clean",
+    "profile": "clean",
+    "phase": "after",
+    "route": "r/ff2525cbae4dcc15a649faad89ca763f988d7be60924edd2214481b23c8c9e99/",
+    "browser": "159.0.8154.112",
+    "requests": 88,
+    "diskHits": 26
+   },
+   {
+    "name": "clean-restart",
+    "profile": "clean",
+    "phase": "after",
+    "route": "r/ff2525cbae4dcc15a649faad89ca763f988d7be60924edd2214481b23c8c9e99/",
+    "browser": "159.0.8154.112",
+    "requests": 22,
+    "diskHits": 19
+   }
+  ]
+ },
+ "http": {
+  "current": 149,
+  "http2": 20,
+  "previousBuild": 34,
+  "utc": "2026-12-27T11:03:19.378302+00:00"
+ }
+}
