@@ -331,4 +331,4 @@ Both tests and the smoke route passed in Playwright Chromium 145, Firefox 146 an
 - Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
 - In the game: `tools/test/limits.mjs backoff` passed on a new export. The whole game was not played with cut answers.
 - Second round, start-up files: The start-up files have sizes and hashes, so nothing had to change. Check: the first answer of every whole data file was cut half-way without a length, or refused with 429 or 503 (Chromium), or the connection was broken (Chromium and Firefox). The port asked for each again by itself and started. Cut answers were tested in Playwright Chromium, Firefox and WebKit. Tested on a new export. Local server. Desktop, Android and an update from the released version were not tested.
-- Not released yet.
+- Released in [1.0.3](releases/1.0.3.md).

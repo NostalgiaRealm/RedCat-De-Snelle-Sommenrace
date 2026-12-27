@@ -1,7 +1,7 @@
 {
   "name": "redcat-sommenrace",
   "private": true,
-  "version": "1.0.2",
+  "version": "1.0.3",
   "type": "module",
   "description": "RedCat Rekenen 2 – De Snelle Sommenrace",
   "devDependencies": {

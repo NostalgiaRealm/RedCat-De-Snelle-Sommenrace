@@ -4,9 +4,9 @@ Drive through the gate with the right answer, earn money for your kart and take 
 
 [Play in your browser](https://games.nostalgiarealm.com/redcatsommenrace/) · [Ready to Play](https://www.nostalgiarealm.com/ready-to-play/) · [GitHub downloads](https://github.com/NostalgiaRealm/RedCat-De-Snelle-Sommenrace/releases) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/RedCat-De-Snelle-Sommenrace/-/releases)
 
-Version 1.0.2 shows the diploma to players who finish the championship, also in saves from earlier versions. The player lists scroll properly, the menus look like the original again and Escape opens the original race menu. The track and karts still move at your display’s refresh rate.
+Version 1.0.3 waits and asks again by itself when a download ends early or the connection breaks. Players who finish the championship get their diploma, also in saves from earlier versions. The player lists scroll properly, the menus look like the original again and Escape opens the original race menu. The track and karts still move at your display’s refresh rate.
 
-Progress stays in the browser or desktop profile you play in. The [release record](docs/releases/1.0.2.md) covers the downloads, live tests and hosting status.
+Progress stays in the browser or desktop profile you play in. The [release record](docs/releases/1.0.3.md) covers the downloads, live tests and hosting status.
 
 ![In Spain the signs show 18 on the left and 17 on the right. RedCat needs the right lane for 8 + 9.](docs/evidence/spain.png)
 

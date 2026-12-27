@@ -15,6 +15,12 @@ See [version 1.0.1](releases/1.0.1.md) for the current release status and [funct
 - [x] Compare the Apple silicon archive with 1.0.0 and its bundled resources with the Intel package.
 - [ ] Native 1.0.1 Apple silicon startup remains unverified. GitHub could not assign a runner in [three attempts](releases/1.0.1.md#apple-silicon).
 
+## Downloads that end early
+
+- [x] Ask again by itself when a download ends early or the connection breaks, and [check it](functional-parity.md#downloads-that-end-early-26-december-2026).
+- [x] Prepare [1.0.3](releases/1.0.3.md) with the unchanged game data of 1.0.2.
+- [ ] Verify the public downloads and the live website of 1.0.3 after publication.
+
 ## Display corrections
 
 - [x] Compare the shell, race menu, briefing and garage with Windows 98 in 86Box and [correct the differences](functional-parity.md#display-corrections-after-101), including the diploma.
